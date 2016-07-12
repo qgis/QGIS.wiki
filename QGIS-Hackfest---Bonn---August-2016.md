@@ -1,0 +1,85 @@
+# 16th QGIS Developer Meeting in Bonn, August 21-23 2016 
+
+
+
+## Period and location
+
+The developer meeting will take place in August 2016 (21st-23rd), coinciding with [FOS4G2016](http://2016.foss4g.org/home.html).
+
+## Organizers:
+
+QGIS community with support from FOSS4G organising committee.
+
+## Contact
+
+Provisionally Tim Sutton - we are looking for a local organiser
+Contact: tim@qgis.org
+
+## Venue
+
+The venue for the developer meeting to be determined.
+
+## Sponsors
+
+
+## Program
+
+
+## Accommodation
+
+
+
+## Dining
+
+More details coming soon
+
+## Transportation. How to arrive
+
+### By air
+
+### By train
+
+### By road
+
+## Practical Information. Where to Eat and Where to stay
+
+## Topics 
+
+## Participation 
+
+# Registerhere
+
+Participant | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
+----------- | ------ | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
+|1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
+
+h2. Individual Preparation 
+
+* Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
+* Install git and the compiler tools, and come with a working QGIS development environment if possible.
+
+h2. Fun Run/Walk
+
+Depending on the preferences of the runners, we can organize a soft or a moderate trail run activity, to get to the nearest summits (around 350/500 meters of positive elevation gain) and getting nice views from the city and the surrounding landscape. If you are interested in participating in this activity, please register below, and write down your preferences:
+
+|#|Participant|Preferences|
+|1|Tim Sutton|moderate trail running|
+
+h2. FAQ 
+
+* Is the QGIS Hackfest just a coding event?
+** It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
+** On demand we can do some presentations of current working qgis implementation and new upcoming features to spread the idea of openGIS software
+* Is the QGIS Hackfest for developers only?
+** No: anybody can help, with testing, checking out bugs and fixes, documentation and more.
+* Where can I get help and more information about the hackfest?
+** Contact ???
+
+h2. About the area
+
+
+h2. Streaming
+
+h2. Social networks
+
+h2. Results
