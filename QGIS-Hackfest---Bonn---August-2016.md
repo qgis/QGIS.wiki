@@ -52,6 +52,7 @@ More details coming soon
 Participant | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
 ----------- | ------ | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
 |1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
+|2|Raymond Nijssen|The Netherlands| 21.8 | Car | 26.8 | TBD | TBD | yes can share | TBD | TBD | r.nijssen@terglobo.nl | TBD | Medium | |
 
 h2. Individual Preparation 
 
