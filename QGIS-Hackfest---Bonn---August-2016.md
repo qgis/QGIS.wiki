@@ -58,19 +58,19 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 
 
 
-h2. Individual Preparation 
+## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
 * Install git and the compiler tools, and come with a working QGIS development environment if possible.
 
-h2. Fun Run/Walk
+## Fun Run/Walk
 
 Depending on the preferences of the runners, we can organize a soft or a moderate trail run activity, to get to the nearest summits (around 350/500 meters of positive elevation gain) and getting nice views from the city and the surrounding landscape. If you are interested in participating in this activity, please register below, and write down your preferences:
 
 |#|Participant|Preferences|
 |1|Tim Sutton|moderate trail running|
 
-h2. FAQ 
+## FAQ 
 
 * Is the QGIS Hackfest just a coding event?
 ** It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
@@ -80,11 +80,11 @@ h2. FAQ
 * Where can I get help and more information about the hackfest?
 ** Contact ???
 
-h2. About the area
+## About the area
 
 
-h2. Streaming
+## Streaming
 
-h2. Social networks
+## Social networks
 
-h2. Results
+## Results
