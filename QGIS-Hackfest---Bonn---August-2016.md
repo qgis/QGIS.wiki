@@ -55,10 +55,10 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |2|Raymond Nijssen|The Netherlands| 21.8 | Car | TBD | 26.8 | TBD | yes can share | TBD | TBD | r.nijssen@terglobo.nl | TBD | Medium | |
 |3|Tudor Bărăscu|Romania|20|13:55/DTM| - | 29 | TBD | no | Hotel Aigner | TBD |tudor.barascu(at)qtibia.ro| TBD | Medium ||
 |4|Matthias Kuhn|Switzerland||| - |  |  |  |  | TBD | matthias@opengis.ch | TBD | Small ||
-|5|Yves Jacolin|France||| - |  |  | Bonnox |   | yves dot jacolin at camptocamp dot com | TBD | Large ||
-|6|Arnaud Morvan|France||| - |  |  | Bonnox |   | arnaud dot morvan at camptocamp dot com | TBD | Large ||
-|7|Stephane Brunner|Switzerland||| - |  |  | Airdbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
-|8|Patrick Valsecchi|Switzerland||| - |  |  | Airdbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
+|5|Yves Jacolin|France|20.8|| 25.8 | |  | Bonnox |   | yves dot jacolin at camptocamp dot com | TBD | Large ||
+|6|Arnaud Morvan|France|20.8|| 25.8 | |  | Bonnox |   | arnaud dot morvan at camptocamp dot com | TBD | Large ||
+|7|Stephane Brunner|Switzerland|20.8|| 25.8 |  |  | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
+|8|Patrick Valsecchi|Switzerland|20.8|| 29 ? |  |  | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
 
 
 ## Individual Preparation 
