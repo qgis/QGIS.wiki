@@ -73,12 +73,12 @@ Depending on the preferences of the runners, we can organize a soft or a moderat
 ## FAQ 
 
 * Is the QGIS Hackfest just a coding event?
-** It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
-** On demand we can do some presentations of current working qgis implementation and new upcoming features to spread the idea of openGIS software
+ * It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
+ * On demand we can do some presentations of current working qgis implementation and new upcoming features to spread the idea of openGIS software
 * Is the QGIS Hackfest for developers only?
-** No: anybody can help, with testing, checking out bugs and fixes, documentation and more.
+ * No: anybody can help, with testing, checking out bugs and fixes, documentation and more.
 * Where can I get help and more information about the hackfest?
-** Contact ???
+ * Contact ???
 
 ## About the area
 
