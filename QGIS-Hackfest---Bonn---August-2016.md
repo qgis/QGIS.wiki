@@ -27,7 +27,8 @@ The venue for the developer meeting to be determined.
 
 ## Accommodation
 
-
+* [See the accommodation choices listed here](https://wiki.osgeo.org/wiki/FOSS4G_2016_Code_Sprint)
+* [Some dev are staying here too](http://www.bonnox.de/en/) (approx 10 min from the hackfest menu)
 
 ## Dining
 
