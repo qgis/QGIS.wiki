@@ -54,6 +54,10 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
 |2|Raymond Nijssen|The Netherlands| 21.8 | Car | TBD | 26.8 | TBD | yes can share | TBD | TBD | r.nijssen@terglobo.nl | TBD | Medium | |
 |3|Tudor Bărăscu|Romania|20|13:55/DTM| - | 29 | TBD | no | Hotel Aigner | TBD |tudor.barascu(at)qtibia.ro| TBD | Medium ||
+|4|Matthias Kuhn|Switzerland||| - |  |  |  |  | TBD | matthias@opengis.ch | TBD | Small ||
+
+
+
 h2. Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
