@@ -60,7 +60,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |7|Stephane Brunner|Switzerland|20.8| - | - | 25.8 |  | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
 |8|Patrick Valsecchi|Switzerland|20.8| - | - | 29 ? |  | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
 |9|Marco Bernasocchi|Switzerland||| - |  |  |  |  | TBD | marco@opengis.ch | TBD |  ||
-
+|10|Alexandre Neto|Portugal|21.8| Cologne Main 17.45 | - | 26.8 | Cologne Main 10.00 || TBD |   | aneto@boundlessgeo.com | TBD | Medium ||
 
 ## Individual Preparation 
 
