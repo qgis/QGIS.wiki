@@ -4,7 +4,7 @@
 
 ## Period and location
 
-The developer meeting will take place in August 2016 (21st-23rd), coinciding with [FOS4G2016](http://2016.foss4g.org/home.html).
+The developer meeting will take place in August 2016 (21st-23rd), taking part in the [FOSS4G Code Sprint](https://wiki.osgeo.org/wiki/FOSS4G_2016_Code_Sprint) at [FOSS4G 2016](http://2016.foss4g.org/home.html).
 
 ## Organizers:
 
