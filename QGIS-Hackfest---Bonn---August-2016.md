@@ -59,6 +59,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |6|Arnaud Morvan|France|20.8| - | - | 25.8 |  | Bonnox |   | arnaud dot morvan at camptocamp dot com | TBD | Large ||
 |7|Stephane Brunner|Switzerland|20.8| - | - | 25.8 |  | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
 |8|Patrick Valsecchi|Switzerland|20.8| - | - | 29 ? |  | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
+|9|Marco Bernasocchi|Switzerland||| - |  |  |  |  | TBD | marco@opengis.ch | TBD |  ||
 
 
 ## Individual Preparation 
