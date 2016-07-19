@@ -12,8 +12,8 @@ QGIS community with support from FOSS4G organising committee.
 
 ## Contact
 
-Provisionally Tim Sutton - we are looking for a local organiser
-Contact: tim@qgis.org
+Otto Dassau 
+Contact: otto@qgis.org
 
 ## Venue
 
