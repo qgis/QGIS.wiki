@@ -12,8 +12,7 @@ QGIS community with support from FOSS4G organising committee.
 
 ## Contact
 
-Otto Dassau 
-Contact: otto@qgis.org
+Otto Dassau - contact: otto@qgis.org
 
 ## Venue
 
