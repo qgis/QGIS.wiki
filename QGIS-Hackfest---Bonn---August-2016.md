@@ -69,7 +69,14 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |16|Victor Olaya|France|21.8| - | - | 23.8 | - || TBD |   | volayaf at gmail.com | TBD | - ||
 |17|Anita Graser|Austria|22.8| - | - | 23.8 | - || TBD |   | anitagraser [ät] gmx.at | TBD | - ||
 |18|Martin Landa|Czech |21.8| - | - | 23.8 | - || TBD |   |  | TBD | - ||
-|18|Even Rouault|France |22.8| - | - | 23.8 | - || TBD |   | even.rouault @ spatialys.com | TBD | - ||
+|19|Even Rouault|France |22.8| - | - | 23.8 | - || TBD |   | even.rouault @ spatialys.com | TBD | - ||
+|20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || TBD |   |  | TBD | - ||
+|21|Arnaud Morvan |France |21.8| - | - | 23.8 | - || TBD |   | arnaud dot morvan @ camptocamp.com | TBD | - ||
+|22|Stéphane Brunner  |France |21.8| - | - | 23.8 | - || TBD |   | stephane dot brunner [at] camptocamp.com | TBD | - ||
+|23| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
+|24| Tudor Bărăscu |Romania |21.8| - | - | 23.8 | - || TBD |   | tudor dot barascu [at] qtibia.ro | TBD | - ||
+|25| Patrick Valsecchi |France |21.8| - | - | 23.8 | - || TBD |   | patrick dot valsecchi at camptocamp dot com  | TBD | - ||
+|26| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
 
 ## Individual Preparation 
 
