@@ -92,7 +92,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |26| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
 |27| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 |28| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || - |   | LFI@IGN.KU.DK   | -TBD | - ||
-|27| Hugo Mercier |France |21.8| - | - | 23.8 | - || - |   | bvtho@frederikssund.dk   | - | - ||
+|27| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || - |   | bvtho@frederikssund.dk   | - | - ||
 
 ## Individual Preparation 
 
