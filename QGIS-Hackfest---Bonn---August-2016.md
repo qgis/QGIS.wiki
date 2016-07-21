@@ -71,8 +71,8 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |4|Matthias Kuhn|Switzerland|21.8.| - | - | 26.8. | - | - | TBC |  | matthias@opengis.ch | TBD | Small ||
 |5|Yves Jacolin|France|20.8| - | - | 25.8 | | | Bonnox |   | yves dot jacolin at camptocamp dot com | TBD | Large ||
 |6|Arnaud Morvan|France|20.8| - | - | 25.8 | | | Bonnox |   | arnaud dot morvan at camptocamp dot com | TBD | Large ||
-|7|Stephane Brunner|Switzerland|20.8| - | - | 25.8 | | | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
-|8|Patrick Valsecchi|Switzerland|20.8| - | - | 29 ? | | | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
+|7|Stephane Brunner|Switzerland|21.8| - | - | 23.8 | | | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
+|8|Patrick Valsecchi|Switzerland|21.8| - | - | 23.8  | | | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
 |10|Alexandre Neto|Portugal|21.8| Cologne Main 17.45 | - | 26.8 | Cologne Main 10.00 || TBD |   | aneto@boundlessgeo.com | TBD | Medium ||
 |11|Otto Dassau|Germany|21.8| - | - | 23.8 | - || TBD |   | otto@qgis.org | TBD | - || Vegetarian
 |12|Paolo Cavallini|Italy|21.8| - | - | 23.8 | - || TBD |   | cavallini@faunalia.it  | TBD | - ||
@@ -84,15 +84,12 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |18|Martin Landa|Czech |21.8| - | - | 23.8 | - || TBD |   |  | TBD | - ||
 |19|Even Rouault|France |22.8| - | - | 23.8 | - || TBD |   | even.rouault @ spatialys.com | TBD | - ||
 |20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || TBD |   |  | TBD | - ||
-|21|Arnaud Morvan |France |21.8| - | - | 23.8 | - || TBD |   | arnaud dot morvan @ camptocamp.com | TBD | - ||
-|22|Stéphane Brunner  |France |21.8| - | - | 23.8 | - || TBD |   | stephane dot brunner [at] camptocamp.com | TBD | - ||
-|23| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
-|24| Patrick Valsecchi |France |21.8| - | - | 23.8 | - || TBD |   | patrick dot valsecchi at camptocamp dot com  | TBD | - ||
-|25| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
-|26| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
-|27| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
-|28| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || - |   | LFI@IGN.KU.DK   | -TBD | - ||
-|27| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || - |   | bvtho@frederikssund.dk   | - | - ||
+|21| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
+|22| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
+|23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
+|24| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
+|25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || - |   | LFI@IGN.KU.DK   | -TBD | - ||
+|26| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || - |   | bvtho@frederikssund.dk   | - | - ||
 
 ## Individual Preparation 
 
