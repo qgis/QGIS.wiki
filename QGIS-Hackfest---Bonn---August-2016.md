@@ -49,6 +49,8 @@ More details coming soon
 
 # Registerhere
 
+Please do not forget to also register at https://wiki.osgeo.org/wiki/FOSS4G_2016_Code_Sprint#Registered_Attendees in parallel. This is important for the FOSS4G organization team.
+
 Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
 |1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
@@ -77,6 +79,8 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |24| Tudor Bărăscu |Romania |21.8| - | - | 23.8 | - || TBD |   | tudor dot barascu [at] qtibia.ro | TBD | - ||
 |25| Patrick Valsecchi |France |21.8| - | - | 23.8 | - || TBD |   | patrick dot valsecchi at camptocamp dot com  | TBD | - ||
 |26| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
+|27| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
+|28| Richard Duivenvoorde |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 
 ## Individual Preparation 
 
