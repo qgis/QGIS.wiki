@@ -20,10 +20,15 @@ The venue for the developer meeting is the "Basecamp" in Bonn http://www.basecam
 
 ## Sponsors
 
+The German FOSSGIS e.V. sponsors the FOSS4G Code Sprint in general. 
 
 ## Program
 
-tbd
+* working on QGIS 3.0
+* porting plugins to Python 3
+* Working on QWC II
+* Working on QGIS Processing framework
+* Working on Documentation (release 2.16, discussion)
 
 ## Accommodation
 
