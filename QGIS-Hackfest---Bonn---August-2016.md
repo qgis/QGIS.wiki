@@ -90,6 +90,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |24| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 |25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || - |   | LFI@IGN.KU.DK   | -TBD | - ||
 |26| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || - |   | bvtho@frederikssund.dk   | - | - ||
+|27| Milena Nowotarska |Poland |21.8| - | - | 23.8 | - || TBD |   | do dot milenki at gmail dot com  | TBD | Small|glutenfree, milkfree|
 
 ## Individual Preparation 
 
