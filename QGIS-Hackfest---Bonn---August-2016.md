@@ -16,7 +16,7 @@ Otto Dassau - contact: otto@qgis.org
 
 ## Venue
 
-The venue for the developer meeting is the "Basecamp" in Bonn http://www.basecamp-bonn.com/. You can get more information at https://wiki.osgeo.org/wiki/FOSS4G_2016_Code_Sprint#CodeSprint.
+The venue for the developer meeting is the "Basecamp" in Bonn http://www.basecamp-bonn.com/ - [[http://www.openstreetmap.org/way/44335958#map=18/50.70763/7.12316| OpenStreetMap]]. You can get more information at https://wiki.osgeo.org/wiki/FOSS4G_2016_Code_Sprint#CodeSprint.
 
 ## Sponsors
 
