@@ -88,11 +88,10 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |21|Arnaud Morvan |France |21.8| - | - | 23.8 | - || TBD |   | arnaud dot morvan @ camptocamp.com | TBD | - ||
 |22|Stéphane Brunner  |France |21.8| - | - | 23.8 | - || TBD |   | stephane dot brunner [at] camptocamp.com | TBD | - ||
 |23| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
-|24| Tudor Bărăscu |Romania |21.8| - | - | 23.8 | - || TBD |   | tudor dot barascu [at] qtibia.ro | TBD | - ||
-|25| Patrick Valsecchi |France |21.8| - | - | 23.8 | - || TBD |   | patrick dot valsecchi at camptocamp dot com  | TBD | - ||
-|26| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
-|27| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
-|28| Richard Duivenvoorde |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
+|24| Patrick Valsecchi |France |21.8| - | - | 23.8 | - || TBD |   | patrick dot valsecchi at camptocamp dot com  | TBD | - ||
+|25| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
+|26| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
+|27| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 
 ## Individual Preparation 
 
