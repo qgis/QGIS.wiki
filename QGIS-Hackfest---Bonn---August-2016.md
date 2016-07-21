@@ -24,22 +24,22 @@ The German FOSSGIS e.V. sponsors the FOSS4G Code Sprint in general.
 
 ## Program
 
-* working on QGIS 3.0
-* porting plugins to Python 3
-* Working on QWC II
-* Working on QGIS Processing framework
-* Working on Documentation (release 2.16, discussion)
+TBD
 
 ## Accommodation
 
-* [See the accommodation choices listed here](https://wiki.osgeo.org/wiki/FOSS4G_2016_Code_Sprint)
-* [Some dev are staying here too](http://www.bonnox.de/en/) (approx 10 min from the hackfest menu)
+* Basecamp - http://www.basecamp-bonn.com
+* Bonnox - http://www.bonnox.de/en/) (approx 10 min from the hackfest)
+* Ibis (City Center) http://www.ibis.com/gb/hotel-1441-ibis-bonn/index.shtml 
+* v-Hotel (Venusberg) https://v-hotel.de/de/baumhaeuser.html
 
 ## Dining
 
 More details coming soon
 
 ## Transportation. How to arrive
+
+In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by ÖPNV (Public Transport).
 
 ### By air
 
@@ -50,6 +50,12 @@ More details coming soon
 ## Practical Information. Where to Eat and Where to stay
 
 ## Topics 
+
+* working on QGIS 3.0
+* porting plugins to Python 3
+* Working on QWC II
+* Working on QGIS Processing framework
+* Working on Documentation (release 2.16, discussion)
 
 ## Participation 
 
