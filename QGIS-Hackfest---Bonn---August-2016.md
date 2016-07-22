@@ -66,7 +66,7 @@ Please do not forget to also register at https://wiki.osgeo.org/wiki/FOSS4G_2016
 Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
 |1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
-|2|Raymond Nijssen|The Netherlands| 21.8 | Car | TBD | 26.8 | TBD | yes can share | TBD | TBD | r.nijssen@terglobo.nl | TBD | Medium | |
+|2|Raymond Nijssen|The Netherlands| 21.8 | Car | TBD | 26.8 | TBD | yes can share | Camping Siebengebirgsblick.de | Bring tent (and bike) and feel free to join! | r.nijssen@terglobo.nl | TBD | Medium | |
 |3|Tudor Bărăscu|Romania|20|13:55/DTM| - | 29 | TBD | no | Hotel Aigner | TBD |tudor.barascu(at)qtibia.ro| TBD | Medium ||
 |4|Matthias Kuhn|Switzerland|21.8.| - | - | 26.8. | - | - | TBC |  | matthias@opengis.ch | TBD | Small ||
 |5|Yves Jacolin|France|20.8| - | - | 24.8 | | | Bonnox |   | yves dot jacolin at camptocamp dot com | TBD | Large ||
