@@ -32,6 +32,8 @@ TBD
 * Bonnox - http://www.bonnox.de/en/) (approx 10 min from the hackfest)
 * Ibis (City Center) http://www.ibis.com/gb/hotel-1441-ibis-bonn/index.shtml 
 * v-Hotel (Venusberg) https://v-hotel.de/de/baumhaeuser.html
+* Arkadenschlösschen Bonn, Kessenicher Str.115, 53129 Bonn http://www.arkadenschloesschen-bonn.de
+
 
 ## Dining
 
