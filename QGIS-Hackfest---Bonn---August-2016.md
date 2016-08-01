@@ -38,7 +38,7 @@ TBD
 
 ## Dining
 
-More details coming soon
+We plan to have a dinner on Monday, August 22. You will get more information soon.
 
 ## Transportation. How to arrive
 
