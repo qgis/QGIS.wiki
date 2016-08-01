@@ -65,32 +65,34 @@ Please do not forget to also register at https://wiki.osgeo.org/wiki/FOSS4G_2016
 
 Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
-|1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
+|1|Tim Sutton|South Africa| TBD | TBD |TBD | TBD | TBD | yes can share | Basecamp | TBD | tim@qgis.org | TBD | Medium | Vegetarian |
 |2|Raymond Nijssen|The Netherlands| 21.8 | Car | TBD | 26.8 | TBD | yes can share | Camping Siebengebirgsblick.de | Bring tent (and bike) and feel free to join! | r.nijssen@terglobo.nl | TBD | Medium | |
 |3|Tudor Bărăscu|Romania|20|13:55/DTM| - | 29 | TBD | no | Hotel Aigner | TBD |tudor.barascu(at)qtibia.ro| TBD | Medium ||
-|4|Matthias Kuhn|Switzerland|21.8.| - | - | 26.8. | - | - | TBC |  | matthias@opengis.ch | TBD | Small ||
+|4|Matthias Kuhn|Switzerland|21.8.| - | - | 26.8. | Other | - | TBC |  | matthias@opengis.ch | TBD | Small ||
 |5|Yves Jacolin|France|20.8| - | - | 24.8 | | | Bonnox |   | yves dot jacolin at camptocamp dot com | TBD | Large ||
 |6|Arnaud Morvan|France|20.8| - | - | 24.8 | | | Bonnox |   | arnaud dot morvan at camptocamp dot com | TBD | Large ||
 |7|Stephane Brunner|Switzerland|21.8| - | - | 23.8 | | | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
 |8|Patrick Valsecchi|Switzerland|21.8| - | - | 23.8  | | | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
-|10|Alexandre Neto|Portugal|21.8| Cologne Main 17.45 | - | 26.8 | Cologne Main 10.00 || TBD |   | aneto@boundlessgeo.com | TBD | Medium ||
+|10|Alexandre Neto|Portugal|21.8| Cologne Main 17.45 | - | 26.8 | Cologne Main 10.00 || other |   | aneto@boundlessgeo.com | TBD | Medium ||
 |11|Otto Dassau|Germany|21.8| - | - | 23.8 | - || TBD |   | otto@qgis.org | TBD | - || Vegetarian
 |12|Paolo Cavallini|Italy|21.8| 16:20 Cologne-Bonn | 4U 897 | 24.8 | 10:50 Cologne-Bonn || TBD |   | cavallini@faunalia.it  | TBD | - ||
-|13|Pirmin Kalberer|Switzerland|21.8| - | - | 23.8 | - || TBD |   | pka [ät] sourcepole.ch | TBD | - ||
-|14|Andreas Neumann|Switzerland|21.8| - | - | 23.8 | - || TBD |   | andreas [ät] qgis.org | TBD | - ||
+|13|Pirmin Kalberer|Switzerland|21.8| - | - | 23.8 | - || Basecamp |   | pka [ät] sourcepole.ch | TBD | - ||
+|14|Andreas Neumann|Switzerland|21.8| - | - | 23.8 | - || Basecamp |   | andreas [ät] qgis.org | TBD | - ||
 |15|Alex Bruy|Ukraine|21.8| - | - | 23.8 | - || TBD |   | alexander.bruy at gmail.com | TBD | - ||
 |16|Victor Olaya|France|21.8| - | - | 23.8 | - || TBD |   | volayaf at gmail.com | TBD | - ||
-|17|Anita Graser|Austria|22.8| - | - | 23.8 | - || TBD |   | anitagraser [ät] gmx.at | TBD | - ||
+|17|Anita Graser|Austria|22.8| - | - | 23.8 | - || Basecamp |   | anitagraser [ät] gmx.at | TBD | - ||
 |18|Martin Landa|Czech |21.8| - | - | 23.8 | - || TBD |   |  | TBD | - ||
-|19|Even Rouault|France |22.8| - | - | 23.8 | - || TBD |   | even.rouault @ spatialys.com | TBD | - ||
-|20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || TBD |   |  | TBD | - ||
+|19|Even Rouault|France |22.8| - | - | 23.8 | - || Basecamp |   | even.rouault @ spatialys.com | TBD | - ||
+|20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || Beethoven |   |  | TBD | - ||
 |21| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
 |22| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
 |23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
 |24| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
-|25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || - |   | LFI@IGN.KU.DK   | -TBD | - ||
-|26| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || - |   | bvtho@frederikssund.dk   | - | - ||
-|27| Milena Nowotarska |Poland |21.8| - | - | 23.8 | - || TBD |   | do dot milenki at gmail dot com  | TBD | Small|glutenfree, milkfree|
+|25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || other |   | LFI@IGN.KU.DK   | -TBD | - ||
+|26| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || other |   | bvtho@frederikssund.dk   | - | - ||
+|27| Milena Nowotarska |Poland |21.8| - | - | 23.8 | - || other |   | do dot milenki at gmail dot com  | TBD | Small|glutenfree, milkfree|
+|28| Manuel Grizonnet | France |21.8| - | - | 23.8 | - || Basecamp |   | manuel.grizonnet @ cnes.fr  | TBD |  - | -|
+|29| Maxim Dubinin  | Russia |22.8| - | - | 23.8 | - || other |   | sim@gis-lab.info   | TBD |  - | -|
 
 ## Individual Preparation 
 
