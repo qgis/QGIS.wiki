@@ -39,7 +39,7 @@ TBD
 
 ## Dining
 
-We plan to have a dinner on Monday, August 22. You will get more information soon.
+We plan to have a dinner on Monday evening, August 22nd. It will be at Gustav-Stresemann-Institut, Langer Grabenweg 68, 53175 Bonn. http://www.gsi-bonn.de/en.html.
 
 ## Transportation. How to arrive
 
