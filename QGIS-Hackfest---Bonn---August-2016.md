@@ -28,11 +28,12 @@ TBD
 
 ## Accommodation
 
-* Basecamp - http://www.basecamp-bonn.com
-* Bonnox - http://www.bonnox.de/en/) (approx 10 min from the hackfest)
-* Ibis (City Center) http://www.ibis.com/gb/hotel-1441-ibis-bonn/index.shtml 
+* Ibis (City Center) http://www.ibis.com/gb/hotel-1441-ibis-bonn/index.shtml (10-15 rooms available) for ~60/70 EUR per night.
+* Hotel Garni Jacobs (15 min walk)  http://www.hotel-jacobs-garni.de (rooms for 10-15 people available) for 65EUR/75EUR for Weekend/Week in a single room per night and 90EUR/100EUR for Weekend/Week in a double per night.
+* Basecamp - http://www.basecamp-bonn.com (no more rooms available)
+* Bonnox - http://www.bonnox.de/en/) (approx 10 min from the hackfest) (no more rooms available)
 * v-Hotel (Venusberg) https://v-hotel.de/de/baumhaeuser.html
-* Arkadenschlösschen Bonn: Kessenicher Str.115, 53129 Bonn http://www.arkadenschloesschen-bonn.de
+* Arkadenschlösschen Bonn: Kessenicher Str.115, 53129 Bonn http://www.arkadenschloesschen-bonn.de (no more rooms available)
 * My Südstadt Bonn: https://www.ameronhotels.com/en/suedstadt-bonn
 
 
