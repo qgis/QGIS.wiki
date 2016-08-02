@@ -89,13 +89,14 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || Beethoven |   |  | TBD | - ||
 |21| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
 |22| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
-|23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard ta qgis.org   | TBD | - ||
+|23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard at qgis.org   | TBD | - ||
 |24| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 |25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || other |   | LFI@IGN.KU.DK   | -TBD | - ||
 |26| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || other |   | bvtho@frederikssund.dk   | - | - ||
 |27| Milena Nowotarska |Poland |21.8| - | - | 23.8 | - || other |   | do dot milenki at gmail dot com  | TBD | Small|glutenfree, milkfree|
 |28| Manuel Grizonnet | France |21.8| - | - | 23.8 | - || Basecamp |   | manuel.grizonnet @ cnes.fr  | TBD |  - | -|
 |29| Maxim Dubinin  | Russia |22.8| - | - | 23.8 | - || other |   | sim@gis-lab.info   | TBD |  - | -|
+|30| Harrissou Sant-anna  | France |20.8| - | - | 26.8 | - || TBD|   | delazj at gmail dot com   | TBD | Small | Vegetarian |
 
 ## Individual Preparation 
 
