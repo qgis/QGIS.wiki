@@ -99,7 +99,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |29| Maxim Dubinin  | Russia |22.8| - | - | 23.8 | - || other |   | sim@gis-lab.info   | TBD |  - | -|
 |30| Harrissou Sant-anna  | France |20.8| - | - | 26.8 | - || Ibis|   | delazj at gmail dot com   | TBD | Small | Vegetarian |
 |31| Martin Isenburg | Germany |21.8| - | - | 28.8 | - || Basecamp |   | martin near rapidlasso dot com   | TBD | Fair-trade | organic |
-|32| Yoichi Kayama | Japan |19.8| - | - | 29.8 | - || Hotel Europa |   | yoichi.kayama at gmail dot com   | TBD | Medium | |
+|32| Yoichi Kayama | Japan |19.8| - | - | 28.8 | - || Hotel Europa |   | yoichi.kayama at gmail dot com   | TBD | Medium | |
 
 ## Individual Preparation 
 
