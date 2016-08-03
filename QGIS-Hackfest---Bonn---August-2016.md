@@ -60,6 +60,7 @@ In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by 
 * Working on QWC II
 * Working on QGIS Processing framework
 * Working on Documentation (release 2.16, discussion)
+* Working on the wiki at hub.qgis.org
 
 ## Participation 
 
