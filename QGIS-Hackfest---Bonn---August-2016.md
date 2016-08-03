@@ -91,7 +91,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || Beethoven |   |  | TBD | - ||
 |21| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
 |22| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
-|23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - || TBD |   | richard at qgis.org   | TBD | - ||
+|23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - | | IBIS |   | richard at qgis.org   | TBD | - ||
 |24| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 |25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || other |   | LFI@IGN.KU.DK   | -TBD | - ||
 |26| Bo Victor Thomsen |Denmark |21.8| - | - | 23.8 | - || other |   | bvtho@frederikssund.dk   | - | - ||
@@ -100,7 +100,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |29| Maxim Dubinin  | Russia |22.8| - | - | 23.8 | - || other |   | sim@gis-lab.info   | TBD |  - | -|
 |30| Harrissou Sant-anna  | France |20.8| - | - | 26.8 | - || Ibis|   | delazj at gmail dot com   | TBD | Small | Vegetarian |
 |31| Martin Isenburg | Germany |21.8| - | - | 28.8 | - || Basecamp |   | martin near rapidlasso dot com   | TBD | Fair-trade | organic |
-|32| Yoichi Kayama | Japan |19.8| - | - | 28.8 | - || Hotel Europa |   | yoichi.kayama at gmail dot com   | TBD | Medium | |
+|32| Yoichi Kayama | Japan |19.8| - | - | 28.8 | - || Hotel Europa |   | yoichi.kayama at gmail dot com   | TBD | Medium |33| Jürgen Fischer | Germany |21.8| - | - | 26.8 | - || IBIS |   | jef at norbit dot de | TBD | - | No |
 
 ## Individual Preparation 
 
