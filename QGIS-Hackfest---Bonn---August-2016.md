@@ -39,7 +39,7 @@ TBD
 
 ## Dining
 
-We plan to have a dinner on Monday evening, August 22nd. It will be at Gustav-Stresemann-Institut, Langer Grabenweg 68, 53175 Bonn. http://www.gsi-bonn.de/en.html.
+We will have a dinner on Monday evening, August 22nd, starting at 6:30pm until 11:00pm. It will be at Gustav-Stresemann-Institut, Langer Grabenweg 68, 53175 Bonn. http://www.gsi-bonn.de/en.html. It is a 20 minutes walk from the Basecamp - see [[https://www.google.de/maps/dir/BaseCamp+Hostel+Bonn,+In+der+Raste,+Bonn/Langer+Grabenweg+68,+53175+Bonn/@50.7052345,7.127159,16z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x47bee3e0d01168f3:0xa875551710e64d4b!2m2!1d7.1238345!2d50.7076034!1m5!1m1!1s0x47bee3fbe85374ef:0x40b23226def45a09!2m2!1d7.14015!2d50.7041!3e2?hl=de Route]]
 
 ## Transportation. How to arrive
 
