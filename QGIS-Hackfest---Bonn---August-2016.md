@@ -79,7 +79,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |7|Stephane Brunner|Switzerland|21.8| - | - | 23.8 | | | Airbnb |   | stephane dot brunner at camptocamp dot com | TBD | Large ||
 |8|Patrick Valsecchi|Switzerland|21.8| - | - | 23.8  | | | Airbnb |   | patrick dot valsecchi at camptocamp dot com | TBD | Large ||
 |10|Alexandre Neto|Portugal|21.8| Cologne Main 17.45 | - | 26.8 | Cologne Main 10.00 || other |   | aneto@boundlessgeo.com | TBD | Medium ||
-|11|Otto Dassau|Germany|21.8| - | - | 23.8 | - || other |   | otto@qgis.org | TBD | - || Vegetarian
+|11|Otto Dassau|Germany|21.8| - | - | 23.8 | - || Home |   | otto@qgis.org | TBD | - || 
 |12|Paolo Cavallini|Italy|21.8| 16:20 Cologne-Bonn | 4U 897 | 24.8 | 10:50 Cologne-Bonn || Ibis |   | cavallini@faunalia.it  | TBD | - ||
 |13|Pirmin Kalberer|Switzerland|21.8| - | - | 23.8 | - || Basecamp |   | pka [ät] sourcepole.ch | TBD | - ||
 |14|Andreas Neumann|Switzerland|21.8| - | - | 23.8 | - || Basecamp |   | andreas [ät] qgis.org | TBD | - ||
