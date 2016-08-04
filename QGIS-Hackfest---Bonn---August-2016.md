@@ -102,7 +102,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |31| Martin Isenburg | Germany |21.8| - | - | 28.8 | - || Basecamp |   | martin near rapidlasso dot com   | TBD | Fair-trade | organic |
 |32| Yoichi Kayama | Japan |19.8| - | - | 28.8 | - || Hotel Europa |   | yoichi.kayama at gmail dot com   | TBD | Medium 
 |33| Jürgen Fischer | Germany |21.8| - | - | 26.8 | - || IBIS |   | jef at norbit dot de | TBD | - | No |
-|34| Horst Düster | Switzerland |22.8| - | - | 26.8 | - || other |   | horst.duester at sourcepole do ch | TBD | - | No |
+|34| Horst Düster | Switzerland |22.8| for dinner only | - | 26.8 | - || other |   | horst.duester at sourcepole do ch | TBD | - | No |
 
 ## Individual Preparation 
 
