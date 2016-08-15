@@ -91,7 +91,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |19|Even Rouault|France |22.8| - | - | 23.8 | - || Basecamp |   | even.rouault @ spatialys.com | TBD | - ||
 |20|Ari Jolma|Finnland |23.8| - | - | 23.8 | - || Beethoven |   |  | TBD | - ||
 |21| Asger Skovbo Petersen |Denmark |22.8| - | - | 23.8 | - || TBD |   | asger ãt septima.dk | TBD | - ||
-|22| Borys Jurgiel |Poland |21.8| - | - | 23.8 | - || TBD |   | info at borysjurgiel dot pl   | TBD | - ||
+|22| Borys Jurgiel |Poland |21.8| 21:15 Cologne-Bonn | - | 23.8 | - || Bonnox |   | info at borysjurgiel dot pl   | TBD | X-Large ||
 |23| Richard Duivenvoorde |Netherlands |21.8| - | - | 23.8 | - | | IBIS |   | richard at qgis.org   | TBD | - ||
 |24| Hugo Mercier |France |22.8| - | - | 23.8 | - || TBD |   | hugo dot mercier at oslandia dot com   | TBD | - ||
 |25| Lene Fischer |Denmark |21.8| - | - | 23.8 | - || other |   | LFI@IGN.KU.DK   | -TBD | - ||
