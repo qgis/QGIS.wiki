@@ -48,16 +48,16 @@ In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by 
 
 ### By air
 
+There is airport Cologne/Bonn (Flughafen Köln/Bonn) https://www.koeln-bonn-airport.de close to the hackfest. Easiest way to get to the Basecamp is by taking a train (SB60) to Bonn main station (Bonn Hbf) and then using the tram (see below). 
+
 ### By train
 
 * You can reach Bonn main station (Bonn Hbf) with all train types. Best use [Deutsche Bahn Travel Service](http://reiseauskunft.bahn.de/bin/query2.exe/en?ld=15049&country=DEU&seqnr=1&ident=3x.0766649.1471442965&rt=1&newrequest=yes&&country=overseas) to find your connection.
-* Best way to get to the Basecamp from Bonn Hbf is using 
-** Tram (Stadtbahn) 66 (Direction Bad Honnef) and get off at Bonn, Gronau Ollenhauerstr.. From there it is a 5 minute walk.
-
+* Best way to get to the Basecamp from Bonn Hbf is using tram (Stadtbahn) 66 (Direction Bad Honnef) and get off at Bonn, Gronau Ollenhauerstr. From there it is a 5 minute walk.
 
 ### By road
 
-## Practical Information. Where to Eat and Where to stay
+Please use your favorite GPS device to get to the Basecamp. The address is: In der Raste 1, 53129 Bonn
 
 ## Topics 
 
@@ -135,6 +135,7 @@ Depending on the preferences of the runners, we can organize a soft or a moderat
 
 ## About the area
 
+[see FOSS4G Website](http://2016.foss4g.org/home.html)
 
 ## Streaming
 
