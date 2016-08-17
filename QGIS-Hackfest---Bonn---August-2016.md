@@ -50,6 +50,11 @@ In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by 
 
 ### By train
 
+* You can reach Bonn main station (Bonn Hbf) with all train types. Best use [Deutsche Bahn Travel Service](http://reiseauskunft.bahn.de/bin/query2.exe/en?ld=15049&country=DEU&seqnr=1&ident=3x.0766649.1471442965&rt=1&newrequest=yes&&country=overseas) to find your connection.
+* Best way to get to the Basecamp from Bonn Hbf is using 
+** Tram (Stadtbahn) 66 (Direction Bad Honnef) and get off at Bonn, Gronau Ollenhauerstr.. From there it is a 5 minute walk.
+
+
 ### By road
 
 ## Practical Information. Where to Eat and Where to stay
