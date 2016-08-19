@@ -44,7 +44,7 @@ TBD
 
 ## Transportation. How to arrive
 
-In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by ÖPNV (Public Transport).
+In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by [ÖPNV (Public Transport)](https://www.vrsinfo.de/fahrplan/fahrplanauskunft.html?L=1).
 
 ### By air
 
