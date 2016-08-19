@@ -53,7 +53,7 @@ There is airport Cologne/Bonn (Flughafen Köln/Bonn) https://www.koeln-bonn-airp
 ### By train
 
 * You can reach Bonn main station (Bonn Hbf) with all train types. Best use [Deutsche Bahn Travel Service](http://reiseauskunft.bahn.de/bin/query2.exe/en?ld=15049&country=DEU&seqnr=1&ident=3x.0766649.1471442965&rt=1&newrequest=yes&&country=overseas) to find your connection.
-* Best way to get to the Basecamp from Bonn Hbf is using tram (Stadtbahn) 66 (Direction Bad Honnef) and get off at Bonn, Gronau Ollenhauerstr. From there it is a 5 minute walk.
+* Best way to get to the Basecamp from Bonn Hbf is using tram (Stadtbahn) 66 (Direction Bad Honnef) and get off at Bonn, Gronau Ollenhauerstr. From there it is a [5 minute walk](https://goo.gl/maps/pSww95arE4L2).
 
 ### By road
 
