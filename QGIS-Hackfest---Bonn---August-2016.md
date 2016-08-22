@@ -138,6 +138,13 @@ Depending on the preferences of the runners, we can organize a soft or a moderat
 
 [see FOSS4G Website](http://2016.foss4g.org/home.html)
 
+## Presentations at the hackfest
+
+Presenter | Topic | Date / Time
+--------- | ----- | -----------
+Anita | Resource Sharing | Tuesday 11am
+
+
 ## Streaming
 
 ## Social networks
