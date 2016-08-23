@@ -6,3 +6,21 @@ Please **do not** use this wiki for documentation. The primary intent of this wi
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 16 | Bonn | 21-23 August 2016 | [Bonn 2016](https://github.com/qgis/QGIS/wiki/QGIS-Hackfest---Bonn---August-2016)
+
+This is also the location for the PSC meeting minutes:
+
+Date | Link
+---- | ----
+Jan 16 | https://docs.google.com/document/d/1MZQ7CXOBMOuuQVi46TPzueL0LuYTTi4cLFcwN5FA2EE/edit?usp=sharing
+Feb 16 | https://docs.google.com/document/d/15Wulk-d2gOhQixqFZxyfopTuwGXn9EOtG2-gLigV-4c/edit?usp=sharing
+Mar 16 | https://docs.google.com/document/d/1arzcgoU0NErm8yiqDvCeasFUdr9zt-8JUx15f3ivTdw/edit?usp=sharing
+Apr 16 | https://docs.google.com/document/d/1JEGGXsvj72gZ72PiM6E0KhpUwWbLMCzdUJ4cHFZywjk/edit?usp=sharing
+May 16 | https://docs.google.com/document/d/1jhQJ-Wo-9GRNrMau4e1znnbNT_JA-ChC8DFUVVE41wM/edit?usp=sharing
+Jun 16 | https://docs.google.com/document/d/19w6A4YQTiM5DRpJiiPRRQx0EJKWKxyBh6az_XYVo1qk/edit?usp=sharing
+Jul 16 | https://docs.google.com/document/d/1yY8uL4Bw9J5lQHmPOWbMzO4jb5Z9lB4XHp1eWM-c46M/edit?usp=sharing
+Aug 16 | https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing
+Sep 16 | 
+Okt 16 | 
+Nov 16 | 
+Dec 16 | 
+
