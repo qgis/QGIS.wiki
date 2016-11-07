@@ -87,7 +87,9 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
 |1|Régis Haubourg|FRANCE| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | regis.haubourg@oslandia.com | TDB | Medium | TBD |
 |
-|2|Yves Jacolin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | yves.jacolin@camptocampcom | TDB | Medium | TBD |
+|2|Yves Jacolin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | yves.jacolin@camptocamp.com | TDB | Medium | TBD |
+|
+|3|Stéphane Brunner|Suisse| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | stephane.brunner@camptocamp.com | TDB | Medium | TBD |
 |
 
 ## Individual Preparation 
