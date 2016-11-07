@@ -1,0 +1,88 @@
+# QGIS Code Sprint in Lyon, end 2016 
+
+see announce here http://osgeo-org.1560.x6.nabble.com/QGIS-v3-Code-sprint-in-Lyon-td5294607.html
+
+## Period and location
+
+The code sprint will take place in Lyon (France), over two days. 
+Two date ranges are available by now:
+- 28-29 Nov. 
+- 12-13 Dec. 
+**Please vote for your preferred dates here** : https://framadate.org/qgisCodeSprintv3-2016
+
+## Organizers:
+- Camp2Camp
+- Oslandia
+- 3Liz
+- please add yourself :)
+
+## Contact
+Yves Jacolin - contact: yves.jacolin at camptocamp.com
+Régis Haubourg - contact: regis.haubourg at oslandia.com
+
+## Venue
+The code sprint will take place in Lyon city at:
+[La cordée Opéra](http://osm.org/go/0AsrFYqs--?node=1883877960)
+
+
+4 quai Jean Moulin
+69001 Lyon	
+
+[room Machu (20 seats)](http://www.la-cordee.net/bureau/lyon) 
+
+La Cordée Opéra is a nice and cool co-working place, where coffee-tea accomodations are available. 
+
+## Sponsors and budget
+see [here](https://docs.google.com/spreadsheets/d/1kmntbjeBfwN5dLk46TMp6-DFlDr1w1JZGqEkl1-fOF8/edit#gid=0)
+
+## Program
+QGIS v3 and API refactoring
+QGIS Server 
+Anything you bring that helps reaching QGIS 3 milestone!
+
+## Accommodation
+TBD
+
+## Dining
+TBD
+
+## Transportation. How to arrive
+
+
+### By air
+ Lyon-Saint-Exupéry airport(code AITA : LYS • code OACI : LFLL). 25km away from center of Lyon
+
+### By train
+Lyon rail station is a central node for high speed trains. 
+La cordée is accessible either by:
+* subway / bus 
+* on the fly bike rental (Velov') ~ 12-15 min.
+
+
+### By road
+
+
+
+## Participation 
+
+# Registerhere
+
+
+Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
+----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
+|1|Régis Haubourg|FRANCE| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | regis.haubourg@oslandia.com | TDB | Medium | TBD |
+|
+## Individual Preparation 
+
+* Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
+* Install git and the compiler tools, and come with a working QGIS development environment if possible.
+
+## Fun 
+Lyon is well known for its restaurants :)
+
+## FAQ 
+* Q TBD
+** A TBD
+
+## About the area
+
