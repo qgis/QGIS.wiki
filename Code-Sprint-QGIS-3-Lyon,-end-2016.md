@@ -42,7 +42,23 @@ See [here](https://docs.google.com/spreadsheets/d/1kmntbjeBfwN5dLk46TMp6-DFlDr1w
 * Anything you bring that helps reaching QGIS 3 milestone!
 
 ## Accommodation
-TBD
+From the cheapest to most expensive:
+
+Hostel
+http://slo-hostel.com/fr/
+
+Hotel Le Boulevardier
+http://www.leboulevardier.fr/
+
+Hotel Céléstins
+http://www.hotelcelestins.com/
+
+Okko Hotel
+http://www.okkohotels.com/en/hotels/okko-hotels-lyon-pont-lafayette
+
+
+and  AirBNB Lyon
+
 
 ## Dining
 TBD
@@ -66,7 +82,6 @@ Lyon rail station is a central node for high speed trains. La cordée is accessi
 ## Participation 
 
 # Registerhere
-
 
 Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
