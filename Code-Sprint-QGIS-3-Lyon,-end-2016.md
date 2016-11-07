@@ -10,8 +10,8 @@ Two date ranges are available by now:
 - 12-13 Dec. 
 **Please vote for your preferred dates here** : https://framadate.org/qgisCodeSprintv3-2016
 
-## Organizers:
-- Camp2Camp
+## Organizers
+- Camptocamp
 - Oslandia
 - 3Liz
 - please add yourself :)
