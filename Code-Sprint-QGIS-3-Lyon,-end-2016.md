@@ -29,7 +29,7 @@ The code sprint will take place in Lyon city at:
 69001 Lyon	
 ```
 
-[room Machu (20 seats)](http://www.la-cordee.net/bureau/lyon) 
+[room Machu (20 seats)](http://www.la-cordee.net/bureau/lyon/machu/) 
 
 La Cordée Opéra is a nice and cool co-working place, where coffee-tea accomodations are available. 
 
