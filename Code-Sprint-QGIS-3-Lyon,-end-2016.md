@@ -17,28 +17,29 @@ Two date ranges are available by now:
 - please add yourself :)
 
 ## Contact
-Yves Jacolin - contact: yves.jacolin at camptocamp.com
-Régis Haubourg - contact: regis.haubourg at oslandia.com
+* Yves Jacolin - contact: yves.jacolin at camptocamp.com
+* Régis Haubourg - contact: regis.haubourg at oslandia.com
 
 ## Venue
 The code sprint will take place in Lyon city at:
 [La cordée Opéra](http://osm.org/go/0AsrFYqs--?node=1883877960)
 
-
+```
 4 quai Jean Moulin
 69001 Lyon	
+```
 
 [room Machu (20 seats)](http://www.la-cordee.net/bureau/lyon) 
 
 La Cordée Opéra is a nice and cool co-working place, where coffee-tea accomodations are available. 
 
 ## Sponsors and budget
-see [here](https://docs.google.com/spreadsheets/d/1kmntbjeBfwN5dLk46TMp6-DFlDr1w1JZGqEkl1-fOF8/edit#gid=0)
+See [here](https://docs.google.com/spreadsheets/d/1kmntbjeBfwN5dLk46TMp6-DFlDr1w1JZGqEkl1-fOF8/edit#gid=0)
 
 ## Program
-QGIS v3 and API refactoring
-QGIS Server 
-Anything you bring that helps reaching QGIS 3 milestone!
+* **QGIS Server v3 refactoring**
+* QGIS v3 and API refactoring
+* Anything you bring that helps reaching QGIS 3 milestone!
 
 ## Accommodation
 TBD
@@ -50,11 +51,10 @@ TBD
 
 
 ### By air
- Lyon-Saint-Exupéry airport(code AITA : LYS • code OACI : LFLL). 25km away from center of Lyon
+* Lyon-Saint-Exupéry airport(code AITA : LYS • code OACI : LFLL). 25km away from center of Lyon
 
 ### By train
-Lyon rail station is a central node for high speed trains. 
-La cordée is accessible either by:
+Lyon rail station is a central node for high speed trains. La cordée is accessible either by:
 * subway / bus 
 * on the fly bike rental (Velov') ~ 12-15 min.
 
@@ -72,6 +72,9 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
 |1|Régis Haubourg|FRANCE| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | regis.haubourg@oslandia.com | TDB | Medium | TBD |
 |
+|2|Yves Jacolin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | yves.jacolin@camptocampcom | TDB | Medium | TBD |
+|
+
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
