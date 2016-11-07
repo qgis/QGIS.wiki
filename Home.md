@@ -1,7 +1,7 @@
 Welcome to the QGIS wiki!
 
 
-Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular hackfests. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group.
+Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular hackfests. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. Archive can be found there: http://hub.qgis.org/wiki/quantum-gis/Users_Corner#QGIS-User-Meetings
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
