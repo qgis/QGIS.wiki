@@ -91,7 +91,8 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |
 |3|Stéphane Brunner|Suisse| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | stephane.brunner@camptocamp.com | TDB | Medium | TBD |
 |
-
+|4|Alessandro Pasotti|Italy| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | apasotti@boundlessgeo.com | TDB | Medium | TBD |
+|
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
