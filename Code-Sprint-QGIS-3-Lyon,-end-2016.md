@@ -93,6 +93,8 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |
 |4|Alessandro Pasotti|Italy| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | apasotti@boundlessgeo.com | TDB | Medium | TBD |
 |
+|5|Hugo Mercier|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | hugo dot mercier at oslandia dot com | TDB | No thanks | TBD |
+|
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
