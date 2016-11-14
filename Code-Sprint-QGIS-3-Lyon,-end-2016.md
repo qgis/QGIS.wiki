@@ -4,11 +4,7 @@ see announce here http://osgeo-org.1560.x6.nabble.com/QGIS-v3-Code-sprint-in-Lyo
 
 ## Period and location
 
-The code sprint will take place in Lyon (France), over two days. 
-Two date ranges are available by now:
-- 28-29 Nov. 
-- 12-13 Dec. 
-**Please vote for your preferred dates here** : https://framadate.org/qgisCodeSprintv3-2016
+The code sprint will take place in Lyon (France), over two days. From 12 to 13rd of Dec. 
 
 ## Organizers
 
