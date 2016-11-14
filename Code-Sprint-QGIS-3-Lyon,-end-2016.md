@@ -39,10 +39,8 @@ La Cordée Opéra is a nice and cool co-working place, where coffee-tea accomoda
 See [here](https://docs.google.com/spreadsheets/d/1kmntbjeBfwN5dLk46TMp6-DFlDr1w1JZGqEkl1-fOF8/edit#gid=0)
 
 At this moment, we have 4 sponsors:
-![3Liz](http://www.3liz.com/assets/img/logo.png)
-![Camptocamp](http://www.camptocamp.com/wp-content/themes/camptocamp/images/logo.svg)
-![Oslandia](http://www.oslandia.com/theme/img/oslandia_logo.png)
-OSGeo-UK
+
+![3Liz](http://www.3liz.com/assets/img/logo.png) - ![Camptocamp](http://www.camptocamp.com/wp-content/themes/camptocamp/images/logo.svg) - ![Oslandia](http://www.oslandia.com/theme/img/oslandia_logo.png) - OSGeo-UK
 
 ## Program
 * **QGIS Server v3 refactoring**
