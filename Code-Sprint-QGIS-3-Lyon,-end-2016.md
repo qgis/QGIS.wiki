@@ -95,6 +95,8 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |
 |7|Arnaud Morvan|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | arnaud.morvan@camptocamp.com | TDB | Medium | TBD |
 |
+|8|Marc Ducobu|Belgique| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | marc.ducobu (a) champs-libres.coop | TDB | Medium | TBD |
+|
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
