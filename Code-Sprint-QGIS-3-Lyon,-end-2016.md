@@ -100,6 +100,9 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |9|Vincent Mora|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | vincent dot mora at oslandia dot com | TDB | No thanks | TBD |
 |
 |10|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
+|
+|11|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
+
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
