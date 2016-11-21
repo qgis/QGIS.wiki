@@ -102,6 +102,8 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |10|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
 |
 |11|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
+|
+|12|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | No thanks | TBD |
 
 ## Individual Preparation 
 
