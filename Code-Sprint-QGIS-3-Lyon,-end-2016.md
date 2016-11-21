@@ -98,6 +98,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |8|Marc Ducobu|Belgique| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | marc.ducobu (a) champs-libres.coop | TDB | Medium | TBD |
 |
 |9|Vincent Mora|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | vincent dot mora at oslandia dot com | TDB | No thanks | TBD |
+|10|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Better with a power bar, "compatible plug" and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
