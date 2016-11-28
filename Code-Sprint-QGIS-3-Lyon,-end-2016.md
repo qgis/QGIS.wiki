@@ -36,7 +36,7 @@ See [here](https://docs.google.com/spreadsheets/d/1kmntbjeBfwN5dLk46TMp6-DFlDr1w
 
 At this moment, we have 4 sponsors:
 
-![3Liz](http://www.3liz.com/assets/img/logo.png) - ![Camptocamp](http://www.camptocamp.com/wp-content/themes/camptocamp/images/logo.svg) - ![Oslandia](http://www.oslandia.com/theme/img/oslandia_logo.png) - OSGeo-UK
+![3Liz](http://www.3liz.com/assets/img/logo.png) - ![Camptocamp](http://www.camptocamp.com/wp-content/themes/camptocamp/images/logo.svg) - ![Oslandia](http://www.oslandia.com/theme/img/oslandia_logo.png) - ![osgeologo uk_rgb_small](https://cloud.githubusercontent.com/assets/660191/20668221/f1eb1cf0-b56d-11e6-93fa-8ce27074a26c.jpg)
 
 ## Program
 * **QGIS Server v3 refactoring**
