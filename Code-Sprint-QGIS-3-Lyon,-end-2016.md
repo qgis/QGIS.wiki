@@ -89,23 +89,23 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |
 |5|Hugo Mercier|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | hugo dot mercier at oslandia dot com | TDB | No thanks | TBD |
 |
-|5|David Marteau|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | david.marteau@3liz.com | TDB | Large | TBD |
+|6|David Marteau|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | david.marteau@3liz.com | TDB | Large | TBD |
 |
-|6|Patrick Valsecchi|Suisse| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | patrick.valsecchi@camptocamp.com | TDB | Medium | TBD |
+|7|Patrick Valsecchi|Suisse| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | patrick.valsecchi@camptocamp.com | TDB | Medium | TBD |
 |
-|7|Arnaud Morvan|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | arnaud.morvan@camptocamp.com | TDB | Medium | TBD |
+|8|Arnaud Morvan|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | arnaud.morvan@camptocamp.com | TDB | Medium | TBD |
 |
-|8|Marc Ducobu|Belgique| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | marc.ducobu (a) champs-libres.coop | TDB | Medium | TBD |
+|9|Marc Ducobu|Belgique| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | marc.ducobu (a) champs-libres.coop | TDB | Medium | TBD |
 |
-|9|Vincent Mora|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | vincent dot mora at oslandia dot com | TDB | No thanks | TBD |
+|10|Vincent Mora|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | vincent dot mora at oslandia dot com | TDB | No thanks | TBD |
 |
-|10|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
+|11|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
 |
-|11|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
+|12|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
 |
-|12|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | Medium| TBD |
+|13|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | Medium| TBD |
 |
-|13|René-Luc Dhont|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | rldhont@3liz.com | TDB | Medium | TBD |
+|14|René-Luc Dhont|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | rldhont@3liz.com | TDB | Medium | TBD |
 
 ## Individual Preparation 
 
