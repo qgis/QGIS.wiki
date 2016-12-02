@@ -106,7 +106,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |13|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | Medium| TBD |
 |
 |14|René-Luc Dhont|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | rldhont@3liz.com | TDB | Medium | TBD |
-
+|15|Etienne Trimaille|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | etienne@kartoza.com | TDB | Medium | TBD |
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). For North American folks take an European power adapter, for Swiss and Italian ones depends on ground slot ( http://wikitravel.org/en/File:Plugs.png )
@@ -120,4 +120,3 @@ Lyon is well known for its restaurants :)
 ** A TBD
 
 ## About the area
-
