@@ -106,6 +106,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |13|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | Medium| TBD |
 |
 |14|René-Luc Dhont|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | rldhont@3liz.com | TDB | Medium | TBD |
+|
 |15|Etienne Trimaille|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | etienne chez kartoza.com | TDB | Medium | TBD |
 ## Individual Preparation 
 
