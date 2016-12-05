@@ -77,9 +77,9 @@ Lyon rail station is a central node for high speed trains. La cordée is accessi
 
 # Registerhere
 
-Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | T-Shirt Size | Meal Preferences|
+Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Room no | Meal Preferences|
 ----------- | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
-|1|Régis Haubourg|FRANCE| TBD | TBD |TBD | TBD | TBD | yes can share | TBD | TBD | regis.haubourg@oslandia.com | TDB | Medium | TBD |
+|1|Régis Haubourg|FRANCE| TBD | TBD |TBD | TBD | TBD | yes can share | slo hotel (with Matthias, Vicent & Marc) | TBD | regis.haubourg@oslandia.com | TDB | Medium | TBD |
 |
 |2|Yves Jacolin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | yves.jacolin@camptocamp.com | TDB | Medium | TBD |
 |
@@ -95,13 +95,13 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |
 |8|Arnaud Morvan|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | arnaud.morvan@camptocamp.com | TDB | Medium | TBD |
 |
-|9|Marc Ducobu|Belgique| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | marc.ducobu (a) champs-libres.coop | TDB | Medium | TBD |
+|9|Marc Ducobu|Belgique| TBD | TBD |TBD | TBD | TBD | - | slo hotel (with Matthias, Vicent & Régis) | TBD | marc.ducobu (a) champs-libres.coop | TDB | Medium | TBD |
 |
-|10|Vincent Mora|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | vincent dot mora at oslandia dot com | TDB | No thanks | TBD |
+|10|Vincent Mora|France| TBD | TBD |TBD | TBD | TBD | - | slo hotel (with Matthias, Régis & Marc)| TBD | vincent dot mora at oslandia dot com | TDB | No thanks | TBD |
 |
 |11|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
 |
-|12|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
+|12|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | slo hotel (with Régis, Vicent & Marc) | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
 |
 |13|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | Medium| TBD |
 |
