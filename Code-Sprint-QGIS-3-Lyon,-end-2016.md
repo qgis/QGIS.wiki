@@ -6,6 +6,20 @@ see announce here http://osgeo-org.1560.x6.nabble.com/QGIS-v3-Code-sprint-in-Lyo
 
 The code sprint will take place in Lyon (France), over two days. From 12 to 13rd of Dec. 
 
+## Timeline
+
+**Monday :**
+* 9h00: breakfast and coffee opened
+* 9h30: code sprint start meeting
+* 18h00: end of day 1 
+* 18h01 -> 19h00 : Beer Time :)
+* 19h30 : Restaurant
+
+**Tuesday :**
+* 9h00: Doors opened + Breakfast)
+* 9h30: day 2 meeting
+* 17h00: End of day 2
+
 ## Organizers
 
 - Camptocamp
