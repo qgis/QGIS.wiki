@@ -101,7 +101,7 @@ Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight numb
 |
 |11|Olivier Courtin|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | olivier dot courtin at oslandia dot com | TDB | No thanks | TBD |
 |
-|12|Matthias Kuhn|CH| TBD | TBD |TBD | TBD | TBD | - | slo hotel (with Régis, Vicent & Marc) | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
+|~~12~~|~~Matthias Kuhn~~|CH| TBD | TBD |TBD | TBD | TBD | - | slo hotel (with Régis, Vicent & Marc) | TBD | matthias@opengis.ch | TDB | Can I see a picture? | Bonn was perfect |
 |
 |13|Paul Blottiere|France| TBD | TBD |TBD | TBD | TBD | - | TBD | TBD | paul dot blottiere at oslandia dit com | TDB | Medium| TBD |
 |
