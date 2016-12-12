@@ -1,7 +1,6 @@
 # QGIS Code Sprint in Lyon, end 2016 
 
-**Almost live stream notes here:**
-https://github.com/qgis/QGIS/wiki/QGIS3---QGIS-Server-code-sprint-Notes
+**Almost live stream notes here:** [QGIS 3 Server Code Sprint Notes](QGIS3---QGIS-Server-code-sprint-Notes)
 
 
 see announce here http://osgeo-org.1560.x6.nabble.com/QGIS-v3-Code-sprint-in-Lyon-td5294607.html
