@@ -1,7 +1,7 @@
 # QGIS code sprint (almost) live!
 
 14 developpers and contributors to QGIS and QGIS servers met in city of Lyon in France the 12 th and 13th december 2016
-
+![Brainstorm over QGIS server architecture](https://pbs.twimg.com/media/CzeE0MOWIAApshA.jpg:large)
 ## Common view
 Just after coffee, a common brainstorming to share the global vision over QGIS server :
 
