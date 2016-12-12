@@ -36,7 +36,7 @@ The code sprint will take place in Lyon city at:
 [La cordée Opéra](http://osm.org/go/0AsrFYqs--?node=1883877960)
 
 ```
-4 quai Jean Moulin
+5 quai Jean Moulin
 69001 Lyon	
 ```
 
