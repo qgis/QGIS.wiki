@@ -68,7 +68,8 @@ See https://github.com/dmarteau/QGIS
 
 1. https://github.com/qgis/QGIS/pull/3809 - replace QgsMapRenderer has been merged. During this work Paul noticed that multithread rendering on server side worked, but that all tests failed. One hypothesis is that tests are not compatible with multithread rendering. If that's verified, we could expect huge performance improvements on rendering! A good candidate for day-2 work. 
 
-2.
+2. Performance benchmark framework improvements
+
 
 
 
