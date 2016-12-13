@@ -7,7 +7,7 @@ Just after coffee, a common brainstorming to share the global vision over QGIS s
 
 
 # Day 1
-![Alt text]QGIS brainstorm
+
 <img src="https://cdn.rawgit.com/haubourg/566b34b4321be57366116e8a354245bc/raw/1e8f0a646197a9b72f9af92e4f5a709ec664c7a3/QGIS_Code_Sprint_Lyon_Mindmap.svg">
 
 ## Work being done by each one:
