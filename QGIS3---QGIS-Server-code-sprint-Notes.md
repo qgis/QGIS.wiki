@@ -76,7 +76,8 @@ See https://github.com/dmarteau/QGIS
 
 2. Performance benchmark framework improvements
 
-group picture ![group picture](https://pbs.twimg.com/media/CzjwfxeXgAA61Sa.jpg)
+## group picture !
+[group picture](https://pbs.twimg.com/media/CzjwfxeXgAA61Sa.jpg)
 
 # Day 2
 Second day started with following points for each:
