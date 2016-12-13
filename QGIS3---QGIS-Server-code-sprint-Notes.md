@@ -85,5 +85,6 @@ Second day started with following points for each:
 ### Boundless (ElPaso)
 * Server Doc
 
+Still heavy discussion about caching of projects. Is a cache really mandatory (again)? 
 
 
