@@ -6,7 +6,7 @@
 Just after coffee, a common brainstorming to share the global vision over QGIS server :
 
 
-
+# Day 1
 ![Alt text]QGIS brainstorm
 <img src="https://cdn.rawgit.com/haubourg/566b34b4321be57366116e8a354245bc/raw/1e8f0a646197a9b72f9af92e4f5a709ec664c7a3/QGIS_Code_Sprint_Lyon_Mindmap.svg">
 
@@ -70,6 +70,20 @@ See https://github.com/dmarteau/QGIS
 
 2. Performance benchmark framework improvements
 
+# Day 2
+Second day started with following points for each:
+
+### 3 LIZ
+* work on backport recent compliance server OGC CITE improvements to 2.18 and 2.14 (original work from Marco)
+* work on implementing modular approach in server 
+
+### Oslandia
+* testing multiprocessing rendering branch 
+* architecture refactor
+* play CITE compliance tests and check [New documentation](https://github.com/mhugent/QGIS-Website/blob/62ffc592435f15d8409cca1895aec2f0ce7f84ec/source/site/getinvolved/development/qgisdevelopersguide/ogcconformancetesting.rst)
+
+### Boundless (ElPaso)
+* Server Doc
 
 
 
