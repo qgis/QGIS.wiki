@@ -20,8 +20,8 @@ May 16 | https://docs.google.com/document/d/1jhQJ-Wo-9GRNrMau4e1znnbNT_JA-ChC8DF
 Jun 16 | https://docs.google.com/document/d/19w6A4YQTiM5DRpJiiPRRQx0EJKWKxyBh6az_XYVo1qk/edit?usp=sharing
 Jul 16 | https://docs.google.com/document/d/1yY8uL4Bw9J5lQHmPOWbMzO4jb5Z9lB4XHp1eWM-c46M/edit?usp=sharing
 Aug 16 | https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing
-Sep 16 | 
-Okt 16 | 
-Nov 16 | 
-Dec 16 | 
-
+Sep 16 | https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing
+Okt 16 | https://docs.google.com/document/d/1iGxx7N587CxGiXGlVlvrBFW7tVXltY4XXbVogWYJbsg/edit?usp=sharing
+Nov 16 | https://docs.google.com/document/d/1STc6beUTtUjA6h_krobsS6F-jFbGVvTGGnGPmGMRtEA/edit?usp=sharing
+Dec 16 | https://docs.google.com/document/d/1dIEpigSPHH--agbMiBqbRpqTDbmlrNCXUTQkd5Qgxts/edit?usp=sharing
+Jan 17 | https://docs.google.com/document/d/1OXlR0QBWQRAUYX0g7s72jZ_9hSU_S33FYoN1Iy3-wwE/edit?usp=sharing
