@@ -26,11 +26,8 @@ Map: http://www.openstreetmap.org/?lat=51.43&lon=7.11&mlat=51.43011&mlon=7.11273
 
 ## Sponsors
 
-We currently have 2 supporters / sponsors for the event :
-
-!http://www.linuxhotel.de/pics/logo-2008-250.png! (http://www.linuxhotel.de/) - Venue, accommodation, drinks, etc at very reasonable conditions.
-
-!http://www.gbd-consult.de/fileadmin/template/images/logo.png! (http://www.gbd-consult.de) - Organization
+* The Linuxhotel in Essen will provide the venue, accommodation, drinks, etc at very reasonable conditions.
+* Geoinformatikbüro Dassau located in Dusseldorf will help organizing the developer meeting
 
 ## Program 
 
