@@ -6,7 +6,8 @@ Please **do not** use this wiki for documentation. The primary intent of this wi
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 16 | Bonn | 21-23 August 2016 | [Bonn 2016](QGIS-Hackfest---Bonn---August-2016)
-17 | Lyon | 12-13 december 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
+17 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
+18 | Essen | 29 April - May 1 2017 | [Essen 2017](QGIS-Hackfest---Essen-April-2017)
 
 This is also the location for the PSC meeting minutes:
 
