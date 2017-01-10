@@ -1,0 +1,176 @@
+# 17th QGIS Developer Meeting in Essen Germany 2017
+
+## Period and location 
+
+April 29th - May 1st 2017, Essen, Linuxhotel (Germany). People can already arrive on Friday (28.4) late afternoon (6pm) and use the facilities in the evening.
+
+Please note that the QGIS Developer Meeting starts on Saturday morning 29.4. and finishes on Monday 1.5 afternoon. The reason is, that the Linuxhotel sponsors the event and they only have free rooms for this period and have to prepair their rooms for training courses starting on Monday again! 
+
+Essen is a city in the central part of the Ruhr area in North Rhine-Westphalia, Germany. Located on the River Ruhr, its population of approximately 579,000 makes it the 9th-largest city in Germany. For the year 2010, Essen was the European Capital of Culture on behalf of the whole Ruhr area. You find more information here: http://en.wikipedia.org/wiki/Essen
+
+The Linuxhotel (http://www.linuxhotel.de) is one of the nodes for open source training in Germany. For years, they support open source projects financially as sponsor and/or provide space for developer and project meetings for special conditions (see: http://www.linuxhotel.de/community.en.html). The QGIS project is thankful that the Linuxhotel (Villa Vogelsang) hosts and supports the 17th QGIS Developer Meeting.
+
+## Contact
+
+If you have questions please write to Lene Fischer <lfi@ign.ku.dk>.
+
+## Venue
+
+Linuxhotel (Germany)
+Antonienallee 1
+D - 45279 Essen-Horst
+Phone: 0049-(0)201 8536-600
+Fax: 0049-(0)201 8536-605
+
+Map: http://www.openstreetmap.org/?lat=51.43&lon=7.11&mlat=51.43011&mlon=7.11273&zoom=8&layers=B000TTF
+
+## Sponsors
+
+We currently have 2 supporters / sponsors for the event :
+
+!http://www.linuxhotel.de/pics/logo-2008-250.png! (http://www.linuxhotel.de/) - Venue, accommodation, drinks, etc at very reasonable conditions.
+
+!http://www.gbd-consult.de/fileadmin/template/images/logo.png! (http://www.gbd-consult.de) - Organization
+
+## Program 
+
+## Accommodation 
+
+We try to make it possible for all participants to stay directly at the venue. The Linuxhotel provides special conditions for open source projects (see http://www.linuxhotel.de/community.html). The maximum number of beds for the special conditions (including single and double rooms, all rooms) is at about 26. If necessary, they would also allow participants with sleeping bags, tents, etc, but we would not really recommend that. If there will be more than 26 participants, you find further accomodation nearby at a normal rate. So, be sure, there is a solution for that.
+
+### Further accommodation nearby
+
+1) Hotel Alte Lohnhalle
+http://www.alte-lohnhalle.de/zimmer.htm
+Distance: 6,7km (14 min by car)
+
+2) Mintrops Land Hotel Burgaltendorf
+on the other side of the Ruhr in eyeshot
+http://www.hotel-mintrop.de/uebernachten.html.
+Distance: 6,0km (13 Min. Auto), 20 min by bike
+
+3) Hotel Franz
+http://www.hotel-franz.de/willkommen.html
+Distance: 6,6km (12 Min. Auto)
+
+4) Avantgarde Hotel
+located in the nice, old town Hattingen
+http://www.avantgarde-hotel.de.
+Distance: 10,4km (13 Min. caar, S-Bahn 1 hour incl. footwalk)
+
+5) Ferienwohnung Birgit Großmaas:
+http://www.deutsche-pensionen.de/pension-bochum/44869-ferienwohnung-wattenscheid-hoentrop.html. 
+Distance: 3,3km (8 Min. by car/Taxi, 15 Min. bike)
+
+6) Apartment Katrin & Peter Schüller
+http://www.schlafen-in-essen.de/index.html
+Distance:  4,9km (10 Min. Auto/Taxi)
+
+7) If you don't mind camping, there is http://www.ruhrcamping.de only 600 meter from the linuxhotel. You can sleep in a typical "Bauwagen".
+
+## Dining (Evenings) 
+
+We plan to go out for dinner on one evening. The place is not yet booked.
+
+The other days we will stay at the linuxhotel, ordering Pizza, etc. 
+
+We might also organize tours for people who are interested, e.g. to
+
+* Unperfekthaus http://www.unperfekthaus.de/restaurant/
+* Eisenbahnmuseum Bochum http://www.eisenbahnmuseum-bochum.de/
+
+or you just go by S-Bahn to the city of Essen.
+
+## Transportation 
+
+The Linuxhotel (Villa Vogelsang) in Essen can be reached by plane, train, car, foot, bicycle, ...
+
+### By plane
+
+There are several airports available. The websites show you, what airlines serve which airports. 
+
+* ***Airport Düsseldorf*** (http://www.duesseldorf-international.de/dus_en/). The Linuxhotel (Villa Vogelsang) is about 35 Minutes (with Taxi/Car) away from Düsseldorf airport and about 45 minutes by train (ICE to Essen HBF and then S3 to Essen-Horst - see "By train from Essen Main Station"). Costs are about 17 EUR.
+* ***Airport Dortmund*** (http://www.dortmund-airport.de/5.html?&L=1). The Linuxhotel (Villa Vogelsang) is about 35 Minutes (with Taxi/Car) away from Dortmund airport and about 1:50 minutes by train (Bus and local train to Essen HBF and then S3 to Essen-Horst - see "By train from Essen Main Station"). Costs are about 14 EUR.
+* ***Airport Cologne/Bonn*** (http://www.koeln-bonn-airport.de/index.php?id=1&L=1) The Linuxhotel (Villa Vogelsang) is about 50 Minutes from Cologne airport and about 1:40 minutes by train (ICE to Essen HBF and then S3 to Essen-Horst - see "By train from Essen Main Station"). Costs are about 19 EUR.
+* ***Airport Weeze*** (http://www.airport-weeze.de/en). The Linuxhotel (Villa Vogelsang) is about 1:45h by Bus and local train away from Airport Weeze (Bus to Essen HBF and then S3 to Essen-Horst - see "By train from Essen Main Station"). Costs are about 20 EUR. The Bus timetable is here: http://www.airport-weeze.de/en/arriving_by_bus.html#overzicht_2
+
+See also http://www.uni-due.de/imperia/md/content/gus/travelinfo_gus_essen_2008.pdf
+
+### By train from Essen Main Station
+
+You can buy tickets online at http://www.bahn.de/i/view/DEU/en/index.shtml
+
+The nearest train station to the Linuxhotel is called "Horst S-Bahnhof Essen (Ruhr)" (S3). It is a 10 minutes walk away. The nearest train station with taxi waiting area is called "Essen-Steele". If you arrive from Essen main station at Horst S-Bahnhof Essen (Ruhr), then go under the tracks, up the hill, at the end right into "Lindkenshofer Weg". After 200m turn right again into "Eberhardstr.". This leads you straight to the brown wooden door of our villa Vogelsang. Also see figure: http://www.linuxhotel.de/pics/karte-s-bahnhof.png
+
+## By car
+
+Nearby Autobahn/Highway exits are:
+
+* A40 Exit/Ausfahrt Nr. 27 "Essen-Kray"
+* A40 Exit/Ausfahrt Nr. 26 "Essen-Frillendorf"
+* A52 Exit/Ausfahrt Nr. 30 "Essen-Bergerhausen"
+
+If you leave the Autobahn, drive in direction to "Essen-Steele" and follow the signs to "Essen-Horst". You will pass two super markets "Aldi" and "Lidl" and a level crossing. From the intersection Dahlhauser Straße/Von-Ossietzky-Ring in the center of Essen-Horst you will find signs to "Villa Vogelsang". Also see figure: http://www.linuxhotel.de/pics/karte-autobahn.png and http://www.linuxhotel.de/pics/karte-essen-horst.png.
+
+## Topics 
+
+* TBD
+
+
+## Participation 
+
+please find other persons you would like to share a room with. We will organize it once all beds are occupied.
+
+|*#*|*Participant*|*Country*|*Arrival*|*Arrival Time/Airport*|*Departure*|*Departure Time/Airport*|*Share room with*|*Accomodation*|*Notes*|
+|*1*|Lene Fischer|Denmark||Linuxhotel|||single room (1/2)|Linuxhotel| ...|
+|*2*|Otto Dassau|Germany|29.4|Linuxhotel|1.5|18:00|single room (2/2)|Linuxhotel| ...|
+|*3*|Paolo Cavallini|Italy|TBD|Linuxhotel|TBD||single room|Linuxhotel||
+|*4*|Denis Rouzaud|Switz.|28.04|TBD|01.05|TBD|shared appartement (1/4)|Linuxhotel||
+|*5*|Jürgen Fischer|Germany|28.04|-|1.5|-|single room|Linuxhotel||
+|*6*||||||||||
+|*7*||||||||||
+|*8*||||||||||
+|*9*||||||||||
+|*10*||||||||||
+|*11*||||||||||
+|*12*||||||||||
+|*13*||||||||||
+|*14*||||||||||
+|*15*||||||||||
+|*16*||||||||||
+|*17*||||||||||
+|*18*||||||||||
+|*19*||||||||||
+|*20*||||||||||
+|*21*||||||||||
+|*22*||||||||||
+|*23*||||||||||
+|*24*||||||||||
+|*25*||||||||||
+|*26*||||||||||
+
+## Individual Preparation 
+
+* Bring your own computer (and power supply!). Better with a power bar, "compatible plug":http://en.wikipedia.org/wiki/Schuko and long cable, and ethernet cable (we'll provide wifi, but better you have a cable, too).
+* Install git and the compiler tools, and come with a working QGIS development environment if possible.
+
+## FAQ 
+
+* Is the QGIS Hackfest just a coding event?
+** It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
+** On demand we can do some presentations of current working qgis implementation and new upcoming features to spread the idea of openGIS software
+* Is the QGIS Hackfest for developers only?
+** No: anybody can help, with testing, checking out bugs and fixes, documentation and more.
+* Where can I get help and more information about the hackfest?
+** Contact Otto Dassau <dassau_at_gbd-consult.de>
+
+## About Essen and the Ruhr area
+
+* http://www.essen.de/en/Aktuell/PortalAktuell_E.jsp
+* http://en.wikipedia.org/wiki/Essen
+* http://en.wikipedia.org/wiki/Ruhr
+* http://www.ruhr-tourismus.de/no_cache/en.html
+* http://www.metropoleruhr.de/en/start/
+* http://rue-oktoberfest.de/ :)
+
+h2. Results
