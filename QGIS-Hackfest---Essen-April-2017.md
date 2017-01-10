@@ -129,7 +129,7 @@ please find other persons you would like to share a room with. We will organize 
 | **4**|Denis Rouzaud|Switz.|28.04|TBD|01.05|TBD|shared appartement (1/4)|Linuxhotel||
 | **5**|Jürgen Fischer|Germany|28.04|-|1.5|-|single room|Linuxhotel||
 |**6**|Yves Jacolin|France|28.04|TBD|01.05|TBD|single room|Linuxhotel||
-|**7**||||||||||
+|**7**|Tudor Bărăscu|Romania|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**8**||||||||||
 |**9**||||||||||
 |**10**||||||||||
