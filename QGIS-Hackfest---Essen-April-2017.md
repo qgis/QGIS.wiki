@@ -130,7 +130,7 @@ please find other persons you would like to share a room with. We will organize 
 | **5**|Jürgen Fischer|Germany|28.04|-|1.5|-|single room|Linuxhotel||
 |**6**|Yves Jacolin|France|28.04|TBD|01.05|TBD|single room|Linuxhotel||
 |**7**|Tudor Bărăscu|Romania|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
-|**8**||||||||||
+|**8**|Giovnni Manghi|Portugal|TBD|TBD||TBD|TBD|no preference|Linuxhotel|
 |**9**||||||||||
 |**10**||||||||||
 |**11**||||||||||
