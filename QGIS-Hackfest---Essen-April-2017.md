@@ -127,7 +127,7 @@ please find other persons you would like to share a room with. We will organize 
 |*3*|Paolo Cavallini|Italy|TBD|Linuxhotel|TBD||single room|Linuxhotel||
 |*4*|Denis Rouzaud|Switz.|28.04|TBD|01.05|TBD|shared appartement (1/4)|Linuxhotel||
 |*5*|Jürgen Fischer|Germany|28.04|-|1.5|-|single room|Linuxhotel||
-|*6*||||||||||
+|*6*|Yves Jacolin|France|28.04|-|01.05|-|single room|Linuxhotel||
 |*7*||||||||||
 |*8*||||||||||
 |*9*||||||||||
