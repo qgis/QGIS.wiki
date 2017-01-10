@@ -133,7 +133,7 @@ please find other persons you would like to share a room with. We will organize 
 |**8**|Giovanni Manghi|Portugal|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**9**|Luigi Pirelli|Spain|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**10**|Andreas Neumann|Switz.|TBD|TBD|TBD|TBD|shared room|Linuxhotel||
-|**11**||||||||||
+|**11**|Alexander Bruy|Ukraine|TBD|TBD|TBD|TBD|no preferences|Linuxhotel||
 |**12**||||||||||
 |**13**||||||||||
 |**14**||||||||||
