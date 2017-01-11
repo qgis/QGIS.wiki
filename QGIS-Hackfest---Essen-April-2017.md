@@ -131,9 +131,9 @@ please find other persons you would like to share a room with. We will organize 
 |**9**|Luigi Pirelli|Spain|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**10**|Andreas Neumann|Switz.|TBD|TBD|TBD|TBD|shared room|Linuxhotel||
 |**11**|Alexander Bruy|Ukraine|TBD|TBD|TBD|TBD|share with Victor Olaya|Linuxhotel||
-|**12**|Richard Duivenvoorde|NL|TBD|TBD|TBD|TBD|TBD|Linuxhotel||
+|**12**|Richard Duivenvoorde|NL|TBD|TBD|TBD|TBD|shared with Raymond|Linuxhotel||
 |**13**|Victor Olaya|France|TBD|TBD|TBD|TBD|share with Alex Bruy|Linuxhotel||
-|**14**|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|TBD|Linuxhotel||
+|**14**|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|shared with Richard|Linuxhotel||
 |**15**||||||||||
 |**16**||||||||||
 |**17**||||||||||
