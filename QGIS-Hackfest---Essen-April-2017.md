@@ -134,7 +134,7 @@ please find other persons you would like to share a room with. We will organize 
 |**12**|Richard Duivenvoorde|NL|TBD|TBD|TBD|TBD|shared with Raymond|Linuxhotel||
 |**13**|Victor Olaya|France|TBD|TBD|TBD|TBD|share with Alex Bruy|Linuxhotel||
 |**14**|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|shared with Richard|Linuxhotel||
-|**15**||||||||||
+|**15**|Arnaud Morvan|France|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
 |**16**||||||||||
 |**17**||||||||||
 |**18**||||||||||
