@@ -136,7 +136,7 @@ please find other persons you would like to share a room with. We will organize 
 |**14**|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|shared with Richard|Linuxhotel||
 |**15**|Arnaud Morvan|France|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
 |**16**|Luca Casagrande|Germany|TBD|TBD|TBD|TBD|single room|Linuxhotel||
-|**17**||||||||||
+|**17**|Werner Macho|Austria|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**18**||||||||||
 |**19**||||||||||
 |**20**||||||||||
