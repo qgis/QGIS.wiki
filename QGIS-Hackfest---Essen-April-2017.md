@@ -141,7 +141,7 @@ please find other persons you would like to share a room with. We will organize 
 |**19**|Larry Shaffer|USA|28.04|TBD|TBD|TBD|no preference|Linuxhotel||
 |**20**|Matthias Kuhn|CH|28.04|TBD|01.05|TBD|TBD|Linuxhotel||
 |**21**|Marco Bernasocchi|CH|28.04|TBD|01.05|TBD|TBD|Linuxhotel||
-|**22**||||||||||
+|**22**|Alessandro Pasotti|IT|28.04|TBD0|1.5|TBD|Single room|Linuxhotel||
 |**23**||||||||||
 |**24**||||||||||
 |**25**||||||||||
