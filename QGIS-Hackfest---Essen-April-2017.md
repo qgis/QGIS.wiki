@@ -143,7 +143,7 @@ please find other persons you would like to share a room with. We will organize 
 |**21**|Marco Bernasocchi|CH|28.04|TBD|01.05|TBD|TBD|Linuxhotel||
 |**22**|Alessandro Pasotti|IT|28.04|TBD0|1.5|TBD|Single room|Linuxhotel||
 |**23**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
-|**24**||||||||||
+|**24**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**25**||||||||||
 |**26**||||||||||
 
