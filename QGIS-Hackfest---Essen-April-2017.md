@@ -139,15 +139,15 @@ please find other persons you would like to share a room with. We will organize 
 |**17**|Werner Macho|Austria|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**18**|Thomas Baumann|Germany|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**19**|Larry Shaffer|USA|28.04|TBD|TBD|TBD|no preference|Linuxhotel||
-|**20**|Matthias Kuhn|CH|28.04|TBD|01.05|TBD|Marco|Linuxhotel||
-|**21**|Marco Bernasocchi|CH|28.04|TBD|01.05|TBD|Matthias|Linuxhotel||
-|**22**|Alessandro Pasotti|IT|28.04|TBD0|01.05|TBD|Single room|Linuxhotel||
-|**23**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
-|**24**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
-|**25**|Anita Graser|AT|28. or 29.04.|TBD|01.05.|TBD|Single room|LinuxHotel||
-|**26**|Régis Haubourg|FR|28|TBD|01.05|TBD|open for sharing|LinuxHotel||
+|**20**|Matthias Kuhn|CH|28.04|TBD|01.05|TBD|TBD|Linuxhotel||
+|**21**|Alessandro Pasotti|IT|28.04|TBD0|01.05|TBD|Single room|Linuxhotel||
+|**22**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
+|**23**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
+|**24**|Anita Graser|AT|28. or 29.04.|TBD|01.05.|TBD|Single room|LinuxHotel||
+|**25**|Régis Haubourg|FR|28|TBD|01.05|TBD|open for sharing|LinuxHotel||
 
-All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.
+There is one bed left.
+~~All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.~~
 
 | # | Participant | Country | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Accomodation | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
