@@ -133,7 +133,7 @@ please find other persons you would like to share a room with. We will organize 
 |**11**|Alexander Bruy|Ukraine|TBD|TBD|TBD|TBD|share with Victor Olaya|Linuxhotel||
 |**12**|Richard Duivenvoorde|NL|TBD|TBD|TBD|TBD|shared with Raymond|Linuxhotel||
 |**13**|Victor Olaya|France|TBD|TBD|TBD|TBD|share with Alex Bruy|Linuxhotel||
-|**14**|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|shared with Richard|Linuxhotel||
+|**14**|Raymond Nijssen|NL|28.4|TBD|30.4|TBD|shared with Richard|Linuxhotel||
 |**15**|Arnaud Morvan|France|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
 |**16**|Luca Casagrande|Germany|29.04|TBD|01.05|TBD|single room|Linuxhotel||
 |**17**|Werner Macho|Austria|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
