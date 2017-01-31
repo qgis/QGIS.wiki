@@ -150,6 +150,7 @@ please find other persons you would like to share a room with. We will organize 
 All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place nearby, where you sleep.
 
 | # | Participant | Country | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Accomodation | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |**27**||||||||||
 
 ## Individual Preparation 
