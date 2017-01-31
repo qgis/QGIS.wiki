@@ -145,7 +145,7 @@ please find other persons you would like to share a room with. We will organize 
 |**23**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
 |**24**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**25**|Anita Graser|AT|28. or 29.04.|TBD|01.05.|TBD|Single room|LinuxHotel||
-|**26**|Régis Haubourg|FR|TBD|TBD|TBD|TBD|open for sharing|LinuxHotel||
+|**26**|Régis Haubourg|FR|28|TBD|01.05|TBD|open for sharing|LinuxHotel||
 
 All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.
 
