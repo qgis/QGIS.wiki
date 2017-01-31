@@ -145,7 +145,8 @@ please find other persons you would like to share a room with. We will organize 
 |**23**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
 |**24**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**25**|Anita Graser|AT|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
-|**26**||||||||||
+|**26**|Régis Haubourg|FR|TBD|TBD|TBD|TBD|open for sharing|LinuxHotel||
+|**27**||||||||||
 
 ## Individual Preparation 
 
