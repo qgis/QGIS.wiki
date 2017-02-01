@@ -145,9 +145,10 @@ please find other persons you would like to share a room with. We will organize 
 |**23**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**24**|Anita Graser|AT|28. or 29.04.|TBD|01.05.|TBD|Single room|LinuxHotel||
 |**25**|Régis Haubourg|FR|28|TBD|01.05|TBD|open for sharing|LinuxHotel||
+|**26**|Borys Jurgiel|PL|29|TBD|01.05|TBD|no preference|LinuxHotel||
 
-There is one bed left.
-~~All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.~~
+~~There is one bed left.~~
+All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.
 
 | # | Participant | Country | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Accomodation | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
