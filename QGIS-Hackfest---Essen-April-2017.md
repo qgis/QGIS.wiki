@@ -136,7 +136,7 @@ please find other persons you would like to share a room with. We will organize 
 |**14**|Raymond Nijssen|NL|28.4|TBD|30.4|TBD|shared with Richard|Linuxhotel||
 |**15**|Arnaud Morvan|France|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
 |**16**|Luca Casagrande|Germany|29.04|TBD|01.05|TBD|single room|Linuxhotel||
-|**17**|Werner Macho|Austria|29.04|TBD|01.05|TBD|open for sharing|Linuxhotel||
+|**17**|Werner Macho|Austria|29.04|TBD|01.05|TBD|shared with Borys|Linuxhotel||
 |**18**|Thomas Baumann|Germany|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**19**|Larry Shaffer|USA|28.04|TBD|TBD|TBD|no preference|Linuxhotel||
 |**20**|Matthias Kuhn|CH|28.04|TBD|01.05|TBD|Régis|Linuxhotel||
@@ -145,7 +145,7 @@ please find other persons you would like to share a room with. We will organize 
 |**23**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
 |**24**|Anita Graser|AT|28. or 29.04.|TBD|01.05.|TBD|Single room|LinuxHotel||
 |**25**|Régis Haubourg|FR|28|TBD|01.05|TBD|open for sharing|LinuxHotel||
-|**26**|Borys Jurgiel|PL|29|TBD|01.05|TBD|no preference|LinuxHotel||
+|**26**|Borys Jurgiel|PL|29|TBD|01.05|TBD|shared with Werner|LinuxHotel||
 
 ~~There is one bed left.~~
 All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.
