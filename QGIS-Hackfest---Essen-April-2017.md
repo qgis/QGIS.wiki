@@ -130,7 +130,7 @@ please find other persons you would like to share a room with. We will organize 
 |**6**|Yves Jacolin|France|28.04|TBD|01.05|TBD|single room|Linuxhotel||
 |**7**|Tudor Bărăscu|Romania|28.04|13:50/DTM|01.05|14:15/DTM|no preference|Linuxhotel||
 |**8**|Giovanni Manghi|Portugal|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
-|**9**|Luigi Pirelli|Spain|28.04|TBD|TBD|TBD|no preference|Linuxhotel||
+|**9**|Luigi Pirelli|Spain|28.04|11:20/DUS|01.05|02.05 15:15/DUS|no preference|Linuxhotel||
 |**10**|Andreas Neumann|Switz.|28.04|TBD|01.05.|TBD|shared room|Linuxhotel||
 |**11**|Alexander Bruy|Ukraine|28.04|TBD|01.05|TBD|share with Victor Olaya|Linuxhotel||
 |**12**|Richard Duivenvoorde|NL|TBD|TBD|TBD|TBD|shared with Raymond|Linuxhotel||
