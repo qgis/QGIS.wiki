@@ -27,7 +27,7 @@ Map: http://www.openstreetmap.org/?lat=51.43&lon=7.11&mlat=51.43011&mlon=7.11273
 ## Sponsors
 
 * The Linuxhotel in Essen will provide the venue, accommodation, drinks, etc at very reasonable conditions.
-* FOSSGIS e.V. (German OSGeo chapter)
+* FOSSGIS e.V. (German OSGeo chapter) sponsors 2500 EUR
 * QGIS-DE e.V. (German QGIS User Association)
 * Geoinformatikbüro Dassau GmbH located in Dusseldorf will help organizing the developer meeting
 
