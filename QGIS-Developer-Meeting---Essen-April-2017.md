@@ -163,12 +163,12 @@ All 26 beds at the linuxhotel are occupied now. If you plan to attend, please co
 
 ## FAQ 
 
-* Is the QGIS Hackfest just a coding event?
+* Is the QGIS developer meeting just a coding event?
 ** It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
 ** On demand we can do some presentations of current working qgis implementation and new upcoming features to spread the idea of openGIS software
-* Is the QGIS Hackfest for developers only?
+* Is the QGIS developer meeting for developers only?
 ** No: anybody can help, with testing, checking out bugs and fixes, documentation and more.
-* Where can I get help and more information about the hackfest?
+* Where can I get help and more information about the developer meeting?
 ** Contact Otto Dassau <dassau_at_gbd-consult.de>
 
 ## About Essen and the Ruhr area
