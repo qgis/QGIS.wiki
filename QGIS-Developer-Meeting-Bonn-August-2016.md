@@ -31,7 +31,7 @@ TBD
 * Ibis (City Center) http://www.ibis.com/gb/hotel-1441-ibis-bonn/index.shtml (10-15 rooms available) for ~60/70 EUR per night.
 * Hotel Garni Jacobs (15 min walk)  http://www.hotel-jacobs-garni.de (rooms for 10-15 people available) for 65EUR/75EUR for Weekend/Week in a single room per night and 90EUR/100EUR for Weekend/Week in a double per night.
 * Basecamp - http://www.basecamp-bonn.com (no more rooms available)
-* Bonnox - http://www.bonnox.de/en/) (approx 10 min from the hackfest) (no more rooms available)
+* Bonnox - http://www.bonnox.de/en/) (approx 10 min from the meeting) (no more rooms available)
 * v-Hotel (Venusberg) https://v-hotel.de/de/baumhaeuser.html
 * Arkadenschlösschen Bonn: Kessenicher Str.115, 53129 Bonn http://www.arkadenschloesschen-bonn.de (no more rooms available)
 * My Südstadt Bonn: https://www.ameronhotels.com/en/suedstadt-bonn
@@ -48,7 +48,7 @@ In general the Basecamp und WCCB (FOSS4G Conference) are very well connected by 
 
 ### By air
 
-There is airport Cologne/Bonn (Flughafen Köln/Bonn) https://www.koeln-bonn-airport.de close to the hackfest. Easiest way to get to the Basecamp is by taking a train (SB60) to Bonn main station (Bonn Hbf) and then using the tram (see below). 
+There is airport Cologne/Bonn (Flughafen Köln/Bonn) https://www.koeln-bonn-airport.de close to the meeting. Easiest way to get to the Basecamp is by taking a train (SB60) to Bonn main station (Bonn Hbf) and then using the tram (see below). 
 
 ### By train
 
@@ -126,19 +126,19 @@ Depending on the preferences of the runners, we can organize a soft or a moderat
 
 ## FAQ 
 
-* Is the QGIS Hackfest just a coding event?
+* Is the QGIS Developer Meeting just a coding event?
  * It is mainly a coding and documentation event. It is a working session for people who are already participants in the QGIS project and/or are committed to improving the QGIS project.
  * On demand we can do some presentations of current working qgis implementation and new upcoming features to spread the idea of openGIS software
-* Is the QGIS Hackfest for developers only?
+* Is the QGIS Developer Meeting for developers only?
  * No: anybody can help, with testing, checking out bugs and fixes, documentation and more.
-* Where can I get help and more information about the hackfest?
+* Where can I get help and more information about the meeting?
  * Contact ???
 
 ## About the area
 
 [see FOSS4G Website](http://2016.foss4g.org/home.html)
 
-## Presentations at the hackfest
+## Presentations at the Developer Meeting
 
 Presenter | Topic | Date / Time
 --------- | ----- | -----------
