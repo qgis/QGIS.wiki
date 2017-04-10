@@ -154,7 +154,7 @@ All 26 beds at the linuxhotel are occupied now. If you plan to attend, please co
 
 | # | Participant | Country | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Accomodation | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|**27**|Joana Simoes|||||||||
+|**27**|Joana Simoes|Spain|28/04||01/05|||||
 
 ## Individual Preparation 
 
