@@ -8,7 +8,7 @@ Please **do not** use this wiki for documentation. The primary intent of this wi
 
 Call # | Value | Date | Application Form | Call for proposals | Grant Announcement
 ------- | ----- | ---- | --------------- | ------------------ | ------------------
-2 | 20,000 ERU | Feb 2017 | [Form open](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog Post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | TBA
+2 | 20,000 EUR | Feb 2017 | [Form open](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog Post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | TBA
 1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog Post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Blog Post](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
 
 ### QGIS Hackfests
