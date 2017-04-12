@@ -132,7 +132,7 @@ please find other persons you would like to share a room with. We will organize 
 |**8**|Giovanni Manghi|Portugal|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
 |**9**|Luigi Pirelli|Spain|28.04|11:20/DUS|01.05|02.05 15:15/DUS|no preference|Linuxhotel||
 |**10**|Andreas Neumann|Switz.|28.04|TBD|01.05.|TBD|shared room|Linuxhotel||
-|**11**|Alexander Bruy|Ukraine|28.04|TBD|01.05|TBD|share with Victor Olaya|Linuxhotel||
+|**11**||||||||||
 |**12**|Richard Duivenvoorde|NL|TBD|TBD|TBD|TBD|shared with Raymond|Linuxhotel||
 |**13**|Victor Olaya|France|TBD|TBD|TBD|TBD|share with Alex Bruy|Linuxhotel||
 |**14**|Raymond Nijssen|NL|28.4|TBD|30.4|TBD|shared with Richard|Linuxhotel||
