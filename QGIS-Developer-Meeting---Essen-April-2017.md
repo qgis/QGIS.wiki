@@ -138,7 +138,7 @@ please find other persons you would like to share a room with. We will organize 
 |**14**|Raymond Nijssen|28.4|TBD|30.4|TBD|shared with Richard|NL|Linuxhotel|Pizza|
 |**15**|Arnaud Morvan|28.04|17h30|1.05|17h00|no preference|France|Linuxhotel||
 |**16**|Luca Casagrande|29.04|TBD|1.05|TBD|single room|Germany|Linuxhotel||
-|**17**|Werner Macho|29.04|TBD|1.05|TBD|shared with Borys|Austria|Linuxhotel||
+|**17**|Werner Macho|29.04|06:30|1.05|13:45|shared with Borys|Austria|Linuxhotel||
 |**18**|Thomas Baumann|TBD|TBD|TBD|TBD|no preference|Germany|Linuxhotel||
 |**19**|Larry Shaffer|28.04|11:25 Dusseldorf|1.05|TBD|no preference|USA|Linuxhotel||
 |**20**|Matthias Kuhn|28.04|16:57 HBF|1.05|01:00:00 PM|Régis|CH|Linuxhotel||
