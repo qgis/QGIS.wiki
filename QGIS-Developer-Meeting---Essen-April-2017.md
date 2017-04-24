@@ -127,7 +127,7 @@ please find other persons you would like to share a room with. We will organize 
 |**3**|Paolo Cavallini|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Italy|Linuxhotel||
 |**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel||
 |**5**|Jürgen Fischer|28.04|-|1.5|-|single room in shared appartement (3/4)|Germany|Linuxhotel||
-|**6**|Yves Jacolin|28.04|TBD|1.05|TBD|single room in shared appartement (4/4)|France|Linuxhotel||
+|**6**|Yves Jacolin|28.04|17h30|1.05|17h00|single room in shared appartement (4/4)|France|Linuxhotel|Pizza|
 |**7**|Tudor Bărăscu|28.04|13:50/DTM|1.05|14:15/DTM|no preference|Romania|Linuxhotel||
 |**8**|Giovanni Manghi|28.04|TBD|1.05|TBD|no preference|Portugal|Linuxhotel||
 |**9**|Luigi Pirelli|28.04|11:20/DUS|1.05|02.05 15:15/DUS|no preference|Spain|Linuxhotel||
@@ -136,7 +136,7 @@ please find other persons you would like to share a room with. We will organize 
 |**12**|Richard Duivenvoorde|28.4|TBD|30.04|TBD|shared with Raymond|NL|Linuxhotel|Pizza|
 |**13**|Victor Olaya|TBD|TBD|TBD|TBD|share with Alex Bruy|France|Linuxhotel||
 |**14**|Raymond Nijssen|28.4|TBD|30.4|TBD|shared with Richard|NL|Linuxhotel|Pizza|
-|**15**|Arnaud Morvan|28.04|TBD|1.05|TBD|no preference|France|Linuxhotel||
+|**15**|Arnaud Morvan|28.04|17h30|1.05|17h00|no preference|France|Linuxhotel||
 |**16**|Luca Casagrande|29.04|TBD|1.05|TBD|single room|Germany|Linuxhotel||
 |**17**|Werner Macho|29.04|TBD|1.05|TBD|shared with Borys|Austria|Linuxhotel||
 |**18**|Thomas Baumann|TBD|TBD|TBD|TBD|no preference|Germany|Linuxhotel||
