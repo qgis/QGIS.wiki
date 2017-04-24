@@ -120,34 +120,34 @@ If you leave the Autobahn, drive in direction to "Essen-Steele" and follow the s
 
 please find other persons you would like to share a room with. We will organize it once all beds are occupied.
 
-| # | Participant | Country | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Accomodation | Notes |
+| # | Participant | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Country | Accomodation | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **1** | Lene Fischer | Denmark | 28.04| Evening| 01.05|17:00 Düsseldorf| single room (1/2) | Linuxhotel | ... |
-| **2**|Otto Dassau|Germany|28.4|Evening|1.5|18:00|single room (2/2)|Linuxhotel| ...|
-| **3**|Paolo Cavallini|Italy|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Linuxhotel||
-| **4**|Denis Rouzaud|Switz.|28.04|16:57 HBF|01.05|13:00|single room in shared appartement (2/4)|Linuxhotel||
-| **5**|Jürgen Fischer|Germany|28.04|-|1.5|-|single room in shared appartement (3/4)|Linuxhotel||
-|**6**|Yves Jacolin|France|28.04|TBD|01.05|TBD|single room in shared appartement (4/4)|Linuxhotel||
-|**7**|Tudor Bărăscu|Romania|28.04|13:50/DTM|01.05|14:15/DTM|no preference|Linuxhotel||
-|**8**|Giovanni Manghi|Portugal|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
-|**9**|Luigi Pirelli|Spain|28.04|11:20/DUS|01.05|02.05 15:15/DUS|no preference|Linuxhotel||
-|**10**|Andreas Neumann|Switz.|28.04|12:30|30.04.|16:00|shared room|Linuxhotel|Pizza|
-|**11**|Joana Simoes|Spain|28.04|11:55 AM Dusseldorf|01.05.|TBD|| Mintrops Land Hotel Burgaltendorf||
-|**12**|Richard Duivenvoorde|NL|28.4|TBD|30.04|TBD|shared with Raymond|Linuxhotel|Pizza|
-|**13**|Victor Olaya|France|TBD|TBD|TBD|TBD|share with Alex Bruy|Linuxhotel||
-|**14**|Raymond Nijssen|NL|28.4|TBD|30.4|TBD|shared with Richard|Linuxhotel|Pizza|
-|**15**|Arnaud Morvan|France|28.04|TBD|01.05|TBD|no preference|Linuxhotel||
-|**16**|Luca Casagrande|Germany|29.04|TBD|01.05|TBD|single room|Linuxhotel||
-|**17**|Werner Macho|Austria|29.04|TBD|01.05|TBD|shared with Borys|Linuxhotel||
-|**18**|Thomas Baumann|Germany|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
-|**19**|Larry Shaffer|USA|28.04|11:25 Dusseldorf|01.05|TBD|no preference|Linuxhotel||
-|**20**|Matthias Kuhn|CH|28.04|16:57 HBF|01.05|13:00|Régis|Linuxhotel||
-|**21**|Alessandro Pasotti|IT|28.04|TBD0|01.05|TBD|Single room|Linuxhotel||
-|**22**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
-|**23**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
-|**24**|Anita Graser|AT|28.04.|14:20/DUS|01.05.|15:05/DUS|Single room|LinuxHotel||
-|**25**|Régis Haubourg|FR|28|TBD|01.05|TBD|open for sharing|LinuxHotel||
-|**26**|Borys Jurgiel|PL|29.04|14:55/DUS|01.05|17:50/DUS|shared with Werner|LinuxHotel||
+|**1** | Lene Fischer |28.04| Evening|1.05|17:00 Düsseldorf| single room (1/2) | Denmark | Linuxhotel | ... |
+|**2**|Otto Dassau|28.4|Evening|1.5|06:00:00 PM|single room (2/2)|Germany|Linuxhotel| ...|
+|**3**|Paolo Cavallini|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Italy|Linuxhotel||
+|**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel||
+|**5**|Jürgen Fischer|28.04|-|1.5|-|single room in shared appartement (3/4)|Germany|Linuxhotel||
+|**6**|Yves Jacolin|28.04|TBD|1.05|TBD|single room in shared appartement (4/4)|France|Linuxhotel||
+|**7**|Tudor Bărăscu|28.04|13:50/DTM|1.05|14:15/DTM|no preference|Romania|Linuxhotel||
+|**8**|Giovanni Manghi|28.04|TBD|1.05|TBD|no preference|Portugal|Linuxhotel||
+|**9**|Luigi Pirelli|28.04|11:20/DUS|1.05|02.05 15:15/DUS|no preference|Spain|Linuxhotel||
+|**10**|Andreas Neumann|28.04|12:30:00 PM|30.04.|04:00:00 PM|shared room|Switz.|Linuxhotel|Pizza|
+|**11**|Joana Simoes|28.04|11:55 AM Dusseldorf|01.05.|TBD||Spain| Mintrops Land Hotel Burgaltendorf||
+|**12**|Richard Duivenvoorde|28.4|TBD|30.04|TBD|shared with Raymond|NL|Linuxhotel|Pizza|
+|**13**|Victor Olaya|TBD|TBD|TBD|TBD|share with Alex Bruy|France|Linuxhotel||
+|**14**|Raymond Nijssen|28.4|TBD|30.4|TBD|shared with Richard|NL|Linuxhotel|Pizza|
+|**15**|Arnaud Morvan|28.04|TBD|1.05|TBD|no preference|France|Linuxhotel||
+|**16**|Luca Casagrande|29.04|TBD|1.05|TBD|single room|Germany|Linuxhotel||
+|**17**|Werner Macho|29.04|TBD|1.05|TBD|shared with Borys|Austria|Linuxhotel||
+|**18**|Thomas Baumann|TBD|TBD|TBD|TBD|no preference|Germany|Linuxhotel||
+|**19**|Larry Shaffer|28.04|11:25 Dusseldorf|1.05|TBD|no preference|USA|Linuxhotel||
+|**20**|Matthias Kuhn|28.04|16:57 HBF|1.05|01:00:00 PM|Régis|CH|Linuxhotel||
+|**21**|Alessandro Pasotti|28.04|TBD0|1.05|TBD|Single room|IT|Linuxhotel||
+|**22**|Tim Sutton|TBD|TBD|TBD|TBD|Single room|ZA|LinuxHotel||
+|**23**|Etienne Trimaille|TBD|TBD|TBD|TBD|open for sharing|FR|Linuxhotel||
+|**24**|Anita Graser|28.04.|14:20/DUS|01.05.|15:05/DUS|Single room|AT|LinuxHotel||
+|**25**|Régis Haubourg|28|TBD|1.05|TBD|open for sharing|FR|LinuxHotel||
+|**26**|Borys Jurgiel|29.04|14:55/DUS|1.05|17:50/DUS|shared with Werner|PL|LinuxHotel||
 
 ~~There is one bed left.~~
 All 26 beds at the linuxhotel are occupied now. If you plan to attend, please contact us, so we can try to organize some place to sleep nearby.
