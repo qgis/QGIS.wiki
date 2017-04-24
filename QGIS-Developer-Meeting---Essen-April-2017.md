@@ -134,7 +134,6 @@ please find other persons you would like to share a room with. We will organize 
 |**10**|Andreas Neumann|28.04|12:30:00 PM|30.04.|04:00:00 PM|shared room|Switz.|Linuxhotel|Pizza|
 |**11**|Joana Simoes|28.04|11:55 AM Dusseldorf|01.05.|TBD||Spain| Mintrops Land Hotel Burgaltendorf||
 |**12**|Richard Duivenvoorde|28.4|TBD|30.04|TBD|shared with Raymond|NL|Linuxhotel|Pizza|
-|**13**|Victor Olaya|TBD|TBD|TBD|TBD|share with Alex Bruy|France|Linuxhotel||
 |**14**|Raymond Nijssen|28.4|TBD|30.4|TBD|shared with Richard|NL|Linuxhotel|Pizza|
 |**15**|Arnaud Morvan|28.04|17h30|1.05|17h00|no preference|France|Linuxhotel|Pizza|
 |**16**|Luca Casagrande|29.04|TBD|1.05|TBD|single room|Germany|Linuxhotel||
