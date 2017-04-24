@@ -136,7 +136,7 @@ please find other persons you would like to share a room with. We will organize 
 |**12**|Richard Duivenvoorde|28.4|TBD|30.04|TBD|shared with Raymond|NL|Linuxhotel|Pizza|
 |**13**|Victor Olaya|TBD|TBD|TBD|TBD|share with Alex Bruy|France|Linuxhotel||
 |**14**|Raymond Nijssen|28.4|TBD|30.4|TBD|shared with Richard|NL|Linuxhotel|Pizza|
-|**15**|Arnaud Morvan|28.04|17h30|1.05|17h00|no preference|France|Linuxhotel||
+|**15**|Arnaud Morvan|28.04|17h30|1.05|17h00|no preference|France|Linuxhotel|Pizza|
 |**16**|Luca Casagrande|29.04|TBD|1.05|TBD|single room|Germany|Linuxhotel||
 |**17**|Werner Macho|29.04.|06:30/DUS|01.05.|13:45/DUS|shared with Borys|Austria|Linuxhotel||
 |**18**|Thomas Baumann|28.04|23:44 Essen-Horst|30.04|16:15 Essen-Horst|no preference|Germany|Linuxhotel||
