@@ -139,7 +139,7 @@ please find other persons you would like to share a room with. We will organize 
 |**15**|Arnaud Morvan|28.04|17h30|1.05|17h00|no preference|France|Linuxhotel||
 |**16**|Luca Casagrande|29.04|TBD|1.05|TBD|single room|Germany|Linuxhotel||
 |**17**|Werner Macho|29.04.|06:30/DUS|01.05.|13:45/DUS|shared with Borys|Austria|Linuxhotel||
-|**18**|Thomas Baumann|TBD|TBD|TBD|TBD|no preference|Germany|Linuxhotel||
+|**18**|Thomas Baumann|28.04|23:44 Essen-Horst|30.04|16:15 Essen-Horst|no preference|Germany|Linuxhotel||
 |**19**|Larry Shaffer|28.04|11:25 Dusseldorf|1.05|TBD|no preference|USA|Linuxhotel||
 |**20**|Matthias Kuhn|28.04|16:57 HBF|1.05|01:00:00 PM|Régis|CH|Linuxhotel||
 |**21**|Alessandro Pasotti|28.04|DUS 18:16|1.05|16:00|Single room|IT|Linuxhotel||
