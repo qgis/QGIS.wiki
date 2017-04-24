@@ -128,7 +128,7 @@ please find other persons you would like to share a room with. We will organize 
 |**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel||
 |**5**|Jürgen Fischer|28.04|-|1.5|-|single room in shared appartement (3/4)|Germany|Linuxhotel||
 |**6**|Yves Jacolin|28.04|17h30|1.05|17h00|single room in shared appartement (4/4)|France|Linuxhotel|Pizza|
-|**7**|Tudor Bărăscu|28.04|13:50/DTM|1.05|14:15/DTM|no preference|Romania|Linuxhotel||
+|**7**|Tudor Bărăscu|28.04|13:50/DTM|1.05|14:15/DTM|no preference|Romania|Linuxhotel|Pizza|
 |**8**|Giovanni Manghi|28.04|TBD|1.05|TBD|no preference|Portugal|Linuxhotel||
 |**9**|Luigi Pirelli|28.04|11:20/DUS|1.05|02.05 15:15/DUS|no preference|Spain|Linuxhotel||
 |**10**|Andreas Neumann|28.04|12:30:00 PM|30.04.|04:00:00 PM|shared room|Switz.|Linuxhotel|Pizza|
