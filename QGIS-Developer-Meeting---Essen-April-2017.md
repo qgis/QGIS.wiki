@@ -125,7 +125,7 @@ please find other persons you would like to share a room with. We will organize 
 | **1** | Lene Fischer | Denmark | 28.04| Evening| 01.05|17:00 Düsseldorf| single room (1/2) | Linuxhotel | ... |
 | **2**|Otto Dassau|Germany|28.4|Evening|1.5|18:00|single room (2/2)|Linuxhotel| ...|
 | **3**|Paolo Cavallini|Italy|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Linuxhotel||
-| **4**|Denis Rouzaud|Switz.|28.04|TBD|01.05|TBD|single room in shared appartement (2/4)|Linuxhotel||
+| **4**|Denis Rouzaud|Switz.|28.04|16:57 HBF|01.05|13:00|single room in shared appartement (2/4)|Linuxhotel||
 | **5**|Jürgen Fischer|Germany|28.04|-|1.5|-|single room in shared appartement (3/4)|Linuxhotel||
 |**6**|Yves Jacolin|France|28.04|TBD|01.05|TBD|single room in shared appartement (4/4)|Linuxhotel||
 |**7**|Tudor Bărăscu|Romania|28.04|13:50/DTM|01.05|14:15/DTM|no preference|Linuxhotel||
@@ -141,7 +141,7 @@ please find other persons you would like to share a room with. We will organize 
 |**17**|Werner Macho|Austria|29.04|TBD|01.05|TBD|shared with Borys|Linuxhotel||
 |**18**|Thomas Baumann|Germany|TBD|TBD|TBD|TBD|no preference|Linuxhotel||
 |**19**|Larry Shaffer|USA|28.04|11:25 Dusseldorf|01.05|TBD|no preference|Linuxhotel||
-|**20**|Matthias Kuhn|CH|28.04|TBD|01.05|TBD|Régis|Linuxhotel||
+|**20**|Matthias Kuhn|CH|28.04|16:57 HBF|01.05|13:00|Régis|Linuxhotel||
 |**21**|Alessandro Pasotti|IT|28.04|TBD0|01.05|TBD|Single room|Linuxhotel||
 |**22**|Tim Sutton|ZA|TBD|TBD|TBD|TBD|Single room|LinuxHotel||
 |**23**|Etienne Trimaille|FR|TBD|TBD|TBD|TBD|open for sharing|Linuxhotel||
