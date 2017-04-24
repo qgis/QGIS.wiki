@@ -145,7 +145,7 @@ please find other persons you would like to share a room with. We will organize 
 |**21**|Alessandro Pasotti|28.04|DUS 18:16|1.05|16:00|Single room|IT|Linuxhotel||
 |**22**|Tim Sutton|TBD|TBD|TBD|TBD|Single room|ZA|LinuxHotel||
 |**23**|Etienne Trimaille|TBD|TBD|TBD|TBD|open for sharing|FR|Linuxhotel||
-|**24**|Anita Graser|28.04.|14:20/DUS|01.05.|15:05/DUS|Single room|AT|LinuxHotel||
+|**24**|Anita Graser|28.04.|14:20/DUS|01.05.|15:05/DUS|Single room|AT|LinuxHotel|Salad/Pizza|
 |**25**|Régis Haubourg|28|TBD|1.05|TBD|open for sharing|FR|LinuxHotel||
 |**26**|Borys Jurgiel|29.04|14:55/DUS|1.05|17:50/DUS|shared with Werner|PL|LinuxHotel||
 
