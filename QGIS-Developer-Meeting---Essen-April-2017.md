@@ -126,7 +126,7 @@ please find other persons you would like to share a room with. We will organize 
 |**2**|Otto Dassau|28.4|14:00|1.5|17:00|single room (2/2)|Germany|Linuxhotel| ...|
 |**3**|Paolo Cavallini|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Italy|Linuxhotel|Salad/Pizza|
 |**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel|Pizza|
-|**5**|Jürgen Fischer|28.04|-|1.5|-|single room in shared appartement (3/4)|Germany|Linuxhotel||
+|**5**|Jürgen Fischer|28.04|-|1.5|-|single room in shared appartement (3/4)|Germany|Linuxhotel|Pizza|
 |**6**|Yves Jacolin|28.04|17h30|1.05|17h00|single room in shared appartement (4/4)|France|Linuxhotel|Pizza|
 |**7**|Tudor Bărăscu|28.04|13:50/DTM|1.05|14:15/DTM|no preference|Romania|Linuxhotel|Pizza|
 |**8**|Giovanni Manghi|28.04|12:45 DUS|2.05|13:25 DUS|no preference|Portugal|Linuxhotel|Salad/Pizza|
