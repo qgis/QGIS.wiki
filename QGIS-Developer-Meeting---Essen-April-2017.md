@@ -122,7 +122,7 @@ please find other persons you would like to share a room with. We will organize 
 
 | # | Participant | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Country | Accomodation | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|**1** | Lene Fischer |28.04| Evening|1.05|17:00 Düsseldorf| single room (1/2) | Denmark | Linuxhotel | ... |
+|**1** | Lene Fischer |28.04| 13:40 Düsseldorf|1.05|17:00 Düsseldorf| single room (1/2) | Denmark | Linuxhotel | ... |
 |**2**|Otto Dassau|28.4|14:00|1.5|17:00|single room (2/2)|Germany|Linuxhotel| ...|
 |**3**|Paolo Cavallini|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Italy|Linuxhotel|Salad/Pizza|
 |**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel|Pizza|
