@@ -125,7 +125,7 @@ please find other persons you would like to share a room with. We will organize 
 |**1** | Lene Fischer |28.04| Evening|1.05|17:00 Düsseldorf| single room (1/2) | Denmark | Linuxhotel | ... |
 |**2**|Otto Dassau|28.4|14:00|1.5|17:00|single room (2/2)|Germany|Linuxhotel| ...|
 |**3**|Paolo Cavallini|28.4|11:20 Dusseldorf|1.5|18:50 Dusseldorf|single room in shared appartement (1/4)|Italy|Linuxhotel|Salad/Pizza|
-|**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel||
+|**4**|Denis Rouzaud|28.04|16:57 HBF|1.05|01:00:00 PM|single room in shared appartement (2/4)|Switz.|Linuxhotel|Pizza|
 |**5**|Jürgen Fischer|28.04|-|1.5|-|single room in shared appartement (3/4)|Germany|Linuxhotel||
 |**6**|Yves Jacolin|28.04|17h30|1.05|17h00|single room in shared appartement (4/4)|France|Linuxhotel|Pizza|
 |**7**|Tudor Bărăscu|28.04|13:50/DTM|1.05|14:15/DTM|no preference|Romania|Linuxhotel|Pizza|
@@ -140,7 +140,7 @@ please find other persons you would like to share a room with. We will organize 
 |**17**|Werner Macho|29.04.|06:30/DUS|01.05.|13:45/DUS|shared with Borys|Austria|Linuxhotel||
 |**18**|Thomas Baumann|28.04|23:44 Essen-Horst|30.04|16:15 Essen-Horst|no preference|Germany|Linuxhotel||
 |**19**|Larry Shaffer|28.04|11:25 Dusseldorf|2.05|12:25 Dusseldorf|no preference|USA|Linuxhotel|Pizza|
-|**20**|Matthias Kuhn|28.04|16:57 HBF|1.05|01:00:00 PM|Régis|CH|Linuxhotel||
+|**20**|Matthias Kuhn|28.04|16:57 HBF|1.05|01:00:00 PM|Régis|CH|Linuxhotel|Pizza|
 |**21**|Alessandro Pasotti|28.04|DUS 18:16|2.05|16:00|Single room|IT|Linuxhotel||
 |**22**|Tim Sutton|28.04|09:00 Duesseldorf|02:05|19:10 Duesseldorf|Single room|ZA|LinuxHotel||
 |**23**|Etienne Trimaille|28.04| 17h07 Essen Hbf|01.05|7h54 Essen Hbf|open for sharing|FR|Linuxhotel|pizza|
