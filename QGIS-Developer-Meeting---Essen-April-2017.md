@@ -143,7 +143,7 @@ please find other persons you would like to share a room with. We will organize 
 |**20**|Matthias Kuhn|28.04|16:57 HBF|1.05|01:00:00 PM|Régis|CH|Linuxhotel|Pizza|
 |**21**|Alessandro Pasotti|28.04|DUS 18:16|2.05|16:00|Single room|IT|Linuxhotel||
 |**22**|Tim Sutton|28.04|09:00 Duesseldorf|02:05|19:10 Duesseldorf|Single room|ZA|LinuxHotel||
-|**23**|Etienne Trimaille|28.04| 17h07 Essen Hbf|01.05|7h54 Essen Hbf|open for sharing|FR|Linuxhotel|pizza|
+|**23**|Etienne Trimaille|28.04| 18h30 Essen Hbf|01.05|7h54 Essen Hbf|open for sharing|FR|Linuxhotel|pizza|
 |**24**|Anita Graser|28.04.|14:20/DUS|01.05.|15:05/DUS|Single room|AT|LinuxHotel|#92 Salat Italiana|
 |**25**|Régis Haubourg|28.04|20:20 / HBF|1.05|07:20|open for sharing|FR|LinuxHotel||
 |**26**|Borys Jurgiel|29.04|14:55/DUS|1.05|17:50/DUS|shared with Werner|PL|LinuxHotel||
