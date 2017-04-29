@@ -13,7 +13,7 @@ Call # | Value | Date | Application Form | Call for proposals | Grant Announceme
 
 ### QGIS Hackfests
 
-An archive of older event pages can be found [here](http://hub.qgis.org/wiki/quantum-gis/Users_Corner#QGIS-User-Meetings).
+Older event wiki pages have removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
