@@ -73,6 +73,26 @@ Please do not register at the official Conference page
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |
 |**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
+|**x** | Name| Arrival |Time | Departure |Time| Room/Shelter/Tent| Country |Share with| Notes/Food |
 
 
 ## Individual Preparation 
