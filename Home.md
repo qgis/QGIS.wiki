@@ -17,7 +17,7 @@ Older event wiki pages have removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-19 | Nødebo |2-11 August 2017| [Nødebo 2017 blog post](http://blog.qgis.org/2017/01/10/2017-hackfests-and-summer-camp/)
+19 | Nødebo |2-11 August 2017| [Nødebo 2017] (https://github.com/qgis/QGIS/wiki/18th-QGIS-User-Conference-and-Developer-Meeting-in-N%C3%B8debo,-August-2-11-2017)
 18 | Essen | 29 April - May 1 2017 | [Essen 2017](QGIS-Developer-Meeting---Essen-April-2017)
 17 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
 16 | Bonn | 21-23 August 2016 | [Bonn 2016](QGIS-Hackfest---Bonn---August-2016)
