@@ -69,10 +69,14 @@ Please use your favorite GPS device to get to Nødebo. The address is: Nødebove
 Please do not register at the official Conference page
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accomodation and food. Also remember to add e-mail.
 
+| # | Participant | Arrival | Arrival Time/Airport | Departure | Departure Time/Airport | Share room with | Country | Accomodation | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|**1** | Lene Fischer |28.04| 13:40 Düsseldorf|1.05|17:00 Düsseldorf| single room (1/2) | Denmark | Linuxhotel | ... |
+
 |Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 |------------ |------| ------|----|------|----|--------|-------|---------|-------------------|----------|
 
-|Lene Fischer|DK|02-08 |07:00|11-08|23:00| -|Room|-|lfi@ign.ku.dk|-|
+|**Lene Fischer**|DK|02-08 |07:00|11-08|23:00| -|Room|-|lfi@ign.ku.dk|-|
 |Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 |Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 
