@@ -72,7 +72,7 @@ Please do not register at the official Conference page
 |Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 |------------ |------| ------|----|------|----|--------|-------|---------|-------------------|----------|
 
-|Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
+|Lene Fischer|DK|02-08 |07:00|11-08|23:00| -|Room|-|lfi@ign.ku.dk|-|
 |Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 |Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 
