@@ -73,7 +73,7 @@ Please do not register at the official Conference page
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |
-| **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room/Shelter/Tent|IT|Share with|Food: yes ;)|
+| **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room/Shelter/Tent|IT|-|Food: yes ;)|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
