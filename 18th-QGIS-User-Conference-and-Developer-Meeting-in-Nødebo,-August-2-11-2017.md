@@ -3,29 +3,28 @@
 
 
 ## Period and location
-
-The developer meeting will take place in August 2017 (2.-11.)
+The conference til take place August 2.-3. 2017
+The developer meeting will take place August 4.-6. 2017
+The longer workshops will take place Augus 7.-11. 2017
 
 ## Organizers:
 
-University of Copenhagen and QGIS community with support from QGIS User  gropu Denmark.
+University of Copenhagen and QGIS community with support from QGIS Usergroup Denmark.
 
 ## Contact
-
-Lene Fischer - contact: lfi@ign.ku.dk
+Lene Fischer lfi@ign.ku.dk
 
 ## Venue
-
 University of Copenhagen – Forest and Landscape College
 Fredensborgvej 77 a,DK – 3480 Fredensborg
 Denmark
 
 ## Sponsors
 
-University af Copenhagen
-QGIS.ORG
-QGIS Usergroup Denmark
-OSGEO
+* University af Copenhagen
+* QGIS.ORG
+* QGIS Usergroup Denmark
+* OSGEO
 
 
 ## Program
@@ -35,20 +34,17 @@ TBD
 ## Accommodation
 
 * Accomodation at the Forestry Campus
-We have 26 rooms with 2 beds. 
-We have shelters - bring sleeping mat/bag
-We have grass lawn bring tent/sleeping mat/bag
+* We have 26 rooms with 2 beds. 
+* We have shelters - bring sleeping mat/bag
+* We have grass lawn bring tent/sleeping mat/bag
 It is possible to bring a familymember to share your room/tent/shelter
 
-There are access to a washing maschine
 
 ## Dining
 
 * Food in 'Spisehuset' https://www.facebook.com/SpisehusetSkovskolen
 
 ## Transportation. How to arrive
-
-
 
 ### By air
 
