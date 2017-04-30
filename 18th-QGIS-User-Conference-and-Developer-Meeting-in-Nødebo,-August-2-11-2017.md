@@ -62,9 +62,10 @@ Please use your favorite GPS device to get to Nødebo. The address is: Nødebove
 * 
 * 
 
-## Participation 
+## Participation
+You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event.
 
-# Register
+## Register
 
 Please do not register at the official Conference page
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accomodation and food. Also remember to add e-mail.
