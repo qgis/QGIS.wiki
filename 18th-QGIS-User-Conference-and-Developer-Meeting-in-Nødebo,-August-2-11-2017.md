@@ -69,63 +69,12 @@ Please use your favorite GPS device to get to Nødebo. The address is: Nødebove
 Please do not register at the official Conference page
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accomodation and food. Also remember to add e-mail.
 
-Participant | Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
------------ | ------ | --------- | ------- | ------------------- | -------------------- | --------- | ---------------------- | ----------- | ----- | ------- | ------------------- | -------------------- | --------- | ----------------------
-|1| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
-|#| Name | Country| Arrival | Arrival Time/Airport|Arrival flight number | Departure | Departure Time/Airport | share | Accommodation | Notes | Mail | Meal Preferences|
+|Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
+|------------ |------| ------|----|------|----|--------|-------|---------|-------------------|----------|
+
+|Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
+|Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
+|Name | Country| Arrival |Time|Departure|Time|Share|Accommodation|Notes|Mail|Meal Preferences|
 
 
 ## Individual Preparation 
