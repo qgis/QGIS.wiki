@@ -70,20 +70,18 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 Please do not register at the official Conference page
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accomodation and food. Also remember to add e-mail.
 
-| # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |
-| **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room|IT|-|Food: yes ;)|
-| **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|
+| # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
+|**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |lfi@ign.ku.dk|
+| **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
+| **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food||
 
 ## Individual Preparation 
 
