@@ -76,7 +76,7 @@ Please do not register at the official Conference page
 | **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
 | **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
 | **4** | Martin Isenburg | TBD | TBD | TBD | TBD | Room/TBD |DE| - | - |martin.isenburg@gmail.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **5** | Martin Dobias | TBD | TBD | TBD.| TBD | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
