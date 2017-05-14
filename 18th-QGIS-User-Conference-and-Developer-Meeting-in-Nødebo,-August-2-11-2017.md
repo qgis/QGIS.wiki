@@ -80,7 +80,7 @@ Please do not register at the official Conference page
 | **6** | Alessandro Pasotti| TBD |TBD| TBD | TBD | Room | Italy | Wife and 1 little daughter || apasotti@itopen.it|
 | **7** | Carlo Citter| Arrival |Time| Depart.|Time| Room|Italy|Share with|Notes/Food|citter.carlo@gmail.com|
 | **8** | Phillip Davis| Arrival |Time| Depart.|Time| Room|USA|Share with|Notes/Food|pdavis@delmar.edu|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **9** | Luigi Pirelli| Arrival |Time| Depart.|Time| Room|Spain/Italy|Family 2adult 1child 1baby|-|luipir@gmail.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Individual Preparation 
