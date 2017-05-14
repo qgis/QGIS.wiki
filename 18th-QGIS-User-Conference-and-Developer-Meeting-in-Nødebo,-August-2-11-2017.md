@@ -79,7 +79,7 @@ Please do not register at the official Conference page
 | **5** | Martin Dobias | TBD | TBD | TBD.| TBD | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
 | **6** | Alessandro Pasotti| TBD |TBD| TBD | TBD | Room | Italy | Wife and 1 little daughter || apasotti@itopen.it|
 | **7** | Carlo Citter| Arrival |Time| Depart.|Time| Room|Italy|Share with|Notes/Food|citter.carlo@gmail.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **8** | Phillip Davis| Arrival |Time| Depart.|Time| Room|USA|Share with|Notes/Food|pdavis@delmar.edu|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
