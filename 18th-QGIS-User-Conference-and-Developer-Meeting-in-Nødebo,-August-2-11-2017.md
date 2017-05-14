@@ -81,7 +81,7 @@ Please do not register at the official Conference page
 | **7** | Carlo Citter| Arrival |Time| Depart.|Time| Room|Italy|Share with|Notes/Food|citter.carlo@gmail.com|
 | **8** | Phillip Davis| Arrival |Time| Depart.|Time| Room|USA|Share with|Notes/Food|pdavis@delmar.edu|
 | **9** | Kurt Menke| TBD |TBD| TBD | TBD | Room | USA| Wife | |kurt@birdseyeviewgis.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **10** | Nyall Dawson| TBD |TBD| TBD | TBD | Room |Australia|Wife + 2 children|Notes/Food|nyall.dawson@gmail.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
