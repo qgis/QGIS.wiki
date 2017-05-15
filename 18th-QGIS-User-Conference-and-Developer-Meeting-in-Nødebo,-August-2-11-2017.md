@@ -82,7 +82,7 @@ Please do not register at the official Conference page
 | **8** | Phillip Davis| Arrival |Time| Depart.|Time| Room|USA|Share with|Notes/Food|pdavis@delmar.edu|
 | **9** | Kurt Menke| TBD |TBD| TBD | TBD | Room | USA| Wife | |kurt@birdseyeviewgis.com|
 | **10** | Nyall Dawson| TBD |TBD| TBD | TBD | Room |Australia|Wife + 2 children|Notes/Food|nyall.dawson@gmail.com|
-| **11** | Saber Razmjooei| TBD |TBD| TBD|TBD| Room|Share with TBD | UK | - | saber.razmjooei@lutraconsulting.co.uk |
+| **11** | Saber Razmjooei| TBD |TBD| TBD|TBD| Room| UK | Share with TBD | - | saber.razmjooei@lutraconsulting.co.uk |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
