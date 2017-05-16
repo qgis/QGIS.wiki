@@ -83,7 +83,7 @@ Please do not register at the official Conference page
 | **9** | Kurt Menke| TBD |TBD| TBD | TBD | Room | USA| Wife | |kurt@birdseyeviewgis.com|
 | **10** | Nyall Dawson| TBD |TBD| TBD | TBD | Room |Australia|Wife + 2 children|Notes/Food|nyall.dawson@gmail.com|
 | **11** | Saber Razmjooei| TBD |TBD| TBD|TBD| Room| UK | Share with TBD | - | saber.razmjooei@lutraconsulting.co.uk |
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **12** | Andreas Neumann| 8/1/2017 | TBD| 8/8/2017 |TBD| Room|Switzerland|Share with TBD|-|a.neumann@carto.net|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
