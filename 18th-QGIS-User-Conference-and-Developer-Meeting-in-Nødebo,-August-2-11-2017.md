@@ -87,7 +87,7 @@ Please do not register at the official Conference page
 | **13** | Sophie Crommelinck|02-08|Time|06-08|Time|Shelter|Netherlands|-|-|s.crommelinck@utwente.nl|
 | **#** | Matthias Kuhn| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Marco Bernasocchi| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **#** | David Signer| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|davidsigner@gmx.ch|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
