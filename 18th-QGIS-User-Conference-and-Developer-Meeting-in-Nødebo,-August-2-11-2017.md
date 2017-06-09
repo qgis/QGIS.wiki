@@ -89,8 +89,8 @@ Please do not register at the official Conference page
 | **15** | Marco Bernasocchi| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **16** | David Signer| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|davidsigner@gmx.ch|
 | **17** | Luigi Pirelli| Arrival |Time| Depart.|Time| Room |Spain/Italy|No share/Family|Notes/Food|luipir@gmail.com|
-| **#** | Denis Rouzaud| 3.8 |Time| 7.8|Time| Room| CH | TBD |Notes/Food|denis.rouzaud@gmail.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **18** | Denis Rouzaud| 3.8 |Time| 7.8|Time| Room| CH | TBD |Notes/Food|denis.rouzaud@gmail.com|
+| **19** | Matteo Ghetta| TBD |TBD| TBD|TBD| Room/TBD|Germany/Italy|TBD|Notes/Food|matteo.ghetta@gmail.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
