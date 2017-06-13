@@ -33,11 +33,11 @@ TBD
 
 ## Accommodation
 
-* Accomodation at the Forestry Campus
+* Accommodation at the Forestry Campus
 * We have 25 rooms with 2 beds. 
 * We have shelters - bring sleeping mat/bag
 * We have grass lawn bring tent/sleeping mat/bag
-It is possible to bring a familymember to share your room/tent/shelter
+It is possible to bring a family member to share your room/tent/shelter
 
 
 ## Dining
@@ -68,14 +68,14 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 ## Register
 
 Please do not register at the official Conference page
-!!!IMPORTANT!!!! : Arrival and departure date/time for planning accomodation and food. Also remember to add e-mail.
+!!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
 
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 |**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |lfi@ign.ku.dk|
 | **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
 | **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
-| **4** | Martin Isenburg | TBD | TBD | TBD | TBD | Room/TBD |DE| - | - |martin.isenburg@gmail.com|
+| **4** | Martin Isenburg | 01-08 | TBD | 09-08 | TBD | Room |DE| - | - |martin.isenburg@gmail.com|
 | **5** | Martin Dobias | TBD | TBD | TBD.| TBD | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
 | **6** | Alessandro Pasotti| TBD |TBD| TBD | TBD | Room | Italy | Wife and 1 little daughter || apasotti@itopen.it|
 | **7** | Carlo Citter| Arrival |Time| Depart.|Time| Room|Italy|Share with|Notes/Food|citter.carlo@gmail.com|
@@ -99,10 +99,10 @@ Please do not register at the official Conference page
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!)
-* Bring your walking shoes/bike/swimmingsuit. .
+* Bring your walking shoes/bike/swimming suit. .
 
 
-## Run/Walk/Bikeride/Swimm
+## Run/Walk/Bike/Swim
 
 
 
@@ -117,4 +117,3 @@ Please do not register at the official Conference page
 Images from 2015
 https://qgis2017.wordpress.com/nodebo2015/
 http://j.neumann.carto.net/food-and-travel/denmark-for-the-weekend
-
