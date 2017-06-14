@@ -85,8 +85,8 @@ Please do not register at the official Conference page
 | **11** | Saber Razmjooei| TBD |TBD| TBD|TBD| Room| UK | Share with TBD | - | saber.razmjooei@lutraconsulting.co.uk |
 | **12** | Andreas Neumann| 8/1/2017 | TBD| 8/8/2017 |TBD| Room|Switzerland|Share with TBD|-|a.neumann@carto.net|
 | **13** | Sophie Crommelinck|02-08|09:30AM|06-08|01:00PM|Shelter|Netherlands|-|-|s.crommelinck@utwente.nl|
-| **14** | Matthias Kuhn| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
-| **15** | Marco Bernasocchi| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **14** | Matthias Kuhn| Arrival |Time| Depart.|Time| Room|Switzerland |Share with mbernasocchi|Notes/Food|Email|
+| **15** | Marco Bernasocchi| Arrival |Time| Depart.|Time| Room|Switzerland|Share with mkuhn|Notes/Food|Email|
 | **16** | David Signer| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|davidsigner@gmx.ch|
 | **17** | Luigi Pirelli| Arrival |Time| Depart.|Time| Room |Spain/Italy|No share/Family|Notes/Food|luipir@gmail.com|
 | **18** | Denis Rouzaud| 3.8 |Time| 7.8|Time| Room| CH | TBD |Notes/Food|denis.rouzaud@gmail.com|
