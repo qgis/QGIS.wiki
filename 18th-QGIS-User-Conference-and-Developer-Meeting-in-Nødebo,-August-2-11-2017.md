@@ -99,10 +99,10 @@ Please do not register at the official Conference page
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!)
-* Bring your walking shoes/bike/swimming suit. .
+* Bring your walking shoes/bike/swimming suit/paddle board
 
 
-## Run/Walk/Bike/Swim
+## Run/Walk/Bike/Swim/Paddle
 
 
 
