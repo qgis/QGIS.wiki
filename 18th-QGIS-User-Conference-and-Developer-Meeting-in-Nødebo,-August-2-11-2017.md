@@ -92,8 +92,8 @@ Please do not register at the official Conference page
 | **18** | Denis Rouzaud| 3.8 |Time| 7.8|Time| Room| CH | TBD |Notes/Food|denis.rouzaud@gmail.com|
 | **19** | Matteo Ghetta| TBD |TBD| TBD|TBD| Room/TBD|Germany/Italy|TBD|Notes/Food|matteo.ghetta@gmail.com|
 | **20** | Paul Blottiere | TBD |TBD| TBD |TBD| Room | France |Share with|Notes/Food|paul.blottiere@oslandia.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **21** | Barbara Czesak| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
+| **#** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 ## Individual Preparation 
