@@ -93,10 +93,15 @@ Please do not register at the official Conference page
 | **19** | Matteo Ghetta| TBD |TBD| TBD|TBD| Room/TBD|Germany/Italy|TBD|Notes/Food|matteo.ghetta@gmail.com|
 | **20** | Paul Blottiere | TBD |TBD| TBD |TBD| Room | France |Share with|Notes/Food|paul.blottiere@oslandia.com|
 | **21** | Barbara Czesak| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
-| **#** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
+| **22** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
 | **23** | Kimberly Briscoe| TDC|TBC|TBC|TBC| Shelter|England|Share with|Food|Kim.briscoe@abingdon.org.uk|
 | **24** | Peter Petrik | 01-08 | 19:30 | 06-08 | 20:00 | Room | CZ | Share with TBD | - | peter.petrik@lutraconsulting.co.uk |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!)
