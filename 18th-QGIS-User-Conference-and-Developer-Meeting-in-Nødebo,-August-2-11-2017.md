@@ -96,8 +96,8 @@ Please do not register at the official Conference page
 | **22** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
 | **23** | Kimberly Briscoe| TDC|TBC|TBC|TBC| Shelter|England|Share with|Food|Kim.briscoe@abingdon.org.uk|
 | **24** | Peter Petrik | 01-08 | 19:30 | 06-08 | 20:00 | Room | CZ | Share with TBD | - | peter.petrik@lutraconsulting.co.uk |
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **25** | Carlos L.Quintanilla| Arrival |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
+| **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
