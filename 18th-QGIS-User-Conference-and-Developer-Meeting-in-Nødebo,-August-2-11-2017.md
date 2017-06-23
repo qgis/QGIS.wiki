@@ -98,6 +98,7 @@ Please do not register at the official Conference page
 | **24** | Peter Petrik | 01-08 | 19:30 | 06-08 | 20:00 | Room | CZ | Share with TBD | - | peter.petrik@lutraconsulting.co.uk |
 | **25** | Carlos L.Quintanilla| Arrival |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
 | **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
+| **27** | Ismail Sunni | Arrival |Time| Depart.|Time| Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
