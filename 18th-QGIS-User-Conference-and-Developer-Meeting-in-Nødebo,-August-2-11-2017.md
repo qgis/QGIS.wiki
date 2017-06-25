@@ -99,7 +99,8 @@ Please do not register at the official Conference page
 | **25** | Carlos L.Quintanilla| Arrival |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
 | **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
 | **27** | Ismail Sunni | 1.8 |Time| 6/7.8 |Time| Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **28** | Idan Miara| TBD |TBD | TBD |TBD |Room(if available)/TBD|Israel|Ben Avrahami|Notes/Food|idan@miara.com|
+| **29** | Ben Avrahami| TBD |TBD | TBD |TBD |Room(if available)/TBD|Israel|Idan Miara|Notes/Food|ben@miara.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
