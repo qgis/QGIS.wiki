@@ -73,7 +73,7 @@ Please do not register at the official Conference page
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 |**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |lfi@ign.ku.dk|
-| **2** | Paolo Cavallini| TBD |TBD| TBD|TBD| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
+| **2** | Paolo Cavallini|01-08|18:25 airport|07-08|6:25 airport| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
 | **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
 | **4** | Martin Isenburg | 01-08 | TBD | 09-08 | TBD | Room |DE| - | - |martin.isenburg@gmail.com|
 | **5** | Martin Dobias | TBD | TBD | TBD.| TBD | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
