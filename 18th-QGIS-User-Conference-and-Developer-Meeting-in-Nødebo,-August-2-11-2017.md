@@ -101,7 +101,7 @@ Please do not register at the official Conference page
 | **27** | Ismail Sunni | 1.8 |Time| 6/7.8 |Time| Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **28** | Idan Miara| TBD |TBD | TBD |TBD |Room(if available)/TBD|Israel|Ben Avrahami|Notes/Food|idan@miara.com|
 | **29** | Ben Avrahami| TBD |TBD | TBD |TBD |Room(if available)/TBD|Israel|Idan Miara|Notes/Food|avrahami.ben@gmail.com|
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **30** | Jürgen Fischer | 3.8. | 17:17 Hillerod St | 7.8. | 10:39 Hillerod St | Room | Germany | | | jef@norbit.de |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Individual Preparation 
