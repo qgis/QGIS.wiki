@@ -100,6 +100,7 @@ Please do not register at the official Conference page
 | **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
 | **27** | Ismail Sunni | 1.8 |Time| 6/7.8 |Time| Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **28** | Jürgen Fischer | 3.8. | 17:17 Hillerod St | 7.8. | 10:39 Hillerod St | Room | Germany | | | jef@norbit.de |
+| **29** | Mario Baranzini | Arrival |Time| Depart.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
