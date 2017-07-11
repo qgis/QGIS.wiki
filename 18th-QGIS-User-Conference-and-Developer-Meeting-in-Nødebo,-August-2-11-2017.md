@@ -25,6 +25,11 @@ Denmark
 * QGIS.ORG
 * QGIS Usergroup Denmark
 * OSGEO
+* Lutraconsulting
+* COWI
+* ARTOGIS
+* LIFA
+* Septima
 
 
 ## Program
