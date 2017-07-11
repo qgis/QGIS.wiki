@@ -101,7 +101,7 @@ Please do not register at the official Conference page
 | **27** | Ismail Sunni | 1.8 |Time| 6/7.8 |Time| Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **28** | Jürgen Fischer | 3.8. | 17:17 Hillerod St | 7.8. | 10:39 Hillerod St | Room | Germany | | | jef@norbit.de |
 | **29** | Mario Baranzini | Arrival |Time| Depart.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
-| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **30** | Julien Waddle| 3.8 |Time| 7.8 |Time| Room |France|TBD|Notes/Food|julien.waddle@camptocamp.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
