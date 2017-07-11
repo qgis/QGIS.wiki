@@ -78,7 +78,7 @@ Please do not register at the official Conference page
 | **4** | Martin Isenburg | 01-08 | TBD | 09-08 | TBD | Room |DE| - | - |martin.isenburg@gmail.com|
 | **5** | Martin Dobias | TBD | TBD | TBD.| TBD | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
 | **6** | Alessandro Pasotti| TBD |TBD| TBD | TBD | Room | Italy | Wife and 1 little daughter || apasotti@itopen.it|
-| **7** | Carlo Citter| Arrival |Time| Depart.|Time| Room|Italy|Share with|Notes/Food|citter.carlo@gmail.com|
+| **7** | Carlo Citter| 31-8 |4:30 PM| 4-8|9:30 AM| Room|Italy|Share with|Vegetarian - allergy Garlic|citter.carlo@gmail.com|
 | **8** | Phillip Davis| 06-08-2017 |Time: 2pm| 12-08-2017| Time: 8am| Room:Yes|USA|Share with TBD |Notes/Food|pdavis@delmar.edu|
 | **9** | Kurt Menke| 8/1 |5:00pm| 8/11 | 10:00am | Room | USA| Wife | |kurt@birdseyeviewgis.com|
 | **10** | Nyall Dawson| TBD |TBD| TBD | TBD | Room |Australia|Wife + 2 children|Notes/Food|nyall.dawson@gmail.com|
