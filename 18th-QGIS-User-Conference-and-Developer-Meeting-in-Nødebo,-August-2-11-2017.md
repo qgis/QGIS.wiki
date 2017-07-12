@@ -81,13 +81,13 @@ Please do not register at the official Conference page
 | **2** | Paolo Cavallini|01-08|18:25 airport|07-08|6:25 airport| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
 | **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
 | **4** | Martin Isenburg | 01-08 | TBD | 09-08 | TBD | Room |DE| - | - |martin.isenburg@gmail.com|
-| **5** | Martin Dobias | TBD | TBD | TBD.| TBD | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
+| **5** | Martin Dobias | 01-08 | 08:30 | 06-08| 19:55 | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
 | **6** | Alessandro Pasotti| TBD |TBD| TBD | TBD | Room | Italy | Wife and 1 little daughter || apasotti@itopen.it|
 | **7** | Carlo Citter| 31-8 |4:30 PM| 4-8|9:30 AM| Room|Italy|Share with|Vegetarian - allergy Garlic|citter.carlo@gmail.com|
 | **8** | Phillip Davis| 06-08-2017 |Time: 2pm| 12-08-2017| Time: 8am| Room:Yes|USA|Share with TBD |Notes/Food|pdavis@delmar.edu|
 | **9** | Kurt Menke| 8/1 |5:00pm| 8/11 | 10:00am | Room | USA| Wife | |kurt@birdseyeviewgis.com|
 | **10** | Nyall Dawson| TBD |TBD| TBD | TBD | Room |Australia|Wife + 2 children|Notes/Food|nyall.dawson@gmail.com|
-| **11** | Saber Razmjooei| TBD |TBD| TBD|TBD| Room| UK | Share with TBD | - | saber.razmjooei@lutraconsulting.co.uk |
+| **11** | Saber Razmjooei| 01-08 |TBD| 04-08|18:55| Room| UK | Share with TBD | - | saber.razmjooei@lutraconsulting.co.uk |
 | **12** | Andreas Neumann| 8/1/2017 | TBD| 8/8/2017 |TBD| Room|Switzerland|Share with TBD|-|a.neumann@carto.net|
 | **13** | Sophie Crommelinck|02-08|09:30AM|06-08|01:00PM|Shelter|Netherlands|-|-|s.crommelinck@utwente.nl|
 | **14** | Matthias Kuhn| 8/2/2017 |Time| 8/8/2017 |Time| Room|Switzerland |Share with mbernasocchi|Notes/Food|Email|
