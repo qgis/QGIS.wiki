@@ -108,6 +108,9 @@ Please do not register at the official Conference page
 | **29** | Mario Baranzini | Arrival |Time| Depart.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
 | **30** | Julien Waddle| 3.8 |Time| 7.8 |Time| Room |France|TBD|Notes/Food|julien.waddle@camptocamp.com|
 | **31** | Arnaud Morvan | 3.8 | 19:40 | 7.8 | 10:30 | Room / Tent | France | Ok for Sharing | - | arnaud.morvan@camptocamp.com |
+| **32** | Pēteris Brūns| 01.08 |TBD| 07.08|TBD| Room |Latvia| Possible sharing | |pb@sungis.lv|
+| **33** | Aigars Znotiņš| 01.08 |TBD| 07.08|TBD| Room |Latvia| Possible sharing | |aigars.znotins@sungis.lv|
+| **34** | Mārtiņš Janševskis| 01.08 |TBD| 07.08|TBD| Room |Latvia| Possible sharing | |martins.jansevskis@sungis.lv|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Individual Preparation 
