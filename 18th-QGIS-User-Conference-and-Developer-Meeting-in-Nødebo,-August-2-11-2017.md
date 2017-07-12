@@ -95,7 +95,7 @@ Please do not register at the official Conference page
 | **16** | David Signer| 8/3/2017 |Time| 8/8/2017 |Time| Room|Country|Share with ?|-|davidsigner@gmx.ch|
 | **17** | Luigi Pirelli| 08/01 |~23:00 Hillerød St.| 08/11 |Time| Room |Spain/Italy|Family:2ad 1ch 1bb|-|luipir@gmail.com|
 | **18** | Denis Rouzaud| 3.8 |Time| 7.8|Time| Room| CH | TBD |Notes/Food|denis.rouzaud@gmail.com|
-| **19** | Matteo Ghetta| TBD |TBD| TBD|TBD| Room/TBD|Germany/Italy|Share with girlfriend|Notes/Food|matteo.ghetta@gmail.com|
+| **19** | Matteo Ghetta| 3.8 |Time: ~21.00| 6.8|TBD| Room|Germany/Italy|Share with girlfriend|Notes/Food|matteo.ghetta@gmail.com|
 | **20** | Paul Blottiere | TBD |TBD| TBD |TBD| Room | France |Share with|Notes/Food|paul.blottiere@oslandia.com|
 | **21** | Barbara Czesak| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
 | **22** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
