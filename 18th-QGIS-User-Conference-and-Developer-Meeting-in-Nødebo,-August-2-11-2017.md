@@ -99,7 +99,7 @@ Please do not register at the official Conference page
 | **20** | Paul Blottiere | 3.8 | ~16.00 | 6.8 | ~16.00 | Room | France |Share with|Notes/Food|paul.blottiere@oslandia.com|
 | **21** | Barbara Czesak| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
 | **22** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
-| **23** | Kimberly Briscoe| TDC|TBC|TBC|TBC| Shelter|England|Share with|Food|Kim.briscoe@abingdon.org.uk|
+| **23** | Kimberly Briscoe|2.8|14:00|3.8|12:00| Shelter|England|Share with Tom my partner|Food please :) |Kim.briscoe@abingdon.org.uk|
 | **24** | Peter Petrik | 01-08 | evening | 06-08 | 20:00 | Room | CZ | Share with TBD | - | peter.petrik@lutraconsulting.co.uk |
 | **25** | Carlos L.Quintanilla| Arrival |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
 | **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
