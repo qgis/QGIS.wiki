@@ -111,7 +111,7 @@ Please do not register at the official Conference page
 | **32** | Pēteris Brūns| 01.08 |TBD| 07.08|TBD| Room |Latvia| Possible sharing | |pb@sungis.lv|
 | **33** | Aigars Znotiņš| 01.08 |TBD| 07.08|TBD| Room |Latvia| Possible sharing | |aigars.znotins@sungis.lv|
 | **34** | Mārtiņš Janševskis| 01.08 |TBD| 07.08|TBD| Room |Latvia| Possible sharing | |martins.jansevskis@sungis.lv|
-| **35** | Raymond Nijssen| TBD |TBD| TBD|TBD| Room |NL| TBD (probably tent) | |r.nijssen@terglobo.nl|
+| **35** | Raymond Nijssen| TBD |TBD| TBD|TBD| Tent |NL|  | |r.nijssen@terglobo.nl|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Individual Preparation 
