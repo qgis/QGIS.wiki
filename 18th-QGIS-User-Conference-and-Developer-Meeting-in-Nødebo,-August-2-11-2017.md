@@ -101,8 +101,8 @@ Please do not register at the official Conference page
 | **22** | Renata| Arrival |Time| Depart.|Time| Shelter|PL|Share with|Notes/Food|Email|
 | **23** | Kimberly Briscoe|2.8|14:00|3.8|12:00| Shelter|England|Share with Tom my partner|Food please :) |Kim.briscoe@abingdon.org.uk|
 | **24** | Peter Petrik | 01-08 | evening | 06-08 | 20:00 | Room | CZ | Share with TBD | - | peter.petrik@lutraconsulting.co.uk |
-| **25** | Carlos L.Quintanilla| Arrival |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
-| **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
+| **25** | Carlos L.Quintanilla| 01-08 |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
+| **26** | Martí Angelats| 01-08 |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
 | **27** | Ismail Sunni | 1.8 | 21.00 | 7.8 | 8.00 | Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **28** | Jürgen Fischer | 3.8. | 17:17 Hillerod St | 7.8. | 10:39 Hillerod St | Room | Germany | | | jef@norbit.de |
 | **29** | Mario Baranzini | Arrival |Time| Depart.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
