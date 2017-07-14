@@ -103,7 +103,7 @@ Please do not register at the official Conference page
 | **24** | Peter Petrik | 01-08 | evening | 06-08 | 20:00 | Room | CZ | Share with TBD | - | peter.petrik@lutraconsulting.co.uk |
 | **25** | Carlos L.Quintanilla| Arrival |Time| Depart.|Time| Room|Spain|Share with Martí and my wife and my son|Notes/Food|carlos.lopez@psig.es|
 | **26** | Martí Angelats| Arrival |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
-| **27** | Ismail Sunni | 1.8 |Time| 6/7.8 |Time| Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
+| **27** | Ismail Sunni | 1.8 | 21.00 | 7.8 | 8.00 | Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **28** | Jürgen Fischer | 3.8. | 17:17 Hillerod St | 7.8. | 10:39 Hillerod St | Room | Germany | | | jef@norbit.de |
 | **29** | Mario Baranzini | Arrival |Time| Depart.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
 | **30** | Julien Waddle | 3.8 | 21:30 | 7.8 | 10:30 | Room |France| Ok for Sharing | Notes/Food | julien.waddle@camptocamp.com |
