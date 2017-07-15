@@ -90,7 +90,7 @@ Please do not register at the official Conference page
 | **11** | Saber Razmjooei| 01-08 | evening | 04-08|18:55| Room| UK | Share with TBD | - | saber.razmjooei@lutraconsulting.co.uk |
 | **12** | Andreas Neumann| 8/1/2017 | 19:45 | 8/8/2017 |ca. 16:33| Room|Switzerland|Share with TBD|-|a.neumann@carto.net|
 | **13** | Sophie Crommelinck|02-08|09:30AM|06-08|01:00PM|Tent|Netherlands|-|-|s.crommelinck@utwente.nl|
-| **14** | Matthias Kuhn| 8/2/2017 |Time| 8/8/2017 |Time| Room|Switzerland |Share with mbernasocchi|Notes/Food|Email|
+| **14** | Matthias Kuhn| 8/3/2017 |Time| 8/9/2017 |Time| Room|Switzerland |Share with mbernasocchi|Notes/Food|Email|
 | **15** | Marco Bernasocchi| 8/2/2017 |Time| 8/8/2017 |Time| Room|Switzerland|Share with mkuhn|Notes/Food|Email|
 | **16** | David Signer| 8/3/2017 |Time| 8/8/2017 |Time| Room|Country|Share with ?|-|davidsigner@gmx.ch|
 | **17** | Luigi Pirelli| 08/01 |~23:00 Hillerød St.| 08/11 |Time| Room |Spain/Italy|Family:2ad 1ch 1bb|-|luipir@gmail.com|
@@ -105,7 +105,7 @@ Please do not register at the official Conference page
 | **26** | Martí Angelats| 01-08 |Time| Depart.|Time| Room|Spain|Share Carlos|Notes/Food|marti.angelats@psig.cat|
 | **27** | Ismail Sunni | 1.8 | 21.00 | 7.8 | 8.00 | Room|Indonesia| Share with my wife | Halal Food|ismail@kartoza.com|
 | **28** | Jürgen Fischer | 3.8. | 17:17 Hillerod St | 7.8. | 10:39 Hillerod St | Room | Germany | | | jef@norbit.de |
-| **29** | Mario Baranzini | Arrival |Time| Depart.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
+| **29** | Mario Baranzini | 4.8. |Time| 9.8.|Time| Room/Shelter/Tent| Switzerland |Share with|Notes/Food| mario@opengis.ch |
 | **30** | Julien Waddle | 3.8 | 21:30 | 7.8 | 10:30 | Room |France| Ok for Sharing | Notes/Food | julien.waddle@camptocamp.com |
 | **31** | Arnaud Morvan | 3.8 | 19:40 | 7.8 | 10:30 | Room / Tent | France | Ok for Sharing | - | arnaud.morvan@camptocamp.com |
 | **32** | Pēteris Brūns| 01.08 |14:25| 07.08|07:15| Room |Latvia| Possible sharing | |pb@sungis.lv|
