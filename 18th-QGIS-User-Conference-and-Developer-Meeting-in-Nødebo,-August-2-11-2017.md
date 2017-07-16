@@ -80,7 +80,7 @@ Please do not register at the official Conference page
 |**1** | Lene Fischer |02-08|7:00|11-08|23:00|Tent|DK| - | - |lfi@ign.ku.dk|
 | **2** | Paolo Cavallini|01-08|18:25 airport|07-08|6:25 airport| Room|IT|-|Food: yes ;)|cavallini@faunalia.it|
 | **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
-| **4** | Martin Isenburg | 01-08 | 17:30 COP 20:41 | 09-08 | TBD | Room |DE| - | - |martin.isenburg@gmail.com|
+| **4** | Martin Isenburg | 01-08 | 17:30 airport 20:41 campus | 09-08 | 07:31 campus 11:45 airport | Room |DE| - | - |martin.isenburg@gmail.com|
 | **5** | Martin Dobias | 01-08 | evening | 06-08| 19:55 | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
 | **6** | Alessandro Pasotti| TBD |TBD| TBD | TBD | Room | Italy | Wife and 1 little daughter || apasotti@itopen.it|
 | **7** | Carlo Citter| 31-8 |4:30 PM| 4-8|9:30 AM| Room|Italy|Share with|Vegetarian - allergy Garlic|citter.carlo@gmail.com|
