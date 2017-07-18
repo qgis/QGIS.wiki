@@ -82,7 +82,7 @@ Please do not register at the official Conference page
 | **3** | Jorge Gustavo Rocha| 02-08 |16:00| 11-08|14:00| Room/|PT|My 2 daughters||jgr@di.uminho.pt|
 | **4** | Martin Isenburg | 01-08 | 17:30 airport 20:41 campus | 09-08 | 07:31 campus 11:45 airport | Room |DE| - | - |martin.isenburg@gmail.com|
 | **5** | Martin Dobias | 01-08 | evening | 06-08| 19:55 | Room | SK |Share with TBD | - | wonder.sk@gmail.com |
-| **6** | Alessandro Pasotti| 02-08 | 20:11 Hillerod St.| 11-08 | 14:06 Hillerod St. | Room | Italy | Wife and 1 little daughter | If possibile I would like to rent 1 standard bicycle + 1 bicycle with child seat (or trailer) for ~15kg child| apasotti@itopen.it|
+| **6** | Alessandro Pasotti| 02-08 | 20:11 Hillerod St.| 11-08 | 14:06 Hillerod St. | Room | Italy | Wife and 1 little daughter | If possibile I would like to rent 1 standard bicycle + 1 bicycle with child seat (or trailer) for ~15kg child| apasotti@boundlessgeo.com|
 | **7** | Carlo Citter| 31-8 |4:30 PM| 4-8|9:30 AM| Room|Italy|Share with|Vegetarian - allergy Garlic|citter.carlo@gmail.com|
 | **8** | Phillip Davis| 06-08-2017 |Time: 2pm| 12-08-2017| Time: 8am| Room:Yes|USA|Share with TBD |Notes/Food|pdavis@delmar.edu|
 | **9** | Kurt Menke| 8/1 |5:00pm| 8/11 | 10:00am | Room | USA| Wife | |kurt@birdseyeviewgis.com|
