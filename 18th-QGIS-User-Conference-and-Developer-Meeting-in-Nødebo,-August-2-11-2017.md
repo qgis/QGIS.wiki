@@ -115,6 +115,7 @@ Please do not register at the official Conference page
 | **35** | Raymond Nijssen| 2.8 |By car| 6.8|By car| Room |NL| Possible sharing | |r.nijssen@terglobo.nl|
 | **36** | Janeks Kamerovskis | 01.08 |14:25| 07.08|07:15| Room |Latvia| Possible sharing | |janeks.kamerovskis@silvita.lv|
 | **37** | Mairis Kalmikovs | 01.08 |14:25| 07.08|07:15| Room |Latvia| Possible sharing | |mairis.kalmikovs@silvita.lv|
+| **38** | Etienne Trimaille | TBD |TBD| TBD | TBD | Room |France| Possible sharing | |etienne@kartoza.com|
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Individual Preparation 
