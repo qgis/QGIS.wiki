@@ -116,6 +116,7 @@ Please do not register at the official Conference page
 | **36** | Janeks Kamerovskis | 01.08 |14:25| 07.08|07:15| Room |Latvia| Possible sharing | |janeks.kamerovskis@silvita.lv|
 | **37** | Mairis Kalmikovs | 01.08 |14:25| 07.08|07:15| Room |Latvia| Possible sharing | |mairis.kalmikovs@silvita.lv|
 | **38** | Etienne Trimaille | 01.08 |18h30| 06.08 | 10h00 | Room |France| Possible sharing | |etienne@kartoza.com|
+| **39** | Tim Sutton |01.08| Early |07-08| - | Lene | ZA | - | Food: Vegetarian | tim@kartoza.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Individual Preparation 
