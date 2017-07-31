@@ -3,7 +3,7 @@
 
 
 ## Period and location
-* The conference til take place August 2.-3. 2017
+* The conference will take place August 2.-3. 2017
 * The developer meeting will take place August 4.-6. 2017
 * The longer workshops will take place August 7.-11. 2017
 
@@ -18,6 +18,8 @@ Lene Fischer lfi@ign.ku.dk
 University of Copenhagen – Forest and Landscape College
 Fredensborgvej 77 a,DK – 3480 Fredensborg
 Denmark
+
+[Forest and Landscape College map](http://www.openstreetmap.org/way/147525405)
 
 ## Sponsors
 
