@@ -92,7 +92,7 @@ Please do not register at the official Conference page
 | **12** | Andreas Neumann| 8/1/2017 | 19:45 | 8/8/2017 |ca. 16:33| Room|Switzerland|Share with TBD|-|a.neumann@carto.net|
 | **13** | Sophie Crommelinck|02-08|09:30AM|06-08|01:00PM|Tent|Netherlands|-|-|s.crommelinck@utwente.nl|
 | **14** | Matthias Kuhn| 8/3/2017 |11.30| 8/9/2017 |11.00| Room|Switzerland |Share with David Signer |yes|matthias@opengis.ch|
-| **15** | Marco Bernasocchi| 8/2/2017 |Time| 8/8/2017 |Time| Room|Switzerland|Share with mario baranzini|Notes/Food|marco@opengis.ch|
+| **15** | Marco Bernasocchi| 8/3/2017 |11:30| 8/9/2017 |8:00| Room|Switzerland|Share with mario baranzini|Notes/Food|marco@opengis.ch|
 | **16** | David Signer| 8/3/2017 |11.30| 8/8/2017 |11.00| Room|Switzerland|Share with mkuhn|-|david@opengis.ch|
 | **17** | Luigi Pirelli| 08/01 |~23:00 Hillerød St.| 08/11 |Time| Room |Spain/Italy|Family:2ad 1ch 1bb|-|luipir@gmail.com|
 | **18** | Denis Rouzaud| 3.8 |2130-2200 in Hillerød| 7.8| ?| Room| CH | TBD |Notes/Food|denis.rouzaud@gmail.com|
