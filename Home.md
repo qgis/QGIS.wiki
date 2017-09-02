@@ -22,6 +22,7 @@ Hackfest # | Venue | Date | Page
 17 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
 16 | Bonn | 21-23 August 2016 | [Bonn 2016](QGIS-Hackfest---Bonn---August-2016)
 
+Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
 
 ### PSC Meeting Minutes
 
