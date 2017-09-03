@@ -100,7 +100,17 @@ This is a mentored walk through of the entire process of creating a new issue on
 | 1 |      |       |
 
 
+### Writing tests for QGIS
 
+This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
+
+**Stream leader:** e.g. Matthias Kuhn
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |      |       |
 
 ## Individual Preparation 
 
