@@ -71,6 +71,7 @@ This is a mentored walk through of the entire process of getting your developmen
 **Participants:** 
 
 | # | Name | Email |
+| - | --- | --- |
 | 1 |      |       |
 
 
@@ -83,6 +84,7 @@ This is a mentored walk through of the entire process of getting your documentat
 **Participants:** 
 
 | # | Name | Email |
+| - | --- | --- |
 | 1 |      |       |
 
 
