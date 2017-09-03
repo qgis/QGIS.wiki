@@ -87,6 +87,20 @@ This is a mentored walk through of the entire process of getting your documentat
 | - | --- | --- |
 | 1 |      |       |
 
+### Reporting and validating bug reports
+
+This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
+
+**Stream leader:** e.g. Giovanni Manghi
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |      |       |
+
+
+
 
 ## Individual Preparation 
 
