@@ -1,0 +1,106 @@
+# 19th (or 20th?) QGIS User Conference and Developer Meeting in Madeira, March 2018
+
+
+
+## Period and location
+* The developer meeting will take place March 2018 (dates to be confirmed)
+
+
+## Organizers:
+
+Madeira
+
+## Contact
+Lene Fischer lfi@ign.ku.dk
+
+## Venue
+
+To be confirmed
+
+## Sponsors
+
+* QGIS.ORG
+
+## Program
+
+TBD
+
+## Accommodation
+
+* TBD
+
+## Dining
+
+* TBD
+
+## Transportation. How to arrive
+
+### By air
+
+TBD
+
+
+## Topics 
+
+* 
+* 
+
+## Participation
+You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
+
+## Register
+
+
+!!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
+
+| # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
+| **1** | Tim Sutton | TBD| Early |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
+| **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+
+## Mentor streams
+
+If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+
+### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader:** e.g. Nyall Dawson
+
+**Participants:** 
+
+| # | Name | Email |
+| 1 |      |       |
+
+
+### Making your first Pull Request to QGIS Documentation
+
+This is a mentored walk through of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader:** e.g. Yves Jacolin
+
+**Participants:** 
+
+| # | Name | Email |
+| 1 |      |       |
+
+
+## Individual Preparation 
+
+* Bring your own computer (and power supply!)
+* Bring your walking shoes/bike/swimming suit/paddle board
+
+
+## Run/Walk/Bike/Swim/Paddle
+
+
+
+## FAQ 
+
+*
+*
+
+* Contact Lene Fischer lfi@ign.ku.dk
+
+## About the area
