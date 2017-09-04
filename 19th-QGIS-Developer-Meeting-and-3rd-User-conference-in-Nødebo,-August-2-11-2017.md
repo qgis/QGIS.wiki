@@ -1,4 +1,4 @@
-# 18th QGIS User Conference and Developer Meeting in Nødebo, August 2-11 2017 
+# 19th QGIS User Conference and Developer Meeting in Nødebo, August 2-11 2017 
 
 
 
