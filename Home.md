@@ -8,7 +8,7 @@ Please **do not** use this wiki for documentation. The primary intent of this wi
 
 Call # | Value | Date | Application Form | Call for proposals | Grant Announcement
 ------- | ----- | ---- | --------------- | ------------------ | ------------------
-2 | 20,000 EUR | Feb 2017 | [Form open](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog Post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | TBA
+2 | 20,000 EUR | Feb 2017 | [Form open](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog Post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Blog Post](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
 1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog Post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Blog Post](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
 
 ### QGIS Hackfests
@@ -32,6 +32,8 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2017**
 
+* [September 2017](https://docs.google.com/document/d/1c6WHXQUpx_lgU1g1bGjRekTJHMlJeeC3WW7GLMFKSiA/edit?usp=sharing)
+* [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing)
 * [July 2017](https://docs.google.com/document/d/1KF6-FhfIBf8H8NBOJYAfeCg2xBJn17Y1LcpHidhXFC4/edit?usp=sharing)
 * [June 2017](https://docs.google.com/document/d/1s4mTD532sXNDh71mv6y0BQQLwyWKJR-EHO2oLHLY8zw/edit?usp=sharing)
 * [May 2017](https://docs.google.com/document/d/1ue2qhejZIQc-51cLG0k8MHgWP8xW7AeelxfhJZb_zNU/edit?usp=sharing)
