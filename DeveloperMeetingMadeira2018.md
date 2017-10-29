@@ -8,7 +8,9 @@
 
 ## Organizers:
 
-Madeira
+Sara Isabel Correia Freitas
+Duarte Costa
+Giovanni Manghi
 
 ## Contact
 Lene Fischer lfi@ign.ku.dk
