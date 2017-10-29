@@ -61,7 +61,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Tim Sutton | TBD| Early |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
-| **2** | giovanni Manghi | TBD| TBD |TBD| - | TBD | PT | - |  | gmanghi@boundlessgeo.com |
+| **2** | Giovanni Manghi | TBD| TBD |TBD| - | TBD | PT | - |  | gmanghi@boundlessgeo.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
