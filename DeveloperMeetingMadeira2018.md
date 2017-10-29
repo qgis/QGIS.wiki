@@ -3,8 +3,7 @@
 
 
 ## Period and location
-* The developer meeting will take place March 2018 (dates to be confirmed)
-
+* The developer meeting will take place from 20 to 25 of March, 2018.
 
 ## Organizers:
 
@@ -19,7 +18,7 @@ Lene Fischer lfi@ign.ku.dk
 
 ## Venue
 
-Lido, Madeira (same venue as the hotel below)
+[Lido](http://www.openstreetmap.org/#map=16/32.6381/-16.9325), Madeira (same venue as the hotel below)
 
 ## Sponsors
 
@@ -46,8 +45,9 @@ However please take notice of the prices for accommodation:
 
 ### By air
 
-TBD
+Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/home). IATA code: FNC
 
+[Public transportation](https://www.ana.pt/en/fnc/access-parking/getting-to-and-from-the-airport/public-transportation) to/from the airport is available.
 
 ## Topics 
 
@@ -62,10 +62,11 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
 
-| # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Tim Sutton | TBD| Early |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
 | **2** | Giovanni Manghi | TBD| TBD |TBD| - | TBD | PT | - |  | gmanghi@boundlessgeo.com |
+| **3** | Jorge Gustavo Rocha | 19 | 12:25 (Flight TO3452) | 25 | 16:25 (Flight TO3459) | Double | PT | ? |  | jgr@geomaster.pt |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
