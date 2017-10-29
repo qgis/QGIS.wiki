@@ -8,8 +8,10 @@
 
 ## Organizers:
 
-Sara Isabel Correia Freitas
-Duarte Costa
+Sara Isabel Correia Freitas, sarafreitas@gov-madeira.pt
+
+Duarte Costa, duarte.costa@madeira.gov.pt
+
 Giovanni Manghi
 
 ## Contact
