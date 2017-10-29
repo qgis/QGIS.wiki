@@ -15,7 +15,7 @@ Lene Fischer lfi@ign.ku.dk
 
 ## Venue
 
-To be confirmed
+Lido, Madeira (same venue as the hotel below)
 
 ## Sponsors
 
@@ -27,7 +27,12 @@ TBD
 
 ## Accommodation
 
-* TBD
+The accommodation is a hotel in Lido close to supermarket and take away and is close by Funchal - actually many people reach Funchal on foot, but plenty of public transportation and taxi service there.
+
+However please take notice of the prices for accommodation:
+
+- Single with breakfast = 58€/day (x 5 days = 290€)
+- double with breakfast= 63€/dia (x 5 dias = 315€ /2 = 157,5€)
 
 ## Dining
 
