@@ -3,7 +3,7 @@
 
 
 ## Period and location
-* The developer meeting will take place from 20 to 25 of March, 2018.
+* The developer meeting will take place from 21 to 25 of March, 2018.
 
 ## Organizers:
 
