@@ -71,6 +71,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **5** | Alessandro Pasotti | TBD | TBD | TBD | TBD | Single | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | TBD | TBD | TBD | TBD | Room | ES/IT | I can share |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Room | IT | I can share |  | matteo.ghetta@gmail.com |
+| **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
