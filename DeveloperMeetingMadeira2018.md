@@ -70,6 +70,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **4** | Andreas Neumann | TBD | TBD | TBD | TBD | Single | CH | - |  | andreas@qgis.org |
 | **5** | Alessandro Pasotti | TBD | TBD | TBD | TBD | Single | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | TBD | TBD | TBD | TBD | Room | ES/IT | I can share |  | luipir@gmail.com |
+| **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Room | IT | I can share |  | matteo.ghetta@gmail.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
