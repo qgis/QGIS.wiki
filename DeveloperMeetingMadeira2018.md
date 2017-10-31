@@ -30,7 +30,7 @@ TBD
 
 ## Accommodation
 
-The accommodation is a hotel in Lido close to supermarket and take away and is close by Funchal - actually many people reach Funchal on foot, but plenty of public transportation and taxi service there.
+The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-views-monumental/sobre-o-hotel/) in Lido, close to supermarket and take away. It is close by Funchal - actually many people reach Funchal on foot, but plenty of public transportation and taxi service there.
 
 However please take notice of the prices for accommodation:
 
