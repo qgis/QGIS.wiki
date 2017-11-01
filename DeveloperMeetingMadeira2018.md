@@ -1,4 +1,4 @@
-# 20th QGIS User Conference and Developer Meeting in Madeira, February 2018
+# 20th Developer Meeting in Madeira, February 2018
 
 
 
