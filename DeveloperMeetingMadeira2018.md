@@ -132,7 +132,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 ## Individual Preparation 
 
-* Bring your own computer (and power supply!)
+* Bring your own computer (and power supply!). In Portugal, the power sockets are the same as almost all European countries, called [type F](https://www.worldstandards.eu/electricity/plugs-and-sockets/f/), [Schuko](https://en.wikipedia.org/wiki/Schuko) or [CEE 7/3](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F3_socket_and_CEE_7.2F4_plug_.28German_.22Schuko.22.3B_Type_F.29) socket.
 * Bring your walking shoes/bike/swimming suit/paddle board
 
 
