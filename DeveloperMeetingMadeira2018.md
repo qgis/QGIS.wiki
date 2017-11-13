@@ -74,6 +74,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room | NL | Share with Richard |  | r.nijssen@terglobo.nl |
+| **11** | Mario Baranzini | TBD | TBD | 25 | TBD | - | CH |  |  | mario@opengis.ch |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
