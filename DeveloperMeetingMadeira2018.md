@@ -72,8 +72,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **6** | Luigi Pirelli | TBD | TBD | TBD | TBD | Room | ES/IT | I can share |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Room | IT | I can share |  | matteo.ghetta@gmail.com |
 | **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
-| **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room | NL | Share with Raymond |  | richard@zuidt.nl |
-| **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room | NL | Share with Richard |  | r.nijssen@terglobo.nl |
+| **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
+| **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | TBD | TBD | 25 | TBD | - | CH |  |  | mario@opengis.ch |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
