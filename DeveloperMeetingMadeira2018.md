@@ -76,6 +76,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | TBD | TBD | 25 | TBD | - | CH |  |  | mario@opengis.ch |
 | **12** | Marian Tudorache | 20 | TBD | TBD | TBD | - | CA |  |  | tudoram@navcanada.ca |
+| **123* | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
