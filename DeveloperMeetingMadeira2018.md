@@ -92,7 +92,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |      |       |
+| 1 | Marian Tudorache | tudoram@navcanada.ca |
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -105,7 +105,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |      |       |
+| 1 | Marian Tudorache | tudoram@navcanada.ca |
 
 ### Reporting and validating bug reports
 
@@ -117,7 +117,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |      |       |
+| 1 | Marian Tudorache | tudoram@navcanada.ca |
 
 
 ### Writing tests for QGIS
