@@ -94,6 +94,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
+| 2 | Shiva Reddy |kotishiva@gmail.com
 
 
 ### Making your first Pull Request to QGIS Documentation
