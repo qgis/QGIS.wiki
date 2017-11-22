@@ -79,6 +79,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **123* | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
 | **13* | David Signer | TBD | TBD | TBD | TBD | - | CH |  |  | david@opengis.ch |
 | **14* | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
+| **15** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
 
 ## Mentor streams
 
