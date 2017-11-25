@@ -1,7 +1,5 @@
 # 20th Developer Meeting in Madeira, February 2018
 
-
-
 ## Period and location
 * The developer meeting will take place from 21 to 25 of February, 2018.
 
@@ -11,7 +9,7 @@ Sara Isabel Correia Freitas, sarafreitas@gov-madeira.pt
 
 Duarte Costa, duarte.costa@madeira.gov.pt
 
-Giovanni Manghi
+Giovanni Manghi, giovanni.manghi@naturalgis.pt
 
 ## Contact
 Lene Fischer lfi@ign.ku.dk
@@ -36,6 +34,8 @@ However please take notice of the prices for accommodation:
 
 - Single with breakfast = 58€/day (x 5 days = 290€)
 - double with breakfast= 63€/dia (x 5 dias = 315€ /2 = 157,5€)
+
+These prices were negotiated for this event, so if you want to stay at the hotel send your reservation to Mrs. Graça Franco through the email graca.franco@fourviewshotels.com referring the event *QGIS meeting Madeira February 2018*, so that you can have this prices, otherwise it will be more expensive.
 
 ## Dining
 
