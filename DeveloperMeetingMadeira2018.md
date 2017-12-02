@@ -84,6 +84,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **16** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
 | **17** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
 | **18** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
+| **19** | Carlos Lopez | TBD | TBD | TBD | TBD | Room | ES | I can share |  | carlos.lopez@psig.es |
 
 ## Mentor streams
 
@@ -114,6 +115,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
+| 2 | Carlos Lopez | carlos.lopez@psig.es |
 
 ### Reporting and validating bug reports
 
