@@ -69,7 +69,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **1** | Tim Sutton | TBD| Early |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
 | **2** | Giovanni Manghi | TBD| TBD |TBD| - | TBD | PT | - |  | gmanghi@boundlessgeo.com |
 | **3** | Jorge Gustavo Rocha | 19 | 12:25 (Flight TO3452) | 25 | 16:25 (Flight TO3459) | Double | PT | ? |  | jgr@geomaster.pt |
-| **4** | Andreas Neumann | TBD | TBD | TBD | TBD | Single | CH | - |  | andreas@qgis.org |
+| **4** | Andreas Neumann | 20 (arrival after holidays before) | 12:00| 24| 13:30 (WK 285, 15:55)| Single (already booked) | CH | - |  | andreas@qgis.org |
 | **5** | Alessandro Pasotti | TBD | TBD | TBD | TBD | Single | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | TBD | TBD | TBD | TBD | Room | ES/IT | I can share |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Room | IT | I can share |  | matteo.ghetta@gmail.com |
