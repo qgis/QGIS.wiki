@@ -85,6 +85,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **17** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
 | **18** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **19** | Carlos Lopez | TBD | TBD | TBD | TBD | Room | ES | I can share |  | carlos.lopez@psig.es |
+| **20** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
 
 ## Mentor streams
 
