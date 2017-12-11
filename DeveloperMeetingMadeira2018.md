@@ -88,6 +88,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **20** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
 | **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Room | IT |  |  | cavallini@faunalia.it |
 | **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
+| **23** | Nelson Silva | TBD | TBD | TBD | TBD | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 
 
 ## Mentor streams
