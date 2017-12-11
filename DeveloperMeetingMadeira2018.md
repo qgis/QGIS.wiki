@@ -147,6 +147,19 @@ This is a mentored walk through of the entire process of creating and running te
 | - | --- | --- |
 | 1 |      |       |
 
+
+### The QGIS organization and how to become part of it
+
+This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
+
+**Stream leader:** Raymond Nijssen
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |      |       |
+
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). In Portugal, the power sockets are the same as almost all European countries, called [type F](https://www.worldstandards.eu/electricity/plugs-and-sockets/f/), [Schuko](https://en.wikipedia.org/wiki/Schuko) or [CEE 7/3](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F3_socket_and_CEE_7.2F4_plug_.28German_.22Schuko.22.3B_Type_F.29) socket.
