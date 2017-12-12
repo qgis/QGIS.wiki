@@ -134,7 +134,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
-
+| 2 | Nelson Silva | nelson.jgs@gmail.com |
 
 ### Writing tests for QGIS
 
