@@ -72,7 +72,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **4** | Andreas Neumann | 20 (arrival after holidays before) | 12:00| 24| 13:30 (WK 285, 15:55)| Single (already booked) | CH | - |  | andreas@qgis.org |
 | **5** | Alessandro Pasotti | TBD | TBD | TBD | TBD | Single | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | TBD | TBD | TBD | TBD | Room | ES/IT | I can share |  | luipir@gmail.com |
-| **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Room | IT | I can share |  | matteo.ghetta@gmail.com |
+| **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
 | **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
@@ -86,7 +86,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **18** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **19** | Carlos Lopez | TBD | TBD | TBD | TBD | Room | ES | I can share |  | carlos.lopez@psig.es |
 | **20** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
-| **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Room | IT |  |  | cavallini@faunalia.it |
+| **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
 | **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
 | **23** | Nelson Silva | TBD | TBD | TBD | TBD | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 | **24** | Lene Fischer | TBD | TBD | TBD | TBD | Double room | PT |  |  | lfi@ign.ku.dk|
