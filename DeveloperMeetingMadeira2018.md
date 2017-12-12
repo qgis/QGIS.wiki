@@ -79,7 +79,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **11** | Mario Baranzini | TBD | TBD | 25 | TBD | - | CH |  |  | mario@opengis.ch |
 | **12** | Marian Tudorache | 20 | TBD | TBD | TBD | - | CA |  |  | tudoram@navcanada.ca |
 | **13** | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
-| **14** | David Signer | TBD | TBD | TBD | TBD | - | CH |  |  | david@opengis.ch |
+| **14** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
 | **15** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
 | **16** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
 | **17** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
