@@ -76,7 +76,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
-| **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | - | CH |  |  | mario@opengis.ch |
+| **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
 | **12** | Marian Tudorache | 20 | TBD | TBD | TBD | - | CA |  |  | tudoram@navcanada.ca |
 | **13** | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
 | **14** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
