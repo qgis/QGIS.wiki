@@ -90,7 +90,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
 | **23** | Nelson Silva | TBD | TBD | TBD | TBD | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 | **24** | Lene Fischer | TBD | TBD | TBD | TBD | Double room | PT |  |  | lfi@ign.ku.dk|
-
+| **25** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | PT |  |  | jcw@plen.ku.dk|
 
 ## Mentor streams
 
@@ -107,7 +107,8 @@ This is a mentored walk through of the entire process of getting your developmen
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
-| 2 | Shiva Reddy |kotishiva@gmail.com
+| 2 | Shiva Reddy |kotishiva@gmail.com |
+| 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -122,6 +123,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
 | 2 | Carlos Lopez | carlos.lopez@psig.es |
+| 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 
 ### Reporting and validating bug reports
 
@@ -135,6 +137,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
 | 2 | Nelson Silva | nelson.jgs@gmail.com |
+| 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
 
 ### Writing tests for QGIS
 
@@ -146,7 +149,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |      |       |
+| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk|
 
 
 ### The QGIS organization and how to become part of it
@@ -159,7 +162,7 @@ This is a presentation of the organization structure and different tasks within 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |      |       |
+| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
 
 ## Individual Preparation 
 
