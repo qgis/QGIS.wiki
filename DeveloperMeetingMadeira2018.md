@@ -149,7 +149,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk|
+| 1 | | |
 
 
 ### The QGIS organization and how to become part of it
