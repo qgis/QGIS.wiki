@@ -89,9 +89,15 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
 | **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
 | **23** | Nelson Silva | TBD | TBD | TBD | TBD | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
-| **24** | Lene Fischer | TBD | TBD | TBD | TBD | Double room | PT |  |  | lfi@ign.ku.dk|
-| **25** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | PT |  |  | jcw@plen.ku.dk|
-
+| **24** | Lene Fischer | TBD | TBD | TBD | TBD | Double room | DK |  |  | lfi@ign.ku.dk|
+| **25** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
+| **26** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **27** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **28** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **29** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **30** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **32** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 ## Mentor streams
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
