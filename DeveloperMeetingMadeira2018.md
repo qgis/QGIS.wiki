@@ -70,7 +70,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **2** | Giovanni Manghi | 18| 14:15 |24| 17:10 | Double room Hotel Four Views Monumental. Already booked, share with Nelson Silva| PT | - |  | giovanni.manghi@naturalgis.pt|
 | **3** | Jorge Gustavo Rocha | 19 | 12:25 (Flight TO3452) | 25 | 16:25 (Flight TO3459) | Double | PT | ? |  | jgr@geomaster.pt |
 | **4** | Andreas Neumann | 20 (arrival after holidays before) | 12:00| 24| 13:30 (WK 285, 15:55)| Single (already booked) | CH | - |  | andreas@qgis.org |
-| **5** | Alessandro Pasotti | TBD | TBD | TBD | TBD | Single | IT | - |  | apasotti@gmail.com |
+| **5** | Alessandro Pasotti | 20 | 18:40 | 24 | 15:00 | booked | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | 19 | 14:15 (Flight TP1689) | TBD | TBD | Room | ES/IT | I can share |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
 | **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
