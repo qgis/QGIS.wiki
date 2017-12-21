@@ -91,7 +91,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **23** | Nelson Silva | TBD | TBD | TBD | TBD | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 | **24** | Lene Fischer | TBD | TBD | TBD | TBD | Double room | DK |  |  | lfi@ign.ku.dk|
 | **25** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
-| **26** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **26** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
 | **27** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **28** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **29** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
@@ -115,6 +115,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
 | 2 | Shiva Reddy |kotishiva@gmail.com |
 | 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
+| 4 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -144,6 +145,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
 | 2 | Nelson Silva | nelson.jgs@gmail.com |
 | 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
+| 4 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 
 ### Writing tests for QGIS
 
