@@ -89,7 +89,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
 | **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
 | **23** | Nelson Silva | TBD | TBD | TBD | TBD | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
-| **24** | Lene Fischer | 19 | TBD | 26| TBD | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
+| **24** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
 | **25** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
 | **26** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
 | **27** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
