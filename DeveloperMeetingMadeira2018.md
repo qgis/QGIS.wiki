@@ -84,7 +84,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **16** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
 | **17** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
 | **18** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
-| **19** | Carlos Lopez | TBD | TBD | TBD | TBD | Room | ES | I can share |  | carlos.lopez@psig.es |
+| **19** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
 | **20** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
 | **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
 | **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
