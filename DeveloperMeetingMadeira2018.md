@@ -129,7 +129,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Marian Tudorache | tudoram@navcanada.ca |
-| 2 | Carlos Lopez | carlos.lopez@psig.es |
+| 2 | Carlos Lopez Quintanilla | carlos.lopez@psig.es |
 | 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 
 ### Reporting and validating bug reports
