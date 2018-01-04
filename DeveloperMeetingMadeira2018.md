@@ -21,6 +21,8 @@ The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-v
 ## Sponsors
 
 * QGIS.ORG
+* Secretaria Regional do Ambiente e Recursos Naturais - DROTA
+* Instituto das Florestas e Conservação da Natureza
 
 ## Program
 
