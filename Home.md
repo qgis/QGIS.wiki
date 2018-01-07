@@ -30,8 +30,15 @@ Hackfest # | Venue | Date | Page
 
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
+**2018**
+
+* [January 2018]()
+
 **2017**
 
+* [December 2017](https://docs.google.com/document/d/17y78TQUwnml-VVskW1Mg7hvgssmN_6STMZBAuFqY4y0/edit?usp=sharing)
+* [November 2017](https://docs.google.com/document/d/1bUCDUBywqVgu6EqfBwIVoD_HgH7T1LogcFmyHiw1LiI/edit?usp=sharing)
+* [October 2017](https://docs.google.com/document/d/11mLpmyr9mueDv1NgsDLCrD68I9_3WU26pZoCNYUiTbw/edit?usp=sharing)
 * [September 2017](https://docs.google.com/document/d/1c6WHXQUpx_lgU1g1bGjRekTJHMlJeeC3WW7GLMFKSiA/edit?usp=sharing)
 * [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing)
 * [July 2017](https://docs.google.com/document/d/1KF6-FhfIBf8H8NBOJYAfeCg2xBJn17Y1LcpHidhXFC4/edit?usp=sharing)
