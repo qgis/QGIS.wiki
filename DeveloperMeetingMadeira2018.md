@@ -79,27 +79,26 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
-| **12** | Marian Tudorache | 20 | TBD | TBD | TBD | - | CA |  |  | tudoram@navcanada.ca |
-| **13** | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
-| **14** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
-| **15** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
-| **16** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
-| **17** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
-| **18** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
-| **19** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
-| **20** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
-| **21** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
-| **22** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
-| **23** | Nelson Silva | 18 | 14:15 | 24 | 17:10 | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
-| **24** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
-| **25** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
-| **26** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
+| **12** | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
+| **13** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
+| **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
+| **15** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
+| **16** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
+| **17** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
+| **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
+| **19** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
+| **20** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
+| **21** | Anders Barfod | TBD | TBD | TBD | TBD | Room | DK |  |  | andb@balk.dk |
+| **22** | Nelson Silva | 18 | 14:15 | 24 | 17:10 | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
+| **23** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
+| **24** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
+| **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
+| **26** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **27** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **28** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **29** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **30** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
-| **32** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 ## Mentor streams
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
@@ -114,10 +113,9 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Marian Tudorache | tudoram@navcanada.ca |
-| 2 | Shiva Reddy |kotishiva@gmail.com |
-| 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
-| 4 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
+| 1 | Shiva Reddy |kotishiva@gmail.com |
+| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
+| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -130,9 +128,8 @@ This is a mentored walk through of the entire process of getting your documentat
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Marian Tudorache | tudoram@navcanada.ca |
-| 2 | Carlos Lopez Quintanilla | carlos.lopez@psig.es |
-| 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
+| 1 | Carlos Lopez Quintanilla | carlos.lopez@psig.es |
+| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 
 ### Reporting and validating bug reports
 
@@ -144,10 +141,9 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Marian Tudorache | tudoram@navcanada.ca |
-| 2 | Nelson Silva | nelson.jgs@gmail.com |
-| 3 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
-| 4 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
+| 1 | Nelson Silva | nelson.jgs@gmail.com |
+| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
+| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 
 ### Writing tests for QGIS
 
