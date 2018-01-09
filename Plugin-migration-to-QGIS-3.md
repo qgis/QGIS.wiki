@@ -19,7 +19,7 @@ it was more work then I hoped, but after setting
 
 ```
 qgisMinimumVersion=2.99
-qgisMaximumVersion=3.0 (optional)
+qgisMaximumVersion=3.98 (optional)
 ```
 
 in metadata you should see your plugin in QGIS 2.99 and up
