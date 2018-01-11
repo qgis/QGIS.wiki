@@ -73,7 +73,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **3** | Jorge Gustavo Rocha | 19 | 12:25 (Flight TO3452) | 25 | 16:25 (Flight TO3459) | Single (booked) | PT | I can share |  | jgr@geomaster.pt |
 | **4** | Andreas Neumann | 20 (arrival after holidays before) | 12:00| 24| 13:30 (WK 285, 15:55)| Single (already booked) | CH | - |  | andreas@qgis.org |
 | **5** | Alessandro Pasotti | 20 | 18:40 | 24 | 15:00 | booked | IT | - |  | apasotti@gmail.com |
-| **6** | Luigi Pirelli | 19 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES/IT | Booked double to share |  | luipir@gmail.com |
+| **6** | Luigi Pirelli | 19 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES/IT | Share with Carlos Lopez Quintanilla |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
 | **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
