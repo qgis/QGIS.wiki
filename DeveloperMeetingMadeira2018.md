@@ -93,8 +93,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **23** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
 | **24** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
 | **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
-| **26** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
-| **27** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **26** | Hugo Mercier| 20 | 15:50 | 24 | 10:00 | Single room (booking in progress) | FR |  |  | hugo dot mercier at oslandia dot com|
+| **27** | Vincent Picavet| TBD | TBD | TBD | TBD | room | FR |  |  | vincent dot picavet at oslandia dot com |
 | **28** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **29** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **30** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
