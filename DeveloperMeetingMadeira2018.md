@@ -158,6 +158,17 @@ This is a mentored walk through of the entire process of creating and running te
 | 1 | | |
 
 
+### QGIS Certification Birds of a Feather
+
+**Stream leader:** e.g. Matthias Kuhn
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Tim Sutton (participating remotely) | tim@qgis.org |
+| 2 | | |
+
 ### The QGIS organization and how to become part of it
 
 This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
