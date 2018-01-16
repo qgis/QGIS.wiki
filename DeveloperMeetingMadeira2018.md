@@ -95,8 +95,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
 | **26** | Hugo Mercier| 20 | 15:50 | 24 | 10:00 | Single room (booking in progress) | FR |  |  | hugo dot mercier at oslandia dot com|
 | **27** | Vincent Picavet| TBD | TBD | TBD | TBD | room | FR |  |  | vincent dot picavet at oslandia dot com |
-| **28** | Martin Dobias | TBD | TBD | TBD | TBD | room | SK |  |  | wonder dot sk at gmail dot com |
-| **29** | Viktor Sklencar | TBD | TBD | TBD | TBD | room | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
+| **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
+| **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
 | **30** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 ## Mentor streams
