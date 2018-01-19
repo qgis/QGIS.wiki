@@ -97,8 +97,9 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **27** | Vincent Picavet| TBD | TBD | TBD | TBD | room | FR |  |  | vincent dot picavet at oslandia dot com |
 | **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
 | **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
-| **30** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room (TBD) | NL|  |  | rosamaguilar at gmail dot com|
 | **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **32** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 ## Mentor streams
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
@@ -116,6 +117,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 1 | Shiva Reddy |kotishiva@gmail.com |
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 | 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
+| 3 | Rosa Aguilar | rosamaguilar at gmail dot com |
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -155,7 +157,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | | |
+| 1 | Rosa Aguilar |rosamaguilar at gmail dot com |
 
 
 ### QGIS Certification Birds of a Feather
