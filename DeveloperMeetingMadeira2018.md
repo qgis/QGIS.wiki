@@ -97,7 +97,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **27** | Vincent Picavet| TBD | TBD | TBD | TBD | room | FR |  |  | vincent dot picavet at oslandia dot com |
 | **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
 | **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
-| **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room (TBD) | NL|  |  | rosamaguilar at gmail dot com|
+| **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room | NL|  |  | rosamaguilar at gmail dot com|
 | **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **32** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 ## Mentor streams
