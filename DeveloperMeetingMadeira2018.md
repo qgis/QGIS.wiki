@@ -1,6 +1,7 @@
 # 20th Developer Meeting in Madeira, February 2018
 
 ## Period and location
+
 * The developer meeting will take place from 21 to 25 of February, 2018.
 
 ## Organizers:
@@ -12,6 +13,7 @@ Duarte Costa, duarte.costa@madeira.gov.pt
 Giovanni Manghi, giovanni.manghi@naturalgis.pt
 
 ## Contact
+
 Lene Fischer lfi@ign.ku.dk
 
 ## Venue
@@ -54,9 +56,22 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 [Public transportation](https://www.ana.pt/en/fnc/access-parking/getting-to-and-from-the-airport/public-transportation) to/from the airport is available.
 
 ## Topics 
+* QGIS Certification program (see also BOF below)
+  - Vincent Picavet
+  - ...
+* QGIS & OSGeo4W compilation and GitLab CI infrastructure
+  - Vincent Picavet
+  - Hugo Mercier
+  - ..
+* How to improve release roadmap - planning for QGIS4
+  - Vincent Picavet
+  - ...
+* QGIS 3D and applications to simulation : use cases, examples and initiatives
+  - Vincent Picavet
+  ... 
+* ...
 
-* 
-* 
+
 
 ## Participation
 You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
