@@ -74,6 +74,7 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 
 
 ## Participation
+
 You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
 
 ## Register
@@ -109,12 +110,13 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **24** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
 | **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Double room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
 | **26** | Hugo Mercier| 20 | 15:50 | 24 | 10:00 | Single room (booking in progress) | FR |  |  | hugo dot mercier at oslandia dot com|
-| **27** | Vincent Picavet| TBD | TBD | TBD | TBD | room | FR |  |  | vincent dot picavet at oslandia dot com |
+| **27** | Vincent Picavet| 20 | 23:55 | 23 | evening | Booked at 4 views | FR |  |  | vincent dot picavet at oslandia dot com |
 | **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
 | **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
 | **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room | NL|  |  | rosamaguilar at gmail dot com|
 | **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 | **32** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+
 ## Mentor streams
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
@@ -184,7 +186,7 @@ This is a mentored walk through of the entire process of creating and running te
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Tim Sutton (participating remotely) | tim@qgis.org |
-| 2 | | |
+| 2 | Vincent Picavet | vincent dot picavet at oslandia dot com |
 
 ### The QGIS organization and how to become part of it
 
