@@ -104,7 +104,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
 | **19** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
 | **20** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
-| **21** | Anders Barfod | TBD | TBD | TBD | TBD | Airbnb already booked | DK |  |  | andb@balk.dk |
+| **21** | Anders Barfod | 23 | 12:00 | 25 | 19:00 | Airbnb already booked | DK |  |  | andb@balk.dk |
 | **22** | Nelson Silva | 18 | 14:15 | 24 | 17:10 | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 | **23** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
 | **24** | Jesper Cairo Westergaard | TBD | TBD | TBD | TBD | single room | DK |  |  | jcw@plen.ku.dk|
