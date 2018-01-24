@@ -187,6 +187,7 @@ This is a mentored walk through of the entire process of creating and running te
 | - | --- | --- |
 | 1 | Tim Sutton (participating remotely) | tim@qgis.org |
 | 2 | Vincent Picavet | vincent dot picavet at oslandia dot com |
+| 3 | Maco Bernasocchi (participating remotely) | marco@opengis.ch |
 
 ### The QGIS organization and how to become part of it
 
