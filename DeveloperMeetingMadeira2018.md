@@ -26,6 +26,9 @@ The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-v
 * Secretaria Regional do Ambiente e Recursos Naturais - DROTA
 * Instituto das Florestas e Conservação da Natureza
 * NaturalGIS.pt
+* OSGeo Portuguese local chapter
+
+![IFCN](http://www.naturalgis.pt/images/Logo_IFCN_Final_3corDegrade.png)
 
 ## Program
 
