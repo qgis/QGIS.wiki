@@ -34,7 +34,7 @@ The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-v
  <br><br>
 <img src="http://www.naturalgis.pt/images/naturalgis.png">
  <br><br>
-<img src="http://osgeopt.pt/images/logo_osgeo_pt.png" width="150">
+<img src="http://osgeopt.pt/images/logo_osgeo_pt.png" width="100">
 
 ## Program
 
