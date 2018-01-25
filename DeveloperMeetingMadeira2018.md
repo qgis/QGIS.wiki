@@ -29,14 +29,11 @@ The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-v
 * OSGeo Portuguese local chapter
 
 <img src="http://www.naturalgis.pt/images/Logo_IFCN_Final_3corDegrade.png" width="300">
-{zwsp} +
-{zwsp} +
+ 
 <img src="http://www.naturalgis.pt/images/logo%20drota%20cores.png" width="300">
-
-
+ 
 <img src="http://www.naturalgis.pt/images/naturalgis.png">
-
-
+ 
 <img src="http://osgeopt.pt/images/logo_osgeo_pt.png" width="150">
 
 ## Program
