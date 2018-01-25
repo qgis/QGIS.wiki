@@ -30,6 +30,8 @@ The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-v
 
 ![IFCN](http://www.naturalgis.pt/images/Logo_IFCN_Final_3corDegrade.png | width=200)
 
+<img src="http://www.naturalgis.pt/images/Logo_IFCN_Final_3corDegrade.png" width="200">
+
 ## Program
 
 TBD
