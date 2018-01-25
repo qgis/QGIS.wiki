@@ -88,6 +88,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
 
+There are **35** places available.
+
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | ~~Tim Sutton~~ | ~~**Trip Cancelled**~~| ~~**Trip Cancelled**~~  |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
@@ -120,8 +122,6 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
 | **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
 | **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room | NL|  |  | rosamaguilar at gmail dot com|
-| **31** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
-| **32** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 
 ## Mentor streams
 
