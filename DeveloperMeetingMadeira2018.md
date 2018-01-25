@@ -75,6 +75,7 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 * QGIS & OSGeo4W compilation and GitLab CI infrastructure
   - Vincent Picavet
   - Hugo Mercier
+  - Jorge Gustavo Rocha
   - ..
 * How to improve release roadmap - planning for QGIS4
   - Vincent Picavet
@@ -84,7 +85,7 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
   - ...
 * Moving the QGIS bug tracker away from Redmine?
   - Giovanni Manghi 
-  - ...
+  - Jorge Gustavo Rocha
 
 
 
