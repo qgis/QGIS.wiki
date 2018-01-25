@@ -36,10 +36,6 @@ The venue is [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-v
  <br><br>
 <img src="http://osgeopt.pt/images/logo_osgeo_pt.png" width="100">
 
-## Program
-
-TBD
-
 ## Accommodation
 
 The developer meeting venue is inside the [Hotel Four Views Monumental](http://www.fourviewshotels.com/four-views-monumental/sobre-o-hotel/) in Lido, close to supermarket and take away. It is close to Funchal city center- actually many people reach Funchal by foot, but plenty of public transportation and taxi service there.
