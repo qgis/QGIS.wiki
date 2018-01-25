@@ -219,9 +219,6 @@ This is a presentation of the organization structure and different tasks within 
 
 ## FAQ 
 
-*
-*
-
 * Contact Lene Fischer lfi@ign.ku.dk
 
 ## About the area
