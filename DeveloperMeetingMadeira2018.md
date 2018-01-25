@@ -83,8 +83,8 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
   - Vincent Picavet
   ... 
 * Moving the QGIS bug tracker away from Redmine?
-  - Giovanni Manghi
-  ...
+  - Giovanni Manghi 
+  ... 
 
 
 
