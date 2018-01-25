@@ -222,3 +222,5 @@ This is a presentation of the organization structure and different tasks within 
 * Contact Lene Fischer lfi@ign.ku.dk
 
 ## About the area
+
+Official Madeira tourism web site: http://www.visitmadeira.pt/en-gb/homepage?areaid=16
