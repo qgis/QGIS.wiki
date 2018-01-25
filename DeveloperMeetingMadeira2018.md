@@ -237,4 +237,10 @@ This archipelago is formed by the Madeira Island with an area of 740.7 km², Por
 Funchal, the capital city of Madeira, has access by sea, through a port with a modern station that stands out on the national scene, with regard to cruising. More than half a million passengers disembark here per year. The remaining islands are nature reserves.
 For hundreds of years, Funchal was the only city of the Autonomous Region of Madeira, until 5 other cities gained this status between the end of the twentieth century and the beginning of the next century: Câmara de Lobos, Caniço, Machico, Santana and Vila Baleira.
 
-The island of Madeira has a very rugged terrain, with the highest point being Pico Ruivo (1,862 m), the Pico das Torres (1,851 m) and Pico do Arieiro (1,818 m), respectively the third, fourth and fifth highest points of Portugal. The northern coast is dominated by high cliffs and in the western part of the island you find a plateau region, the Paul da Serra with altitudes between 1,300 and 1,500 m. 
+The island of Madeira has a very rugged terrain, with the highest point being Pico Ruivo (1,862 m), the Pico das Torres (1,851 m) and Pico do Arieiro (1,818 m), respectively the third, fourth and fifth highest points of Portugal. The northern coast is dominated by high cliffs and in the western part of the island you find a plateau region, the Paul da Serra with altitudes between 1,300 and 1,500 m.
+
+Top 10 places to visit: http://www.visitmadeira.pt/en-gb/madeira/10-top-reasons-to-visit-madeira
+
+Nature: http://www.visitmadeira.pt/en-gb/madeira/nature
+
+What to do: http://www.visitmadeira.pt/en-gb/what-to-do/activities
