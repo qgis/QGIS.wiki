@@ -43,7 +43,7 @@ The developer meeting venue is inside the [Hotel Four Views Monumental](http://w
 Please take notice of the prices for accommodation at Hotel Four Views Monumental:
 
 - Single with breakfast = 58€/day (x 5 days = 290€)
-- Double with breakfast= 63€/dia (x 5 dias = 315€ /2 = 157,5€)
+- Double with breakfast = 63€/dia (x 5 dias = 315€ /2 = 157,5€)
 
 These prices were negotiated for this event, so if you want to stay at the hotel send your reservation to Mrs. Graça Franco through the email graca.franco@fourviewshotels.com referring the event *QGIS meeting Madeira February 2018*, so that you can have this prices, otherwise it will be more expensive.
 
@@ -51,7 +51,7 @@ Other hotels nearby the developer meeting venue:
 
 ## Dining
 
-* TBD
+* 3 (possibly 4) dinners will be supported by the organization of the event
 
 ## Transportation. How to arrive
 
