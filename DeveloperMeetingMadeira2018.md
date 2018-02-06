@@ -155,7 +155,8 @@ This is a mentored walk through of the entire process of getting your developmen
 | 1 | Shiva Reddy |kotishiva@gmail.com |
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 | 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
-| 3 | Rosa Aguilar | rosamaguilar at gmail dot com |
+| 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
+| 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
 
 
 ### Making your first Pull Request to QGIS Documentation
