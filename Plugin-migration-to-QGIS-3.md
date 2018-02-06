@@ -32,3 +32,4 @@ You can use IDEs (PyCharm or Eclipse) to step through your code. Alternatively, 
   
 ## More info
 * https://gisforthought.com/updating-a-plugin-from-qgis-2-to-qgis-3/
+* https://github.com/gc-i/wntOS/wiki/QGIS3Port
