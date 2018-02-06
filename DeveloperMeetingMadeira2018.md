@@ -113,7 +113,7 @@ There are **35** places available.
 | **5** | Alessandro Pasotti | 20 | 18:40 | 24 | 15:00 | booked | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | 19 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES/IT | Share with Carlos Lopez Quintanilla |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
-| **8** | Régis Haubourh | TBD | TBD | TBD | TBD | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
+| **8** | Régis HaubourG | 21 | 19:30 | 26 | 4:00 AM | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
