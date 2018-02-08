@@ -136,7 +136,7 @@ There are **35** places available.
 | **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
 | **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
 | **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room | NL|  |  | rosamaguilar at gmail dot com|
-| **31** | Arie Akum| 20 | TBD | 25 | TBD | TBD | IL |  |  | a_arie2 at yahoo dot com|
+| **31** | Arie Akum| 20 | 18:40| 25 | 10:30| room in Four Views Monumental hotel | IL |  |  | a_arie2 at yahoo dot com|
 
 ## Mentor streams
 
