@@ -113,14 +113,14 @@ There are **35** places available.
 | **5** | Alessandro Pasotti | 20 | 18:40 | 24 | 15:00 | booked | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | 19 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES/IT | Share with Carlos Lopez Quintanilla |  | luipir@gmail.com |
 | **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
-| **8** | Régis HaubourG | 21 | 19:30 | 26 | 4:00 AM | Room | FR/EN | I can share |  | regis.haubourg@oslandia.com |
+| **8** | Régis HaubourG | 21 | 19:30 | 26 | 4:00 AM | Room | FR/EN | Share with Tudor |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
 | **12** | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
 | **13** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
 | **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
-| **15** | Tudor Bărăscu | 20 | 11:00 | 25 | 18:00 | Room | RO | I can share |  | tudor.barascu@qtibia.ro |
+| **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor.barascu@qtibia.ro |
 | **16** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
 | **17** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
