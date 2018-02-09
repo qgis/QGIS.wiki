@@ -157,6 +157,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 | 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
 | 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
+| 6 | Mario Baranzini | mario@opengis.ch
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -197,6 +198,7 @@ This is a mentored walk through of the entire process of creating and running te
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Rosa Aguilar |rosamaguilar at gmail dot com |
+| 2 | Mario Baranzini | mario@opengis.ch
 
 
 ### QGIS Certification Birds of a Feather
@@ -222,6 +224,7 @@ This is a presentation of the organization structure and different tasks within 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
+| 2 | Mario Baranzini | mario@opengis.ch
 
 ## Individual Preparation 
 
