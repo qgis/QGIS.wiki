@@ -90,7 +90,7 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 * Moving the QGIS bug tracker away from Redmine?
   - Giovanni Manghi 
   - Jorge Gustavo Rocha
-
+* Future of Processing Providers (see BOF below)
 
 
 ## Participation
@@ -225,6 +225,19 @@ This is a presentation of the organization structure and different tasks within 
 | - | --- | --- |
 | 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
 | 2 | Mario Baranzini | mario@opengis.ch
+
+### Future of Processing Providers
+
+This round table discussion is a follow up of [QGIS-Developer] External providers in QGIS and related threads (https://lists.osgeo.org/pipermail/qgis-developer/2018-February/051926.html)
+
+**Stream leader:** Paolo Cavallini
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Anita Graser (participating remotely) | anitagraser@gmx.at 
+
 
 ## Individual Preparation 
 
