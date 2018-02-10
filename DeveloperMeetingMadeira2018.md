@@ -172,6 +172,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | - | --- | --- |
 | 1 | Carlos Lopez Quintanilla | carlos.lopez@psig.es |
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
+| 3 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 
 ### Reporting and validating bug reports
 
@@ -212,6 +213,7 @@ This is a mentored walk through of the entire process of creating and running te
 | 1 | Tim Sutton (participating remotely) | tim@qgis.org |
 | 2 | Vincent Picavet | vincent dot picavet at oslandia dot com |
 | 3 | Maco Bernasocchi (participating remotely) | marco@opengis.ch |
+| 4 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 
 ### The QGIS organization and how to become part of it
 
