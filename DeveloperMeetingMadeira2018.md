@@ -237,7 +237,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Anita Graser (participating remotely) | anitagraser@gmx.at 
-
+| 1 | Victor Olaya (participating remotely) | volayaf@gmail.com 
 
 ## Individual Preparation 
 
