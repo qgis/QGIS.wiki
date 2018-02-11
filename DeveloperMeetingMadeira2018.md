@@ -214,6 +214,7 @@ This is a mentored walk through of the entire process of creating and running te
 | 2 | Vincent Picavet | vincent dot picavet at oslandia dot com |
 | 3 | Maco Bernasocchi (participating remotely) | marco@opengis.ch |
 | 4 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
+| 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
 ### The QGIS organization and how to become part of it
 
