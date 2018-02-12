@@ -250,12 +250,12 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Giovanni Manghi | 
-| 2 | Jorge Gustavo Rocha | 
+| 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+| 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
 
-**Stream leader:**
+**Stream leader:** Vincent Picavet
 
 **Participants:** 
 
