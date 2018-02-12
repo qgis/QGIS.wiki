@@ -243,6 +243,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 
 ### Moving the QGIS bug tracker away from Redmine?  
+Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
 
 **Stream leader:** Giovanni Manghi
 
