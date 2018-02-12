@@ -84,24 +84,11 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 
 [See below](#mentor-streams-and-discussion-topics)
 
-* How to improve release roadmap - planning for QGIS4
-  - Vincent Picavet
-  - ...
-* QGIS 3D and applications to simulation : use cases, examples and initiatives
-  - Vincent Picavet
-  - ...
-* Moving the QGIS bug tracker away from Redmine?
-  - Giovanni Manghi 
-  - Jorge Gustavo Rocha
-
-
-
 ## Participation
 
 You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
 
 ## Register
-
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
 
