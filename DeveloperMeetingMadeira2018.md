@@ -81,9 +81,7 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 [Public transportation](https://www.ana.pt/en/fnc/access-parking/getting-to-and-from-the-airport/public-transportation) to/from the airport is available.
 
 ## Topics 
-* QGIS Certification program (see also BOF below)
-  - Vincent Picavet
-  - ...
+
 * QGIS & OSGeo4W compilation and GitLab CI infrastructure
   - Vincent Picavet
   - Hugo Mercier
@@ -98,7 +96,7 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 * Moving the QGIS bug tracker away from Redmine?
   - Giovanni Manghi 
   - Jorge Gustavo Rocha
-* Future of Processing Providers (see BOF below)
+
 
 
 ## Participation
@@ -149,7 +147,7 @@ There are **35** places available.
 | **33** | Bruno Cunha| - | -| - | -| - | PT |  |  | bruno.cunha@madeira.gov.pt|
 | **34** | Sara Isabel Correia Freitas| - | -| - | -| - | PT |  |  | sarafreitas@gov-madeira.pt|
 
-## Mentor streams
+## Mentor streams and discussion topics
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
