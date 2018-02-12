@@ -249,6 +249,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 1 | Anita Graser (participating remotely) | anitagraser@gmx.at 
 | 2 | Victor Olaya (participating remotely) | volayaf@gmail.com 
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+| 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
 
