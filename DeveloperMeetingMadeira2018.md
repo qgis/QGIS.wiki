@@ -137,29 +137,14 @@ Here following a list of important topics for discussion and introductory topics
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
-### Making your first Pull Request to QGIS
-
-This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
-
-**Stream leader:** Alessandro Pasotti (linux only)
-**Proposed schedule:**  
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Shiva Reddy |kotishiva@gmail.com |
-| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
-| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
-| 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
-| 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
-| 6 | Mario Baranzini | mario@opengis.ch
-
 
 ### Making your first Pull Request to QGIS Documentation
 
 This is a mentored walk through of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
-**Stream leader:** Yves Jacolin
+**Stream leader:** Yves Jacolin(?)
+
+**Proposed schedule:**  21/02 16:00
 
 **Participants:** 
 
@@ -170,37 +155,12 @@ This is a mentored walk through of the entire process of getting your documentat
 | 3 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 4 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 
-### Reporting and validating bug reports
-
-This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
-
-**Stream leader:** Giovanni Manghi
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Nelson Silva | nelson.jgs@gmail.com |
-| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
-| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
-
-### Writing tests for QGIS
-
-This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
-
-**Stream leader:** Alessandro Pasotti
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Rosa Aguilar |rosamaguilar at gmail dot com |
-| 2 | Mario Baranzini | mario@opengis.ch
-
 
 ### QGIS Certification Birds of a Feather
 
 **Stream leader:** Tim Sutton
+
+**Proposed schedule:**  22/02 10:30
 
 **Participants:** 
 
@@ -213,24 +173,66 @@ This is a mentored walk through of the entire process of creating and running te
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 | 6 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 
-### The QGIS organization and how to become part of it
 
-This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
+### Making your first Pull Request to QGIS
 
-**Stream leader:** Raymond Nijssen
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader:** Alessandro Pasotti (linux only)
+
+**Proposed schedule:**  22/02 12:00
 
 **Participants:** 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
-| 2 | Mario Baranzini | mario@opengis.ch
+| 1 | Shiva Reddy |kotishiva@gmail.com |
+| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
+| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
+| 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
+| 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
+| 6 | Mario Baranzini | mario@opengis.ch
+
+
+### Reporting and validating bug reports
+
+This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
+
+**Stream leader:** Giovanni Manghi
+
+**Proposed schedule:**  22/02 14:30
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Nelson Silva | nelson.jgs@gmail.com |
+| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
+| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
+
+
+### Moving the QGIS bug tracker away from Redmine?  
+Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
+
+**Stream leader:** Tim Sutton
+
+**Proposed schedule:** 22/02 16:30
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+| 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
+
 
 ### Future of Processing Providers
 
 This round table discussion is a follow up of [QGIS-Developer] External providers in QGIS and related threads (https://lists.osgeo.org/pipermail/qgis-developer/2018-February/051926.html)
 
 **Stream leader:** Paolo Cavallini
+
+**Proposed schedule:**  23/02 10:30
 
 **Participants:** 
 
@@ -242,21 +244,44 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 
-### Moving the QGIS bug tracker away from Redmine?  
-Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
 
-**Stream leader:** Giovanni Manghi
+### Writing tests for QGIS
+
+This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
+
+**Stream leader:** Alessandro Pasotti
+
+**Proposed schedule:**
 
 **Participants:** 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
-| 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
+| 1 | Rosa Aguilar |rosamaguilar at gmail dot com |
+| 2 | Mario Baranzini | mario@opengis.ch
+
+
+### The QGIS organization and how to become part of it
+
+This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
+
+**Stream leader:** Raymond Nijssen
+
+**Proposed schedule:**
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
+| 2 | Mario Baranzini | mario@opengis.ch
+
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
 
 **Stream leader:** Vincent Picavet
+
+**Proposed schedule:**
 
 **Participants:** 
 
@@ -266,20 +291,26 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 | 2 | Hugo Mercier | hugo dot mercier at oslandia dot com
 | 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
 
+
 ### How to improve release roadmap - planning for QGIS4 
 
 **Stream leader:** Vincent Picavet
 
+**Proposed schedule:**
+
 **Participants:** 
 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
-**Stream leader:**
+**Stream leader:** Vincent Picavet
+
+**Proposed schedule:**
 
 **Participants:** 
 
@@ -287,16 +318,14 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 | - | --- | --- |
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+
 
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). In Portugal, the power sockets are the same as almost all European countries, called [type F](https://www.worldstandards.eu/electricity/plugs-and-sockets/f/), [Schuko](https://en.wikipedia.org/wiki/Schuko) or [CEE 7/3](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F3_socket_and_CEE_7.2F4_plug_.28German_.22Schuko.22.3B_Type_F.29) socket.
 * Bring your walking shoes/bike/swimming suit/paddle board
 
-
 ## Run/Walk/Bike/Swim/Paddle
-
-
 
 ## FAQ 
 
