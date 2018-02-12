@@ -2,7 +2,7 @@
 
 ## Period and location
 
-* The developer meeting will take place from 21 to 25 of February, 2018.
+The developer meeting will take place from 21 to 25 of February, 2018.
 
 The 21st of February the meeting room will be available **from 14:30**
 
@@ -51,7 +51,7 @@ Please take notice of the prices for accommodation at Hotel Four Views Monumenta
 
 These prices were negotiated for this event, so if you want to stay at the hotel send your reservation to Mrs. Graça Franco through the email graca.franco@fourviewshotels.com referring the event *QGIS meeting Madeira February 2018*, so that you can have this prices, otherwise it will be more expensive.
 
-[From Madeira Airport to Hotel Four Views Monumental](https://www.google.pt/maps/dir/Aeroporto+da+Madeira,+9100-105+Santa+Cruz,+Madeira/Hotel+Four+Views+Monumental,+Estrada+Monumental,+9000-116+Funchal/@32.6649669,-16.9304423,12z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0xc606254055119eb:0x56c1fb168c86c9ed!2m2!1d-16.7758737!2d32.6957983!1m5!1m1!1s0xc605f8f9d58f38d:0x541d4fb0e2dde6ea!2m2!1d-16.946869!2d32.6390984!3e3?hl=en-EN)
+[From Madeira Airport to Hotel Four Views Monumental](https://goo.gl/maps/VsyLexHAZBp)
 
 
 ## Other hotels
@@ -62,10 +62,18 @@ These prices were negotiated for this event, so if you want to stay at the hotel
 
 ## Dining
 
-* 3 (possibly 4) dinners will be supported by the organization of the event
+* 21st, dinner at the Hotel offered by the Madeira regional government
+* 22nd, dinner at a restaurant offered by QGIS project. Place and time to be confirmed at the developer meeting
+* 23rd, dinner at the Hotel offered by the Madeira regional government
+* 24th  (to be confirmed) dinner at a restaurant offered by QGIS project. Place and time to be confirmed at the developer meeting
+
+## Lunches
+
+The participants are expected to take care for their own lunches. There are several options nearby the hotel: https://goo.gl/maps/wKxbonDdXAJ2
+
 
 ## Transportation. How to arrive
-
+ 
 ### By air
 
 Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/home). IATA code: FNC
@@ -167,7 +175,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 This is a mentored walk through of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
-**Stream leader:** e.g. Yves Jacolin
+**Stream leader:** Yves Jacolin
 
 **Participants:** 
 
@@ -176,6 +184,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | 1 | Carlos Lopez Quintanilla | carlos.lopez@psig.es |
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 | 3 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
+| 4 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 
 ### Reporting and validating bug reports
 
@@ -195,7 +204,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
 
-**Stream leader:** e.g. Matthias Kuhn
+**Stream leader:** Alessandro Pasotti
 
 **Participants:** 
 
@@ -207,7 +216,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 ### QGIS Certification Birds of a Feather
 
-**Stream leader:** e.g. Matthias Kuhn
+**Stream leader:** Tim Sutton
 
 **Participants:** 
 
