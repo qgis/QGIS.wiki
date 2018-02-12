@@ -155,6 +155,10 @@ This is a mentored walk through of the entire process of getting your documentat
 | 3 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 4 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 
+Zoom room for remote participants: 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
+
 
 ### QGIS Certification Birds of a Feather
 
@@ -172,6 +176,10 @@ This is a mentored walk through of the entire process of getting your documentat
 | 4 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 | 6 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
+
+Connection details for remote participants: 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/509237688
 
 
 ### Making your first Pull Request to QGIS
@@ -193,6 +201,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
 | 6 | Mario Baranzini | mario@opengis.ch
 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/754208641
 
 ### Reporting and validating bug reports
 
@@ -210,6 +219,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
 | 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/529238462
 
 ### Moving the QGIS bug tracker away from Redmine?  
 Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
@@ -225,6 +235,7 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 | 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
 
 ### Future of Processing Providers
 
@@ -244,6 +255,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/784830741
 
 ### Writing tests for QGIS
 
@@ -259,6 +271,8 @@ This is a mentored walk through of the entire process of creating and running te
 | - | --- | --- |
 | 1 | Rosa Aguilar |rosamaguilar at gmail dot com |
 | 2 | Mario Baranzini | mario@opengis.ch
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 
 
 ### The QGIS organization and how to become part of it
