@@ -211,6 +211,7 @@ This is a mentored walk through of the entire process of creating and running te
 | 3 | Maco Bernasocchi (participating remotely) | marco@opengis.ch |
 | 4 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
+| 6 | Nyall Dawson (participating remotely) ||
 
 ### The QGIS organization and how to become part of it
 
@@ -239,6 +240,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 2 | Victor Olaya (participating remotely) | volayaf@gmail.com 
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
+| 5 | Nyall Dawson (participating remotely) ||
 
 ### Moving the QGIS bug tracker away from Redmine?  
 
