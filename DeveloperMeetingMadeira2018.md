@@ -133,6 +133,8 @@ There are **35** places available.
 
 ## Mentor streams and discussion topics
 
+Here following a list of important topics for discussion and introductory topics.
+
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
 ### Making your first Pull Request to QGIS
@@ -140,7 +142,7 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 **Stream leader:**  Nyall Dawson, Alessandro Pasotti (linux only)
-
+**Proposed schedule:**  
 **Participants:** 
 
 | # | Name | Email |
@@ -257,9 +259,9 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Vincent Picavet | 
-| 2 | Hugo Mercier |
-| 3 | Jorge Gustavo Rocha | 
+| 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
+| 2 | Hugo Mercier | hugo dot mercier at oslandia dot com
+| 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
 
 ### How to improve release roadmap - planning for QGIS4 
 
@@ -269,7 +271,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Vincent Picavet | 
+| 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
@@ -279,7 +281,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Vincent Picavet | 
+| 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 
 ## Individual Preparation 
 
