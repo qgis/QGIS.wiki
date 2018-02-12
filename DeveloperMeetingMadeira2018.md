@@ -144,7 +144,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 **Stream leader:** Yves Jacolin(?)
 
-**Proposed schedule:**  21/02 16:00
+**Proposed schedule:** 21/02 16:00
 
 **Participants:** 
 
@@ -160,7 +160,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 **Stream leader:** Tim Sutton
 
-**Proposed schedule:**  22/02 10:30
+**Proposed schedule:** 22/02 10:30
 
 **Participants:** 
 
@@ -180,7 +180,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 **Stream leader:** Alessandro Pasotti (linux only)
 
-**Proposed schedule:**  22/02 12:00
+**Proposed schedule:** 22/02 12:00
 
 **Participants:** 
 
@@ -200,7 +200,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 **Stream leader:** Giovanni Manghi
 
-**Proposed schedule:**  22/02 14:30
+**Proposed schedule:** 22/02 14:30
 
 **Participants:** 
 
@@ -232,7 +232,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 **Stream leader:** Paolo Cavallini
 
-**Proposed schedule:**  23/02 10:30
+**Proposed schedule:** 23/02 10:30
 
 **Participants:** 
 
@@ -251,7 +251,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 **Stream leader:** Alessandro Pasotti
 
-**Proposed schedule:**
+**Proposed schedule:** 23/02 12:00
 
 **Participants:** 
 
