@@ -258,9 +258,9 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Vincent Picavet | anitagraser@gmx.at 
-| 2 | Hugo Mercier | volayaf@gmail.com 
-| 3 | Jorge Gustavo Rocha | giovanni.manghi@naturalgis.pt
+| 1 | Vincent Picavet | 
+| 2 | Hugo Mercier |
+| 3 | Jorge Gustavo Rocha | 
 
 ## Individual Preparation 
 
