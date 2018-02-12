@@ -141,7 +141,7 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 
 This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
-**Stream leader:**  Alessandro Pasotti (linux only)
+**Stream leader:** Alessandro Pasotti (linux only)
 **Proposed schedule:**  
 **Participants:** 
 
@@ -211,7 +211,6 @@ This is a mentored walk through of the entire process of creating and running te
 | 3 | Maco Bernasocchi (participating remotely) | marco@opengis.ch |
 | 4 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
-| 6 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com|
 
 ### The QGIS organization and how to become part of it
 
@@ -240,7 +239,6 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 2 | Victor Olaya (participating remotely) | volayaf@gmail.com 
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
-| 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com|
 
 ### Moving the QGIS bug tracker away from Redmine?  
 
@@ -267,14 +265,14 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 ### How to improve release roadmap - planning for QGIS4 
 
-**Stream leader:**
+**Stream leader:** Vincent Picavet
 
 **Participants:** 
 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
-| 2 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com|
+| 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
@@ -285,6 +283,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
+| 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 
 ## Individual Preparation 
 
