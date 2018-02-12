@@ -62,9 +62,9 @@ These prices were negotiated for this event, so if you want to stay at the hotel
 
 ## Dining
 
-* 21st, dinner at the Hotel offered by the Madeira regional government
+* 21st 19:00, dinner at the Hotel offered by the Madeira regional government
 * 22nd, dinner at a restaurant offered by QGIS project. Place and time to be confirmed at the developer meeting
-* 23rd, dinner at the Hotel offered by the Madeira regional government
+* 23rd 19:00, dinner at the Hotel offered by the Madeira regional government
 * 24th  (to be confirmed) dinner at a restaurant offered by QGIS project. Place and time to be confirmed at the developer meeting
 
 ## Lunches
