@@ -82,11 +82,8 @@ Funchal is served by [Madeira Airport](https://www.aeroportomadeira.pt/en/fnc/ho
 
 ## Topics 
 
-* QGIS & OSGeo4W compilation and GitLab CI infrastructure
-  - Vincent Picavet
-  - Hugo Mercier
-  - Jorge Gustavo Rocha
-  - ..
+[See below](#mentor-streams-and-discussion-topics)
+
 * How to improve release roadmap - planning for QGIS4
   - Vincent Picavet
   - ...
@@ -252,6 +249,18 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 1 | Anita Graser (participating remotely) | anitagraser@gmx.at 
 | 2 | Victor Olaya (participating remotely) | volayaf@gmail.com 
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+
+### QGIS & OSGeo4W compilation and GitLab CI infrastructure
+
+**Stream leader:**
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Vincent Picavet | anitagraser@gmx.at 
+| 2 | Hugo Mercier | volayaf@gmail.com 
+| 3 | Jorge Gustavo Rocha | giovanni.manghi@naturalgis.pt
 
 ## Individual Preparation 
 
