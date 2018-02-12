@@ -185,7 +185,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
 
-**Stream leader:** e.g. Giovanni Manghi
+**Stream leader:** Giovanni Manghi
 
 **Participants:** 
 
@@ -251,6 +251,17 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 
+### Moving the QGIS bug tracker away from Redmine?  
+
+**Stream leader:** Giovanni Manghi
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Giovanni Manghi | 
+| 2 | Jorge Gustavo Rocha | 
+
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
 
 **Stream leader:**
@@ -262,6 +273,26 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 1 | Vincent Picavet | 
 | 2 | Hugo Mercier |
 | 3 | Jorge Gustavo Rocha | 
+
+### How to improve release roadmap - planning for QGIS4 
+
+**Stream leader:**
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Vincent Picavet | 
+
+### QGIS 3D and applications to simulation : use cases, examples and initiatives  
+
+**Stream leader:**
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Vincent Picavet | 
 
 ## Individual Preparation 
 
