@@ -201,6 +201,8 @@ This is a mentored walk through of the entire process of getting your developmen
 | 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
 | 6 | Mario Baranzini | mario@opengis.ch
 
+Connection details for remote participants: 
+
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/754208641
 
 ### Reporting and validating bug reports
@@ -219,6 +221,8 @@ This is a mentored walk through of the entire process of creating a new issue on
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk |
 | 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 
+Connection details for remote participants: 
+
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/529238462
 
 ### Moving the QGIS bug tracker away from Redmine?  
@@ -234,6 +238,8 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 | - | --- | --- |
 | 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
+
+Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
 
@@ -254,6 +260,8 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
+
+Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/784830741
 
