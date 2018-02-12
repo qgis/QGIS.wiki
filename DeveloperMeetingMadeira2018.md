@@ -137,6 +137,9 @@ There are **35** places available.
 | **29** | Viktor Sklencar | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | viktor dot sklencar at lutraconsulting dot co dot uk |
 | **30** | Rosa Aguilar| TBD | TBD | TBD | TBD | room | NL|  |  | rosamaguilar at gmail dot com|
 | **31** | Arie Akum| 20 | 18:40| 25 | 10:30| room | IL |  |  | a_arie2 at yahoo dot com|
+| **32** | Madalena Gonçalves| - | - | - | - | - | PT |  |  | madalena.goncalves@madeira.gov.pt|
+| **33** | Bruno Cunha| - | -| - | -| - | PT |  |  | bruno.cunha@madeira.gov.pt|
+| **34** | Sara Isabel Correia Freitas| - | -| - | -| - | PT |  |  | sarafreitas@gov-madeira.pt|
 
 ## Mentor streams
 
