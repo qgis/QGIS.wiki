@@ -304,6 +304,7 @@ This is a presentation of the organization structure and different tasks within 
 | - | --- | --- |
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+| 3 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
