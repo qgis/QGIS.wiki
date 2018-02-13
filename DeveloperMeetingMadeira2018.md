@@ -260,6 +260,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 3 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
+| 6 | Vaclav Petras (participating remotely) |wenzeslaus@gmail.com |
 
 Connection details for remote participants: 
 
