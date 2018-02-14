@@ -228,7 +228,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/529238462
 ### Moving the QGIS bug tracker away from Redmine?  
 Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
 
-**Stream leader:** Tim Sutton
+**Stream leader:** TBD
 
 **Proposed schedule:** 22/02 16:30
 
