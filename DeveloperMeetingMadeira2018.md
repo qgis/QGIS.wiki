@@ -298,6 +298,7 @@ This is a presentation of the organization structure and different tasks within 
 | - | --- | --- |
 | 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
 | 2 | Mario Baranzini | mario@opengis.ch
+| 3 | Arie Akum | a_arie2@yahoo.com
 
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
@@ -313,6 +314,7 @@ This is a presentation of the organization structure and different tasks within 
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Hugo Mercier | hugo dot mercier at oslandia dot com
 | 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
+| 4 | Arie Akum | a_arie2@yahoo.com
 
 
 ### How to improve release roadmap - planning for QGIS4 
