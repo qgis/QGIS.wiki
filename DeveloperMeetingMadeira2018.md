@@ -159,6 +159,7 @@ Zoom room for remote participants:
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 
+Zoom client download: https://zoom.us/download
 
 ### Making your first Pull Request to QGIS
 
@@ -183,6 +184,8 @@ Connection details for remote participants:
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/754208641
 
+Zoom client download: https://zoom.us/download
+
 ### QGIS Certification Birds of a Feather
 
 **Stream leader:** Tim Sutton
@@ -205,6 +208,8 @@ Connection details for remote participants:
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/509237688
 
+Zoom client download: https://zoom.us/download
+
 ### Reporting and validating bug reports
 
 This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
@@ -225,6 +230,8 @@ Connection details for remote participants:
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/529238462
 
+Zoom client download: https://zoom.us/download
+
 ### Moving the QGIS bug tracker away from Redmine?  
 Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
 
@@ -242,6 +249,8 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
+
+Zoom client download: https://zoom.us/download
 
 ### Future of Processing Providers
 
@@ -266,6 +275,8 @@ Connection details for remote participants:
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/784830741
 
+Zoom client download: https://zoom.us/download
+
 ### Writing tests for QGIS
 
 This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
@@ -282,6 +293,8 @@ This is a mentored walk through of the entire process of creating and running te
 | 2 | Mario Baranzini | mario@opengis.ch
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
+
+Zoom client download: https://zoom.us/download
 
 
 ### The QGIS organization and how to become part of it
