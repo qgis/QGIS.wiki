@@ -102,7 +102,7 @@ There are **35** places available.
 | **4** | Andreas Neumann | 20 (arrival after holidays before) | 12:00| 24| 13:30 (WK 285, 15:55)| Single (already booked) | CH | - |  | andreas@qgis.org |
 | **5** | Alessandro Pasotti | 20 | 18:40 | 24 | 15:00 | booked | IT | - |  | apasotti@gmail.com |
 | **6** | Luigi Pirelli | 19 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES/IT | Share with Carlos Lopez Quintanilla |  | luipir@gmail.com |
-| **7** | Matteo Ghetta | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
+| **7** | Matteo Ghetta | 22 | 17:15 | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Paolo Cavallini | IT |  |  | matteo.ghetta@gmail.com |
 | **8** | Régis HaubourG | 21 | 19:30 | 26 | 4:00 AM | Room | FR/EN | Share with Tudor |  | regis.haubourg@oslandia.com |
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
@@ -115,7 +115,7 @@ There are **35** places available.
 | **17** | Julien Waddle | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
 | **19** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
-| **20** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
+| **20** | Paolo Cavallini | 22 | 17:15 | 28 | 8:40 | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
 | **21** | Anders Barfod | 23 | 12:00 | 25 | 19:00 | Airbnb already booked | DK |  |  | andb@balk.dk |
 | **22** | Nelson Silva | 18 | 14:15 | 24 | 17:10 | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 | **23** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
