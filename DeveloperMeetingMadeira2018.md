@@ -8,6 +8,10 @@ The 21st of February the meeting room will be available **from 14:30**
 
 the 25th of February the meeting room will be available **until 12:00**
 
+## Timezone
+
+Mainland Portugal and Madeira Archipelago are in the UTC +0 timezone.
+
 ## Organizers:
 
 Sara Isabel Correia Freitas, sarafreitas@gov-madeira.pt
