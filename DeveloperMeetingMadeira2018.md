@@ -158,6 +158,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
 | 3 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 4 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
+| 5 | Nelson Silva | nelson.jgs@gmail.com |
 
 Zoom room for remote participants: 
 
