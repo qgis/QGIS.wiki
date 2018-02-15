@@ -47,7 +47,7 @@ The developer meeting venue is inside the [Hotel Four Views Monumental](http://w
 Please take notice of the prices for accommodation at Hotel Four Views Monumental:
 
 - Single with breakfast = 58€/day (x 5 days = 290€)
-- Double with breakfast = 63€/dia (x 5 dias = 315€ /2 = 157,5€)
+- Double with breakfast = 63€/dia (x 5 days = 315€ / 2 = 157,5€)
 
 These prices were negotiated for this event, so if you want to stay at the hotel send your reservation to Mrs. Graça Franco through the email graca.franco@fourviewshotels.com referring the event *QGIS meeting Madeira February 2018*, so that you can have this prices, otherwise it will be more expensive.
 
@@ -176,6 +176,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 | 4 | Kurt Menke (participating remotely) |kurt@birdseyeviewgis.com | 
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 | 6 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
+| 7 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 
 Connection details for remote participants: 
 
