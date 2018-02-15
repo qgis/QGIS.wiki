@@ -314,7 +314,6 @@ This is a presentation of the organization structure and different tasks within 
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Hugo Mercier | hugo dot mercier at oslandia dot com
 | 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
-| 4 | Arie Akum | a_arie2 at yahoo dot com
 
 
 ### How to improve release roadmap - planning for QGIS4 
