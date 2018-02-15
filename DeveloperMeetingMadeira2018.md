@@ -14,7 +14,7 @@ Sara Isabel Correia Freitas, sarafreitas@gov-madeira.pt
 
 Duarte Costa, duarte.costa@madeira.gov.pt
 
-Giovanni Manghi, giovanni.manghi@naturalgis.pt
+Giovanni Manghi, giovanni.manghi@naturalgis.pt (mobile phone +351967058216, in Funchal from Sunday 18th)
 
 ## Contact
 
