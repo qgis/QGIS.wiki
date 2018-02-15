@@ -160,11 +160,34 @@ Zoom room for remote participants:
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 
 
+### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader:** Alessandro Pasotti (linux only)
+
+**Proposed schedule:** 22/02 10:30
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Shiva Reddy |kotishiva@gmail.com |
+| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
+| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
+| 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
+| 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
+| 6 | Mario Baranzini | mario@opengis.ch
+
+Connection details for remote participants: 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/754208641
+
 ### QGIS Certification Birds of a Feather
 
 **Stream leader:** Tim Sutton
 
-**Proposed schedule:** 22/02 10:30
+**Proposed schedule:** 22/02 12:00
 
 **Participants:** 
 
@@ -181,30 +204,6 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/509237688
-
-
-### Making your first Pull Request to QGIS
-
-This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
-
-**Stream leader:** Alessandro Pasotti (linux only)
-
-**Proposed schedule:** 22/02 12:00
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Shiva Reddy |kotishiva@gmail.com |
-| 2 | Jesper Cairo Westergaard |jcw@plen.ku.dk | 
-| 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
-| 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
-| 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
-| 6 | Mario Baranzini | mario@opengis.ch
-
-Connection details for remote participants: 
-
-Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/754208641
 
 ### Reporting and validating bug reports
 
