@@ -208,6 +208,7 @@ Zoom client download: https://zoom.us/download
 | 6 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 7 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 | 8 | Robert Szczepanek (participating remotely) |robert at szczepanek dot pl| 
+| 9 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 
 Connection details for remote participants: 
 
