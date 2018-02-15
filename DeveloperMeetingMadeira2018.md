@@ -203,6 +203,7 @@ Zoom client download: https://zoom.us/download
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 | 6 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 7 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
+| 8 | Robert Szczepanek (participating remotely) |robert at szczepanek dot pl| 
 
 Connection details for remote participants: 
 
