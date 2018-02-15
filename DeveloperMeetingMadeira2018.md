@@ -120,7 +120,7 @@ There are **35** places available.
 | **22** | Nelson Silva | 18 | 14:15 | 24 | 17:10 | Double room | PT | Share with Giovanni Manghi |  | nelson.jgs@gmail.com|
 | **23** | Lene Fischer | 19 | 11:50 | 26| 13:15 | Booked and paid room at Hotel Four Views Monumental | DK |  |  | lfi@ign.ku.dk|
 | **24** | Jesper Cairo Westergaard | 20th (arrival after holidays before) | Noon'ish | 27th | Air ETD is 1055h | single room already booked at Four Views Monumental | DK | - | - | jcw@plen.ku.dk|
-| **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Single room | PT | TBD  | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
+| **25** | João Gaspar| 18 | 14:15 | 24 | 17:10 | Booked and paid room at Hotel Four Views Monumental | PT | Single   | Gluten intolerant | bolseiro.raiz10@thenavigatorcompany.com|
 | **26** | Hugo Mercier| 20 | 15:50 | 24 | 10:00 | Single room (booking in progress) | FR |  |  | hugo dot mercier at oslandia dot com|
 | **27** | Vincent Picavet| 20 | 23:55 | 23 | evening | Booked at 4 views | FR |  |  | vincent dot picavet at oslandia dot com |
 | **28** | Martin Dobias | 20 | 23:55 | 25 | 10:30 | Room (booked already) | SK |  |  | wonder dot sk at gmail dot com |
