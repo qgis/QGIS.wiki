@@ -107,12 +107,12 @@ There are **35** places available.
 | **9** | Richard Duivenvoorde | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Raymond |  | richard@zuidt.nl |
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
-| **12** | Stéphane Brunner | TBD | TBD | TBD | TBD | - | CH |  |  | stephane.brunner@camptocamp.com |
+| **12** | Stéphane Brunner | 20 | 12:00 | 25 | 11:00 | - | CH |  |  | stephane.brunner@camptocamp.com |
 | **13** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
 | **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
 | **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor.barascu@qtibia.ro |
-| **16** | Arnaud Morvan | TBD | TBD | TBD | TBD | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
-| **17** | Julien Waddle | TBD | TBD | TBD | TBD | Room | FR | I can share |  | julien.waddle@camptocamp.com |
+| **16** | Arnaud Morvan | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
+| **17** | Julien Waddle | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
 | **19** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
 | **20** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
