@@ -252,6 +252,7 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 | - | --- | --- |
 | 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
+| 3 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 
 Connection details for remote participants: 
 
