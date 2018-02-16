@@ -239,7 +239,8 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/529238462
 
 Zoom client download: https://zoom.us/download
 
-### Moving the QGIS bug tracker away from Redmine?  
+### Moving the QGIS bug tracker away from Redmine?
+
 Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
 
 **Stream leader:** TBD
@@ -250,10 +251,11 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
-| 2 | Jorge Gustavo Rocha | jgr@geomaster.pt
+| 1 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
+| 2 | Jorge Gustavo Rocha | jgr@geomaster.pt |
 | 3 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 4 | David Signer | david@opengis.ch |
+| 5 | Vincent Picavet | vincent dot picavet at oslandia dot com |
 
 Connection details for remote participants: 
 
@@ -339,7 +341,9 @@ This is a presentation of the organization structure and different tasks within 
 | 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
 
 
-### How to improve release roadmap - planning for QGIS4 
+### QGIS SWOT
+
+Note : this was initially about Release and planning for QGIS4. It seems more interesting to approach the problem with a [SWOT method for](https://en.wikipedia.org/wiki/SWOT_analysis) QGIS and its global quality. Participants, feel free to change your participant below.
 
 **Stream leader:** Vincent Picavet
 
