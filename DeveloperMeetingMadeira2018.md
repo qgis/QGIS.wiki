@@ -112,7 +112,7 @@ There are **35** places available.
 | **10** | Raymond Nijssen | 19 | 10:00 (HV6629) | 26 | 10:00 (HV6630) | Room (already booked) | NL | Share with Richard |  | r.nijssen@terglobo.nl |
 | **11** | Mario Baranzini | 20 (after holidays in Madeira) | TBD | 24 | 10:55 | Room (already booked) | CH |  |  | mario@opengis.ch |
 | **12** | Stéphane Brunner | 20 | 12:00 | 25 | 11:00 | - | CH |  |  | stephane.brunner@camptocamp.com |
-| **13** | David Signer | 20 | 12:00 | 3 | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
+| **13** | David Signer | 20 | 12:00 | 3.3 (holiday from 25th) | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
 | **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
 | **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor.barascu@qtibia.ro |
 | **16** | Arnaud Morvan | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
