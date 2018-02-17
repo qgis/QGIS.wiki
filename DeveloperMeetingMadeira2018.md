@@ -148,7 +148,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 **Stream leader:** Yves Jacolin(?), Alexandre Neto (participating remotely)
 
-**Proposed schedule:** 21/02 16:00
+**Proposed schedule:** 21/02 16:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Making+your+first+Pull*Request+to+QGIS+Documentation&iso=20180221T1600
 
 **Participants:** 
 
@@ -172,7 +172,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 **Stream leader:** Alessandro Pasotti (linux only)
 
-**Proposed schedule:** 22/02 10:30
+**Proposed schedule:** 22/02 10:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Making+your+first+Pull+Request+to+QGIS&iso=20180222T1030
 
 **Participants:** 
 
@@ -195,7 +195,7 @@ Zoom client download: https://zoom.us/download
 
 **Stream leader:** Tim Sutton
 
-**Proposed schedule:** 22/02 12:00
+**Proposed schedule:** 22/02 12:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Certification+Birds+of+a+Feather&iso=20180222T1200
 
 **Participants:** 
 
@@ -223,7 +223,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 **Stream leader:** Giovanni Manghi
 
-**Proposed schedule:** 22/02 14:30
+**Proposed schedule:** 22/02 14:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Reporting+and+validating+bug+reports&iso=20180222T1430
 
 **Participants:** 
 
@@ -245,7 +245,7 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 
 **Stream leader:** TBD
 
-**Proposed schedule:** 22/02 16:30
+**Proposed schedule:** 22/02 16:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Moving+the+QGIS+bug+tracker&iso=20180222T1630
 
 **Participants:** 
 
@@ -269,7 +269,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 
 **Stream leader:** Paolo Cavallini
 
-**Proposed schedule:** 23/02 10:30
+**Proposed schedule:** 23/02 10:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Future+of+Processing+Providers&iso=20180223T1030
 
 **Participants:** 
 
@@ -294,7 +294,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 **Stream leader:** Alessandro Pasotti
 
-**Proposed schedule:** 23/02 12:00
+**Proposed schedule:** 23/02 12:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Writing+tests+for+QGIS&iso=20180223T1200
 
 **Participants:** 
 
