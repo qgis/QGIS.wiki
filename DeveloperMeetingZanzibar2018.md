@@ -6,7 +6,7 @@
 # 21st Developer Meeting in Zanzibar, September 2018
 
 ## Period and location
-* The developer meeting will take place from 1 to 4 of September, 2018.
+* The developer meeting will take place from before the main FOSS4G2018 conference - dates to be confirmed.
 
 ## Organizers:
 
