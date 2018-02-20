@@ -188,7 +188,8 @@ This is a mentored walk through of the entire process of getting your developmen
 | 3 | João Gaspar | bolseiro.raiz10@thenavigatorcompany.com |
 | 4 | Rosa Aguilar | rosamaguilar at gmail dot com |
 | 5 | Julien Waddle | julien dot waddle at camptocamp dot com |
-| 6 | Mario Baranzini | mario@opengis.ch
+| 6 | Mario Baranzini | mario@opengis.ch |
+| 7 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 
 Connection details for remote participants: 
 
@@ -215,6 +216,7 @@ Zoom client download: https://zoom.us/download
 | 7 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 | 8 | Robert Szczepanek (participating remotely) |robert at szczepanek dot pl| 
 | 9 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 10 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 
 Connection details for remote participants: 
 
@@ -287,7 +289,8 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 6 | Vaclav Petras (participating remotely) |wenzeslaus@gmail.com |
 | 7 | Johan Van de Wauw (participating remotely) | johan@gisky.be |
-| 8 | Rashad Kanavath (participating remotely) | rashad.kanvath at c-s.fr
+| 8 | Rashad Kanavath (participating remotely) | rashad.kanvath at c-s.fr |
+| 9 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 
 Connection details for remote participants: 
 
@@ -310,6 +313,7 @@ This is a mentored walk through of the entire process of creating and running te
 | 1 | Rosa Aguilar |rosamaguilar at gmail dot com |
 | 2 | Mario Baranzini | mario@opengis.ch
 | 3 | David Signer | david@opengis.ch
+| 4 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 
@@ -364,7 +368,8 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 3 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 4 | Régis Haubourg |regis dot haubourg at oslandia dot com |
-| 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
+| 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com|
+| 7 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
