@@ -200,8 +200,7 @@ Zoom client download: https://zoom.us/download
 
 **Stream leader:** Tim Sutton
 
-**Proposed schedule:** 22/02 12:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Certification+Birds+of+a+Feather&iso=20180222T1200
-**Time change suggestion** 22/02 13:00 (makes for 6am for Kurt and 11pm for Nyall) https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=2&day=22&hour=13&min=0&sec=0&p1=682&p2=268&p3=47&p4=394&p5=56
+**Proposed schedule** 22/02 13:00 (updated from previous times, makes for 6am for Kurt and 11pm for Nyall) https://www.timeanddate.com/worldclock/meetingdetails.html?year=2018&month=2&day=22&hour=13&min=0&sec=0&p1=682&p2=268&p3=47&p4=394&p5=56
 
 **Participants:** 
 
