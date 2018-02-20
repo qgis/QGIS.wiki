@@ -285,6 +285,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 4 | Jeff McKenna (participating remotely) | jmckenna AT osgeo.org
 | 5 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 6 | Vaclav Petras (participating remotely) |wenzeslaus@gmail.com |
+| 7 | Johan Van de Wauw (participating remotely) | johan@gisky.be |
 
 Connection details for remote participants: 
 
