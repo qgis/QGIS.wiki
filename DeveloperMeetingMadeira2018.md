@@ -120,7 +120,7 @@ There are **35** places available.
 | **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
 | **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor.barascu@qtibia.ro |
 | **16** | Arnaud Morvan | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
-| **17** | Julien Waddle | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | julien.waddle@camptocamp.com |
+| **17** | Julien Waddle | 20 | ~~**Trip Cancelled**~~ | 25 | ~~**Trip Cancelled**~~ | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
 | **19** | Larry Shaffer | 19 | TBD | 25 | TBD | Room | US | I can share |  | larrys@dakotacarto.com |
 | **20** | Paolo Cavallini | TBD | TBD | TBD | TBD | Double room Hotel Four Views Monumental. Already booked, share with Matteo Ghetta | IT |  |  | cavallini@faunalia.it |
