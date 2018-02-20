@@ -365,6 +365,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 3 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 4 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
@@ -379,6 +380,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 4 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
 
 ## Individual Preparation 
