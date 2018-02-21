@@ -77,7 +77,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Tim Sutton | TBC | TBC  |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
-| **2** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **2** | Paolo Cavallini| TBD | TBD | TBD | TBD | room | IT |  |  | cavallini@faunalia.it |
 | **3** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 
 ## Mentor streams
