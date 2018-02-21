@@ -346,6 +346,12 @@ This is a presentation of the organization structure and different tasks within 
 | 2 | Mario Baranzini | mario@opengis.ch
 | 3 | Arie Akum | a_arie2 at yahoo dot com
 
+Zoom room for remote participants: 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
+
+Zoom client download: https://zoom.us/download
+
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
 
