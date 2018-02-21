@@ -390,6 +390,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 4 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 | 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
+| 6 | Jesper Cairo Westergaard | jcw@plen.ku.dk |
 
 ## Individual Preparation 
 
