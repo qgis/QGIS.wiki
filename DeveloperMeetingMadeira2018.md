@@ -269,6 +269,8 @@ Details (please add!!): https://github.com/qgis/QGIS/wiki/QGISbugtracker
 | 4 | David Signer | david@opengis.ch |
 | 5 | Vincent Picavet | vincent dot picavet at oslandia dot com |
 | 6 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
+| 7 | Jürgen Fischer (remotely) | jef at norbit dot de |
+
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
