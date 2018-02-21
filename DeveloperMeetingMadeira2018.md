@@ -164,6 +164,7 @@ This is a mentored walk through of the entire process of getting your documentat
 | 4 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 | 5 | Nelson Silva | nelson.jgs@gmail.com |
 | 6 | Mario Baranzini | mario@opengis.ch |
+| 7 | Mie Winstrup (participating remotely) | mie@septima.dk |
 
 Zoom room for remote participants: 
 
