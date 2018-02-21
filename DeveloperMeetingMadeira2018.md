@@ -355,9 +355,9 @@ Zoom client download: https://zoom.us/download
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
 
-**Stream leader:** Vincent Picavet
+**Stream leader:** Hugo Mercier
 
-**Proposed schedule:**
+**Proposed schedule:** 23/02 15:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+OSGeo4W+compilation+CI+Infrastructure&iso=20180223T1500
 
 **Participants:** 
 
@@ -376,7 +376,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 
 **Stream leader:** Vincent Picavet
 
-**Proposed schedule:**
+**Proposed schedule:** 23/02 16:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+SWOT+Report+meeting&iso=20180223T1600
 
 **Participants:** 
 
