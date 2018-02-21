@@ -1,3 +1,10 @@
+Questions to be tackled : 
+- Keeping history or not
+- Plan for actions with detailed migration work
+- Agenda
+- Migrating the codebase alongside the issue
+- Have a detailed summary of what is kept and what is lost when migrating
+
 
 Options:
 
