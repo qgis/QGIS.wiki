@@ -407,6 +407,20 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 | 6 | Jesper Cairo Westergaard | jcw@plen.ku.dk |
 
+### QT Quick
+
+Introduction to Qt Quick-based GUI components for android devices. This small library allows developers to quickly create an app with frequently required features. A small demonstration how to customize and put all components together highly possible.   
+
+**Stream leader:** Viktor Sklencar
+
+**Proposed schedule:** 23/02 ~17:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Qt+Quick&iso=20180223T1730&p1=1440
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Viktor Sklencar | viktor dot sklencar at lutraconsulting dot co dot uk
+
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). In Portugal, the power sockets are the same as almost all European countries, called [type F](https://www.worldstandards.eu/electricity/plugs-and-sockets/f/), [Schuko](https://en.wikipedia.org/wiki/Schuko) or [CEE 7/3](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets#CEE_7.2F3_socket_and_CEE_7.2F4_plug_.28German_.22Schuko.22.3B_Type_F.29) socket.
