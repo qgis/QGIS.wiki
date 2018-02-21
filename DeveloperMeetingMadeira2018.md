@@ -118,7 +118,7 @@ There are **35** places available.
 | **12** | Stéphane Brunner | 20 | 12:00 | 25 | 11:00 | - | CH |  |  | stephane.brunner@camptocamp.com |
 | **13** | David Signer | 20 | 12:00 | 3.3 (holiday from 25th) | 4:30 | Room (already booked) | CH |  |  | david@opengis.ch |
 | **14** | Inacio Castanha | - | - | - | - | - | - |  |  | inaciocastanha@idcgeo.pt |
-| **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor.barascu@qtibia.ro |
+| **15** | Tudor Bărăscu | 19 | 11:00 | 25 | 18:00 | Room | RO | Share with Régis|  | tudor dot barascu at qtibia dot ro |
 | **16** | Arnaud Morvan | 20 | 12:00 | 25 | 11:00 | Room | FR | I can share |  | arnaud.morvan@camptocamp.com |
 | **17** | Julien Waddle | 20 | ~~**Trip Cancelled**~~ | 25 | ~~**Trip Cancelled**~~ | Room | FR | I can share |  | julien.waddle@camptocamp.com |
 | **18** | Carlos Lopez Quintanilla | 20 | 14:15 (TP1689) | 25 | 18:00 (TP1686) | Room | ES | I can share |  | carlos.lopez@psig.es |
@@ -217,6 +217,7 @@ Zoom client download: https://zoom.us/download
 | 8 | Robert Szczepanek (participating remotely) |robert at szczepanek dot pl| 
 | 9 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 10 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
+| 11 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 
 Connection details for remote participants: 
 
@@ -263,7 +264,7 @@ Discussion following the recent Loomio vote about what platform to use for the Q
 | 3 | Nyall Dawson (participating remotely) |nyall.dawson@gmail.com |
 | 4 | David Signer | david@opengis.ch |
 | 5 | Vincent Picavet | vincent dot picavet at oslandia dot com |
-
+| 6 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
@@ -291,7 +292,7 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 7 | Johan Van de Wauw (participating remotely) | johan@gisky.be |
 | 8 | Rashad Kanavath (participating remotely) | rashad.kanvath at c-s.fr |
 | 9 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
-
+| 10 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/784830741
@@ -314,6 +315,7 @@ This is a mentored walk through of the entire process of creating and running te
 | 2 | Mario Baranzini | mario@opengis.ch
 | 3 | David Signer | david@opengis.ch
 | 4 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
+| 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 
@@ -350,6 +352,7 @@ This is a presentation of the organization structure and different tasks within 
 | 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
 | 2 | Hugo Mercier | hugo dot mercier at oslandia dot com
 | 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
+| 4 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 
 
 ### QGIS SWOT
@@ -370,6 +373,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 4 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 5 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com|
 | 7 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
+| 8 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
@@ -385,7 +389,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
 | 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 4 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
-
+| 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 
 ## Individual Preparation 
 
