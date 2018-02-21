@@ -253,6 +253,8 @@ Zoom client download: https://zoom.us/download
 
 Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
 
+Details (please add!!): https://github.com/qgis/QGIS/wiki/QGISbugtracker
+
 **Stream leader:** TBD
 
 **Proposed schedule:** 22/02 16:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Moving+the+QGIS+bug+tracker&iso=20180222T1630
