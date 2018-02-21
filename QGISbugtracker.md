@@ -73,15 +73,16 @@ AGAINST:
 ### Move to Gitlab
 
 PRO:
+- Gitlab.com allows connecting with GitHub account ( and others )
 - we could host it ourselves, OR start with hosted version
 - OpenSource version ( community edition )
 - Easy install ( Docker )
-- Dynamic development
+- Dynamic development and new features are added regularly
 - Very good and powerful CI infrastructure
-- Gitlab.com allows connecting with GitHub account ( and others )
+- Moving the source code would allow for a unique infrastructure
 - Migration tools available
 
 AGAINST:
-- less known/advanced then Github?
+- less known than Github ?
 - Some features are Enterprise-version only ( OpenCore model)
 
