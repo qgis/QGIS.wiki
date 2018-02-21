@@ -9,6 +9,9 @@ Questions to be tackled :
   - issues list
   - issues Ids
   - issues URL
+  - internal linking between issues
+  - references between issues
+  - references between issues and PR / commits
   - comments
   - comments author
   - issue creator
