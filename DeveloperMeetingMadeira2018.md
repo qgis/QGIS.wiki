@@ -294,6 +294,8 @@ This round table discussion is a follow up of [QGIS-Developer] External provider
 | 8 | Rashad Kanavath (participating remotely) | rashad.kanvath at c-s.fr |
 | 9 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 | 10 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
+| 11 | Andre Mano (participating remotely) | a.dasilvamano at utwente dot nl |
+| 12 | Bas retsios (participating remotely) | v.retsios at utwente dot nl |
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/784830741
