@@ -4,7 +4,7 @@ Questions to be tackled :
 - Agenda
 - Migrating the codebase alongside the issue
 - Hosting the platform ourselves or depend on an online platform
-- Use a closed-source software or move to OpenSource
+- Use a closed-source software or stick to OpenSource
 - Have a detailed summary of what is kept and what is lost when migrating
   - issues list
   - issues Ids
