@@ -1,19 +1,27 @@
 Questions to be tackled : 
-- Keeping history or not
-- Plan for actions with detailed migration work
-- Agenda
-- Migrating the codebase alongside the issue
-- Hosting the platform ourselves or depend on an online platform
-- Use a closed-source software or stick to OpenSource
+- Keeping history or not ?
+- Plan for actions with detailed migration work and associated person in charge
+- Agenda : are we really in a hurry ?
+- Migrating the codebase alongside the issue or not ?
+- Hosting the platform ourselves or depend on an online platform ?
+- Use a closed-source software or stick to OpenSource ?
 - Have a detailed summary of what is kept and what is lost when migrating
   - issues list
+  - issues trackers
+  - issues categories
+  - issues status
+  - issues assignments
   - issues Ids
   - issues URL
+  - issues attachment
+  - issue creation date
+  - issue content formatting
   - internal linking between issues
   - references between issues
   - references between issues and PR / commits
-  - comments
+  - versions / roadmaps in issues
   - comments author
+  - comments dates
   - issue creator
   - user mapping
   - roadmap items ( = milestones)
