@@ -353,6 +353,7 @@ This is a presentation of the organization structure and different tasks within 
 | 2 | Hugo Mercier | hugo dot mercier at oslandia dot com
 | 3 | Jorge Gustavo Rocha | jgr@geomaster.pt
 | 4 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
+| 5 | Jürgen Fischer (remotely) | jef at norbit dot de |
 
 
 ### QGIS SWOT
