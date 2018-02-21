@@ -5,7 +5,7 @@ Questions to be tackled :
 - Migrating the codebase alongside the issue
 - Have a detailed summary of what is kept and what is lost when migrating
 - Hosting the platform ourselves or depend on an online platform
-- Use a closed-source software or stick to OpenSource
+- Use a closed-source software or move to OpenSource
 
 
 Options:
