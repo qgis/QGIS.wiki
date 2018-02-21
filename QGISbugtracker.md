@@ -40,7 +40,7 @@ Move to Github
 PRO:
 - we will have one system for both code and issues
 - free (as in beer) system, without need of hosting it
-- GitLAB promisses easy path to GitLAB in case of move
+- Github promisses easy path to GitLAB in case of move
 
 AGAINST:
 - closed system
