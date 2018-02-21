@@ -85,5 +85,6 @@ PRO:
 AGAINST:
 - less known than Github ?
 - Some features are Enterprise-version only ( OpenCore model)
-- Splintering of resources - we have many repos on GitHub - are we going to move them all? it makes the scope of the task huge.
-- Breaking existing workflows - if we migrate fully to GitLab we need to migrate many other things - commit hooks, CI, all sorts of things people have set up based on the current locations of the source.
+
+- **IMPORTANT AND IGNORED IN THE DISCUSSION SO FAR**: Splintering of resources - we have many repos on GitHub - are we going to move them all? it makes the scope of the task huge.
+- **IMPORTANT AND IGNORED IN THE DISCUSSION SO FAR**: Breaking existing workflows - if we migrate fully to GitLab we need to migrate many other things - commit hooks, CI, all sorts of things people have set up based on the current locations of the source.
