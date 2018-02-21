@@ -3,10 +3,18 @@ Questions to be tackled :
 - Plan for actions with detailed migration work
 - Agenda
 - Migrating the codebase alongside the issue
-- Have a detailed summary of what is kept and what is lost when migrating
 - Hosting the platform ourselves or depend on an online platform
-- Use a closed-source software or stick to OpenSource
-
+- Use a closed-source software or move to OpenSource
+- Have a detailed summary of what is kept and what is lost when migrating
+  - issues list
+  - issues Ids
+  - issues URL
+  - comments
+  - comments author
+  - issue creator
+  - user mapping
+  - roadmap items ( = milestones)
+  - notifications parameters for each issue/user
 
 Options:
 
