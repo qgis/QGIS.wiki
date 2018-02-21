@@ -336,7 +336,7 @@ This is a presentation of the organization structure and different tasks within 
 
 **Stream leader:** Raymond Nijssen
 
-**Proposed schedule:**
+**Schedule:** 21/02 17:00 -
 
 **Participants:** 
 
