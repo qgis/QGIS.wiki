@@ -381,7 +381,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 
 **Stream leader:** Vincent Picavet
 
-**Proposed schedule:**
+**Proposed schedule:** 23/02 14:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+3D+meeting&iso=20180223T1400
 
 **Participants:** 
 
