@@ -219,6 +219,7 @@ Zoom client download: https://zoom.us/download
 | 9 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 10 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 | 11 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
+| 12 | Andre Mano (participating remotely) | a.dasilvamano at utwente dot nl |
 
 Connection details for remote participants: 
 
