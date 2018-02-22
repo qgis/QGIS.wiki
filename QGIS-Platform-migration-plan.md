@@ -6,6 +6,8 @@ This draft takes Gitlab as a target.
 
 ## Requirements
 
+- Keep backups of our issues, code, PRs
+
 ## Actions plan
 
 - Try a migration of issues from Redmine to a Gitlab instance with the requirements above
@@ -19,6 +21,10 @@ This draft takes Gitlab as a target.
 - Launch the real migration of issues
 - Make public announcement on the change
 - Do a issue triage
+- Have Gitlab as a mirror of GitHub Code
+- Make Github read-only ( Code & PR)
+- Import GitHub code and PRs to GitLab
+- Switch code and PR references to Gitlab in all documents
 - Setup a code mirror on GitHub to keep Travis CI happy
 - Convert Travis scripts to GitLab CI
 - Shutdown Redmine
