@@ -12,7 +12,7 @@ This draft takes Gitlab as a target.
 
 - Try a migration of issues from Redmine to a Gitlab instance with the requirements above
 - Define user mapping between Redmine users and Gitlab
-  - email users so they create an account on the target platform if they want to have their issues and comments still assigned
+  - email users so they create an account on the target platform if they want to have their issues and comments still assigned. Also an opportunity to ask them nicely to clean their issues in redmine.
 - Determine how much users kept and lost
 - Take the decision to apply the plan
 - Make public announcement on the forthcoming change
