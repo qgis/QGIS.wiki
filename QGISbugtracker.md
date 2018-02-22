@@ -1,7 +1,3 @@
-## Migration plan
-
-- [[A migration plan]] is currently under work
-
 ## Questions to be tackled
 
 - Keeping history or not ?
