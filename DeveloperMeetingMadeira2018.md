@@ -234,6 +234,9 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/509237688
 
 Zoom client download: https://zoom.us/download
 
+[![YouTube Video](https://img.youtube.com/vi/dfBnGokdlcI/0.jpg)](https://www.youtube.com/watch?v=dfBnGokdlcI)
+
+
 ### Reporting and validating bug reports
 
 This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
