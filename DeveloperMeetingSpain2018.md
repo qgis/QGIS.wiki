@@ -1,6 +1,8 @@
 
 # !!!!!!! Note this page is in draft still !!!!!!!!!!!
 
+# !!!!!!! The time and venue is not final !!!!!!!!!!
+
 
 
 # 22nd Developer Meeting in A Coruña, Spain
