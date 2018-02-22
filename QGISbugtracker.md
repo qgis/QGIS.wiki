@@ -106,8 +106,8 @@ PRO:
   - [3rd party integrations](https://about.gitlab.com/applications/)
 
 - Very good and powerful CI infrastructure
-- Moving the source code would allow for a unique infrastructure
-- Migration tools available
+- Moving the source code would allow for a unique infrastructure ( optional)
+- Migration tools available ( not fully tested)
 - Redmine integration available (https://docs.gitlab.com/ce/user/project/integrations/redmine.html)
 
 AGAINST:
