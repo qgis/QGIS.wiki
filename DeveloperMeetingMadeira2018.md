@@ -271,7 +271,7 @@ Details (please add!!): https://github.com/qgis/QGIS/wiki/QGISbugtracker
 | 6 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 | 7 | Jürgen Fischer (remotely) | jef at norbit dot de |
 | 8 | Régis Haubourg |regis dot haubourg at oslandia dot com |
-
+| 9 | Denis Rouzaud (remote, might be a bit late | |
 Connection details for remote participants: 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
