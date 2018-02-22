@@ -76,7 +76,7 @@ PRO:
 
 AGAINST:
 - closed system
-- nobody was able to mass insert existing issues OR think of moving from Redmine to Github issues
+- some data cannot be migrated 100% clean, most notably the author of a ticket will need to be moved to the ticket description rather than appearing as the real author of the github ticket.
 - have to come up with a plan to handle 'tagging'/tagging system of issues to be able to search tickets? I started with some idea in 2015: https://github.com/rduivenvoorde/temp/issues
 - have to come up with a plan to either export (some) tickets from redmine OR decide to start with a clean (3.0) sheet??
 
