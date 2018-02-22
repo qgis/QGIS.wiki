@@ -1,3 +1,7 @@
+## Migration plan
+
+- [A migration plan] is currently drafted
+
 ## Questions to be tackled
 
 - Keeping history or not ?
