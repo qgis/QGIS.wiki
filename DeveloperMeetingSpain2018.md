@@ -3,7 +3,7 @@
 
 
 
-# 22st Developer Meeting in A Coruña, Spain
+# 22nd Developer Meeting in A Coruña, Spain
 
 ## Period and location
 
