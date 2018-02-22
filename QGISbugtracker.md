@@ -52,6 +52,8 @@ PRO:
 
 AGAINST:
 - not user friendly enough?
+- user frustration if requirement for mantra is resurrected
+- spam if mantra (or suitable replacement) is not resurrected
 
 
 ### Move to Github
