@@ -172,6 +172,10 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 
 Zoom client download: https://zoom.us/download
 
+
+[![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)
+
+
 ### Making your first Pull Request to QGIS
 
 This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
@@ -197,6 +201,8 @@ Connection details for remote participants:
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/754208641
 
 Zoom client download: https://zoom.us/download
+
+[![YouTube Video](https://img.youtube.com/vi/vaUVjWnm3KA/0.jpg)](https://www.youtube.com/watch?v=vaUVjWnm3KA)
 
 ### QGIS Certification Birds of a Feather
 
