@@ -1,6 +1,6 @@
 ## Migration plan
 
-- [A migration plan] is currently drafted
+- [[A migration plan]] is currently under work
 
 ## Questions to be tackled
 
