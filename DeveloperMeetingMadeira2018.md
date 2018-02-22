@@ -327,6 +327,7 @@ This is a mentored walk through of the entire process of creating and running te
 | 4 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 | 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 | 6 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 7 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 
@@ -372,6 +373,7 @@ Zoom client download: https://zoom.us/download
 | 4 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 | 5 | Jürgen Fischer (remotely) | jef at norbit dot de |
 | 6 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 7 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
 
 ### QGIS SWOT
@@ -394,6 +396,7 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 7 | Alexandre Neto (remotely)| senhor dot neto at gmail dot com |
 | 8 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 | 9 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 10 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
