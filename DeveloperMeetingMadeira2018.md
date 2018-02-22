@@ -420,6 +420,7 @@ Introduction to Qt Quick-based GUI components for android devices. This small li
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Viktor Sklencar | viktor dot sklencar at lutraconsulting dot co dot uk
+| 2 | Luigi Pirelli | luipir AT gmail DOT com
 
 ## Individual Preparation 
 
