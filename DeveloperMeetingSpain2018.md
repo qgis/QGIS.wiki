@@ -11,8 +11,9 @@
 
 ## Organizers:
 
+Luigi Pirelli luipir@gmail.com
 Tim Sutton, tim@qgis.org
-Yves Barthelemy, yvesbarthelemy@gmail.com
+
 (more to be added)
 
 
