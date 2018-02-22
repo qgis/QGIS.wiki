@@ -259,6 +259,8 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/529238462
 
 Zoom client download: https://zoom.us/download
 
+**Due to technical issues, no video could be made.**
+
 ### Moving the QGIS bug tracker away from Redmine?
 
 Discussion following the recent Loomio vote about what platform to use for the QGIS bug tracker.
