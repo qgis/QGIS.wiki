@@ -456,8 +456,6 @@ components together highly possible.
 **Stream leader:** Viktor Sklencar
 
 
-# !!!!!! Scheduling conflict with other talks !!!!!!!!!!!!
-
 **Proposed schedule:** 23/02 ~17:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Qt+Quick&iso=20180223T1730&p1=1440
 
 **Participants:** 
