@@ -444,6 +444,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/139891276
 
 Zoom client download: https://zoom.us/download
 
+![](https://framapic.org/6fMolI7zXy8s/Briw0fJeUuCJ)
 
 
 ### QT Quick
