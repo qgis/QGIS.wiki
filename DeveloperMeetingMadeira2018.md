@@ -466,6 +466,7 @@ components together highly possible.
 | 2 | Luigi Pirelli | luipir AT gmail DOT com
 | 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 4 | Nelson Silva |nelson dot jgs at gmail dot com |
+| 5 | David Signer | david@opengis.ch |
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/531294453
 
