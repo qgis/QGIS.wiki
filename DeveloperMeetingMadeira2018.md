@@ -176,6 +176,25 @@ Zoom client download: https://zoom.us/download
 [![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)
 
 
+
+**Stream leader:** Raymond Nijssen
+
+**Schedule:** 21/02 17:00 -
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
+| 2 | Mario Baranzini | mario@opengis.ch
+| 3 | Arie Akum | a_arie2 at yahoo dot com
+
+Zoom room for remote participants: 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
+
+Zoom client download: https://zoom.us/download
+
 ### Making your first Pull Request to QGIS
 
 This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
@@ -351,23 +370,6 @@ Zoom client download: https://zoom.us/download
 
 This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
 
-**Stream leader:** Raymond Nijssen
-
-**Schedule:** 21/02 17:00 -
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Jesper Cairo Westergaard |jcw@plen.ku.dk
-| 2 | Mario Baranzini | mario@opengis.ch
-| 3 | Arie Akum | a_arie2 at yahoo dot com
-
-Zoom room for remote participants: 
-
-Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
-
-Zoom client download: https://zoom.us/download
 
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
