@@ -448,7 +448,10 @@ Zoom client download: https://zoom.us/download
 
 ### QT Quick
 
-Introduction to Qt Quick-based GUI components for android devices. This small library allows developers to quickly create an app with frequently required features. A small demonstration how to customize and put all components together highly possible.   
+Introduction to Qt Quick-based GUI components for android devices. This small library allows developers to quickly create an app with frequently required features. A small demonstration how to customize and put all 
+components together highly possible.   
+
+**Note**: QT Quick presentation starts after QGIS SWOT will be completely finished.
 
 **Stream leader:** Viktor Sklencar
 
