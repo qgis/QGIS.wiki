@@ -24,8 +24,6 @@ Issue tracker
 - migration of comments author
 - migration of comments dates
 - migration of issue creator
-- migration of user mapping
-- migration of roadmap items ( = milestones)
 - migration of notifications parameters for each issue/user
 
 Code tracker
@@ -63,3 +61,44 @@ Various
 - Convert Travis scripts to GitLab CI
 - Shutdown Redmine
 
+## Status of requirements tests with Gitlab
+
+Issue tracker
+
+| item| status | notes |
+|-----|--------|-------|
+| migration of issues | ok | all issues can be migrated |
+| migration of issues trackers | ok | trackers are migrated as labels |
+| migration of issues categories | ok | categories are migrated as labels |
+| migration of issues status | ok | open/closed is respected, full status additionally migrated as label |
+| migration of issues assignments | WIP | needs a user mapping file |
+| migration of issues Ids | WIP | should theoritically work, not tested. May require shell access to target server |
+| migration of issues URL | WIP | should theoritically work, not tested. Require Apache setup on origin server |
+| migration of issues attachment | ok | inline images are kept too |
+| migration of issue creation date | ok | |
+| migration of issue content formatting | WIP | so far formatting is kept, converted to Markdown |
+| migration of internal linking between issues | WIP | not tested yet |
+| migration of references between issues | WIP | not tested yet |
+| migration of references between issues and PR / commits | WIP | not tested yet |
+| migration of versions / roadmaps in issues | ok | migrated as milestones |
+| migration of comments author | ok | needs user mapping file |
+| migration of comments dates | workaround | comment dates are inserted in the comment |
+| migration of issue creator | ok | needs a user mapping file |
+| migration of notifications parameters for each issue/user | ko | notification parameters are different between redmine and Gitlab and will be lost |
+
+Code tracker
+
+| item| status | notes |
+|-----|--------|-------|
+| migration of source code and history ( git repository)| ok | through Gitlab import or directly with git remote |
+| migration of PRs | WIP | |
+| migration of PRs authors | WIP | |
+| migration of PRs comments | WIP | |
+| migration of code comments in PRs reviews | WIP | |
+
+Various
+
+| item| status | notes |
+|-----|--------|-------|
+| Opensource solution | ok | OpenCore model, Community Edition usable online or on-premises |
+| Allow to backups of our issues, code, PRs | ok | if in-house, classic backups. If gitlab.com "export" feature |
