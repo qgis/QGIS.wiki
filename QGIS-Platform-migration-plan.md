@@ -48,6 +48,7 @@ Various
 - Take the decision to apply the plan
 - Make public announcement on the forthcoming change
 - Define an issue management policy using labels
+- Create templates for issues in Gitlab
 - Put Redmine in read-only mode
 - Launch the real migration of issues
 - Make public announcement on the change
