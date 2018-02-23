@@ -371,7 +371,27 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 Zoom client download: https://zoom.us/download
 
 
+### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
+**Stream leader:** Vincent Picavet
+
+**Proposed schedule:** 23/02 14:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+3D+meeting&iso=20180223T1400
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
+| 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
+| 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
+| 4 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
+| 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
+| 6 | Jesper Cairo Westergaard | jcw@plen.ku.dk |
+
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/596399405
+
+Zoom client download: https://zoom.us/download
 
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
@@ -424,27 +444,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/139891276
 
 Zoom client download: https://zoom.us/download
 
-### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
-**Stream leader:** Vincent Picavet
-
-**Proposed schedule:** 23/02 14:00 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+3D+meeting&iso=20180223T1400
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Vincent Picavet | vincent dot picavet at oslandia dot com
-| 2 | Giovanni Manghi | giovanni.manghi@naturalgis.pt
-| 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
-| 4 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
-| 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
-| 6 | Jesper Cairo Westergaard | jcw@plen.ku.dk |
-
-
-Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/596399405
-
-Zoom client download: https://zoom.us/download
 
 ### QT Quick
 
