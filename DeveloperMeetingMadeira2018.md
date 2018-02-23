@@ -388,6 +388,11 @@ Zoom client download: https://zoom.us/download
 | 6 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 7 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/826804368
+
+Zoom client download: https://zoom.us/download
+
+
 
 ### QGIS SWOT
 
