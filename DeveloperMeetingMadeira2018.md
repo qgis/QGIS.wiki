@@ -290,6 +290,8 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/710895853
 
 Zoom client download: https://zoom.us/download
 
+[![YouTube Video](https://img.youtube.com/vi/6AUwDuK8XpE/0.jpg)](https://www.youtube.com/watch?v=6AUwDuK8XpE)
+
 ### Future of Processing Providers
 
 This round table discussion is a follow up of [QGIS-Developer] External providers in QGIS and related threads (https://lists.osgeo.org/pipermail/qgis-developer/2018-February/051926.html)
