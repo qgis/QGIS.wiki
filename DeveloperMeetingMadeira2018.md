@@ -346,6 +346,8 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/784830741
 
 Zoom client download: https://zoom.us/download
 
+[![YouTube Video](https://img.youtube.com/vi/sPuHtbsY3QA/0.jpg)](https://www.youtube.com/watch?v=sPuHtbsY3QA)
+
 ### Writing tests for QGIS
 
 This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
@@ -392,6 +394,8 @@ Zoom client download: https://zoom.us/download
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/596399405
 
 Zoom client download: https://zoom.us/download
+
+[![YouTube Video](https://img.youtube.com/vi/AD3RGx-DVIM/0.jpg)](https://www.youtube.com/watch?v=AD3RGx-DVIM)
 
 
 ### QGIS & OSGeo4W compilation and GitLab CI infrastructure
