@@ -372,7 +372,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 
 Zoom client download: https://zoom.us/download
 
-[![YouTube Video](https://img.youtube.com/vi/8imvTahQxqY/0.jpg)](https://www.youtube.com/watch?v= 8imvTahQxqY)
+[![YouTube Video](https://img.youtube.com/vi/8imvTahQxqY/0.jpg)](https://www.youtube.com/watch?v=8imvTahQxqY)
 
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
