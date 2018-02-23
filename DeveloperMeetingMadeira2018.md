@@ -176,6 +176,9 @@ Zoom client download: https://zoom.us/download
 [![YouTube Video](https://img.youtube.com/vi/5NifJYjBc2c/0.jpg)](https://www.youtube.com/watch?v=5NifJYjBc2c)
 
 
+### The QGIS organization and how to become part of it
+
+This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
 
 **Stream leader:** Raymond Nijssen
 
@@ -366,9 +369,6 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/105457372
 Zoom client download: https://zoom.us/download
 
 
-### The QGIS organization and how to become part of it
-
-This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
 
 
 
@@ -418,6 +418,10 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 9 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 10 | Alexander Bruy (participating remotely) |alexander dot bruy at gmail dot com| 
 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/139891276
+
+Zoom client download: https://zoom.us/download
+
 ### QGIS 3D and applications to simulation : use cases, examples and initiatives  
 
 **Stream leader:** Vincent Picavet
@@ -435,11 +439,19 @@ Note : this was initially about Release and planning for QGIS4. It seems more in
 | 5 | Tudor Bărăscu | tudor dot barascu at qtibia dot ro |
 | 6 | Jesper Cairo Westergaard | jcw@plen.ku.dk |
 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/596399405
+
+Zoom client download: https://zoom.us/download
+
 ### QT Quick
 
 Introduction to Qt Quick-based GUI components for android devices. This small library allows developers to quickly create an app with frequently required features. A small demonstration how to customize and put all components together highly possible.   
 
 **Stream leader:** Viktor Sklencar
+
+
+# !!!!!! Scheduling conflict with other talks !!!!!!!!!!!!
 
 **Proposed schedule:** 23/02 ~17:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Qt+Quick&iso=20180223T1730&p1=1440
 
@@ -451,6 +463,11 @@ Introduction to Qt Quick-based GUI components for android devices. This small li
 | 2 | Luigi Pirelli | luipir AT gmail DOT com
 | 3 | Régis Haubourg |regis dot haubourg at oslandia dot com |
 | 4 | Nelson Silva |nelson dot jgs at gmail dot com |
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/531294453
+
+Zoom client download: https://zoom.us/download
+
 
 ## Individual Preparation 
 
