@@ -73,7 +73,7 @@ These prices were negotiated for this event, so if you want to stay at the hotel
 * 21st 19:00, dinner at the Hotel offered by the Madeira regional government
 * 22nd, 19:30 dinner at "cá te espero" restaurant offered by QGIS project. The restaurant is 5 minutes away (by foot) from the "four views monumental". See: https://goo.gl/maps/EVRnA1VkaN72
 * 23rd 19:00, dinner at the Hotel offered by the Madeira regional government
-* 24th  (to be confirmed) dinner at a restaurant offered by QGIS project. Place and time to be confirmed at the developer meeting
+* 24th, 19:30 dinner at a restaurant offered by QGIS project. The restaurant ("Casa Italia") is 2 minutes away (by foot) from the "four views monumental". See: https://goo.gl/maps/whqGyDqRP1s Meet at 19:20 at the hotel lobby. Jorge Gustavo Rocha will lead the "mission".
 
 ## Lunches
 
