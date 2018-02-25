@@ -198,7 +198,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/215869563
 
 Zoom client download: https://zoom.us/download
 
-[![YouTube Video](https://img.youtube.com/vi/NZj0EbSlLRk/0.jpg)](https://www.youtube.com/watch?v= NZj0EbSlLRk)
+[![YouTube Video](https://img.youtube.com/vi/NZj0EbSlLRk/0.jpg)](https://www.youtube.com/watch?v=NZj0EbSlLRk)
 
 ### Making your first Pull Request to QGIS
 
