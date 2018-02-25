@@ -466,10 +466,6 @@ components together highly possible.
 
 **Proposed schedule:** 23/02 ~17:30 - https://www.timeanddate.com/worldclock/fixedtime.html?msg=Qt+Quick&iso=20180223T1730&p1=1440
 
-
-[![YouTube Video](https://img.youtube.com/vi/CviqsPue9Aw/0.jpg)](https://www.youtube.com/watch?v= CviqsPue9Aw)
-
-
 **Participants:** 
 
 | # | Name | Email |
