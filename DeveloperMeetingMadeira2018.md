@@ -421,7 +421,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/826804368
 
 Zoom client download: https://zoom.us/download
 
-[![YouTube Video](https://img.youtube.com/vi/CviqsPue9Aw/0.jpg)](https://www.youtube.com/watch?v=CviqsPue9Aw)
+[![YouTube Video](https://img.youtube.com/vi/s1UtwdMep3w/0.jpg)](https://www.youtube.com/watch?v=s1UtwdMep3w)
 
 ### QGIS SWOT
 
@@ -451,6 +451,8 @@ Zoom client download: https://zoom.us/download
 
 ![](https://framapic.org/6fMolI7zXy8s/Briw0fJeUuCJ)
 
+[![YouTube Video](https://img.youtube.com/vi/r0cqNpVKyIg/0.jpg)](https://www.youtube.com/watch?v=r0cqNpVKyIg)
+
 
 ### QT Quick
 
@@ -477,6 +479,8 @@ components together highly possible.
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/531294453
 
 Zoom client download: https://zoom.us/download
+
+[![YouTube Video](https://img.youtube.com/vi/CviqsPue9Aw/0.jpg)](https://www.youtube.com/watch?v=CviqsPue9Aw)
 
 
 ## Individual Preparation 
