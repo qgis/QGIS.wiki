@@ -421,7 +421,7 @@ Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/826804368
 
 Zoom client download: https://zoom.us/download
 
-
+[![YouTube Video](https://img.youtube.com/vi/CviqsPue9Aw/0.jpg)](https://www.youtube.com/watch?v=CviqsPue9Aw)
 
 ### QGIS SWOT
 
