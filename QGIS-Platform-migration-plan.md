@@ -28,6 +28,8 @@ Issue tracker
 
 Code tracker
 - migration of source code and history ( git repository)
+- migration of branches
+- migration of Tags
 - migration of PRs
 - migration of PRs authors
 - migration of PRs comments
