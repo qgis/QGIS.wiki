@@ -35,6 +35,11 @@ Code tracker
 - migration of PRs comments
 - migration of code comments in PRs reviews
 
+Continuous integration
+- compilation
+- test
+- package building (continuous delivery)
+
 Various
 - Opensource solution
 - Allow to backups of our issues, code, PRs
@@ -100,6 +105,14 @@ Code tracker
 | migration of PRs authors | WIP | |
 | migration of PRs comments | WIP | |
 | migration of code comments in PRs reviews | WIP | |
+
+Continuous integration ([GitLab CI/CD](https://about.gitlab.com/features/gitlab-ci-cd/))
+
+| item| status | notes |
+|-----|--------|-------|
+| compilation | WIP | |
+| test | WIP | |
+| package building (continuous delivery) | WIP | |
 
 Various
 
