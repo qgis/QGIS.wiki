@@ -4,7 +4,7 @@
 
 The developer meeting will take place from 21 to 25 of February, 2018.
 
-The 19st of February the meeting room will be available **from 14:30**
+The 21st of February the meeting room will be available **from 14:30**
 
 the 25th of February the meeting room will be available **until 12:00**
 
