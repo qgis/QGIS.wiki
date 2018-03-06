@@ -9,7 +9,7 @@ A QGIS Developer Meeting is a volunteer-driven event where contributors to the Q
 When attending our meetings we ask you to please abide by the QGIS [diversity statement](https://qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html) and [Code of Conduct](https://qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html). We also ask attendees to respect local laws, customs and culture and be good ambassadors for the QGIS project.
 
 ## Period and location
-* The developer meeting will take place from before the main FOSS4G2018 conference - , Wednesday 22. August - Sunday 26. August 2018 dates to be confirmed.
+* The developer meeting will take place from before the main FOSS4G2018 conference - , Wednesday 22. August - Sunday 26. August 2018.
 
 ## Organizers:
 
