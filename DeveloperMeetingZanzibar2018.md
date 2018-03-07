@@ -45,11 +45,11 @@ Please take notice of the prices for accommodation at Maru Maru Hotel:
 - Single with breakfast = ~80USD/day (x 4 days = 320USD)
 - Double with breakfast= ~120USD/day (x 4 days = 480USD)
 
-We will try to negotiated better rates for this event. If you want to stay at the hotel send your reservation to the hotel through the email reservations@marumaruzanzibar.com referring the event *QGIS meeting Zanzibar September 2018*, so that you can benefit from any reduced price we negotiate, otherwise it may be more expensive.
+We will try to negotiate better rates for this event. If you want to stay at the hotel send your reservation to the hotel through the email reservations@marumaruzanzibar.com referring the event *QGIS meeting Zanzibar August 2018*, so that you can benefit from any reduced price we negotiate, otherwise it may be more expensive.
 
 Other hotels nearby the developer meeting venue:
 
-There are many other accommodation options - try AirBNB or just google searching - there will be cheaper places near by.
+There are many other accommodation options - try AirBNB or just google searching - there will be cheaper places nearby.
 
 ## Dining
 
@@ -70,7 +70,7 @@ Zanzibar has it own international [airport](https://en.wikipedia.org/wiki/Abeid_
 * 
 
 ## Participation
-You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
+Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support. If your support request has been approved, you can apply for a refund of travel costs to finance@qgis.org.
 
 ## Register
 
