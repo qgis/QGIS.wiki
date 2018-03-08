@@ -15,7 +15,6 @@ Candidates please copy and paste the section below, adding your own details.
 ---
 
 ---
-
 **Candidate name:** Giovanni Manghi
 
 **Introduction / main QGIS related activities:**
@@ -25,4 +24,3 @@ Within the QGIS project I'm known as the bug tracker maintainer (even if I'm not
 
 Motivation: 
 Help keep up the good things going
----
