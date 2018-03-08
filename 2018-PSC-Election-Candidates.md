@@ -37,7 +37,7 @@ My goal is to continue my work on the PSC. At the monthly meetings, I aim to be 
 
 
 ---
-**Candidate name**: Alessandro Pasotti
+**Candidate name**: Alessandro Pasotti (aka @elpaso)
 
 **Introduction / main QGIS related activities**: I am an open source software developer and I live in Italy. By education I'm an agronomist with some limited topography and pedology background, but I turned to the dark side early in my career and I started programming any kind of device that has a chip inside as soon as their price dropped low enough. I started using Linux in 1994 and after some real work as an R&D data analyst for a big pharmaceutical company I started my own small business that was making map-based web applications for the touristic market (there was no Google Map and such at that time) and it is for this reason that I discovered GRASS, Mapserver, PostGIS and finally QGIS when I needed a GIS viewer. 
 
@@ -47,7 +47,7 @@ Over the years I've made minor contributions to several open source projects and
 
 **Motivation**: (shameless copied from Giovanni's one because I feel exactly the same) Help keep up the good things going! Personally I think that the actual PSC did an amazing job and I would have re-elected it entirely. I accepted with enthusiasm when I was asked I was available to eventually fill this hole.
 
-**Unauthorized campaign advertising**: do not vote for me! Giovanni is your man :)
+**Unauthorized campaign advertising**: If you don't vote for me, Giovanni Manghi is your man :)
 
 ---
 
