@@ -26,5 +26,5 @@ Within the QGIS project I'm known as the bug tracker maintainer (even if I'm not
 
 **Motivation:** 
 
-Help keep up the good things going! 
+Help keep up the good things going ! 
 ---
