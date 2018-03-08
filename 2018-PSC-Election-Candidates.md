@@ -26,7 +26,7 @@ Help keep up the good things going! Personally I think that the actual PSC did a
 
 ---
  
-**Candidate name:** Anita Graser
+**Candidate name:** Anita Graser (http://anitagraser.com)
 
 **Introduction / main QGIS related activities:** 
 I am a scientist, open source GIS advocate, and author. 
