@@ -14,7 +14,6 @@ Candidates please copy and paste the section below, adding your own details.
 
 ---
 
-
 ---
 
 **Candidate name:** Giovanni Manghi
@@ -24,7 +23,6 @@ Italian native, I'm living and working in Portugal since 2002. I'm a wildlife bi
 
 Within the QGIS project I'm known as the bug tracker maintainer (even if I'm not sure this "position" officially really exist) with thousands of replies/comments in tickets and countless hours spent doing bug triage/testing on multiple platforms and multiple QGIS versions. Because of my activity as trainer I'm also a prolific bug reporter, in fact I'm the most prolific one.
 
-**Motivation:** 
-
+Motivation: 
 Help keep up the good things going
 ---
