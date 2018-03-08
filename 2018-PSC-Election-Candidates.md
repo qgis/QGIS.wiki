@@ -14,3 +14,16 @@ Candidates please copy and paste the section below, adding your own details.
 
 ---
 
+
+---
+
+**Candidate name:** Giovanni Manghi
+
+**Introduction / main QGIS related activities:**
+Italian native, I'm living and working in Portugal since 2002. I'm a wildlife biologist turned to GIS specialist and an "early" QGIS adopter (circa 2008). I make my living with my small company mainly with (but not limited to) GIS training. I also worked for 1.5+ years for a well known American company as a tester. I'm an OSGeo member, co-founder of the Portuguese QGIS user group and (co-)organizer of 2 Portuguese QGIS users (Coimbra 2014 and Porto 2016) meetings and 2 QGIS Developer meetings (Lisbon 2011 and Funchal 2018). 
+
+Within the QGIS project I'm known as the bug tracker maintainer (even if I'm not sure this "position" officially really exist) with thousands of replies/comments in tickets and countless hours spent doing bug triage/testing on multiple platforms and multiple QGIS versions. Because of my activity as trainer I'm also a prolific bug reporter, in fact I'm the most prolific one.
+
+**Motivation:**
+Help keep up the good things going! 
+---
