@@ -51,7 +51,7 @@ Over the years I've made minor contributions to several open source projects and
 
 ---
 
-**Candidate name:** Kurt Menke
+**Candidate name:** Kurt Menke (@geomenke)
 
 **Introduction / main QGIS related activities:** I’m a consultant, QGIS certified educator and author based out of Albuquerque, New Mexico, USA. For the last 10 years I have operated my own small (me) GIS consultancy, Bird’s Eye View (http://www.birdseyeviewgis.com/). I primarily work for non-profits on ecological conservation and public health issues. I have been doing GIS for 20 years and was an early QGIS and FOSS4G adopter. I began using MapServer, GRASS and PostGIS for web apps in the early 2000’s. 
 
