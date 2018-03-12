@@ -189,3 +189,19 @@ in the interest of the common good of the QGIS project.
 I do think that my experience in public administration is a strong
 baseline to help me keep this straight.
 
+---
+
+**Candidate name: Richard Duivenvoorde**
+
+**Introduction / main QGIS related activities:**
+Dutch, living in Haarlem. Doing GeoFoss work (Geoserver/OpenLayers/QGIS/Mapserver/MapProxy) for clients.
+
+For QGIS I'm in PSC already for some years, officially responsible for server-work and community.
+
+Heavy involved in the Sphinx/Docker build scripts for Website and Documentation. So more the technical aspects of this. Debian Linux user! Python (plugin) programmer. Wannabee c++ programmer :-)
+Doing a lot of reading/writing on User and Dev mailing lists.
+
+**Motivation:**
+Geo is cool and I like to work and have fun in an international environment: I REALLY like the fact that we have Farsi, Russian, Chinese and Japanese sites :-) I like the friendly atmosphere of QGIS and hope it will stay this way. Sometimes afraid 'corporate/money'-matters can take over, but glad that we can handle that gracefully every time.
+
+---
