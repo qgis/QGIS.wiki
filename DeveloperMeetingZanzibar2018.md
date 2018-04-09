@@ -83,7 +83,9 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **2** | Paolo Cavallini| TBD | TBD | TBD | TBD | room | IT |  |  | cavallini@faunalia.it |
 | **3** | Marco Bernasocchi| TBD | TBD | TBD | TBD | room | CH |  |  | marco@opengis.ch |
 | **4** | Matthias Kuhn| TBD | TBD | TBD | TBD | room | CH |  |  | matthias@opengis.ch |
-| **5** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
+| **5** | Mario Baranzini| TBD | TBD | TBD | TBD | room | CH |  |  | mario@opengis.ch |
+| **6** | Denis Rouzaud | TBD | TBD | TBD | TBD | room | CH |  |  | denis@opengis.ch |
+| **7** | Name| TBD | TBD | TBD | TBD | room | Country |  |  | Email|
 
 ## Mentor streams
 
