@@ -124,7 +124,7 @@ become even more the reference** [Open Source] GIS project.
 
 ---
 
-**Candidate name: ** Régis Haubourg  ( @haubourg / regishaubourg.net)
+**Candidate name:** Régis Haubourg  ( @haubourg / regishaubourg.net)
 
 **Introduction / main QGIS related activities:**
 
@@ -205,3 +205,8 @@ Doing a lot of reading/writing on User and Dev mailing lists.
 Geo is cool and I like to work and have fun in an international environment: I REALLY like the fact that we have Farsi, Russian, Chinese and Japanese sites :-) I like the friendly atmosphere of QGIS and hope it will stay this way. Sometimes afraid 'corporate/money'-matters can take over, but glad that we can handle that gracefully every time.
 
 ---
+**Candidate name:**
+
+**Introduction / main QGIS related activities:**
+
+**Motivation:**
