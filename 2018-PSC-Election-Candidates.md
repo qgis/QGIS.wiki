@@ -205,8 +205,10 @@ Doing a lot of reading/writing on User and Dev mailing lists.
 Geo is cool and I like to work and have fun in an international environment: I REALLY like the fact that we have Farsi, Russian, Chinese and Japanese sites :-) I like the friendly atmosphere of QGIS and hope it will stay this way. Sometimes afraid 'corporate/money'-matters can take over, but glad that we can handle that gracefully every time.
 
 ---
-**Candidate name:**
+**Candidate name:** Paolo Cavallini
 
 **Introduction / main QGIS related activities:**
+I got involved in QGIS long ago, first as an user, then more and more deeply in various activities, initiating and supporting various plugins and core functions (e.g. GDAL Tools, DB Manager), opening and managing bugs, taking care of GRASS modules, handling the trademark registration, etc . I acted as Finance and Marketing Advisor for several years. Currently I manage the plugin approval process.
 
-**Motivation:**
+**Motivation:** 
+It's such a pleasure building up, in a truly cooperative and democratic way, together with truly intelligent people, a tool that enables people to freely do their job or pursue their interests, that I cannot resist helping as much as I can.
