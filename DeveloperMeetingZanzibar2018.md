@@ -8,8 +8,17 @@ A QGIS Developer Meeting is a volunteer-driven event where contributors to the Q
 
 When attending our meetings we ask you to please abide by the QGIS [diversity statement](https://qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html) and [Code of Conduct](https://qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html). We also ask attendees to respect local laws, customs and culture and be good ambassadors for the QGIS project.
 
-## Period and location
-* The developer meeting will take place from before the main FOSS4G2018 conference - , Wednesday 22. August - Sunday 26. August 2018.
+## Location
+
+The developer will be hosted at the State University of Zanzibar (SUZA) (details of the exact location in the campus will follow soon). 
+
+# Dates
+
+The developer meeting will take place **before the main FOSS4G2018 conference** 
+
+* arrive Wednesday 22. August 
+* depart Sunday 26. August 2018
+
 
 ## Organizers:
 
@@ -19,25 +28,26 @@ Yves Barthelemy, yvesbarthelemy@gmail.com
 
 
 ## Contact
+
 Lene Fischer lfi@ign.ku.dk
+Yves Barthelemy, yvesbarthelemy@gmail.com
 
-## Venue
-
-The developer will be at the State University of Zanzibar (SUZA) (details of the exact location in the campus will follow soon). 
 
 ## Sponsors
 
 * QGIS.ORG
-* Sponsors needed!
+* Sponsors needed - please contact Lene!
 
 ## Program
 
-TBD
+We do not have a formal programme for the developer meeting. See the 'streams' below for dates and times of specific discussions. Other than those discussions the meeting will be an ad hoc collaboration. Use the time to meet with your co-collaborators to plan and do your work in QGIS.
+
+The user conference component of the meeting will be co-located as a track within the main [FOSS4G2018 user conference](http://2018.foss4g.org) to be held in Dar es Salaam from 27 August - 31 August 2018. Note that there are additional code sprints **after** the FOSS4G2018 main conference (1-2 September), but the QGIS developer meeting is **before** the main conference.
 
 ## Accommodation
 
 
-For accommodation you need to stay in Stone - we will be organising special rate $80 per night at [Maru Maru Hotel](https://www.marumaruzanzibar.com) in Stone Town. There are many other hotels in Stone Town ranging from $30.
+For accommodation you need to stay in Stone (15 minutes from the venue by car) - we will be organising special rate $80 per night at [Maru Maru Hotel](https://www.marumaruzanzibar.com) in Stone Town. There are many other hotels in Stone Town ranging from $30.
 
 We will organise a daily shuttle to and from Forodani Gardens in central Stone Town (50m from Maru Maru and many other hotels) to and from the venue.
 
@@ -51,7 +61,7 @@ If you want to stay at the hotel send your reservation to the hotel through the 
 
 **Be aware that the hackfest is during the high touristic season so you should try to book your accommodation in advance.**
 
-Other hotels nearby the developer meeting venue:
+**Other hotels nearby Maru Maru in Stone Town:**
 
 There are many other accommodation options - try AirBNB or just google searching - there will be cheaper places nearby.
 
