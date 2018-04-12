@@ -145,6 +145,8 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **7** | Shiva Reddy Koti| TBD | TBD | TBD | TBD | room | IN |  |  | kotishiva@gmail.com|
 | **8** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
 | **9** | Matteo Ghetta| TBD | TBD | TBD | TBD | room | IT |  |  | matteo.ghetta@faunalia.eu |
+| **10** | Lene Fischer| 2018-08-24 | TBD | TBD | TBD | Booked hotel| DK |  |  | lfi@ign.ku.dk |
+| **11** | Bo Victor Thomsen| 2018-08-24 | TBD | TBD | TBD | Booked hotel| DK |  |  | bvt@lifa.dk|
 
 ## Mentor streams
 
