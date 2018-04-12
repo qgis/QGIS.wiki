@@ -144,6 +144,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **6** | Denis Rouzaud | TBD | TBD | TBD | TBD | room | CH |  |  | denis@opengis.ch |
 | **7** | Shiva Reddy Koti| TBD | TBD | TBD | TBD | room | IN |  |  | kotishiva@gmail.com|
 | **8** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
+| **9** | Matteo Ghetta| TBD | TBD | TBD | TBD | room | IT |  |  | matteo.ghetta@faunalia.eu |
 
 ## Mentor streams
 
