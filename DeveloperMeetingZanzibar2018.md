@@ -32,14 +32,14 @@ Yves Barthelemy, yvesbarthelemy@gmail.com
 
 ## Contact
 
-Lene Fischer lfi@ign.ku.dk
+
 Yves Barthelemy, yvesbarthelemy@gmail.com
 
 
 ## Sponsors
 
 * QGIS.ORG
-* Sponsors needed - please contact Lene!
+* Sponsors needed - please contact Lene Fischer lfi@ign.ku.dk
 
 ## Program
 
@@ -52,7 +52,7 @@ If you plan to attend the QGIS User Conference track at FOSS4G2018 **you need to
 ## Accommodation
 
 
-For accommodation you need to stay in Stone (15 minutes from the venue by car) - we will be organising special rate $80 per night at [Maru Maru Hotel](https://www.marumaruzanzibar.com) in Stone Town. There are many other hotels in Stone Town ranging from $30.
+For accommodation you need to stay in Stone (15 minutes from the venue by car) We will be organising special rate $80 per night at [Maru Maru Hotel](https://www.marumaruzanzibar.com) in Stone Town. There are many other hotels in Stone Town. Look at https://www.momondo.com/ and find good rates for hotels. 
 
 We will organise a daily shuttle to and from Forodani Gardens in central Stone Town (50m from Maru Maru and many other hotels) to and from the venue.
 
