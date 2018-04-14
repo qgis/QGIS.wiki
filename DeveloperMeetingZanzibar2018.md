@@ -77,6 +77,7 @@ There are many other accommodation options - try AirBNB or just google searching
 ## Transportation. How to arrive
 
 ### By air
+Find good rates at http://www.momondo.com
 
 Zanzibar / Stone Town is served by [ferry](http://www.azammarine.com) from Dar es Salaam.
 
