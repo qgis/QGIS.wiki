@@ -148,6 +148,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **9** | Matteo Ghetta| TBD | TBD | TBD | TBD | room | IT |  |  | matteo.ghetta@faunalia.eu |
 | **10** | Lene Fischer| 2018-08-24 | TBD | TBD | TBD | Already booked another hotel| DK |  |  | lfi@ign.ku.dk |
 | **11** | Bo Victor Thomsen| 2018-08-24 | TBD | TBD | TBD | Already booked another hotel| DK |  |  | bvt@lifa.dk|
+| **12** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
 
 ## Mentor streams
 
