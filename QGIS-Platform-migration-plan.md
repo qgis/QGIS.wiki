@@ -1,8 +1,12 @@
 # QGIS Development platform migration plan
 
-NOTE : this is an ongoing work and will need approval once it is done. Do not take it as a fixed plan. Contributions welcome, please get in touch if you want to participate.
+This is an ongoing work and will need approval once it is done. Do not take it as a fixed plan. Contributions welcome, please get in touch if you want to participate.
+
+Edit 2018-06-05 : This migration plan is in _no way_ related to the recent news that Microsoft buys GitHub. This plan has been drafted way before, and is based on feature analysis and is originally triggered by the intention to migrate from Redmine to another issue tracker.
 
 This draft takes Gitlab as a target.
+
+The CI part is not touched in this plan, as a GitHub mirror of the code would be kept to be able to trigger Travis build and CI. Full CI migration to GitLab would be interesting but is not on the critical path and can be worked on later.
 
 ## Requirements
 
