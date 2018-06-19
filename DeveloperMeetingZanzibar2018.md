@@ -150,6 +150,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **11** | Bo Victor Thomsen| 2018-08-24 | TBD | TBD | TBD | Already booked another hotel| DK |  |  | bvt@lifa.dk|
 | **12** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
 | **13** | Régis Haubourg | 2018-08-23 | TBD | TBD | TBD | Will book another hotel| FR |  |  | regis dot haubourg at oslandia.com|
+| **14** | Andreas Neumann | 2018-08-23 | TBD | 2018-08-26 | TBD | MaruMaru | CH |  |  | a dot neumann at carto dot net|
 
 ## Mentor streams
 
