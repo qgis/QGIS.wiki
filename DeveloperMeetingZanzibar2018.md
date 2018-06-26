@@ -68,6 +68,9 @@ If you want to stay at the hotel send your reservation to the hotel through the 
 
 **Other hotels nearby Maru Maru in Stone Town:**
 
+Some attendees will also be staying here: [Beyt-al-salaam Boutique Hotel](http://beytalsalaam.com/) which is near to the Maru Maru but likely cheaper.
+
+
 There are many other accommodation options - try AirBNB or just google searching - there will be cheaper places nearby.
 
 ## Dining
