@@ -141,14 +141,14 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Tim Sutton | TBC | TBC  |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
-| **2** | Paolo Cavallini| TBD | TBD | TBD | TBD | room | IT |  |  | cavallini@faunalia.it |
+| **2** | Paolo Cavallini| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | cavallini@faunalia.it |
 | **3** | Marco Bernasocchi| TBD | TBD | TBD | TBD | room | CH |  |  | marco@opengis.ch |
 | **4** | Matthias Kuhn| TBD | TBD | TBD | TBD | room | CH |  |  | matthias@opengis.ch |
 | **5** | Mario Baranzini| TBD | TBD | TBD | TBD | room | CH |  |  | mario@opengis.ch |
 | **6** | Denis Rouzaud | TBD | TBD | TBD | TBD | room | CH |  |  | denis@opengis.ch |
 | **7** | Shiva Reddy Koti| TBD | TBD | TBD | TBD | room | IN |  |  | kotishiva@gmail.com|
 | **8** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
-| **9** | Matteo Ghetta| TBD | TBD | TBD | TBD | room | IT |  |  | matteo.ghetta@faunalia.eu |
+| **9** | Matteo Ghetta| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | matteo.ghetta@faunalia.eu |
 | **10** | Lene Fischer| 2018-08-24 | TBD | TBD | TBD | Zanzibar Serena Hotel | DK |  |  | lfi@ign.ku.dk |
 | **11** | Bo Victor Thomsen| 2018-08-24 | TBD | TBD | TBD | Zanzibar Serena Hotel | DK |  |  | bvt@lifa.dk|
 | **12** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
