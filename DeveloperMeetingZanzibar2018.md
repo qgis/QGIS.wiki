@@ -218,7 +218,7 @@ This is a mentored walk through of the entire process of creating and running te
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Tim Sutton | tim@qgis.org |
-| 2 | | |
+| 2 | Marco Bernasocchi | marco@qgis.org |
 
 ### The QGIS organization and how to become part of it
 
@@ -231,7 +231,8 @@ This is a presentation of the organization structure and different tasks within 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Tim Sutton | tim@qgis.org
-|2 | Shiva Reddy Koti | kotishiva@gmail.com
+| 2 | Shiva Reddy Koti | kotishiva@gmail.com
+| 3 | Marco Bernasocchi | marco@qgis.org 
 
 ## Individual Preparation 
 
