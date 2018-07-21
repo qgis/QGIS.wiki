@@ -146,14 +146,13 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **4** | Matthias Kuhn| 19.08 | 06:00 | 03.09 | 22:20 | Beyt al Salaam | CH |  |  | matthias@opengis.ch |
 | **5** | Mario Baranzini| 19.08 | 06:00 | 04.09 | 22:20 | Beyt al Salaam | CH |  |  | mario@opengis.ch |
 | **6** | Denis Rouzaud | 19.08 | 06:00 | 02.09 | 22:20 | Beyt al Salaam | CH |  |  | denis@opengis.ch |
-| **7** | Shiva Reddy Koti| TBD | TBD | TBD | TBD | room | IN |  |  | kotishiva@gmail.com|
-| **8** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
-| **9** | Matteo Ghetta| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | matteo.ghetta@faunalia.eu |
-| **10** | Lene Fischer| 2018-08-24 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | lfi@ign.ku.dk |
-| **11** | Bo Victor Thomsen| 2018-08-24 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | bvt@lifa.dk|
-| **12** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
-| **13** | Régis Haubourg | 2018-08-23 | TBD | TBD | TBD | Forohdani Park Hotel (already booked)| FR | My wife will be there |  | regis dot haubourg at oslandia.com|
-| **14** | Andreas Neumann | 2018-08-23 | TBD | 2018-08-26 | TBD | Beyt al Salaam (already booked) | CH |  |  | a dot neumann at carto dot net|
+| **7** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
+| **8** | Matteo Ghetta| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | matteo.ghetta@faunalia.eu |
+| **9** | Lene Fischer| 2018-08-24 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | lfi@ign.ku.dk |
+| **10** | Bo Victor Thomsen| 2018-08-24 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | bvt@lifa.dk|
+| **11** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
+| **12** | Régis Haubourg | 2018-08-23 | TBD | TBD | TBD | Forohdani Park Hotel (already booked)| FR | My wife will be there |  | regis dot haubourg at oslandia.com|
+| **13** | Andreas Neumann | 2018-08-23 | TBD | 2018-08-26 | TBD | Beyt al Salaam (already booked) | CH |  |  | a dot neumann at carto dot net|
 
 ## Mentor streams
 
@@ -169,7 +168,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Shiva Reddy Koti |kotishiva@gmail.com|
+
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -182,7 +181,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Shiva Reddy Koti | kotishiva@gmail.com |
+
 
 ### Reporting and validating bug reports
 
@@ -194,7 +193,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Shiva Reddy Koti |kotishiva@gmail.com  |
+
 
 ### Writing tests for QGIS
 
@@ -206,7 +205,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Shiva Reddy Koti| kotishiva@gmail.com|
+
 
 
 ### QGIS Certification Birds of a Feather
@@ -231,8 +230,7 @@ This is a presentation of the organization structure and different tasks within 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Tim Sutton | tim@qgis.org
-| 2 | Shiva Reddy Koti | kotishiva@gmail.com
-| 3 | Marco Bernasocchi | marco@qgis.org 
+| 2 | Marco Bernasocchi | marco@qgis.org 
 
 ## Individual Preparation 
 
