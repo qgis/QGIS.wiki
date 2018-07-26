@@ -153,6 +153,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **11** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
 | **12** | Régis Haubourg | 2018-08-22 | 18:00 | 2018-08-29 | 8:00 | Forohdani Park Hotel (already booked)| FR | My wife will be there |  | regis dot haubourg at oslandia.com|
 | **13** | Andreas Neumann | 2018-08-23 | TBD | 2018-08-26 | TBD | Beyt al Salaam (already booked) | CH |  |  | a dot neumann at carto dot net|
+| **14** | Admire Nyakudya | 2018-08-20 | 19:10 | 2018-08-26 | 14:50 | Beyt al Salaam (already booked) | ZIM |  |  | admire@kartoza.com|
 
 ## Mentor streams
 
