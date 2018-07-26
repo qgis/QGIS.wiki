@@ -151,7 +151,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **9** | Lene Fischer| 2018-08-23 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | lfi@ign.ku.dk |
 | **10** | Bo Victor Thomsen| 2018-08-23 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | bvt@lifa.dk|
 | **11** | Martin Isenburg | 2018-08-23 | TBD | TBD | TBD | Already booked another hotel| DE |  | Food: No plastic/styrofoam | martin@rapidlasso.com|
-| **12** | Régis Haubourg | 2018-08-23 | TBD | TBD | TBD | Forohdani Park Hotel (already booked)| FR | My wife will be there |  | regis dot haubourg at oslandia.com|
+| **12** | Régis Haubourg | 2018-08-22 | 18:00 | 2018-08-29 | 8:00 | Forohdani Park Hotel (already booked)| FR | My wife will be there |  | regis dot haubourg at oslandia.com|
 | **13** | Andreas Neumann | 2018-08-23 | TBD | 2018-08-26 | TBD | Beyt al Salaam (already booked) | CH |  |  | a dot neumann at carto dot net|
 
 ## Mentor streams
