@@ -142,10 +142,10 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Tim Sutton | 2018-08-21 | TBC  |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
 | **2** | Paolo Cavallini| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | cavallini@faunalia.it |
-| **3** | Marco Bernasocchi| 21.09 | 07:50 | 04.09 | 03:25 | Beyt al Salaam | CH |  |  | marco@opengis.ch |
-| **4** | Matthias Kuhn| 19.08 | 06:00 | 03.09 | 22:20 | Beyt al Salaam | CH |  |  | matthias@opengis.ch |
-| **5** | Mario Baranzini| 19.08 | 06:00 | 04.09 | 22:20 | Beyt al Salaam | CH |  |  | mario@opengis.ch |
-| **6** | Denis Rouzaud | 19.08 | 06:00 | 02.09 | 22:20 | Beyt al Salaam | CH |  |  | denis@opengis.ch |
+| **3** | Marco Bernasocchi| 21.09 | 07:50 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | marco@opengis.ch |
+| **4** | Matthias Kuhn| 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | matthias@opengis.ch |
+| **5** | Mario Baranzini| 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | mario@opengis.ch |
+| **6** | Denis Rouzaud | 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | denis@opengis.ch |
 | **7** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
 | **8** | Matteo Ghetta| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | matteo.ghetta@faunalia.eu |
 | **9** | Lene Fischer| 2018-08-23 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | lfi@ign.ku.dk |
