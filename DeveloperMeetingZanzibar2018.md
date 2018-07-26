@@ -146,7 +146,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 | **4** | Matthias Kuhn| 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | matthias@opengis.ch |
 | **5** | Mario Baranzini| 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | mario@opengis.ch |
 | **6** | Denis Rouzaud | 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | denis@opengis.ch |
-| **7** | Jorge Gustavo | 2018-08-24 | TBD | 2018-08-26 | TBD | Already booked another hotel | PT |  |  | jgr@geomaster.pt |
+| **7** | Jorge Gustavo | 2018-08-24 | 11:00 | 2018-08-28 | afternoon, boat to Dar | Mahali Zanzibar | PT |  |  | jgr@geomaster.pt |
 | **8** | Matteo Ghetta| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | matteo.ghetta@faunalia.eu |
 | **9** | Lene Fischer| 2018-08-23 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | lfi@ign.ku.dk |
 | **10** | Bo Victor Thomsen| 2018-08-23 |  | 2018-08-27 |  | Zanzibar Serena Hotel | DK |  |  | bvt@lifa.dk|
