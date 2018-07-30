@@ -127,7 +127,9 @@ Zanzibar has it own international [airport](https://en.wikipedia.org/wiki/Abeid_
 
 ## Topics 
 
-* 
+* Régis Haubourg : State of QGIS server performances and OGC compliance monitored using continuous integration 
+A short talk to speak about what falls now in tests.qgis.org about performance and OGC testing. I'd like to work in injecting new tests cases (data and scenarios) for performance testing during the hackfest. Please join if interested!  
+
 * 
 
 ## Participation
