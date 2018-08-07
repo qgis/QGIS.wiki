@@ -39,6 +39,7 @@ Yves Barthelemy, yvesbarthelemy@gmail.com
 ## Sponsors
 
 * QGIS.ORG
+* LIFA https://www.lifa.dk/
 * Sponsors needed - please contact Lene Fischer lfi@ign.ku.dk
 
 ## Program
