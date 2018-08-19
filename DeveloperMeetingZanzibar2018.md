@@ -143,7 +143,7 @@ Deadline for application 2 weeks before the event. Use this [form](https://goo.g
 
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **1** | Tim Sutton | 2018-08-21 | TBC  |TBD| - | TBD | ZA | - | Food: Vegetarian | tim@kartoza.com |
+| **1** | Tim Sutton | 2018-08-21 | Flight JE926 - 11h35  |26.08| 13h00 | Beyt al Salaam | ZA | - | Food: Vegetarian | tim@kartoza.com |
 | **2** | Paolo Cavallini| 2018-08-23 | TBD | 2018-08-27 | TBD | Beyt al Salaam (already booked) | IT |  |  | cavallini@faunalia.it |
 | **3** | Marco Bernasocchi| 21.09 | 07:50 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | marco@opengis.ch |
 | **4** | Matthias Kuhn| 19.08 | 06:00 | 26.08 | afternoon, boat to Dar | Beyt al Salaam | CH |  |  | matthias@opengis.ch |
