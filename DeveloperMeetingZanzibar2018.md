@@ -1,5 +1,23 @@
 # 21st Developer Meeting in Zanzibar
 
+
+## Quick overview of the schedule:
+
+
+From the table below it seems most will only actively participate from the 23rd. Unless there is a massive increase in the number of attendees, we plan to organise the logistics as follows:
+
+* 22nd - those that are already in Zanzibar we will hang out in the lounge at Beyt-al-salaam hotel
+* 23rd, 24th - we will meet in the conference room at Maru Maru hotel
+* 25th - we will meet at the university campus - and the day will include a talk open to students about the QGIS project.
+* 26th - we will meet again at the Maru Maru hotel. Those taking the ferry to Dar will need to be at the ferry station by max 2.30pm (a bit earlier is advised). Make sure you are already checked out of your hotel in the morning.
+
+If you need need any help while you are in Zanzibar , please contact Yves Barthelemy  (cell no +255 778 364437 or yvesbarthelemy@gmail.com). Yves will be on site from 21st August.
+
+Whether or not you are attending the event, we are looking for sponsors for the event to cover meals etc. If you are able to sponsor it please contact Lene Fischer at lfi@ign.ku.dk.
+
+Looking forward to seeing you in Zanzibar!
+
+
 ## What is a developer meeting?
 
 A QGIS Developer Meeting is a volunteer-driven event where contributors to the QGIS project from around the world get together in a common space - usually a university campus. The event is normally three days in duration and we hold two such events each year. During these events, contributors to the QGIS project take the opportunity to plan their work, hold face-to-face discussions and present new improvements to the QGIS project that they have been working on. 
