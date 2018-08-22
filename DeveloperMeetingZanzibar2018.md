@@ -242,6 +242,7 @@ This is a mentored walk through of the entire process of creating and running te
 | - | --- | --- |
 | 1 | Tim Sutton | tim@qgis.org |
 | 2 | Marco Bernasocchi | marco@qgis.org |
+| 3 | Kurt Menke | kurt@birdseyeviewgis.com |
 
 ### The QGIS organization and how to become part of it
 
