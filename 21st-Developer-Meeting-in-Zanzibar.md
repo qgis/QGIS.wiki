@@ -7,8 +7,7 @@
 From the table below it seems most will only actively participate from the 23rd. Unless there is a massive increase in the number of attendees, we plan to organise the logistics as follows:
 
 * 22nd - those that are already in Zanzibar we will hang out in the lounge at Beyt-al-salaam hotel
-* 23rd, 24th - we will meet in the conference room at Maru Maru hotel
-* 25th - we will meet at the university campus - and the day will include a talk open to students about the QGIS project.
+* 23rd, 24th, 25th - we will meet in the conference room at Maru Maru hotel
 * 26th - we will meet again at the Maru Maru hotel. Those taking the ferry to Dar will need to be at the ferry station by max 2.30pm (a bit earlier is advised). Make sure you are already checked out of your hotel in the morning.
 
 If you need need any help while you are in Zanzibar , please contact Yves Barthelemy  (cell no +255 778 364437 or yvesbarthelemy@gmail.com). Yves will be on site from 21st August.
