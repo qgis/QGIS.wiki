@@ -18,7 +18,10 @@ Older event wiki pages have removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-22 | A Coruña | TBC| [A Coruña 2019](https://github.com/qgis/QGIS/wiki/DeveloperMeetingSpain2019)
+25 | Nødebo| 8. August- 23. August 2020|https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark 
+24 | TBD | TBC| 
+23 | Bukarest | TBC| https://github.com/qgis/QGIS/wiki/23rd-Developer-Meeting-in-Bukarest)
+22 | A Coruña | TBC| [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain)
 21 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
 20 | Madeira | 21-25 Feb 2018| [Madeira 2018](https://github.com/qgis/QGIS/wiki/DeveloperMeetingMadeira2018)
 19 | Nødebo |2-11 August 2017| [Nødebo 2017](19th-QGIS-Developer-Meeting-and-3rd-User-conference-in-Nødebo,-August-2-11-2017)
