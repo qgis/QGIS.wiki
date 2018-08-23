@@ -155,8 +155,7 @@ This is a presentation of the organization structure and different tasks within 
 
 ## Individual Preparation 
 
-* Bring your own computer (and power supply!). Power socket etc. details [here](https://www.africaguide.com/country/zanzibar/info.htm)
-
+* Bring your own computer (and power supply!). Power socket etc. details
 
 ## Run/Walk/Bike/Swim/Paddle
 
