@@ -18,19 +18,41 @@ Older event wiki pages have removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-25 | Nødebo| 8. August- 23. August 2020|[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)
-24 | TBD | TBC| 
-23 | Bukarest | TBC| [Bukarest 2019](https://github.com/qgis/QGIS/wiki/23rd-Developer-Meeting-in-Bukarest)
-22 | A Coruña | TBC| [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain)
-21 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
-20 | Madeira | 21-25 Feb 2018| [Madeira 2018](https://github.com/qgis/QGIS/wiki/DeveloperMeetingMadeira2018)
-19 | Nødebo |2-11 August 2017| [Nødebo 2017](19th-QGIS-Developer-Meeting-and-3rd-User-conference-in-Nødebo,-August-2-11-2017)
-18 | Essen | 29 April - May 1 2017 | [Essen 2017](QGIS-Developer-Meeting---Essen-April-2017)
-17 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
+24 | Nødebo| 8. August- 23. August 2020|[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)
+23 | TBD | TBC| 
+22 | Bukarest | 2019 in parallel to 2019.FOSS4g.org| [Bukarest 2019](https://github.com/qgis/QGIS/wiki/23rd-Developer-Meeting-in-Bukarest)
+21 | A Coruña | Provisionally March 2019 | [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain)
+20 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
+19 | Madeira | 21-25 Feb 2018| [Madeira 2018](https://github.com/qgis/QGIS/wiki/DeveloperMeetingMadeira2018)
+18 | Nødebo 2 |2-11 August 2017| [Nødebo 2017](19th-QGIS-Developer-Meeting-and-3rd-User-conference-in-Nødebo,-August-2-11-2017)
+17 | Essen 3 | 29 April - May 1 2017 | [Essen 2017](QGIS-Developer-Meeting---Essen-April-2017)
 16 | Bonn | 21-23 August 2016 | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+15 |  Girona  | | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+14 |  Las Palmas  | | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+13 | Nødebo |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+12 | Essen 2 |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+11 | Vienna 2 |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+10 | Brighton |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+9 | Valmiera |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+8 | Essen |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+7 | Lyon |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+6 | Zürich |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+5 | Lisboa |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+4 | Wrocław |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+3 | Pisa |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+2 | Vienna  |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+1 | Hannover |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+0 | Karlsruhe |  | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
+
 
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
 * Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
+
+Auxillary Hackfest # | Venue | Date | Page
+---------- | ----- | ---- | -----
+1 | Noosa (AU) | ~11 May 2017 | [Noosa 2017](https://nyalldawson.net/2017/05/the-inaugural-qgis-australia-hackfest-noosa-2017/)
+1 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
+
 
 ### PSC Meeting Minutes
 
