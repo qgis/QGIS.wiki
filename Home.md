@@ -18,8 +18,9 @@ Older event wiki pages have removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
+25 | Davis (CA) - to be confirmed | spring 2020 | 
 24 | Nødebo| 8. August- 23. August 2020|[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)
-23 | TBD | TBC| 
+23 | Switzerland | spring 2020 | 
 22 | Bucharest | 2019 in parallel to 2019.FOSS4g.org| [Bukarest 2019](https://github.com/qgis/QGIS/wiki/23rd-Developer-Meeting-in-Bukarest)
 21 | A Coruña | Provisionally March 2019 | [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain)
 20 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
