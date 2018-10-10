@@ -7,7 +7,7 @@ In QGIS 3, GeoPackage is much more present. Avoid creating shapefile in your plu
 Note that you can easily provide one version for QGIS 2 and QGIS 3 at the same time. Fill you metadata.txt correctly with `qgisMinimumVersion` and `qgisMaximumVersion`. The plugin manager will automatically ship the highest version based on the QGIS version.
 
 ## Plugin location on file system
-While in QGIS 2, plugins where located in your home directory in a `.qgis2/python/plugins`. In QGIS 3, this folder is now in a specific QGIS profile. You can find this folder by going to `Settings` -> `User profiles` -> `Open Active Profile folder`. You will find `python/plugins`.
+While in QGIS 2, plugins were located in your home directory in the `.qgis2/python/plugins` folder. In QGIS 3, this folder is now in a specific QGIS profile. You can find this folder by going to `Settings` -> `User profiles` -> `Open Active Profile folder`. You will find `python/plugins`.
 
 ## Minimal info
 
