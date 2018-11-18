@@ -88,7 +88,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  ||
+| 1 | Shiva Reddy Koti | kotishiva@gmail.com|
 
 
 ### Making your first Pull Request to QGIS Documentation
@@ -125,7 +125,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | | |
+| 1 | Shiva Reddy Koti|kotishiva@gmail.com |
 
 
 ### QGIS Certification Birds of a Feather
@@ -149,7 +149,7 @@ This is a presentation of the organization structure and different tasks within 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | ---| ---
+| 1 | Shiva Reddy Koti| kotishiva@gmail.com|
 
 ## Individual Preparation 
 
