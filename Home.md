@@ -61,6 +61,7 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2018**
 
+* [November 2018](https://docs.google.com/document/d/1XiIQ3Ep-ZGhbc73LA3-eQZteqJ6TfTIBqot48G2VmV0/edit?usp=sharing)
 * [October 2018](https://docs.google.com/document/d/17Lnlx5O9ExwDN5pHx7aOdq9Wl1JYln6p2KFVOcKWioo/edit?usp=sharing)
 * [September 2018](https://docs.google.com/document/d/1wcx1ioYj9kEHQKoNPO95acJPrabkZbeTaOj0GNQ4zI8/edit?usp=sharing)
 * [August 2018](https://docs.google.com/document/d/1P6-3SP_EYHlgo3kvPJQ_sXoFvF6jA91LUiJ45AY6Tfs/edit?usp=sharing)
