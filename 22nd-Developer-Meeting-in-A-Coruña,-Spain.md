@@ -26,7 +26,6 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Organizers:
 
 * Luigi Pirelli luipir@gmail.com 
-* Tim Sutton, tim@qgis.org
 
 (more to be added)
 
@@ -97,7 +96,9 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **1** |  | TBC | TBC  |TBD| - | TBD | ZA | - | Food:  |  |
+| **1** | Francisco Pérez Sampayo |  |  |  |  |  | Spain |  | Food: | fpsampayo [at] gmail [dot] com |
+| **1** | Luigi Pirelli |  |  |  |  |  | Spain |  | Food: | luipir [at] gmail [dot] com |
+| **Last** |  | TBC | TBC  |TBD| - | TBD | ZA | - | Food:  |  |
 
 ## Mentor streams
 
