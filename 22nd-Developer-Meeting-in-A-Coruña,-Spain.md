@@ -32,7 +32,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Contact
 
-* General Info userconf2019@qgis.es
+* **General Info userconf2019@qgis.es**
 * Luigi Pirelli luipir@gmail.com
 
 
@@ -69,11 +69,11 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 There are 3 airports in Galicia:
 
-|Name|Code|Web|
-|-|-|-|
-|Lavacolla|**SCQ**|[link](http://www.aena.es/es/aeropuerto-santiago/index.html)|
-|Alvedro|**LCG**|[link](http://www.aena.es/es/aeropuerto-a-coruna/index.html)|
-|Peinador|**VGO**|[link](http://www.aena.es/es/aeropuerto-vigo/index.html)|
+|Name|Code|Web|OpenStreetMap|
+|-|-|-|-|
+|Lavacolla|**SCQ**|[link](http://www.aena.es/es/aeropuerto-santiago/index.html)|[OSM](https://www.openstreetmap.org/?mlat=42.89188&mlon=-8.42091#map=17/42.89188/-8.42091)|
+|Alvedro|**LCG**|[link](http://www.aena.es/es/aeropuerto-a-coruna/index.html)|[OSM](https://www.openstreetmap.org/?mlat=43.30222&mlon=-8.38145#map=18/43.30222/-8.38145)|
+|Peinador|**VGO**|[link](http://www.aena.es/es/aeropuerto-vigo/index.html)|[OSM](https://www.openstreetmap.org/?mlat=42.22521&mlon=-8.63271#map=17/42.22521/-8.63271)|
 
 ## Topics 
 
@@ -131,9 +131,6 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 
 ## FAQ 
 
-*
-*
-
-* Contact Luigi Pirellu luipir@gmail.com General mail info userconf2019@qgis.es
+* General mail info **userconf2019@qgis.es**
 
 ## About the area
