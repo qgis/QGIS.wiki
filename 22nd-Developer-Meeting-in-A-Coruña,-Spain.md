@@ -100,8 +100,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Francisco Pérez Sampayo |  |  |  |  |  | Spain |  | Food: | fpsampayo [at] gmail [dot] com |
 | **2** | Luigi Pirelli |  |  |  |  |  | Spain |  | Food: | luipir [at] gmail [dot] com |
-| **3** | Raymond Nijssen | 4/3 |  | 11/3 |  | Hotel Hesperia Finisterre | Netherlands |  | Food: | r [dot] nijssen 
-[at] terglobo [dot] nl |
+| **3** | Raymond Nijssen | 4/3 |  | 11/3 |  | Hotel Hesperia Finisterre | Netherlands |  | Food: | r [dot] nijssen [at] terglobo [dot] nl |
 | **4** | Richard Duivenvoorde | 4/3 |  | 11/3 |  | Hotel Hesperia Finisterre | Netherlands |  | Food: | richard [at] duif [dot] nl |
 | **Last** |  | TBC | TBC  |TBD| - | TBD | ZA | - | Food:  |  |
 
