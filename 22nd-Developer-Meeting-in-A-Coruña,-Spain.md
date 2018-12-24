@@ -103,6 +103,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **3** | Raymond Nijssen | 4/3 |  | 11/3 |  | Hotel Hesperia Finisterre | Netherlands |  | Food: | r [dot] nijssen [at] terglobo [dot] nl |
 | **4** | Richard Duivenvoorde | 4/3 |  | 11/3 |  | Hotel Hesperia Finisterre | Netherlands |  | Food: | richard [at] duif [dot] nl |
 | **5** | Lene Fischer| 3/3 |  | 10/3 |  | TBD | Denmark |  | Yes please ;-) | lfi@ign.ku.dk |
+| **6** | Hans van der Kwast |  |  |  |  |  | Netherlands |  | Food: | h [dot] vanderkwast [at] un-ihe [dot] org |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
