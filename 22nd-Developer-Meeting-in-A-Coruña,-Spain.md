@@ -105,6 +105,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **5** | Lene Fischer| 3/3 |  | 10/3 |  | TBD | Denmark |  | Yes please ;-) | lfi@ign.ku.dk |
 | **6** | Hans van der Kwast |  |  |  |  |  | Netherlands |  | Food: | h [dot] vanderkwast [at] un-ihe [dot] org |
 | **7** | Rosa Aguilar       | 5/3 |  |10/3  |  | TBD | Netherlands |  | Food: | r [dot] m [dot] aguilardearchila [at] utwente [dot] nl |
+| **8** | Carlos López Quintanilla       | 3/3 |  |10/3  |  | TBD | Catalonia |  | Food: | carlos.lopez@psig.es |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
