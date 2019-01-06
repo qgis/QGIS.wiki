@@ -109,6 +109,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **9** | Paolo Cavallini       | TBD |  |TBD  |  | TBD | Italy |  | Food: | cavallini@faunalia.it |
 | **10** | Alessandro Pasotti       | TBD |  |TBD  |  | TBD | Italy |  | Food: | elpaso@itopen.it |
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
+| **12** | Mario Baranzini | TBD | | TBD | | TBD | Switzerland | | | mario@opengis.ch |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
