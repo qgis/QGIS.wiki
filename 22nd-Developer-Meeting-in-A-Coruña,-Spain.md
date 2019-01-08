@@ -117,10 +117,6 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
-| # | Name|Email|
-| --- | ---  | ---  |
-| 1 | Áron Gergely  | ag [at] geoinformation [dot] nl |
-
 ### Expression editor autocompletion improvements
 
 The QGIS Expression builder offers [autocompletion support since QGIS 3.4](http://changelog.qgis.org/en/qgis/version/3.4-LTR/#code-completion-for-expression-builder). This vastly increases productivity while working with the expression editor.
