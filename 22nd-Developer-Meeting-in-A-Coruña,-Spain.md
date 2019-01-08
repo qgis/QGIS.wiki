@@ -110,11 +110,16 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **10** | Alessandro Pasotti       | TBD |  |TBD  |  | TBD | Italy |  | Food: | elpaso@itopen.it |
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
 | **12** | Mario Baranzini | TBD | | TBD | | TBD | Switzerland | | | mario@opengis.ch |
+| **13** | Áron Gergely | TBD | | TBD | | TBD | Hungary | | | ag [at] geoinformation [dot] nl |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+
+| # | Name|Email|
+| --- | ---  | ---  |
+| 1 | Áron Gergely  | ag [at] geoinformation [dot] nl |
 
 ### Expression editor autocompletion improvements
 
