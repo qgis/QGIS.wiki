@@ -40,9 +40,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Venue
 
-* User conference still in progress
-* Hackmeeting on [Domus](http://www.coruna.gal/mc2/es/domus?argIdioma=es)
-
+* User Conference and workshops on [Agora](https://www.coruna.gal/agora/es/servicios/teatro-auditorio) [OSM](https://www.openstreetmap.org/search?query=agora%20coru%C3%B1a#map=18/43.36323/-8.42648)
+* Hackmeeting on [Domus](http://www.coruna.gal/mc2/es/domus?argIdioma=es) [OSM](https://www.openstreetmap.org/search?query=domus%20coru%C3%B1a#map=19/43.37761/-8.40650)
 
 ## Sponsors
 
@@ -51,15 +50,22 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [Concello e A Coruña](https://www.coruna.gal)
 * Sponsors needed!
 
+
 ## Program
 
-* Still in progress
+* UserConference web page: [2019.qgis.es](http://2019.qgis.es)
 
 
 ## Accommodation
 
-* Coming soon!
+We weren't able to find convenient collective agreement with hotels. Our suggestion is to book using the common web platforms. The nearest Hotel to Domus is:
 
+* [Melia Maria Pita](https://www.booking.com/hotel/es/meliamariapita.html?aid=303948;label=La-Coruna-sIqqtSQ3MPHP2UpuzThr_gS182956401344%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap1t1%3Aneg%3Afi%3Atikwd-301580158061%3Alp20280%3Ali%3Adec%3Adm;sid=6b0eaf15432de1f43dfcb54515b7f544;atlas_src=sr_iw_title;dist=0;group_adults=2;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&)
+
+but any other hotel is suitable. Anything is near and safe in A Coruña.
+Others has already booked to:
+
+* [Hotel Esperia Finisterre](https://www.booking.com/hotel/es/hesperiafinisterre.html?aid=303948;label=La-Coruna-sIqqtSQ3MPHP2UpuzThr_gS182956401344%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap1t1%3Aneg%3Afi%3Atikwd-301580158061%3Alp20280%3Ali%3Adec%3Adm;sid=6b0eaf15432de1f43dfcb54515b7f544;atlas_src=sr_iw_btn;dist=0;group_adults=2;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&)
 
 ## Dining
 
