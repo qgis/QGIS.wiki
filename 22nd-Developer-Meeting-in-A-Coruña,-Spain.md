@@ -1,8 +1,6 @@
 # 22nd Developer Meeting in A Coruña, Spain
 
-## International QGIS User Conference|Name|Code|Web|OpenStreetMap|
-|-|-|-|-|
-
+## International QGIS User Conference
 
 Link to official page http://2019.qgis.es/
 
