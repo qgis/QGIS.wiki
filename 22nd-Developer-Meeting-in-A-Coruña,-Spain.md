@@ -91,6 +91,8 @@ From Peinador (Vigo) it's necessary to go to train or bus station to change and 
 
 Another international airport is:
 
+|Name|Code|Web|OpenStreetMap|
+|-|-|-|-|
 |Oporto|**OPO**|[link](https://www.openstreetmap.org/search?query=oporto%20airport#map=17/-37.67183/144.84936)|
 
 
