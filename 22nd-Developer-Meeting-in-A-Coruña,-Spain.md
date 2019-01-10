@@ -1,6 +1,8 @@
 # 22nd Developer Meeting in A Coruña, Spain
 
-## International QGIS User Conference
+## International QGIS User Conference|Name|Code|Web|OpenStreetMap|
+|-|-|-|-|
+
 
 Link to official page http://2019.qgis.es/
 
@@ -93,7 +95,7 @@ Another international airport is:
 
 |Name|Code|Web|OpenStreetMap|
 |-|-|-|-|
-|Oporto|**OPO**|[link](https://www.openstreetmap.org/search?query=oporto%20airport#map=17/-37.67183/144.84936)|
+|Oporto|**OPO**|[link](https://www.ana.pt/en/opo/departures)|[OSM](https://www.openstreetmap.org/search?query=oporto%20airport#map=17/-37.67183/144.84936)|
 
 
 ### By Train
