@@ -111,6 +111,9 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
 | **12** | Mario Baranzini | TBD | | TBD | | TBD | Switzerland | | | mario@opengis.ch |
 | **13** | Áron Gergely | TBD | | TBD | | TBD | Hungary | | | ag [at] geoinformation [dot] nl |
+| **14** | Martin Dobias | 5/3 | | 10/3 | | TBD | Slovakia | | | martin.dobias [at] lutraconsulting.co.uk |
+| **15** | Peter Petrik | 5/3 | | 10/3 | | TBD | Slovakia | | | peter.petrik [at] lutraconsulting.co.uk |
+| **16** | Radek Pasiok | 5/3 | | 10/3 | | TBD | Poland | | | radek.pasiok [at] lutraconsulting.co.uk |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
