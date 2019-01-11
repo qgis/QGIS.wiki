@@ -32,6 +32,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * Carlos López Quintanilla carlos.psig@gmail.com
 * Carmen Díez Sanmartín carmen10maica@gmail.com
 * Francisco Raga López franka1986@gmail.com
+* David Fernández Arango davidfernandezarango@hotmail.com
 
 (more to be added)
 
