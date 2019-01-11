@@ -168,7 +168,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **16** | Radek Pasiok | 5/3 | | 10/3 | | TBD | Poland | | | radek.pasiok [at] lutraconsulting.co.uk |
 | **17** | William Roper | TBD | | 10/3 | | TBD | Catalonia | | | roper.william [at] gmail.com |
 | **18** | Matteo Ghetta | TBD | | TBD | | TBD | Italy | | | matteo.ghetta [at] gmail.com |
-| **19** | Carmen Díez | 5/3 |  | 7/3 |  |  | Spain |  | Food: | carmen10maica[at] gmail [dot] com |
+| **19** | Carmen Díez | 5/3 |  | 7/3 |  | TBD | Spain |  |  | carmen10maica@gmail.com |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
