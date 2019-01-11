@@ -28,6 +28,10 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Organizers:
 
 * Luigi Pirelli luipir@gmail.com 
+* Francisco Pérez Sampayo fpsampayo@gmail.com
+* Carlos López Quintanilla carlos.psig@gmail.com
+* Carmen Díez Sanmartín carmen10maica@gmail.com
+* Francisco Raga López franka1986@gmail.com
 
 (more to be added)
 
