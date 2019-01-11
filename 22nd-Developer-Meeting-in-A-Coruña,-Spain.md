@@ -52,6 +52,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * QGIS.ORG
 * [qgis.es](http://qgis.es)
 * [Concello e A Coruña](https://www.coruna.gal)
+* [Lutra Consulting](http://www.lutraconsulting.co.uk)
+* [ServiGIS](http://www.servigis.com/)
 * Sponsors needed!
 
 
