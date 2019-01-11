@@ -142,6 +142,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **15** | Peter Petrik | 5/3 | | 10/3 | | TBD | Slovakia | | | peter.petrik [at] lutraconsulting.co.uk |
 | **16** | Radek Pasiok | 5/3 | | 10/3 | | TBD | Poland | | | radek.pasiok [at] lutraconsulting.co.uk |
 | **17** | William Roper | TBD | | 10/3 | | TBD | Catalonia | | | roper.william [at] gmail.com |
+| **18** | Matteo Ghetta | TBD | | TBD | | TBD | Italy | | | matteo.ghetta [at] gmail.com |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
