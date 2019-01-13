@@ -169,7 +169,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **17** | William Roper | TBD | | 10/3 | | TBD | Catalonia | | | roper.william [at] gmail.com |
 | **18** | Matteo Ghetta | TBD | | TBD | | TBD | Italy | | | matteo.ghetta [at] gmail.com |
 | **19** | Carmen Díez | 5/3 |  | 7/3 |  | TBD | Spain |  |  | carmen10maica@gmail.com |
-| **20** | Kurt Menke | 1/3 |  | 10/3 |  | TBD | USA |  |  | kurt@birdseyeviewgis.com |
+| **20** | Kurt Menke | 1/3 |  | 10/3 |  | AirBnB| USA |  |  | kurt@birdseyeviewgis.com |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
