@@ -170,7 +170,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **18** | Matteo Ghetta | TBD | | TBD | | TBD | Italy | | | matteo.ghetta [at] gmail.com |
 | **19** | Carmen Díez | 5/3 |  | 7/3 |  | TBD | Spain |  |  | carmen10maica@gmail.com |
 | **20** | Kurt Menke | 1/3 |  | 10/3 |  | AirBnB| USA |  |  | kurt@birdseyeviewgis.com |
-| **21** | Régis Haubourg | TBD |  |TBD |  | TBD | France |  |  | regis.haubourg@oslandia.com |
+| **21** | Régis Haubourg | 4/3  | 14:15 | 9/3 | 7:00 | TBD | France |  |  | regis.haubourg@oslandia.com |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
