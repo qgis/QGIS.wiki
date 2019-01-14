@@ -172,7 +172,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **20** | Kurt Menke | 1/3 |  | 10/3 |  | AirBnB| USA |  |  | kurt@birdseyeviewgis.com |
 | **21** | Régis Haubourg | 4/3  | 14:15 | 9/3 | 7:00 | [Hostal Alboran](https://www.booking.com/hotel/es/albora-n.fr.html?aid=939121;label=refer-UmFuZG9tSVYkc2RlIyh9YYr6LqscNregqsxO9aJgzp7kNYQstFE5cJkVX6hHQnNr5m2QkPm0vuuU-1UKrp8-lw;sid=ac443cbb522a162474271a9f78d51281;atlas_src=sr_iw_btn;checkin=2019-03-04;checkout=2019-03-09;dist=0;group_adults=1;group_children=0;no_rooms=1;room1=A;sb_price_type=total;type=total;ucfs=1&) | France |  |  | regis.haubourg@oslandia.com |
 | **22** | Arnaud Morvan | TBD | | TBD | | TBD | France | | | arnaud.morvan [at] camptocamp.com |
-| **23** | David Erill | TBD | | TBD | | TBD | France | | | daviderill79 [at] gmail.com |
+| **23** | David Erill | TBD | | TBD | | TBD | Catalonia | | | daviderill79 [at] gmail.com |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
