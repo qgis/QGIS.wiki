@@ -111,7 +111,7 @@ There are 3 airports in Galicia:
 |Alvedro|**LCG**|[link](http://www.aena.es/es/aeropuerto-a-coruna/index.html)|[OSM](https://www.openstreetmap.org/?mlat=43.30222&mlon=-8.38145#map=18/43.30222/-8.38145)|
 |Peinador|**VGO**|[link](http://www.aena.es/es/aeropuerto-vigo/index.html)|[OSM](https://www.openstreetmap.org/?mlat=42.22521&mlon=-8.63271#map=17/42.22521/-8.63271)|
 
-From Lavacolla airport (A Coruña) a direct and cheap bus is reach the city center stopping near central train station and bus station just at the beginning of the city center.
+From Lavacolla airport (A Coruña) a direct and cheap bus reach the city center stopping near central train station and bus station just at the beginning of the city center.
 
 From Alvedro international airport (Santiago de Compostela) it's necessary to go to train or bus station to change and reach A Coruña.
 
