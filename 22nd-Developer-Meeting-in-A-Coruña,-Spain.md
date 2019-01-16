@@ -57,7 +57,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [ServiGIS](http://www.servigis.com/)
 * [DotGis](http://www.dotgiscorp.com)
 * [Geographica](https://geographica.gs/es/)
-* [Geoinnova Formación](https://geoinnova.org/cursos/)
+* [Geoinnova](https://geoinnova.org)
 * Sponsors needed!
 
 
