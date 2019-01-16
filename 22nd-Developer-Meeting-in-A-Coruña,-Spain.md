@@ -141,6 +141,8 @@ See [Alsa](https://www.alsa.com/en/web/bus/home?gclid=CjwKCAiA99vhBRBnEiwAwpk-uA
 * Development
 * QGIS Desktop
 * QGIS Server
+* Statistics for Redmine issue tracker
+* Make documentation a requirement for new code
 
 
 ## Participation
