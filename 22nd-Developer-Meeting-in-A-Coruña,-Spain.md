@@ -143,6 +143,7 @@ See [Alsa](https://www.alsa.com/en/web/bus/home?gclid=CjwKCAiA99vhBRBnEiwAwpk-uA
 * QGIS Server
 * Statistics for Redmine issue tracker
 * Make documentation a requirement for new code
+* Make the python cookbook testable/runable 
 
 
 ## Participation
