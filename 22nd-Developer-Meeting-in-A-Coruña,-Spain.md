@@ -180,6 +180,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **22** | Arnaud Morvan | TBD | | TBD | | TBD | France | | | arnaud.morvan [at] camptocamp.com |
 | **23** | David Erill | TBD | | TBD | | TBD | Catalonia | | | daviderill79 [at] gmail.com |
 | **24** | Francisco Raga | 5/3 |  | 7/3 |  | TBD | Spain |  |  | franka1986@gmail.com |
+| **25** | Jorge Gustavo Rocha | TBD | | TBD | | TBD | Portugal | | | jgr@geomaster.pt |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
