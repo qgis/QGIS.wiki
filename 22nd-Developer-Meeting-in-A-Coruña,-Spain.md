@@ -165,7 +165,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **7** | Rosa Aguilar       | 5/3 |  |10/3  |  | TBD | Netherlands |  | Food: | r [dot] m [dot] aguilardearchila [at] utwente [dot] nl |
 | **8** | Carlos López Quintanilla       | 3/3 |  |10/3  |  | TBD | Catalonia |  | Food: | carlos.lopez@psig.es |
 | **9** | Paolo Cavallini       | TBD |  |TBD  |  | TBD | Italy |  | Food: | cavallini@faunalia.it |
-| **10** | Alessandro Pasotti       | TBD |  |TBD  |  | TBD | Italy |  | Food: | elpaso@itopen.it |
+| **10** | Alessandro Pasotti | 4/3 | Iberia 512 LCG - 13:00 | 10/3 | Iberia 513 LCG - 13:40 | Eurostars Ciudad de La Coruña | Italy |  | Food: | elpaso@itopen.it |
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
 | **12** | Mario Baranzini | TBD | | TBD | | TBD | Switzerland | | | mario@opengis.ch |
 | **13** | Áron Gergely | TBD | | TBD | | TBD | Hungary | | | ag [at] geoinformation [dot] nl |
