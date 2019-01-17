@@ -45,7 +45,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Venue
 
-* User Conference and workshops on [Agora](https://www.coruna.gal/agora/es/servicios/teatro-auditorio) [OSM](https://www.openstreetmap.org/search?query=agora%20coru%C3%B1a#map=18/43.36323/-8.42648)
+* User Conference and workshops on [E.T.S. Ingeniería de Caminos, Canales y Puertos](http://caminos.udc.es) [OSM](https://www.openstreetmap.org/?mlat=43.33348&mlon=-8.40961#map=19/43.33348/-8.40961)
 * Hackmeeting on [Domus](http://www.coruna.gal/mc2/es/domus?argIdioma=es) [OSM](https://www.openstreetmap.org/search?query=domus%20coru%C3%B1a#map=19/43.37761/-8.40650)
 
 ## Sponsors
