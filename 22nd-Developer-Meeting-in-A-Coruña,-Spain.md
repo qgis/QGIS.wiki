@@ -181,6 +181,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **23** | David Erill | TBD | | TBD | | TBD | Catalonia | | | daviderill79 [at] gmail.com |
 | **24** | Francisco Raga | 5/3 |  | 7/3 |  | TBD | Spain |  |  | franka1986@gmail.com |
 | **25** | Jorge Gustavo Rocha | TBD | | TBD | | TBD | Portugal | | | jgr@geomaster.pt |
+| **26** | Tudor Bărăscu | TBD | | TBD | | TBD | Romania | | | tudor.barascu [at] qtibia [dot] ro |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
