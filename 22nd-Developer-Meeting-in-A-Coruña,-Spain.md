@@ -225,6 +225,16 @@ In this stream, we will learn how we can migrate functions so they show up with 
 
 * Bring your own computer (and power supply!). Power socket etc. details
 
+# Amenities
+
+## Touristic walk (Managed by Municipality)
+
+A walk to discover the history of the city. **Not yet scheduled** but would be Friday afternoon (8th) or Saturday morning (9th).
+
+>| # | Name | Email |
+>| - | --- | --- |
+>| 1 |  ||
+
 ## Run/Walk/Bike/Swim/Paddle/Surf
 
 ### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
