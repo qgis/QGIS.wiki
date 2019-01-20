@@ -26,7 +26,7 @@
   * [Touristic walk (Managed by Municipality)](#touristic-walk-managed-by-municipality)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#runwalkbikeswimpaddlesurf)
     + [Surf season](#surf-season-managed-by-micho-garcia)
-  * [Sauna/Swimming Pools/SPAs](#sauna-swhimming-pools-spa)
+  * [Sauna/Swimming Pools/SPAs](#saunawhimming-poolsspa)
   * [Family facilities](#family-facilities)
     + [For children and babies](#for-children-and-babies)
       - [Bebetecas](#bebetecas)
@@ -278,7 +278,7 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 
 ### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
 
-## Sauna/Whimming Pools/SPA
+## Sauna/Whimming Pools/SPAs
 
 There are many public swimming pools with a low fee entrance. You should only check if opened during Carnival days. Usually all public services can be closed the day 5th.
 A private SPA service that have to be mentioned is the [Casa del Agua](https://termaria.es/). [Children](https://termaria.es/termaria-kids) older than three years old can enter only during weekend
