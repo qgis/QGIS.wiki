@@ -3,7 +3,7 @@
   * [QGIS Developer Meeting](#qgis-developer-meeting)
   * [Code of conduct](#code-of-conduct)
   * [Period and location](#period-and-location)
-  * [Organizers:](#organizers-)
+  * [Organizers](#organizers)
   * [Contact](#contact)
   * [Venue](#venue)
   * [Sponsors](#sponsors)
@@ -62,7 +62,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * The user conference will take place from 04 to 06 of March, 2019.
 * The developer meeting will take place from 07 to 10 of March, 2019.
 
-## Organizers:
+## Organizers
 
 * Luigi Pirelli luipir@gmail.com 
 * Francisco Pérez Sampayo fpsampayo@gmail.com
