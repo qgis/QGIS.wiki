@@ -205,7 +205,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **10** | Alessandro Pasotti | 4/3 | Iberia 512 LCG - 13:00 | 10/3 | Iberia 513 LCG - 13:40 | Eurostars Ciudad de La Coruña | Italy |  | Food: | elpaso@itopen.it |
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
 | **12** | Mario Baranzini | TBD | | TBD | | TBD | Switzerland | | | mario@opengis.ch |
-| **13** | Áron Gergely | 4/3 | TBD (by train from Santiago) | 11/3 | 12:20 flight from SCQ | Sercotel Blue Coruña | Hungary | | | ag [at] geoinformation [dot] nl |
+| **13** | Áron Gergely | 4/3 | TBD (from Santiago) | 11/3 | 12:20 (from SCQ) | Sercotel Blue Coruña | Hungary | | | ag [at] geoinformation [dot] nl |
 | **14** | Martin Dobias | 5/3 | | 10/3 | | TBD | Slovakia | | | martin.dobias [at] lutraconsulting.co.uk |
 | **15** | Peter Petrik | 5/3 | | 10/3 | | TBD | Slovakia | | | peter.petrik [at] lutraconsulting.co.uk |
 | **16** | Radek Pasiok | 5/3 | | 10/3 | | TBD | Poland | | | radek.pasiok [at] lutraconsulting.co.uk |
