@@ -1,3 +1,40 @@
+- [22nd Developer Meeting in A Coruña, Spain](#22nd-developer-meeting-in-a-coru-a--spain)
+  * [International QGIS User Conference](#international-qgis-user-conference)
+  * [QGIS Developer Meeting](#qgis-developer-meeting)
+  * [Code of conduct](#code-of-conduct)
+  * [Period and location](#period-and-location)
+  * [Organizers:](#organizers-)
+  * [Contact](#contact)
+  * [Venue](#venue)
+  * [Sponsors](#sponsors)
+  * [Program](#program)
+  * [Accommodation](#accommodation)
+  * [Dining](#dining)
+  * [Transportation. How to arrive](#transportation-how-to-arrive)
+    + [By air](#by-air)
+    + [By Train](#by-train)
+    + [By Bus](#by-bus)
+  * [Topics](#topics)
+  * [Participation](#participation)
+  * [Register](#register)
+  * [Mentor streams](#mentor-streams)
+    + [Expression editor autocompletion improvements](#expression-editor-autocompletion-improvements)
+    + [Template](#template)
+    + [Stream Title](#stream-title)
+  * [Individual Preparation](#individual-preparation)
+- [Tourist/Sport/Cultural activities](#tourist-sport-cultural-activities)
+  * [Touristic walk (Managed by Municipality)](#touristic-walk--managed-by-municipality-)
+  * [Run/Walk/Bike/Swim/Paddle/Surf](#run-walk-bike-swim-paddle-surf)
+    + [Surf season](#surf-season-managed-by--micho-garcia--https---twittercom-michogar-)
+  * [Sauna/Swimming Pools/SPAs](#sauna-swhimming-pools-spas)
+  * [Family facilities](#family-facilities)
+    + [For children and babies](#for-children-and-babies)
+      - [Bebetecas](#bebetecas)
+      - [Parks](#parks)
+  * [FAQ](#faq)
+  * [About the area](#about-the-area)
+
+
 # 22nd Developer Meeting in A Coruña, Spain
 
 ## International QGIS User Conference
@@ -241,7 +278,7 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 
 ### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
 
-## Sauna/Whimming Pools/SPA
+## Sauna/Whimming Pools/SPAs
 
 There are many public swimming pools with a low fee entrance. You should only check if opened during Carnival days. Usually all public services can be closed the day 5th.
 A private SPA service that have to be mentioned is the [Casa del Agua](https://termaria.es/). [Children](https://termaria.es/termaria-kids) older than three years old can enter only during weekend
