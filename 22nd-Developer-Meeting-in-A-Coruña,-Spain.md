@@ -225,7 +225,9 @@ In this stream, we will learn how we can migrate functions so they show up with 
 
 * Bring your own computer (and power supply!). Power socket etc. details
 
-# Amenities
+
+
+# Tourist/Sport/Cultural activities
 
 ## Touristic walk (Managed by Municipality)
 
@@ -238,6 +240,36 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 ## Run/Walk/Bike/Swim/Paddle/Surf
 
 ### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
+
+## Sauna/Whimming Pools/SPA
+
+There are many public swimming pools with a low fee entrance. You should only check if opened during Carnival days. Usually all public services can be closed the day 5th.
+A private SPA service that have to be mentioned is the [Casa del Agua](https://termaria.es/). [Children](https://termaria.es/termaria-kids) older than three years old can enter only during weekend
+
+## Family facilities
+
+There are three scientific museums managed by the Municipality that should give a touristic pass for all the attenders. The museums are well managed and interactive giving a good activity for an afternoon with children and his parents.
+More details at this [link](https://www.coruna.gal/mc2/es)
+
+Other tech one is the Muncyt with workshops [agenda](http://www.muncyt.es/portal/site/MUNCYT/menuitem.bf4d937ac7211fe03b40824c01432ea0/?vgnextoid=9ec5e42baddea410VgnVCM1000001d04140aRCRD&lang_choosen=en)
+
+Some Art museums are:
+* [Museo das Bellas Artes](http://museobelasartescoruna.xunta.gal/index.php?id=434) 
+* [Casa museo Maria Pita](https://www.coruna.gal/cultura/es/espacios/detalle-para-entidad/casa-museo-de-maria-pita/entidad/1149055946641?argIdioma=es)
+* [Fundación Luis Soane](https://fundacionluisseoane.gal/gl/)
+
+### For children and babies
+
+[here](http://www.littlevigo.com/a-coruna-con-ninos/) a good resume, btw with more details...
+
+#### Bebetecas
+
+A Coruña is full of Public Libraries, most of them have "Bebeteca" that means spaces planned for children and babies. The most well organised one in the library inside the [Agora](https://www.coruna.gal/agora/es?argIdioma=es) civic center.
+More info about public libraries and their cultural agenda is [here](https://www.coruna.gal/bibliotecas)
+
+#### Parks
+
+You can find many well organised parks with playgrounds oriented to baies or childrens. Some info can obtained [here](https://www.escapalandia.com/los-mejores-parques-infantiles-de-coruna/)
 
 
 
