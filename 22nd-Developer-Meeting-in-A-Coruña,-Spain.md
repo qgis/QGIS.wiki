@@ -26,7 +26,7 @@
   * [Touristic walk (Managed by Municipality)](#touristic-walk-managed-by-municipality)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#runwalkbikeswimpaddlesurf)
     + [Surf season](#surf-season-managed-by-micho-garcia)
-  * [Sauna/Swimming Pools/SPAs](#saunawhimming-poolsspa)
+  * [Sauna/Swimming Pools/SPAs](#saunawhimming-poolsspas)
   * [Family facilities](#family-facilities)
     + [For children and babies](#for-children-and-babies)
       - [Bebetecas](#bebetecas)
