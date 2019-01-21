@@ -5,7 +5,7 @@
 
 
 
-# 23rd Developer Meeting in Bukarest
+# 23rd Developer Meeting in Bucharest
 
 ## What is a developer meeting?
 
