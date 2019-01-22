@@ -221,6 +221,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **26** | Tudor Bărăscu | 4/3 |21:30 | 10/3 |16:30| TBD | Romania | | | tudor.barascu [at] qtibia [dot] ro |
 | **27** | Paulo Almeida | 5/3 | | 10/3 | | AirBnB | Portugal | | | pda@geomaster.pt |
 | **28** | Nuno Amorim   | 5/3 | | 10/3 | | AirBnB | Portugal | | | nta@geomaster.pt |
+| **29** | João Gaspar | 4/3 | 08:00| 10/3 |14:00 | TBD | Portugal | | Gluten intolerant| joao.filipe.gaspar@thenavigatorcompany.pt |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
