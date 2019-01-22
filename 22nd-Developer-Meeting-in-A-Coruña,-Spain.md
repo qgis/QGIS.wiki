@@ -85,15 +85,24 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * User Conference and workshops on [E.T.S. Ingeniería de Caminos, Canales y Puertos](http://caminos.udc.es) [OSM](https://www.openstreetmap.org/?mlat=43.33348&mlon=-8.40961#map=19/43.33348/-8.40961)
 * Hackmeeting on [Domus](http://www.coruna.gal/mc2/es/domus?argIdioma=es) [OSM](https://www.openstreetmap.org/search?query=domus%20coru%C3%B1a#map=19/43.37761/-8.40650)
 
-## Sponsors
+
+
+## Collaborators
 
 * QGIS.ORG
 * [qgis.es](http://qgis.es)
 * [Concello e A Coruña](https://www.coruna.gal)
+* [OSGeo](https://www.osgeo.org)
+* [Universidade da Coruña](https://www.udc.es)
+* [ETS de Caminos, Canales y Puertos](http://caminos.udc.es)
+* [cartolab](http://cartolab.udc.es/cartoweb)
+
+## Sponsors
+
 * [Lutra Consulting](http://www.lutraconsulting.co.uk)
-* [ServiGIS](http://www.servigis.com/)
-* [DotGis](http://www.dotgiscorp.com)
 * [Geographica](https://geographica.gs/es/)
+* [DotGis](http://www.dotgiscorp.com)
+* [ServiGIS](http://www.servigis.com/)
 * [Geoinnova](https://geoinnova.org)
 * [MappingGIS](https://mappinggis.com/)
 * [FISOTEC](https://www.fisotec.es/)
