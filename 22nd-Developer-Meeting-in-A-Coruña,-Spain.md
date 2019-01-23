@@ -294,6 +294,50 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 
 ### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
 
+**Saturday, 9th March**
+
+#### Baptism of initiation to the surf
+
+The beach of Bastiagueiro is the urban beach par excellence of the city of A Coruña, ideal for its soft and moderate waves for the initiation and improvement to surfing. It is located 10 minutes from the city of A Coruña and 5 minutes from the University.
+
+Beach of Bastiagueiro, Oleiros, A Coruña. 
+
+[Bastiagueiro, Turismo.gal](http://www.turismo.gal/recurso/-/detalle/10258/bastiagueiro?langId=es_ES&tp=3&ctre=15)
+
+[Surf Forecast Bastiagueiro](http://www.surf-forecast.com/breaks/Playade-Bastiagueiros/forecasts/latest)
+
+Helped by Prado Surf Escola [Bastiagueiro Center](https://pradosurfescola.com/escuela-surf-bastiagueiro/)
+
+The activity includes:
+
+- All necessary material: board, wetsuit, leash, lycra, and paraffin.
+
+- Monitors qualified by the Spanish surfing federation.
+
+- A ratio of 6 students per monitor.
+
+- Displacement from the conference to the beach and from the beach to the hotel in the vehicles of the school.
+
+- Liability and accident insurance
+
+- Facilities on the beach with hot showers and space to leave the belongings of the participants.
+
+Price of the activity: **35€ (up to 24 participants) or 30€ (from 25 to 50 participants)**. The activity will be paid during the same day.
+
+#### Free surfing
+
+It exists the possibility to rent surf material. 
+
+Rentals: Board and wetsuit: **15 euros / 1 h or 20 euros / 2h**
+
+**!!!IMPORTANT!!!!** : People who want to participate in the Baptism of Surfing
+
+| # | Name | Surf Level (Experienced or Rookie) | Email |
+| --- | --- | --- | --- | 
+| **1** | Micho García | Experienced | michogar [at] gmail [dot] com |
+
+For people who want to rent material and enjoy Free Surfing in the beautiful beaches from A Coruña, please keep in contact with me at **michogar [at] gmail [dot] com** with subject **[QGIS FREE SURFING]**
+
 ## Sauna/Whimming Pools/SPAs
 
 There are many public swimming pools with a low fee entrance. You should only check if opened during Carnival days. Usually all public services can be closed the day 5th.
