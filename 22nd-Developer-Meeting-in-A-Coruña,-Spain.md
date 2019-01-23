@@ -192,7 +192,7 @@ See [Alsa](https://www.alsa.com/en/web/bus/home?gclid=CjwKCAiA99vhBRBnEiwAwpk-uA
 * Statistics for Redmine issue tracker
 * Make documentation a requirement for new code
 * Make the python cookbook testable/runable 
-
+* Move certification info to www.qgis.org
 
 ## Participation
 You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
