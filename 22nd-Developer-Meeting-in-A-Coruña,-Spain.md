@@ -125,6 +125,8 @@ Others has already booked to:
 
 * [Hotel Esperia Finisterre](https://www.booking.com/hotel/es/hesperiafinisterre.html?aid=303948;label=La-Coruna-sIqqtSQ3MPHP2UpuzThr_gS182956401344%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap1t1%3Aneg%3Afi%3Atikwd-301580158061%3Alp20280%3Ali%3Adec%3Adm;sid=6b0eaf15432de1f43dfcb54515b7f544;atlas_src=sr_iw_btn;dist=0;group_adults=2;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&)
 
+* [Hotel Eurostars Ciudad de La Coruña](https://www.eurostarshotels.com/eurostars-ciudad-de-la-coruna/disponibilidad.html?action=buscador&idioma=en&id_hotel=E007&start=11-02-2019&end=12-02-2019&guests%5b0%5d%5badults%5d=2&guests%5b0%5d%5bchilds%5d=0&td=h01gp02&id_referer=GOOGLEHPA_UK&room_id=1&utm_source=googlehpa&utm_medium=cpc&utm_campaign=googlehpa_uk&utm_term=E007&tdckehc=1#search)
+
 We can recommend these other accommodations for their proximity and quality / price ratio and if you book through this ['Booking.com' link](https://www.booking.com/s/11_6/7d8c1671), you will receive a refund of €15 after your stay:
 
 * [Pensión Las Rías](https://www.booking.com/hotel/es/pensia3n-las-rias.es.html?aid=304142;label=gen173bo-1DCAEoggI46AdIM1gDaEaIAQGYAQq4AQjIAQzYAQPoAQH4AQWIAgGYAgSoAgM;sid=772c496feac3bcbb97a7c1f8d9e9c09d;atlas_src=sr_iw_btn;checkin=2019-03-03;checkout=2019-03-10;dist=0;group_adults=2;nflt=pri%3D1%3Boos%3D1%3Bfc%3D2%3Bhotelfacility%3D107%3B;room1=A%2CA;sb_price_type=total;type=total;ucfs=1&#map_closed). Doble rooms about €30/night approx.
