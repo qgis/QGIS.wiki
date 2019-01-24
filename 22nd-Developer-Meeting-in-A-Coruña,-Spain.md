@@ -301,7 +301,7 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 
 #### Baptism of initiation to the surf
 
-The beach of Bastiagueiro is the urban beach par excellence of the city of A Coruña, ideal for its soft and moderate waves for the initiation and improvement to surfing. It is located 10 minutes from the city of A Coruña and 5 minutes from the University.
+The Bastiagueiro beach is one of the more common places to start practicing surf around A Coruña city, ideal for its soft and moderate waves for the initiation and improvement to surfing. It is located 15 minutes from the city of A Coruña and 10 minutes from the University.
 
 Beach of Bastiagueiro, Oleiros, A Coruña. 
 
