@@ -240,7 +240,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **32** | Denis Rouzaud | 4/3 | 19:55 Air Europa 7237 | TBD | TBD | TBD | Switzerland | | | denis@opengis.ch |
 | **33** | Paolo Tormene | 5/3 | TBD | 10/3 | TBD | TBD (Hotel) | Italy | | | paolo.tormene@globalquakemodel.org | 
 | **34** | Matteo Nastasi | 5/3 | TBD | 10/3 | TBD | TBD (Hotel) | Italy | | | matteo.nastasi@globalquakemodel.org |  
-| **35** | Jorge L. Batista E| TBD | TBD | TBD| TBD | Room/Shelter/Tent| Falkland Islands (Malvinas) | | | pb@osgeo.org | 
+| **35** | Jorge L. Batista E| TBD | TBD | TBD| TBD | Room/Shelter/Tent| Falkland Islands (Malvinas) | | | pb@osgeo.org |
+| **36** | iLaria Marengo| 2/3 | TBD | TBD| TBD | Room/Shelter/Tent|Falkland Islands| | |imarengo@env.institute.ac.fk| 
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
