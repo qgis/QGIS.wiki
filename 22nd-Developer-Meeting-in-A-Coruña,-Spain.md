@@ -217,7 +217,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **9** | Paolo Cavallini       | TBD |  |TBD  |  | TBD | Italy |  | Food: | cavallini@faunalia.it |
 | **10** | Alessandro Pasotti | 4/3 | Iberia 512 LCG - 13:00 | 10/3 | Iberia 513 LCG - 13:40 | Eurostars Ciudad de La Coruña | Italy |  | Food: | elpaso@itopen.it |
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
-| **12** | Mario Baranzini | TBD | | TBD | | TBD | Switzerland | | | mario@opengis.ch |
+| **12** | Mario Baranzini | 4/3 | 19:55 Air Europa 7237 | 10/3 | 13:40 Iberia 513 LCG | TBD | Switzerland | | | mario@opengis.ch |
 | **13** | Áron Gergely | 4/3 | TBD (from Santiago) | 11/3 | 12:20 (from SCQ) | Sercotel Blue Coruña | Hungary | | | ag [at] geoinformation [dot] nl |
 | **14** | Martin Dobias | 5/3 | | 10/3 | | TBD | Slovakia | | | martin.dobias [at] lutraconsulting.co.uk |
 | **15** | Peter Petrik | 5/3 | | 10/3 | | TBD | Slovakia | | | peter.petrik [at] lutraconsulting.co.uk |
@@ -235,6 +235,9 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **27** | Paulo Almeida | 5/3 | | 10/3 | | AirBnB | Portugal | | | pda@geomaster.pt |
 | **28** | Nuno Amorim   | 5/3 | | 10/3 | | AirBnB | Portugal | | | nta@geomaster.pt |
 | **29** | João Gaspar | 4/3 | 08:00| 10/3 |14:00 | TBD | Portugal | | Gluten intolerant| joao.filipe.gaspar@thenavigatorcompany.pt |
+| **30** | Marco Bernasocchi | 4/3 | 19:55 Air Europa 7237 | 7/3 | 17:40 Iberia 523 LCG | TBD | Switzerland | | | marco@opengis.ch |
+| **31** | Matthias Kuhn | TBD | TBD | TBD | TBD | TBD | Switzerland | | | matthias@opengis.ch |
+| **32** | Denis Rouzaud | 4/3 | 19:55 Air Europa 7237 | TBD | TBD | TBD | Switzerland | | | denis@opengis.ch |
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
