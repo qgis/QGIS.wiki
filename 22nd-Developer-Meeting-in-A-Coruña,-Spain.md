@@ -238,6 +238,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **30** | Marco Bernasocchi | 4/3 | 19:55 Air Europa 7237 | 7/3 | 17:40 Iberia 523 LCG | TBD | Switzerland | | | marco@opengis.ch |
 | **31** | Matthias Kuhn | TBD | TBD | TBD | TBD | TBD | Switzerland | | | matthias@opengis.ch |
 | **32** | Denis Rouzaud | 4/3 | 19:55 Air Europa 7237 | TBD | TBD | TBD | Switzerland | | | denis@opengis.ch |
+| **33** | Paolo Tormene | 5/3 | TBD | 10/3 | TBD | TBD (Hotel) | Italy | | | paolo.tormene@globalquakemodel.org | 
+| **34** | Matteo Nastasi | 5/3 | TBD | 10/3 | TBD | TBD (Hotel) | Italy | | | matteo.nastasi@globalquakemodel.org |   
 | **Last** |  | TBC | TBC  |TBD| - | TBD |  | - |   |  |
 
 ## Mentor streams
