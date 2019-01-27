@@ -243,6 +243,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **35** | Jorge L. Batista E| TBD | TBD | TBD| TBD | Room/Shelter/Tent| Falkland Islands (Malvinas) | | | pb@osgeo.org |
 | **36** | iLaria Marengo| 2/3 | TBD | TBD| TBD | Room/Shelter/Tent|Falkland Islands| | |imarengo@env.institute.ac.fk|
 | **37** | Jürgen Fischer | 7/3 | 15:30 Air Europa 7235 | 10/3 | 17:45 Iberia 523 | Hotel Hesperia Finisterre | Germany | - | | jef at norbit dot de |
+| **38** | Andreas Neumann | 3/3 | by train | 10/3 | by train | TBD | Switzerland | - | | andreas at qgis dot org |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
