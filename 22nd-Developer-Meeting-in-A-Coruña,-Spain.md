@@ -219,9 +219,9 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **11** | Erik Meerburg       | 3/3 |  | 7/3 |  | TBD | Netherlands |  | Food: | erik@geo-academie.nl |
 | **12** | Mario Baranzini | 4/3 | 19:55 Air Europa 7237 | 10/3 | 13:40 Iberia 513 LCG | TBD | Switzerland | | | mario@opengis.ch |
 | **13** | Áron Gergely | 4/3 | TBD (from Santiago) | 11/3 | 12:20 (from SCQ) | Sercotel Blue Coruña | Hungary | | | ag [at] geoinformation [dot] nl |
-| **14** | Martin Dobias | 5/3 | | 10/3 | | TBD | Slovakia | | | martin.dobias [at] lutraconsulting.co.uk |
-| **15** | Peter Petrik | 5/3 | | 10/3 | | TBD | Slovakia | | | peter.petrik [at] lutraconsulting.co.uk |
-| **16** | Radek Pasiok | 5/3 | | 10/3 | | TBD | Poland | | | radek.pasiok [at] lutraconsulting.co.uk |
+| **14** | Martin Dobias | 5/3 | 21:40 (LCG) | 10/3 | 9:20 (LCG) | TBD | Slovakia | | | martin.dobias [at] lutraconsulting.co.uk |
+| **15** | Peter Petrik | 5/3 | 21:40 (LCG) | 10/3 | 9:20 (LCG) | TBD | Slovakia | | | peter.petrik [at] lutraconsulting.co.uk |
+| **16** | Radek Pasiok | 5/3 | 21:40 (LCG) | 10/3 | 18:25 (LCG) |  | Poland | | | radek.pasiok [at] lutraconsulting.co.uk |
 | **17** | William Roper | TBD | | 10/3 | | TBD | Catalonia | | | roper.william [at] gmail.com |
 | **18** | Matteo Ghetta | TBD | | TBD | | TBD | Italy | | | matteo.ghetta [at] gmail.com |
 | **19** | Carmen Díez | 5/3 |  | 7/3 |  | TBD | Spain |  |  | carmen10maica@gmail.com |
