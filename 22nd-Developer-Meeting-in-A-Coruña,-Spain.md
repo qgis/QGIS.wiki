@@ -244,6 +244,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **36** | iLaria Marengo| 2/3 | TBD | TBD| TBD | Room/Shelter/Tent|Falkland Islands| | |imarengo@env.institute.ac.fk|
 | **37** | Jürgen Fischer | 7/3 | 15:30 Air Europa 7235 | 10/3 | 17:45 Iberia 523 | Hotel Hesperia Finisterre | Germany | - | | jef at norbit dot de |
 | **38** | Andreas Neumann | 3/3 | by train, 19:08 (La Coruna-San Cristobal) | 10/3 | by train, morning | Melia Maria Pita | Switzerland | - | | andreas at qgis dot org |
+| **39** | Alexandre Neto| 4/4 | 17:05 Iberia 524 | 8/4 | 17:40 Iberia 523 | Pension Las Rias | Portugal | - | - | senhor.neto [at] gmail [dot] com |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
