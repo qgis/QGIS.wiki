@@ -106,6 +106,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [Geoinnova](https://geoinnova.org)
 * [MappingGIS](https://mappinggis.com/)
 * [FISOTEC](https://www.fisotec.es/)
+* [UNIGIS](https://unigis.net/)
+* [NexusGeographics](https://www.nexusgeographics.com/)
 * Sponsors needed!
 
 
