@@ -246,6 +246,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **38** | Andreas Neumann | 3/3 | by train, 19:08 (La Coruna-San Cristobal) | 10/3 | by train, morning | Melia Maria Pita | Switzerland | - | | andreas at qgis dot org |
 | **39** | Alexandre Neto| 4/4 | 17:05 Iberia 524 | 8/4 | 17:40 Iberia 523 | Pension Las Rias | Portugal | - | - | senhor.neto [at] gmail [dot] com |
 | **40** | Sanna Jokela| 4/4 | TBD | 10/4 | TBD | TBD | Finland| - | - | sanna@gispo.fi |
+| **41** | David Marteau| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
+| **42** | René-Luc Dhont| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
