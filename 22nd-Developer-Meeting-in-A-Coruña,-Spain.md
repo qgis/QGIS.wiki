@@ -248,6 +248,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **40** | Sanna Jokela| 3/3 | TBD | 8/3| TBD | TBD | Finland| - | - | sanna@gispo.fi |
 | **41** | David Marteau| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
 | **42** | René-Luc Dhont| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
+| **43** | Ismail Sunni| 6/3 | TBD | 9/3 | TBD | TBD | Indonesia | - | Halal Food | imajimatika [at] gmail [dot] com |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
