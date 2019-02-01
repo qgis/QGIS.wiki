@@ -301,6 +301,13 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 >| - | --- | --- |
 >| 1 |  ||
 
+## Chess [Peter Petrik]
+
+** Any evening in the pub ** 
+
+I bring my chess set with chess clock so if you are up to a game or two, 
+I am more than happy to play or lend the set.
+
 ## Run/Walk/Bike/Swim/Paddle/Surf
 
 ### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
