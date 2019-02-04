@@ -240,8 +240,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **30** | Marco Bernasocchi | 4/3 | 19:55 Air Europa 7237 | 7/3 | 17:40 Iberia 523 LCG | TBD | Switzerland | | | marco@opengis.ch |
 | **31** | Matthias Kuhn | TBD | TBD | TBD | TBD | TBD | Switzerland | | | matthias@opengis.ch |
 | **32** | Denis Rouzaud | 4/3 | 19:55 Air Europa 7237 | TBD | TBD | TBD | Switzerland | | | denis@opengis.ch |
-| **33** | Paolo Tormene | 5/3 | 17:05 Iberia 524 | 10/3 | 17:40 Iberia 3879 (Santiago) | TBD (Hotel) | Italy | | | paolo.tormene@globalquakemodel.org | 
-| **34** | Matteo Nastasi | 5/3 | 17:05 Iberia 524 | 10/3 | 17:40 Iberia 3879 (Santiago) | TBD (Hotel) | Italy | | | matteo.nastasi@globalquakemodel.org |  
+| **33** | Paolo Tormene | 5/3 | 17:05 Iberia 524 | 10/3 | 17:40 Iberia 3879 (Santiago) | Eurostars Ciudad de La Coruña | Italy | | | paolo.tormene@globalquakemodel.org | 
+| **34** | Matteo Nastasi | 5/3 | 17:05 Iberia 524 | 10/3 | 17:40 Iberia 3879 (Santiago) | Eurostars Ciudad de La Coruña | Italy | | | matteo.nastasi@globalquakemodel.org |  
 | **35** | Jorge L. Batista E| TBD | TBD | TBD| TBD | Room/Shelter/Tent| Falkland Islands (Malvinas) | | | pb@osgeo.org |
 | **36** | Ilaria Marengo| 2/3 | TBD | TBD| TBD | Room/Shelter/Tent|Falkland Islands| | |imarengo@env.institute.ac.fk|
 | **37** | Jürgen Fischer | 7/3 | 15:30 Air Europa 7235 | 10/3 | 17:45 Iberia 523 | Hotel Hesperia Finisterre | Germany | - | | jef at norbit dot de |
