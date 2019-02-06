@@ -253,7 +253,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **43** | Ismail Sunni| 6/3 | TBD | 9/3 | TBD | TBD | Indonesia | - | Halal Food | imajimatika [at] gmail [dot] com |
 | **44** | Ariadni-Karolina Alexiou| 5/3 | TBD | 10/3 | TBD | TBD | UK | - |  | carolinegr [at] gmail [dot] com |
 | **45** | Andreas Rabe| 3/3 | TBD | 10/3 | TBD | TBD | Germany | - |  | andreas.rabe [at] geo.hu-berlin [dot] de |
-| **46** | Andreas Rabe| 4/3 | 13:00 IB512 LCG| 7/3 | 17:40 IB523 LCG | Hotel Nido| Germany | - |  | benjamin.jakimow [at] geo.hu-berlin [dot] de |
+| **46** | Benjamin Jakimow | 4/3 | 13:00 IB512 LCG| 7/3 | 17:40 IB523 LCG | Hotel Nido| Germany | - |  | benjamin.jakimow [at] geo.hu-berlin [dot] de |
 
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
