@@ -24,6 +24,7 @@
   * [Individual Preparation](#individual-preparation)
 - [Tourist/Sport/Cultural activities](#touristsportcultural-activities)
   * [Touristic walk (Managed by Municipality)](#touristic-walk-managed-by-municipality)
+  * [Chess](#chess-peter-petrik)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#runwalkbikeswimpaddlesurf)
     + [Surf season](#surf-season-managed-by-micho-garcia)
   * [Sauna/Swimming Pools/SPAs](#saunawhimming-poolsspas)
