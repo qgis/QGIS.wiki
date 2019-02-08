@@ -257,7 +257,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **40** | Sanna Jokela| 3/3 | TBD | 8/3| TBD | TBD | Finland| - | - | sanna@gispo.fi |
 | **41** | David Marteau| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
 | **42** | René-Luc Dhont| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
-| **43** | Ismail Sunni| 6/3 | TBD | 9/3 | TBD | TBD | Indonesia | - | Halal Food | imajimatika [at] gmail [dot] com |
+| **43** | Ismail Sunni| 6/3 | 19:55 UX7237 LCG | 9/3 | 20:40 UX7238 LCG | TBD | Indonesia | - | Halal Food | imajimatika [at] gmail [dot] com |
 | **44** | Ariadni-Karolina Alexiou| 5/3 | TBD | 10/3 | TBD | TBD | UK | - |  | carolinegr [at] gmail [dot] com |
 | **45** | Andreas Rabe| 3/3 | TBD | 10/3 | TBD | TBD | Germany | - |  | andreas.rabe [at] geo.hu-berlin [dot] de |
 | **46** | Benjamin Jakimow | 4/3 | 13:00 IB512 LCG| 7/3 | 17:40 IB523 LCG | Hotel Nido| Germany | - |  | benjamin.jakimow [at] geo.hu-berlin [dot] de |
