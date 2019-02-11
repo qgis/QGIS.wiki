@@ -40,6 +40,8 @@
 
 ## International QGIS User Conference
 
+[![QGIS User Conference 2019](http://img.youtube.com/vi/J0qjwVp-JsQ/0.jpg)](http://www.youtube.com/watch?v=J0qjwVp-JsQ "QGIS User Conference 2019 A Coruña Promotional video by Jorge Lama")
+
 Link to official page http://2019.qgis.es/
 
 The International QGIS User and Developer Conference wants to be the referential conference, and a meeting point for the family of users and developers orbiting around the QGIS project, in order to gather experiences and sharing knowledge about QGIS. The language of the Conference is English.
