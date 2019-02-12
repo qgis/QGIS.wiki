@@ -270,6 +270,18 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
+### QGIS bug tracker (mass) cleanup
+
+Now that 3.4 is LTR and older releases are officially dead let's have a look at old, very old and... older tickets and let's take action (or not) in order to clean up our clogged bug tracker.
+
+**Stream leader:** Giovanni Manghi
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  ||
+
 ### Expression editor autocompletion improvements
 
 The QGIS Expression builder offers [autocompletion support since QGIS 3.4](http://changelog.qgis.org/en/qgis/version/3.4-LTR/#code-completion-for-expression-builder). This vastly increases productivity while working with the expression editor.
