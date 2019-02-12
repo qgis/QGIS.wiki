@@ -18,6 +18,7 @@
   * [Participation](#participation)
   * [Register](#register)
   * [Mentor streams](#mentor-streams)
+    + [QGIS bug tracker mass cleanup](#qgis-bug-tracker-mass-cleanup)
     + [Expression editor autocompletion improvements](#expression-editor-autocompletion-improvements)
     + [Template](#template)
     + [Stream Title](#stream-title)
