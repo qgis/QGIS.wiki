@@ -246,7 +246,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **26** | Tudor Bărăscu | 4/3 |21:30 SCQ | 10/3 |16:30 SCQ| TBD | Romania | | | tudor.barascu [at] qtibia [dot] ro |
 | **27** | Paulo Almeida | 5/3 | | 10/3 | | AirBnB | Portugal | | | pda@geomaster.pt |
 | **28** | Nuno Amorim   | 5/3 | | 10/3 | | AirBnB | Portugal | | | nta@geomaster.pt |
-| **29** | João Gaspar | 4/3 | 08:00| 10/3 |14:00 | TBD | Portugal | | Gluten intolerant| joao.filipe.gaspar@thenavigatorcompany.pt |
+| **29** | João Gaspar | 4/3 | 08:00| 10/3 |14:00 | TBD | Portugal | | Gluten intolerant| joao.filipe.gaspar@thenavigatorcompany.com |
 | **30** | Marco Bernasocchi | 4/3 | 19:55 Air Europa 7237 | 7/3 | 17:40 Iberia 523 LCG | TBD | Switzerland | | | marco@opengis.ch |
 | **31** | Matthias Kuhn | TBD | TBD | TBD | TBD | TBD | Switzerland | | | matthias@opengis.ch |
 | **32** | Denis Rouzaud | 4/3 | 19:55 Air Europa 7237 | TBD | TBD | TBD | Switzerland | | | denis@opengis.ch |
