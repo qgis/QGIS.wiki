@@ -267,6 +267,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **47** | Giovanni Manghi | 4/3 | TBD | 10/3 | TBD | - | - |  | giovanni.manghi [at] naturalgis [dot] pt |
 | **48** | Xavier Torret | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | | xtorret [at] bgeo [dot] es |
 | **49** | Nestor Ibanez | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | | nestor [at] bgeo [dot] es |
+| **50** | Edgar Fuste | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | | efuste [at] bgeo [dot] es |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
