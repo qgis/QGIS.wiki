@@ -103,6 +103,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [Universidade da Coruña](https://www.udc.es)
 * [ETS de Caminos, Canales y Puertos](http://caminos.udc.es)
 * [cartolab](http://cartolab.udc.es/cartoweb)
+* [BGEO](http://www.bgeo.es/)
 
 ## Sponsors
 
