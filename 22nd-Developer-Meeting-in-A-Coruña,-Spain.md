@@ -248,7 +248,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **28** | Nuno Amorim   | 5/3 | | 10/3 | | AirBnB | Portugal | | | nta@geomaster.pt |
 | **29** | João Gaspar | 4/3 | 08:00| 10/3 |14:00 | TBD | Portugal | | Gluten intolerant| joao.filipe.gaspar@thenavigatorcompany.com |
 | **30** | Marco Bernasocchi | 4/3 | 19:55 Air Europa 7237 | 7/3 | 17:40 Iberia 523 LCG | TBD | Switzerland | | | marco@opengis.ch |
-| **31** | Matthias Kuhn | TBD | TBD | TBD | TBD | TBD | Switzerland | | | matthias@opengis.ch |
+| **31** | Matthias Kuhn | 4/3 | 19:55 Air Europa 7237 | 9/3 | 19:30 easyJet U2 1180 SCQ | TBD | Switzerland | | | matthias@opengis.ch |
 | **32** | Denis Rouzaud | 4/3 | 19:55 Air Europa 7237 | TBD | TBD | TBD | Switzerland | | | denis@opengis.ch |
 | **33** | Paolo Tormene | 5/3 | 17:05 Iberia 524 | 10/3 | 17:40 Iberia 3879 (Santiago) | Eurostars Ciudad de La Coruña | Italy | | | paolo.tormene@globalquakemodel.org | 
 | **34** | Matteo Nastasi | 5/3 | 17:05 Iberia 524 | 10/3 | 17:40 Iberia 3879 (Santiago) | Eurostars Ciudad de La Coruña | Italy | | | matteo.nastasi@globalquakemodel.org |  
