@@ -103,7 +103,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [Universidade da Coruña](https://www.udc.es)
 * [ETS de Caminos, Canales y Puertos](http://caminos.udc.es)
 * [cartolab](http://cartolab.udc.es/cartoweb)
-* [BGEO](http://www.bgeo.es/)
+
 
 ## Sponsors
 
@@ -116,6 +116,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [FISOTEC](https://www.fisotec.es/)
 * [UNIGIS](https://unigis.net/)
 * [NexusGeographics](https://www.nexusgeographics.com/)
+* [BGEO](http://www.bgeo.es/)
 * Sponsors needed!
 
 
