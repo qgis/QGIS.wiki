@@ -312,6 +312,18 @@ In this stream, we will learn how we can migrate functions so they show up with 
 | - | --- | --- |
 | 1 |  ||
 
+### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader**: Alessandro Pasotti (linux only)
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  ||
+
 
 ### Template
 
