@@ -116,6 +116,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [UNIGIS](https://unigis.net/)
 * [NexusGeographics](https://www.nexusgeographics.com/)
 * [BGEO](http://www.bgeo.es/)
+* [iCarto](http://icarto.es/)
 * Sponsors needed!
 
 
