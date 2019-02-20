@@ -349,7 +349,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 ## Touristic walk (Managed by Municipality)
 
-A walk to discover the history of the city. **Not yet scheduled** but would be Friday afternoon (8th) or Saturday morning (9th).
+A walk to discover the history of the city. **Not yet scheduled** but would be Friday afternoon (8th) or Saturday night (9th).
 
 >| # | Name | Email |
 >| - | --- | --- |
