@@ -157,7 +157,7 @@ We can recommend these other accommodations for their proximity and quality / pr
 
 ## Dining
 
-* Thursday 7th - not yet confirmed [El Atlantico](https://www.google.com/maps/place/El+Atl%C3%A1ntico/@43.3779399,-8.4061082,15z/data=!4m5!3m4!1s0x0:0x6e11a40bdff0c55d!8m2!3d43.3779399!4d-8.4061082)
+* Thursday 7th - [Adega O Bebedeiro](https://www.google.es/maps/place/Adega+O+Bebedeiro/@43.376582,-8.4037517,17z/data=!4m12!1m6!3m5!1s0xd2e7c79fc3d9ff9:0xad8a6eda74217020!2sAdega+O+Bebedeiro!8m2!3d43.376582!4d-8.401563!3m4!1s0xd2e7c79fc3d9ff9:0xad8a6eda74217020!8m2!3d43.376582!4d-8.401563)
 * Friday 8th - [Domus resturant](https://www.google.com/maps/place/Restaurante+Domus/@43.37757,-8.4066,15z/data=!4m5!3m4!1s0x0:0xc8372cf6384fde5c!8m2!3d43.37757!4d-8.4066)
 * Saturday 9th - [The Breen's Tavern](https://www.google.com/maps/place/The+Breen's+Tavern/@43.3711091,-8.3965816,15z/data=!4m5!3m4!1s0x0:0xf5925c54af1061cc!8m2!3d43.3711091!4d-8.3965816)
 
