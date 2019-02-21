@@ -94,7 +94,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Collaborators
 
-* QGIS.ORG
+* [QGIS.ORG](http://www.qgis.org]
 * [qgis.es](http://qgis.es)
 * [Concello e A Coruña](https://www.coruna.gal)
 * [OSGeo](https://www.osgeo.org)
