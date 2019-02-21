@@ -16,6 +16,8 @@
   * [Register](#register)
   * [Individual Preparation](#individual-preparation)
 - [Tourist/Sport/Cultural activities](#touristsportcultural-activities)
+  * [Carnival](#carnival)
+  * [General)](#general)
   * [Touristic walk (Managed by Municipality)](#touristic-walk-managed-by-municipality)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#runwalkbikeswimpaddlesurf)
     + [Surf season](#surf-season-managed-by-micho-garcia)
@@ -74,16 +76,16 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Venue
 
-* Conference workshops on [Scientific Area Building - UDC](https://www.udc.es/en/sobreUDC/localizacion/corunha/elvinha/area_cientifica/) [OSM](https://www.openstreetmap.org/#map=18/43.33305/-8.40921)
+* Workshops [Scientific Area Building - UDC](https://www.udc.es/en/sobreUDC/localizacion/corunha/elvinha/area_cientifica/) - [OSM](https://www.openstreetmap.org/#map=18/43.33305/-8.40921) - [OSM Building](https://www.openstreetmap.org/way/266431150)
 
-* User Conference on [E.T.S. Ingeniería de Caminos, Canales y Puertos](http://caminos.udc.es) [OSM](https://www.openstreetmap.org/?mlat=43.33348&mlon=-8.40961#map=19/43.33348/-8.40961)
+* User Conference [E.T.S. Ingeniería de Caminos, Canales y Puertos](http://caminos.udc.es) - [OSM](https://www.openstreetmap.org/?mlat=43.33348&mlon=-8.40961#map=19/43.33348/-8.40961)
 
   _It is little far from the center of the city but there is a bus line [UDC line](https://moovitapp.com/index/es/transporte_p%C3%BAblico-line-UDC-A_Coruna-2580-851741-529702-2025978) that it take daily to the university area from the Pontevedra Square. The duration of the trip is about 30 minutes._
 
 
 ## Collaborators
 
-* QGIS.ORG
+* [QGIS.ORG](http://www.qgis.org]
 * [qgis.es](http://qgis.es)
 * [Concello e A Coruña](https://www.coruna.gal)
 * [OSGeo](https://www.osgeo.org)
@@ -111,13 +113,21 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Program
 
 * UserConference web page: [2019.qgis.es](http://2019.qgis.es)
+* Wroskshops and demos [timetable](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=1528479278)
+* [Track 1](https://docs.google.com/spreadsheets/d/1yA7DyTJSOexk-KWU0KLGAAJh713z21dJ1iHGC1GBRlo/edit#gid=987302041)
+* [Track 2](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=2133168314)
 
+Talks [details](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=0)
+Workshop and demos [details](https://docs.google.com/spreadsheets/d/1jscFi1QmcaaHmc6XmvbKMXkg9vWyQ8OttmMnkC9QLr0/edit#gid=1137589810)
 
 ## Accommodation
 
 We weren't able to find convenient collective agreement with hotels. Our suggestion is to book using the common web platforms. 
 
 ## Transportation. How to arrive
+
+!!! IMPORTANT NOTE !!! Tuesday 5th is holiday in Spain (Carnival) you should take care that will be less buses from the Airport to the city center.
+Who is attending workshops this day can use the UDC bus from city center that granted to have regular frequency (5/7 minutes) for the start and end of workshops. Outside this time window it will have a 40m frequency due to holiday
 
 ### By air
 
@@ -165,6 +175,17 @@ Register using the conference home page
 
 
 # Tourist/Sport/Cultural activities
+
+## Carnival
+
+The "Entroido" is the Galician terms for Carnival. As soon as we have the program in A Coruña it will be linked in this page. BTW fix these dates:
+
+* Tuesday 5th from 20:30 - Carnival parades during the night. Usually in Monte Alto from España square (city center)
+* Wednesday 6th from 20:30 - "Entierro de la sardina" (Sardine funeral) funeral dancing parade from España square (city center) to "San Amaro" beach firing the "rey Bobo" (e.g. stupid king) and firing the Sardine.
+
+## General
+
+[Galicia touristic portal](http://www.turismo.gal/inicio?langId=en_US)
 
 ## Touristic walk (Managed by Municipality)
 
