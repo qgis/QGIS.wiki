@@ -33,7 +33,6 @@
       - [Bebetecas](#bebetecas)
       - [Parks](#parks)
   * [FAQ](#faq)
-  * [About the area](#about-the-area)
 
 
 # 22nd Developer Meeting in A Coruña, Spain
@@ -448,5 +447,3 @@ You can find many well organised parks with playgrounds oriented to baies or chi
 ## FAQ 
 
 * General mail info **userconf2019@qgis.es**
-
-## About the area
