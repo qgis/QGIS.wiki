@@ -8,7 +8,6 @@
   * [Sponsors](#sponsors)
   * [Program](#program)
   * [Accommodation](#accommodation)
-  * [Dining](#dining)
   * [Transportation. How to arrive](#transportation-how-to-arrive)
     + [By air](#by-air)
     + [By Train](#by-train)
