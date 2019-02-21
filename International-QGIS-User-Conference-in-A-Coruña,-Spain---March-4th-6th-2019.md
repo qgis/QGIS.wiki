@@ -17,7 +17,7 @@
   * [Individual Preparation](#individual-preparation)
 - [Tourist/Sport/Cultural activities](#touristsportcultural-activities)
   * [Carnival](#carnival)
-  * [General)](#general)
+  * [General](#general)
   * [Touristic walk (Managed by Municipality)](#touristic-walk-managed-by-municipality)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#runwalkbikeswimpaddlesurf)
     + [Surf season](#surf-season-managed-by-micho-garcia)
