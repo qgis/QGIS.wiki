@@ -409,6 +409,8 @@ Rentals: Board and wetsuit: **15 euros / 1 h or 20 euros / 2h**
 | # | Name | Surf Level (Experienced or Rookie) | Email |
 | --- | --- | --- | --- | 
 | **1** | Micho García | Experienced | michogar [at] gmail [dot] com |
+| **2** | Carlos López Quintanilla | Rookie | carlos.psig [at] gmail [dot] com |
+| **3** | Francisco P. Sampayo | Rookie | fpsampayo [at] gmail [dot] com |
 
 For people who want to rent material and enjoy Free Surfing in the beautiful beaches from A Coruña, please keep in contact with me at **michogar [at] gmail [dot] com** with subject **[QGIS FREE SURFING]**
 
