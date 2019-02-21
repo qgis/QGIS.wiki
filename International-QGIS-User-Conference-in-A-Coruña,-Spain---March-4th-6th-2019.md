@@ -1,4 +1,4 @@
- - [International QGIS User Conference](#international-qgis-user-conference)
+- [International QGIS User Conference](#international-qgis-user-conference)
   * [QGIS Developer Meeting](#qgis-developer-meeting)
   * [Code of conduct](#code-of-conduct)
   * [Period and location](#period-and-location)
