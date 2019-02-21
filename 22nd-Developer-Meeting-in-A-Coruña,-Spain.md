@@ -166,6 +166,8 @@ We can recommend these other accommodations for their proximity and quality / pr
 
 ### By air
 
+[how to get there](http://www.turismocoruna.com/web/corTurServer.php?idSecweb=165)
+
 There are 3 airports in Galicia:
 
 |Name|Code|Web|OpenStreetMap|
