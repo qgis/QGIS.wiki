@@ -273,6 +273,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **49** | Nestor Ibanez | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | | nestor [at] bgeo [dot] es |
 | **50** | Edgar Fuste | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | Food:| efuste [at] bgeo [dot] es |
 | **51** | Stefan Giese | 3/3 | TBD| 8/3 | TBD| Mar del Plata | Germany | | Food:| stefan[dot]giese [at] wheregroup [dot] com |
+| **52** | Marc Ducobu | 6/3 | IB3878 1705H | 9/3 | IB3879 1745H | - | Belgium | | | marc[dot]ducobu [at] champs-libres [dot] coop |
+
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
