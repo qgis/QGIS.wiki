@@ -272,6 +272,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **48** | Xavier Torret | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | | xtorret [at] bgeo [dot] es |
 | **49** | Nestor Ibanez | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | | nestor [at] bgeo [dot] es |
 | **50** | Edgar Fuste | 6/3 | VY1292 1110H| 8/3 | VY1297 2215H| Hotel Esperia | Spain | | Food:| efuste [at] bgeo [dot] es |
+| **51** | Stefan Giese | 3/3 | TBD| 8/3 | TBD| Mar del Plata | Germany | | Food:| stefan[dot]giese [at] wheregroup [dot] com |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
@@ -284,6 +285,7 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 | 2 | Edgar Fusté | efuste@bgeo.es  (QGIS Server) |
 | 3 | Néstor Ibáñez | nestor@bgeo.es  (Testing) |
 | 4 | Xavier Torret | xtorret@bgeo.es  (Testing) |
+| 5 | Stefan Giese | stefan.giese@wheregroup.com  (Testing) |
 
 ### QGIS bug tracker (mass) cleanup
 
@@ -312,7 +314,7 @@ In this stream, we will learn how we can migrate functions so they show up with 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  ||
+| 1 | Stefan Giese |stefan.giese@wheregroup.com|
 
 ### Making your first Pull Request to QGIS
 
