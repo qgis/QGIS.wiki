@@ -86,7 +86,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 * User Conference and workshops on [E.T.S. Ingeniería de Caminos, Canales y Puertos](http://caminos.udc.es) [OSM](https://www.openstreetmap.org/?mlat=43.33348&mlon=-8.40961#map=19/43.33348/-8.40961)
 
-  _It is little far from the center of the city but there is a bus line [UDC line](https://moovitapp.com/index/es/transporte_p%C3%BAblico-line-UDC-A_Coruna-2580-851741-529702-2025978) that it take daily to the university area from the Pontevedra Square. The duration of the trip is about 30 minutes._
+  _It is little far from the center of the city but there is a bus line [UDC line](https://moovitapp.com/index/es/transporte_p%C3%BAblico-line-UDC-A_Coruna-2580-851741-529702-2025978) that it take daily to the university area from the Pontevedra Square. The duration of the trip is about 15 minutes._
 
 * Hackmeeting on [Domus](http://www.coruna.gal/mc2/es/domus?argIdioma=es) [OSM](https://www.openstreetmap.org/search?query=domus%20coru%C3%B1a#map=19/43.37761/-8.40650)
 
