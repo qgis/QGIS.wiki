@@ -244,7 +244,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **20** | Kurt Menke | 1/3 |  | 10/3 |  | AirBnB| USA |  |  | kurt@birdseyeviewgis.com |
 | **21** | Régis Haubourg | 4/3  | 14:15 | 9/3 | 7:00 | [Hostal Alboran](https://www.booking.com/hotel/es/albora-n.fr.html?aid=939121;label=refer-UmFuZG9tSVYkc2RlIyh9YYr6LqscNregqsxO9aJgzp7kNYQstFE5cJkVX6hHQnNr5m2QkPm0vuuU-1UKrp8-lw;sid=ac443cbb522a162474271a9f78d51281;atlas_src=sr_iw_btn;checkin=2019-03-04;checkout=2019-03-09;dist=0;group_adults=1;group_children=0;no_rooms=1;room1=A;sb_price_type=total;type=total;ucfs=1&) | France |  |  | regis.haubourg@oslandia.com |
 | **22** | Arnaud Morvan | 6/3 | 13:00 (LCG) | 11/3 | 13:40 (LCG) | Hotel Hesperia Finisterre | France | | | arnaud.morvan [at] camptocamp.com |
-| **23** | David Erill | TBD | | TBD | | TBD | Catalonia | | | daviderill79 [at] gmail.com |
+| **23** | David Erill | 7/3 | | 10/3 | | Hotel Nido | Catalonia | | | daviderill79 [at] gmail.com |
 | **24** | Francisco Raga | 4/3 |  | 10/3 |  | TBD | Spain |  |  | franka1986@gmail.com |
 | **25** | Jorge Gustavo Rocha | 2/3 | | 10/3 | | AirBnB | Portugal | | | jgr@geomaster.pt |
 | **26** | Tudor Bărăscu | 4/3 |21:30 SCQ | 10/3 |16:30 SCQ| TBD | Romania | | | tudor.barascu [at] qtibia [dot] ro |
@@ -328,7 +328,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  ||
+| 1 | David Erill | daviderill79@gmail.com |
 
 
 ### Template
@@ -360,7 +360,7 @@ A walk to discover the history of the city. **Not yet scheduled** but would be F
 
 >| # | Name | Email |
 >| - | --- | --- |
->| 1 |  ||
+>| 1 | David Erill | daviderill79@gmail.com |
 
 ## Chess [Peter Petrik]
 
