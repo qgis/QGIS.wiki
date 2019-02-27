@@ -329,6 +329,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | # | Name | Email |
 | - | --- | --- |
 | 1 | David Erill | daviderill79@gmail.com |
+| 2 | Áron Gergely | ag [at] geoinformation [dot] nl |
 
 
 ### Template
