@@ -215,6 +215,7 @@ See [Alsa](https://www.alsa.com/en/web/bus/home?gclid=CjwKCAiA99vhBRBnEiwAwpk-uA
 * Make the python cookbook testable/runable 
 * Move certification info to www.qgis.org
 * Welcome page improvements https://github.com/qgis/QGIS-Enhancement-Proposals/issues/102
+* Infrastructure upgrade (frequent 504 errors on plugins)
 
 ## Participation
 You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
