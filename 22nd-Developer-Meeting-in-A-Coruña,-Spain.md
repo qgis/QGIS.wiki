@@ -158,9 +158,13 @@ We can recommend these other accommodations for their proximity and quality / pr
 
 ## Dining
 
-* Thursday 7th - [Adega O Bebedeiro](https://www.google.es/maps/place/Adega+O+Bebedeiro/@43.376582,-8.4037517,17z/data=!4m12!1m6!3m5!1s0xd2e7c79fc3d9ff9:0xad8a6eda74217020!2sAdega+O+Bebedeiro!8m2!3d43.376582!4d-8.401563!3m4!1s0xd2e7c79fc3d9ff9:0xad8a6eda74217020!8m2!3d43.376582!4d-8.401563)
-* Friday 8th - [Domus resturant](https://www.google.com/maps/place/Restaurante+Domus/@43.37757,-8.4066,15z/data=!4m5!3m4!1s0x0:0xc8372cf6384fde5c!8m2!3d43.37757!4d-8.4066)
-* Saturday 9th - [The Breen's Tavern](https://www.google.com/maps/place/The+Breen's+Tavern/@43.3711091,-8.3965816,15z/data=!4m5!3m4!1s0x0:0xf5925c54af1061cc!8m2!3d43.3711091!4d-8.3965816)
+!!!NOTE!!! because the great success of this hackmeeting we can't guarantee paid dinners. We suggest to pay individually and ask for reimbursement to IS project if necessary.
+The conference organization has booked three restaurants. The first two are not so cheap because are the nearest to the Hackmeeting and with good references. We will provide a wiki list to sign for the dinner to give to the restaurants the exact number of peoples.
+There are a lot of food facilities in the city center or around Domus, but not so big to host so many people, that is the reason we booked.
+
+* Thursday 7th - [Adega O Bebedeiro](https://www.google.es/maps/place/Adega+O+Bebedeiro/@43.376582,-8.4037517,17z/data=!4m12!1m6!3m5!1s0xd2e7c79fc3d9ff9:0xad8a6eda74217020!2sAdega+O+Bebedeiro!8m2!3d43.376582!4d-8.401563!3m4!1s0xd2e7c79fc3d9ff9:0xad8a6eda74217020!8m2!3d43.376582!4d-8.401563) - 27€ per person MAX 60 persons
+* Friday 8th - [Domus resturant] (https://www.google.com/maps/place/Restaurante+Domus/@43.37757,-8.4066,15z/data=!4m5!3m4!1s0x0:0xc8372cf6384fde5c!8m2!3d43.37757!4d-8.4066) - 33/36€ per person 
+* Saturday 9th - [The Breen's Tavern](https://www.google.com/maps/place/The+Breen's+Tavern/@43.3711091,-8.3965816,15z/data=!4m5!3m4!1s0x0:0xf5925c54af1061cc!8m2!3d43.3711091!4d-8.3965816) - 15€ per person max 70 persons.
 
 ## Transportation. How to arrive
 
