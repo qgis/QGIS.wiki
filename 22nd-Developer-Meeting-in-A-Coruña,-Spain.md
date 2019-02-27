@@ -265,7 +265,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **37** | Jürgen Fischer | 7/3 | 15:30 Air Europa 7235 | 10/3 | 17:45 Iberia 523 | Hotel Hesperia Finisterre | Germany | - | | jef at norbit dot de |
 | **38** | Andreas Neumann | 3/3 | by train, 19:08 (La Coruna-San Cristobal) | 10/3 | by train, morning | Melia Maria Pita | Switzerland | - | | andreas at qgis dot org |
 | **39** | Alexandre Neto| 4/4 | 17:05 Iberia 524 | 8/4 | 17:40 Iberia 523 | Pension Las Rias | Portugal | - | - | senhor.neto [at] gmail [dot] com |
-| **40** | Sanna Jokela| 3/3 | TBD | 8/3| TBD | TBD | Finland| - | - | sanna@gispo.fi |
+| **40** | Sanna Jokela| 3/3 | 21:40 VY1290 | 8/3| 13:40 IB513| Hotel Riazor| Finland| - | - | sanna@gispo.fi |
 | **41** | David Marteau| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
 | **42** | René-Luc Dhont| 5/3 | 17:05 Iberia 524 | 9/3 | 13:40 Iberia 513 | AirBnB | France | - | - | dmarteau [at] 3liz [dot] com |
 | **43** | Ismail Sunni| 6/3 | 19:55 UX7237 LCG | 9/3 | 20:40 UX7238 LCG | AirBnB | Indonesia | - | Halal Food | imajimatika [at] gmail [dot] com |
