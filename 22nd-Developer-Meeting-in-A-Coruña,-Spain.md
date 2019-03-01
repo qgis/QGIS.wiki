@@ -281,6 +281,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **52** | Marc Ducobu | 6/3 | 17:05 IB3878 SCQ | 9/3 | 17:45 IB3879 SCQ | - | Belgium | | | marc[dot]ducobu [at] champs-libres [dot] coop |
 | **53** | Ujaval Gandhi | 2/3 | 19:55 UX7237 LCG | 6/3 | 20:40 UX7238 LCG | Blue Coruña | India | | Vegetarian | ujaval [at] spatialthoughts [dot] com |
 | **54** | Larissa Junek | 7/3 | 22:55 LCG | 10/3 | 12:25 LCG | Hotel Riazor | Germany | | | l.junek@gmx.net |
+| **55** | Gideon Yegon | 2/3 | 23:59 LCG | 12/3 | 12:25 LCG | AirBnB | Kenya | | | gideon@upande.com |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
