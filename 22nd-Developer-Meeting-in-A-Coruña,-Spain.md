@@ -30,7 +30,7 @@
   * [Touristic walk (Managed by Municipality)](#touristic-walk--managed-by-municipality-)
   * [Chess [Peter Petrik]](#chess--peter-petrik-)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#run-walk-bike-swim-paddle-surf)
-    + [Surf season managed by [Micho Garcia](https://twitter.com/michogar)](#surf-season-managed-by--micho-garcia--https---twittercom-michogar-)
+    + [Surf season](#surf-season)
       - [Baptism of initiation to the surf](#baptism-of-initiation-to-the-surf)
       - [Free surfing](#free-surfing)
   * [Sauna/Whimming Pools/SPAs](#sauna-whimming-pools-spas)
@@ -401,7 +401,9 @@ I am more than happy to play or lend the set.
 
 ## Run/Walk/Bike/Swim/Paddle/Surf
 
-### Surf season managed by [Micho Garcia](https://twitter.com/michogar)
+### Surf season
+
+managed by [Micho Garcia](https://twitter.com/michogar)
 
 **Saturday, 9th March**
 
