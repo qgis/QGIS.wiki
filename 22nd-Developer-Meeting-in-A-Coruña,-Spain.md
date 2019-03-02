@@ -306,7 +306,7 @@ Now that 3.4 is LTR and older releases are officially dead let's have a look at 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  ||
+| 1 | Jorge Gustavo | jgr@geomaster.pt |
 
 ### Expression editor autocompletion improvements
 
