@@ -23,8 +23,6 @@
     + [Expression editor autocompletion improvements](#expression-editor-autocompletion-improvements)
     + [Making your first Pull Request to QGIS](#making-your-first-pull-request-to-qgis)
     + [QGIS bug tracker: moving from Redmine](#qgis-bug-tracker--moving-from-redmine)
-    + [Template](#template)
-    + [Stream Title](#stream-title)
   * [Individual Preparation](#individual-preparation)
 - [Tourist/Sport/Cultural activities](#tourist-sport-cultural-activities)
   * [Touristic walk (Managed by Municipality)](#touristic-walk--managed-by-municipality-)
