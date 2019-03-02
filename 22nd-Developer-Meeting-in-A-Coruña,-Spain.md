@@ -338,6 +338,19 @@ This is a mentored walk through of the entire process of getting your developmen
 | 1 | David Erill | daviderill79@gmail.com |
 | 2 | Áron Gergely | ag [at] geoinformation [dot] nl |
 
+### QGIS bug tracker: moving from Redmine 
+
+Moving away from Redmine is a recurrent topic among QGIS developers and users. But we were never able to move from Redmine for several reasons.
+
+In this stream we would like to discuss several options and end with a concrete proposal.
+
+**Stream leader**: Jorge Gustavo
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Paulo Almeida | pda@geomaster.pt |
 
 ### Template
 
