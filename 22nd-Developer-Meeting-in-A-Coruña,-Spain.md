@@ -289,6 +289,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **53** | Ujaval Gandhi | 2/3 | 19:55 UX7237 LCG | 6/3 | 20:40 UX7238 LCG | Blue Coruña | India | | Vegetarian | ujaval [at] spatialthoughts [dot] com |
 | **54** | Larissa Junek | 7/3 | 22:55 LCG | 10/3 | 12:25 LCG | Hotel Riazor | Germany | | | l.junek@gmx.net |
 | **55** | Gideon Yegon | 2/3 | 23:59 LCG | 12/3 | 12:25 LCG | AirBnB | Kenya | | | gideon@upande.com |
+| **56** | Eloy Aldao Regueira | | | | | | Spain | | | eloy.aldao@gmail.com |
 | **Last** | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 ## Mentor streams
