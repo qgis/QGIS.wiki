@@ -28,7 +28,7 @@
   * [Touristic walk (Managed by Municipality)](#touristic-walk--managed-by-municipality-)
   * [Chess [Peter Petrik]](#chess--peter-petrik-)
   * [Run/Walk/Bike/Swim/Paddle/Surf](#run-walk-bike-swim-paddle-surf)
-    + [Surf season](#surf-season)
+    + [Surf season](#surf-season-CANCELED)
       - [Baptism of initiation to the surf](#baptism-of-initiation-to-the-surf)
       - [Free surfing](#free-surfing)
   * [Sauna/Whimming Pools/SPAs](#sauna-whimming-pools-spas)
