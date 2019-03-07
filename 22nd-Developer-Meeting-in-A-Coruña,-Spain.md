@@ -400,7 +400,11 @@ I am more than happy to play or lend the set.
 
 ## Run/Walk/Bike/Swim/Paddle/Surf
 
-### Surf season
+### Surf season CANCELED!!
+
+**CANCELED**. Not enough people to make the activity. Next time!!.
+
+Thanks a lot to everybody.
 
 managed by [Micho Garcia](https://twitter.com/michogar)
 
