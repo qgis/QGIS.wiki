@@ -27,8 +27,11 @@ Paul Blottiere is managing the testing and performance infrastructure (and did m
 2- Check if the reference qgis server demo is running at http://qgis4.qgis.org:8080. E. g. for 3_4 and WMS? you can check get capabilities here http://qgis4.qgis.org:8080/qgisserver_3_4_teamengine?SERVICE=WMS&REQUEST=GetCapabilities If not, ask `ogc at qgis.org` to set up a reference server for the target version
 3- Log into http://www.opengeospatial.org/resource/products/registration with the maintainer account (ask again the qgis ogc team if needed)
 4- Create a new entry for the new service / version. (We don't renew certifications for unsupported versions, no need to renew certification - our release cycle is faster than certification renewal's cycle)
-
- 
+5- Go to the testing site and create a new testing session where the real tests are run http://cite.opengeospatial.org/teamengine
+6- uncheck raster elevation, vector elevation and time tests
+7- DO NOT close the popup - it will list the logs of the application. At some point, in the main web page you will have to validate 3 times generated images manually. Don't go drink a coffee and wait for it to finish alone.
+8- In case of failure, you can download logs or access to the html report (which is not very informative). in case of success, keep track of the session id and name to use it into the final certification form.
+9- get the logo of the certification and push it to qgis.org team to display it in qgis.org website
 
 # Status and plans for QGIS server 
 
