@@ -1,11 +1,7 @@
-
-# !!!!!!! Note this page is in draft still !!!!!!!!!!!
-
-# !!!!!!! The time and venue is not final !!!!!!!!!!
-
-
-
 # 23rd Developer Meeting in Bucharest
+
+## Period and location
+The contributors meeting will take place from 23 to 25 August, right before [FOSS4G Bucharest 2019](https://2019.foss4g.org/).
 
 ## What is a developer meeting?
 
