@@ -1,7 +1,11 @@
 # 23rd Developer Meeting in Bucharest
 
 ## Period and location
-The contributors meeting will take place from 23 to 25 August, right before [FOSS4G Bucharest 2019](https://2019.foss4g.org/).
+The contributors meeting will take place **from 23 to 25 August**, right before [FOSS4G Bucharest 2019](https://2019.foss4g.org/). The first two days of FOSS4G, 26-27, are the workshop days. For those who will stay for the FOSS4G but are not busy with the workshops can easily continue the hackfest. The FOSS4G workshops will take place in the same building as the hackfest.
+
+So, the meeting will probably take place for the full period, from 23 to 27 August.
+
+The venue is the **University of Bucharest**
 
 ## What is a developer meeting?
 
@@ -11,10 +15,6 @@ A QGIS Developer Meeting is a volunteer-driven event where contributors to the Q
 ## Code of conduct
 
 When attending our meetings we ask you to please abide by the QGIS [diversity statement](https://qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html) and [Code of Conduct](https://qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html). We also ask attendees to respect local laws, customs and culture and be good ambassadors for the QGIS project.
-
-## Period and location
-
-*  2019 in parallel to 2019.FOSS4g.org
 
 ## Organizers:
 
