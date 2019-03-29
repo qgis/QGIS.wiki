@@ -21,6 +21,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 * Tudor Bărăscu tudor.barascu@qgis.ro Phone no: +40752169049
 * Codrina Maria Ilie codrina@geo-spatial.org
+* Marius Budileanu marius.budileanu@geo.unibuc.ro
 
 ## Contact
 Tudor Bărăscu tudor.barascu@qgis.ro
