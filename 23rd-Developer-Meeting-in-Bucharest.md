@@ -19,16 +19,11 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-
-(more to be added)
-
+Tudor Bărăscu tudor.barascu@qgis.ro
+Codrina Maria Ilie codrina@geo-spatial.org
 
 ## Contact
 Tudor Bărăscu tudor.barascu@qgis.ro
-
-## Venue
-
-
 
 ## Sponsors
 
@@ -50,9 +45,7 @@ To be confirmed
 
 ## Transportation. How to arrive
 
-### By air
-
-
+https://2019.foss4g.org/attending/getting-to-around-bucharest/
 
 ## Topics 
 
