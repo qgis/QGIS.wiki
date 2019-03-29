@@ -5,7 +5,8 @@ The contributors meeting will take place **from 23 to 25 August**, right before 
 
 So, the meeting will probably take place for the full period, from 23 to 27 August.
 
-The venue is the **University of Bucharest**
+The venue is the **University of Bucharest**, one of the oldest education institutions in Romania, founded in 1864. More specific, the Faculty of Geography.
+![](https://2019.foss4g.org/wp-content/uploads/2018/08/UB-562x320.jpg)
 
 ## What is a developer meeting?
 
@@ -23,7 +24,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 
 ## Contact
-Lene Fischer lfi@ign.ku.dk
+Tudor Bărăscu tudor.barascu@qgis.ro
 
 ## Venue
 
