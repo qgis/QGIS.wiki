@@ -29,6 +29,8 @@ Tudor Bărăscu tudor.barascu@qgis.ro
 
 * [QGIS.ORG](http://www.qgis.org)
 * [qgis.ro](https://qgis.ro)
+* [geo-spatial.org](http://geo-spatial.org/)
+* [University of Bucharest, Faculty of Geography](https://geo.unibuc.ro/) 
 
 ## Sponsors
 
