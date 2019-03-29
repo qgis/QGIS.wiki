@@ -19,8 +19,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-Tudor Bărăscu tudor.barascu@qgis.ro
-Codrina Maria Ilie codrina@geo-spatial.org
+* Tudor Bărăscu tudor.barascu@qgis.ro
+* Codrina Maria Ilie codrina@geo-spatial.org
 
 ## Contact
 Tudor Bărăscu tudor.barascu@qgis.ro
