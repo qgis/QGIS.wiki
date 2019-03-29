@@ -43,8 +43,8 @@ TBD
 
 ## Accommodation
 
-To be confirmed
-
+Please refer to the [dedicated page](https://2019.foss4g.org/attending/accomodation/) of the FOSS4G2019 conference to find suitable accommodation. 
+Please be aware that Bucharest is a popular destination at the end of August because of different festivals, such as music festival [George Enescu](https://www.festivalenescu.ro/en/), so consider booking in advance. 
 
 ## Dining
 
