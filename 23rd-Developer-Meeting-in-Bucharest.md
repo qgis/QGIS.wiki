@@ -25,6 +25,11 @@ Codrina Maria Ilie codrina@geo-spatial.org
 ## Contact
 Tudor Bărăscu tudor.barascu@qgis.ro
 
+## Collaborators
+
+* [QGIS.ORG](http://www.qgis.org)
+* [qgis.ro](https://qgis.ro)
+
 ## Sponsors
 
 * QGIS.ORG
