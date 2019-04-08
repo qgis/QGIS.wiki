@@ -28,17 +28,17 @@ Hackfest # | Venue | Date | Page
 18 | Nødebo 2 |2-11 August 2017| [Nødebo 2017](19th-QGIS-Developer-Meeting-and-3rd-User-conference-in-Nødebo,-August-2-11-2017)
 17 | Essen 3 | 29 April - May 1 2017 | [Essen 2017](QGIS-Developer-Meeting---Essen-April-2017)
 16 | Bonn | 21-23 August 2016 | [Bonn 2016](QGIS-Developer-Meeting-Bonn-August-2016)
-15 |  Girona  | |
-14 |  Las Palmas  | |
-13 | Nødebo |  |
-12 | Essen 2 |  |
-11 | Vienna 2 |  |
-10 | Brighton |  |
-9 | Valmiera |  |
-8 | Essen |  |
-7 | Lyon |  |
-6 | Zürich |  |
-5 | Lisboa |  |
+15 |  Girona  | 2016 |
+14 |  Las Palmas  | 2015 |
+13 | Nødebo | 2015 |
+12 | Essen 2 | 2014 |
+11 | Vienna 2 | 2014 |
+10 | Brighton | 2013 |
+9 | Valmiera | 2013 |
+8 | Essen | 2012 |
+7 | Lyon | 2012 |
+6 | Zürich | 2011 |
+5 | Lisboa | 2011 |
 4 | Wrocław |  |
 3 | Pisa |  |
 2 | Vienna  |  |
