@@ -16,6 +16,10 @@ Call # | Value | Date | Application Form | Call for proposals | Grant Announceme
 
 Older event wiki pages have removed.
 
+* Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
+* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
+
+
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 25 | Switzerland - to be confirmed | spring 2021 | 
@@ -46,8 +50,6 @@ Hackfest # | Venue | Date | Page
 0 | Karlsruhe |  |
 
 
-* Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
-* Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
 
 Auxillary Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
