@@ -40,7 +40,7 @@ In 2017, we built up an open source platform, named [QGIS-Server-CertifSuite](ht
 
 QGIS.org supported a lot of efforts in progressively fixing platform issues with TeamEngine - which took some time - and then tackling all OGC failures. 
 
-In may 2018, an official certification process has been [successful](http://www.opengeospatial.org/resource/products/details/?pid=1496) with the OGC for WMS 1.3.0.
+In may 2018, an official certification process has been [successful](http://www.opengeospatial.org/resource/products/details/?pid=1496) for the first time with the OGC for WMS 1.3.0.
 
 ## QGIS 3.x plans 
 
@@ -49,7 +49,7 @@ In may 2018, an official certification process has been [successful](http://www.
 | QGIS server version 	| Service 	| Service version 	| Statuts         	| certification date 	| comment                                                       	|
 |---------------------	|---------	|-----------------	|-----------------	|--------------------	|---------------------------------------------------------------	|
 | 3.0.2               	| WMS     	| 1.3.0           	| [Compliant](http://www.opengeospatial.org/resource/products/details/?pid=1496)       	| 2018-05-03         	| First official certification. Reference implementation status 	|
-| 3.4                 	| WMS     	| 1.3.0           	| [Compliant](http://www.opengeospatial.org/resource/products/details/?pid=1541) 	| 2019-03-08                   	|     Reference implementation status                                                     	|
+| 3.4.6                 	| WMS     	| 1.3.0           	| [Compliant](http://www.opengeospatial.org/resource/products/details/?pid=1541) 	| 2019-03-08                   	|     Reference implementation status                                                     	|
 |                     	| WFS     	|                 	|                 	|                    	|                                                              	|
 
 
