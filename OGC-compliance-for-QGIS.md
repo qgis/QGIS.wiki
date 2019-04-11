@@ -30,7 +30,7 @@ Paul Blottiere ([@pblottiere](https://github.com/pblottiere)) is managing the te
 6. Uncheck raster elevation, vector elevation and time tests
 7. DO NOT close the popup - it will list the logs of the application. At some point, in the main web page you will have to validate 3 times generated images manually. Don't go drink a coffee and wait for it to finish alone.
 8. In case of failure, you can download logs or access to the html report (which is not very informative). in case of success, keep track of the session id and name to use it into the final certification form.
-9- Get the logo of the certification and push it to qgis.org team to display it in qgis.org website
+9. Get the logo of the certification and push it to qgis.org team to display it in qgis.org website
 
 # Status and plans for QGIS server 
 
@@ -49,7 +49,7 @@ In may 2018, an official certification process has been [successful](http://www.
 | QGIS server version 	| Service 	| Service version 	| Statuts         	| certification date 	| comment                                                       	|
 |---------------------	|---------	|-----------------	|-----------------	|--------------------	|---------------------------------------------------------------	|
 | 3.0.2               	| WMS     	| 1.3.0           	| [Compliant](http://www.opengeospatial.org/resource/products/details/?pid=1496)       	| 2018-05-03         	| First official certification. Reference implementation status 	|
-| 3.4                 	| WMS     	| 1.3.0           	| To be certified 	|                    	|                                                              	|
+| 3.4                 	| WMS     	| 1.3.0           	| [Compliant](http://www.opengeospatial.org/resource/products/details/?pid=1541) 	|                    	|                                                              	|
 |                     	| WFS     	|                 	|                 	|                    	|                                                              	|
 
 
