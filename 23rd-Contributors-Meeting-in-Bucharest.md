@@ -70,7 +70,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
-| **1** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
+| **2** | Tudor Bărăscu | TBC | TBC  | TBC | TBC | Room | RO | - | Food: anything | tudor.barascu@qtibia.ro |
+| **3** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
 
 ## Mentor streams
 
