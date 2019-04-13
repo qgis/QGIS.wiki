@@ -69,8 +69,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 | # | Name| Arrival | Time | Depart.| Time | Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **1** | Paolo Cavallini | TBC | TBC  |TBD| - | TBD | IT | - | Food:  | cavallini@faunalia.it |
-| **1** |  | TBC | TBC  |TBD| - | TBD | -- | - | Food:  |  |
+| **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
+| **1** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
 
 ## Mentor streams
 
