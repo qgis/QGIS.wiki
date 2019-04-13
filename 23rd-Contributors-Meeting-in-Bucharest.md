@@ -74,7 +74,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 ## Mentor streams
 
-If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
 ### Making your first Pull Request to QGIS
 
@@ -139,7 +139,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 ### The QGIS organization and how to become part of it
 
-This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time developer meeting visitors who are looking for a way to be helpful in the project. 
+This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time contributors meeting visitors who are looking for a way to be helpful in the project. 
 
 **Stream leader:** Tim Sutton
 
