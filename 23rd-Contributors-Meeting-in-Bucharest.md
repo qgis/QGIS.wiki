@@ -71,7 +71,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
 | **2** | Tudor Bărăscu | TBC | TBC  | TBC | TBC | - | RO | - | Food: anything | tudor.barascu@qtibia.ro |
-| **3** | Tim Sutton | TBC | TBC  | TBC | TBC | TBC | Room | PT | Food: vegetarian | tim@kartoza.com  |
+| **3** | Tim Sutton    | TBC | TBC  | TBC | TBC | Room | PT | Food: vegetarian | tim@kartoza.com  |
 | **4** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
 
 ## Mentor streams
