@@ -71,7 +71,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
 | **2** | Tudor Bărăscu | TBC | TBC  | TBC | TBC | - | RO | - | Food: anything | tudor.barascu@qtibia.ro |
-| **3** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
+| **3** | Tim Sutton | TBC | TBC  | TBC | TBC | TBC | Room | PT | Food: vegetarian | tim@kartoza.com  |
+| **4** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
 
 ## Mentor streams
 
@@ -79,7 +80,7 @@ If you are coming to a QGIS Contributors event for the first time, you may be a 
 
 ### Making your first Pull Request to QGIS
 
-This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 **Stream leader:** e.g. Nyall Dawson
 
@@ -92,7 +93,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 ### Making your first Pull Request to QGIS Documentation
 
-This is a mentored walk through of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+This is a mentored walkthrough of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 **Stream leader:** e.g. Yves Jacolin
 
@@ -104,7 +105,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 ### Reporting and validating bug reports
 
-This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
+This is a mentored walkthrough of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
 
 **Stream leader:** e.g. Giovanni Manghi
 
@@ -116,7 +117,7 @@ This is a mentored walk through of the entire process of creating a new issue on
 
 ### Writing tests for QGIS
 
-This is a mentored walk through of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions coming into the code. you should already have python or C++ skills and a a working QGIS development environment to participate in this stream.
+This is a mentored walkthrough of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions from coming into the code. you should already have python or C++ skills and a working QGIS development environment to participate in this stream.
 
 **Stream leader:** e.g. Matthias Kuhn
 
@@ -140,7 +141,7 @@ This is a mentored walk through of the entire process of creating and running te
 
 ### The QGIS organization and how to become part of it
 
-This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first time contributors meeting visitors who are looking for a way to be helpful in the project. 
+This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first-time contributors meeting visitors who are looking for a way to be helpful in the project. 
 
 **Stream leader:** Tim Sutton
 
