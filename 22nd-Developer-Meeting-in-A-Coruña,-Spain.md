@@ -52,6 +52,7 @@ Link to official page http://2019.qgis.es/
 
 The International QGIS User and Developer Conference wants to be the referential conference, and a meeting point for the family of users and developers orbiting around the QGIS project, in order to gather experiences and sharing knowledge about QGIS. The language of the Conference is English.
 
+Final [financial report](https://docs.google.com/document/d/1XMZsyP5mEE4ZKdCbd4YXx1wptkmGitZFjZ6cfvw8Hmo/edit) of the Conference and Hackmeeting
 
 ## QGIS Developer Meeting
 
