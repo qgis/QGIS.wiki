@@ -73,7 +73,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **2** | Tudor Bărăscu | TBC | TBC  | TBC | TBC | - | RO | - | Food: anything | tudor.barascu@qtibia.ro |
 | **3** | Tim Sutton    | TBC | TBC  | TBC | TBC | Room | PT || Food: vegetarian | tim@kartoza.com  |
 | **4** | Yoichi Kayama | 22.Aug | 11:55 | 31.Aug | 0:35 | Room | JP | - | Food:anything  | yoichi.kayama@gmail.com |
-| **5** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
+| **5** | Alessandro Pasotti | 23.Aug | 12 | 27.Aug | TBC | Room | IT | - | Food: anything |
+| **6** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
 
 ## Mentor streams
 
@@ -83,7 +84,7 @@ If you are coming to a QGIS Contributors event for the first time, you may be a 
 
 This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
-**Stream leader:** e.g. Nyall Dawson
+**Stream leader:** e.g. Alessandro Pasotti
 
 **Participants:** 
 
