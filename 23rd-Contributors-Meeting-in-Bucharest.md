@@ -74,7 +74,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **3** | Tim Sutton    | TBC | TBC  | TBC | TBC | Room | PT || Food: vegetarian | tim@kartoza.com  |
 | **4** | Yoichi Kayama | 22.Aug | 11:55 | 31.Aug | 0:35 | Room | JP | - | Food:anything  | yoichi.kayama@gmail.com |
 | **5** | Alessandro Pasotti | 23.Aug | 12 | 27.Aug | TBC | Room | IT | - | Food: anything |
-| **6** | Rasmus Slot | TBC | TBC  | TBC | TBC | TBC | -- | DK | Food: vegan | rasmusslot@posteo.net |
+| **6** | Rasmus Slot | TBC | TBC  | TBC | TBC | TBC | DK | - | Food: vegan | rasmusslot@posteo.net |
 
 ## Mentor streams
 
