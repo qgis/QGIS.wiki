@@ -74,7 +74,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **3** | Tim Sutton    | TBC | TBC  | TBC | TBC | Room | PT || Food: vegetarian | tim@kartoza.com  |
 | **4** | Yoichi Kayama | 22.Aug | 11:55 | 31.Aug | 0:35 | Room | JP | - | Food:anything  | yoichi.kayama@gmail.com |
 | **5** | Alessandro Pasotti | 23.Aug | 12 | 27.Aug | TBC | Room | IT | - | Food: anything |
-| **6** |  | TBC | TBC  | TBC | TBC | TBC | -- | - | Food:  |  |
+| **6** | Rasmus Slot | TBC | TBC  | TBC | TBC | TBC | -- | DK | Food: vegan | rasmusslot@posteo.net |
 
 ## Mentor streams
 
@@ -91,7 +91,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Shiva Reddy Koti | kotishiva@gmail.com|
-
+| 2 | Rasmus Slot | rasmusslot@posteo.net |
 
 ### Making your first Pull Request to QGIS Documentation
 
@@ -103,7 +103,7 @@ This is a mentored walkthrough of the entire process of getting your documentati
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Rasmus Slot | rasmusslot@posteo.net |
 
 ### Reporting and validating bug reports
 
@@ -115,7 +115,7 @@ This is a mentored walkthrough of the entire process of creating a new issue on 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Rasmus Slot | rasmusslot@posteo.net |
 
 ### Writing tests for QGIS
 
@@ -152,6 +152,7 @@ This is a presentation of the organization structure and different tasks within 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Shiva Reddy Koti| kotishiva@gmail.com|
+| 2 | Rasmus Slot | rasmusslot@posteo.net |
 
 ## Individual Preparation 
 
