@@ -50,7 +50,7 @@ Please be aware that Bucharest is a popular destination at the end of August bec
 
 * TBD
 
-## Transportation. How to arrive
+## Transportation. How to arrive. About the area.
 
 https://2019.foss4g.org/attending/getting-to-around-bucharest/
 
@@ -166,4 +166,3 @@ This is a presentation of the organization structure and different tasks within 
 
 *
 *
-## About the area
