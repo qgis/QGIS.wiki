@@ -166,7 +166,4 @@ This is a presentation of the organization structure and different tasks within 
 
 *
 *
-
-* Contact Lene Fischer lfi@ign.ku.dk or Tim Sutton tim@qgis.org
-
 ## About the area
