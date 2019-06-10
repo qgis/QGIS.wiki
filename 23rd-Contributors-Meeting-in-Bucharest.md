@@ -76,7 +76,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **5** | Alessandro Pasotti | 23.Aug | 12 | 27.Aug | TBC | Room | IT | - | Food: anything |
 | **6** | Rasmus Slot | TBC | TBC  | TBC | TBC | TBC | DK | - | Food: vegan | rasmusslot@posteo.net |
 | **7** | Jorge Gustavo Rocha | 23.Aug | IB3656 04:15am  | 31.Aug | AA792 6:40pm | AirBnB | PT | Can share | Food: anything | jgr@geomaster.pt |
-
+| **8** | Ion Alexandru Meca | 23.Aug | TBC  | 01.Sept | TBC | -| PT | - | Food: anything | meka_alex@yahoo.com |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
@@ -93,6 +93,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | - | --- | --- |
 | 1 | Shiva Reddy Koti | kotishiva@gmail.com|
 | 2 | Rasmus Slot | rasmusslot@posteo.net |
+| 3 | Ion Alexandru Meca | meka_alex@yahoo.com |
 
 ### Making your first Pull Request to QGIS Documentation
 
@@ -105,6 +106,7 @@ This is a mentored walkthrough of the entire process of getting your documentati
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Rasmus Slot | rasmusslot@posteo.net |
+| 2 | Ion Alexandru Meca | meka_alex@yahoo.com |
 
 ### Reporting and validating bug reports
 
@@ -117,7 +119,7 @@ This is a mentored walkthrough of the entire process of creating a new issue on 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Rasmus Slot | rasmusslot@posteo.net |
-
+| 2 | Ion Alexandru Meca | meka_alex@yahoo.com |
 ### Writing tests for QGIS
 
 This is a mentored walkthrough of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions from coming into the code. you should already have python or C++ skills and a working QGIS development environment to participate in this stream.
@@ -129,7 +131,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Shiva Reddy Koti|kotishiva@gmail.com |
-
+| 2 | Ion Alexandru Meca|meka_alex@yahoo.com |
 
 ### QGIS Certification Birds of a Feather
 
@@ -139,7 +141,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | ---|---- |
+| 1 | Ion Alexandru Meca | meka_alex@yahoo.com |
 | 2 | | |
 
 ### The QGIS organization and how to become part of it
@@ -154,7 +156,7 @@ This is a presentation of the organization structure and different tasks within 
 | - | --- | --- |
 | 1 | Shiva Reddy Koti| kotishiva@gmail.com|
 | 2 | Rasmus Slot | rasmusslot@posteo.net |
-
+| 3 | Ion Alexandru Meca | meka_alex@yahoo.com |
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Power socket etc. details [here]
