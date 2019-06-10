@@ -75,8 +75,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **4** | Yoichi Kayama | 22.Aug | 11:55 | 31.Aug | 0:35 | Room | JP | - | Food:anything  | yoichi.kayama@gmail.com |
 | **5** | Alessandro Pasotti | 23.Aug | 12 | 27.Aug | TBC | Room | IT | - | Food: anything |
 | **6** | Rasmus Slot | TBC | TBC  | TBC | TBC | TBC | DK | - | Food: vegan | rasmusslot@posteo.net |
-| **7** | Jorge Gustavo Rocha | 23.Aug | IB3656 04:15am  | 31.Aug | AA792 6:40pm | AirBnB | RO | Can share | Food: anything | jgr@geomaster.pt |
-| **8** | Ion Alexandru Meca | 23.Aug | TBC  | 01.Sept | TBC | -| PT | - | Food: anything | meka_alex@yahoo.com |
+| **7** | Jorge Gustavo Rocha | 23.Aug | IB3656 04:15am  | 31.Aug | AA792 6:40pm | AirBnB | PT| Can share | Food: anything | jgr@geomaster.pt |
+| **8** | Ion Alexandru Meca | 23.Aug | TBC  | 01.Sept | TBC | -| RO | - | Food: anything | meka_alex@yahoo.com |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
