@@ -82,6 +82,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **11** | Mario Baranzini | 25.Aug | 12:00  | 30.Aug? | TBC | -| CH | - | Food: anything | mario@opengis.ch |
 | **12** | Matthias Kuhn | 22.Aug? | 30.Aug?  | TBD | TBD | -| CH | - | Food: anything | matthias@opengis.ch |
 | **13** | Denis Rouzaud | 22.Aug? | 26.Aug?  | TBD | TBD | -| CH | - | Food: anything | denis@opengis.ch |
+| **14** | Andreas Neumann | 23.Aug? | 26.Aug  | TBD | TBD | -| CH | - | Food: anything | andreas@qgis.org |
 
 ## Mentor streams
 
