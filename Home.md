@@ -43,10 +43,10 @@ Hackfest # | Venue | Date | Page
 7 | Lyon | 2012 |
 6 | Zürich | 2011 |
 5 | Lisboa | 2011 |
-4 | Wrocław |  |
-3 | Pisa |  |
-2 | Vienna  |  |
-1 | Hannover |  |
+4 | Wrocław | 2010 |
+3 | Pisa | 2010 |
+2 | Vienna  | 5-8 Nov 2009 |
+1 | Hannover | 19-22 March 2009 |
 0 | Karlsruhe |  |
 
 
