@@ -142,6 +142,8 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 1 | Shiva Reddy Koti|kotishiva@gmail.com |
 | 2 | Ion Alexandru Meca|meka_alex@yahoo.com |
 | 3 | Raul RADU|raulgradu@gmail.com |
+
+
 ### QGIS Certification Birds of a Feather
 
 **Stream leader:** e.g. Tim Sutton
@@ -152,6 +154,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | - | --- | --- |
 | 1 | Ion Alexandru Meca | meka_alex@yahoo.com |
 | 2 |Raul RADU | raulgradu@gmail.com |
+| 3 |Tim Sutton| tim@kartoza.com |
 
 ### The QGIS organization and how to become part of it
 
