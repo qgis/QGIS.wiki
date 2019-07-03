@@ -84,6 +84,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **13** | Denis Rouzaud | 22.Aug? | 26.Aug?  | TBD | TBD | -| CH | - | Food: anything | denis@opengis.ch |
 | **14** | Andreas Neumann | 23.Aug? | 26.Aug  | TBD | TBD | -| CH | - | Food: anything | andreas@qgis.org |
 | **15** | Raymond Nijssen | 22.Aug? | 26.Aug  | TBD | TBD | -| NL | - | Food: anything | r.nijssen@terglobo.nl |
+| **16** | Hans van der Kwast | 23.Aug | 17:20 | 25.Aug | TBD | NL | - | Food: anything | h.vanderkwast@un-ihe.org |  
 
 ## Mentor streams
 
