@@ -156,6 +156,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 1 | Ion Alexandru Meca | meka_alex@yahoo.com |
 | 2 |Raul RADU | raulgradu@gmail.com |
 | 3 |Tim Sutton| tim@kartoza.com |
+| 4 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 
 ### The QGIS organization and how to become part of it
 
