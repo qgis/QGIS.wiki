@@ -85,6 +85,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **14** | Andreas Neumann | 23.Aug? | 26.Aug  | TBD | TBD | -| CH | - | Food: anything | andreas@qgis.org |
 | **15** | Raymond Nijssen | 22.Aug? | 26.Aug  | TBD | TBD | -| NL | - | Food: anything | r.nijssen@terglobo.nl |
 | **16** | Hans van der Kwast | 23.Aug | 17:20 | 25.Aug | TBD | TBD | NL | - | Food: anything | h.vanderkwast@un-ihe.org |  
+| **17** | Erik Meerburg | 23.Aug | 13:10 | 30.Aug | 18:10 | TBD | NL | - | Food: anything | erik@geo-academie.nl |  
 
 ## Mentor streams
 
@@ -117,6 +118,7 @@ This is a mentored walkthrough of the entire process of getting your documentati
 | 1 | Rasmus Slot | rasmusslot@posteo.net |
 | 2 | Ion Alexandru MECA| meka_alex@yahoo.com |
 | 3 | Raul RADU | raulgradu@gmail.com |
+| 4 | Erik Meerburg | erik@geo-academie.nl |
 ### Reporting and validating bug reports
 
 This is a mentored walkthrough of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
@@ -157,6 +159,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 2 |Raul RADU | raulgradu@gmail.com |
 | 3 |Tim Sutton| tim@kartoza.com |
 | 4 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
+| 5 | Erik Meerburg | erik@geo-academie.nl |
 
 ### The QGIS organization and how to become part of it
 
