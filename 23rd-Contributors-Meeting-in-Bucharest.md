@@ -86,6 +86,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **15** | Raymond Nijssen | 22.Aug? | 26.Aug  | TBD | TBD | -| NL | - | Food: anything | r.nijssen@terglobo.nl |
 | **16** | Hans van der Kwast | 23.Aug | 17:20 | 25.Aug | TBD | TBD | NL | - | Food: anything | h.vanderkwast@un-ihe.org |  
 | **17** | Erik Meerburg | 23.Aug | 13:10 | 30.Aug | 18:10 | TBD | NL | - | Food: anything | erik@geo-academie.nl |  
+| **18** | David Erill | 23.Aug | TBD | 28.Aug | TBD | TBD | ES | - | Food: anything | daviderill79@gmail.com | 
 
 ## Mentor streams
 
@@ -105,6 +106,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 2 | Rasmus Slot | rasmusslot@posteo.net |
 | 3 | Ion Alexandru MECA| meka_alex@yahoo.com |
 | 4 | Raul RADU | raulgradu@gmail.com |
+| 5 | David Erill | daviderill79@gmail.com |
 ### Making your first Pull Request to QGIS Documentation
 
 This is a mentored walkthrough of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
@@ -145,7 +147,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 1 | Shiva Reddy Koti|kotishiva@gmail.com |
 | 2 | Ion Alexandru Meca|meka_alex@yahoo.com |
 | 3 | Raul RADU|raulgradu@gmail.com |
-
+| 4 | David Erill | daviderill79@gmail.com |
 
 ### QGIS Certification Birds of a Feather
 
