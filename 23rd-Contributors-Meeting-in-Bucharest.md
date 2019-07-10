@@ -87,7 +87,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **16** | Hans van der Kwast | 23.Aug | 17:20 | 25.Aug | TBD | TBD | NL | - | Food: anything | h.vanderkwast@un-ihe.org |  
 | **17** | Erik Meerburg | 23.Aug | 13:10 | 30.Aug | 18:10 | TBD | NL | - | Food: anything | erik@geo-academie.nl |  
 | **18** | David Erill | 23.Aug | TBD | 28.Aug | TBD | TBD | ES | - | Food: anything | daviderill79@gmail.com | 
-
+| **19** | Áron Gergely | 22.Aug | 13:10 | 26.Aug | TBD | Room | NL | Can share | Food: anything | aron.gergely@rasterra.nl | 
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
@@ -148,6 +148,8 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 2 | Ion Alexandru Meca|meka_alex@yahoo.com |
 | 3 | Raul RADU|raulgradu@gmail.com |
 | 4 | David Erill | daviderill79@gmail.com |
+| 5 | Áron Gergely | aron.gergely@rasterra.nl |
+
 
 ### QGIS Certification Birds of a Feather
 
