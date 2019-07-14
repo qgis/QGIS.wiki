@@ -25,6 +25,7 @@
     + [Making your first Pull Request to QGIS](#making-your-first-pull-request-to-qgis)
     + [QGIS bug tracker: moving from Redmine](#qgis-bug-tracker--moving-from-redmine)
   * [Individual Preparation](#individual-preparation)
+  * [Available materials](#available-materials)
 - [Tourist/Sport/Cultural activities](#tourist-sport-cultural-activities)
   * [Touristic walk (Managed by Municipality)](#touristic-walk--managed-by-municipality-)
   * [Chess [Peter Petrik]](#chess--peter-petrik-)
@@ -384,6 +385,12 @@ In this stream we would like to discuss several options and end with a concrete 
 
 * Bring your own computer (and power supply!). Power socket etc. details
 
+## Available materials 
+
+For being used in next events, you can see below the list of available items and who has them now,so that you can contact them.
+
+ - QGIS banner -> Giovanni Manghi, Email: giovanni.manghi@naturalgis.pt
+ - QGIS banner -> Carmen Díez Sanmartín, Email: carmen10maica@gmail.com
 
 
 # Tourist/Sport/Cultural activities
