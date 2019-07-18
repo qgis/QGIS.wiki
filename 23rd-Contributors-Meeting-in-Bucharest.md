@@ -88,7 +88,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **17** | Erik Meerburg | 23.Aug | 13:10 | 30.Aug | 18:10 | AirBnB| NL | - | Food: anything | erik@geo-academie.nl |  
 | **18** | David Erill | 23.Aug | TBD | 28.Aug | TBD | TBD | ES | - | Food: anything | daviderill79@gmail.com | 
 | **19** | Áron Gergely | 22.Aug | 13:10 | 26.Aug | TBD | Room | NL | Can share | Food: anything | aron.gergely@rasterra.nl | 
-| **20** | Claudia Dragoste | 25.Aug | TBC  | 01.Sept | TBC | Airbnb | ES | - | Food: anything | claudiadragoste@yahoo.com |
+| **20** | Claudia Dragoste | 25.Aug | 14:00  | 01.Sept | TBC | Airbnb | ES | - | Food: anything | claudiadragoste@yahoo.com |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
