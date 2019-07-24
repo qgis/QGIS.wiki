@@ -91,6 +91,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **20** | Claudia Dragoste | 25.Aug | 14:00  | 01.Sept | TBC | Airbnb | ES | - | Food: anything | claudiadragoste@yahoo.com |
 | **21** | Martin Dobias | TBC | TBC  | TBC | TBC | TBC | SK | - | Food: anything | wonder.sk@gmail.com |
 | **22** | Peter Petrik | TBC | TBC  | TBC | TBC | TBC | SK | - | Food: anything | peter.petrik@lutraconsulting.co.uk |
+| **23** | Germán Carrillo | 22.Aug | TBC  | 1.Sep | TBC | Room | CO | - | Food: anything | gcarrillo@linuxmail.org |
+| **24** | Sergio Ramírez | 22.Aug | TBC  | 31.Aug | TBC | Room | CO | - | Food: anything | seralra96@gmail.com |
 
 ## Mentor streams
 
