@@ -60,7 +60,7 @@ https://2019.foss4g.org/attending/getting-to-around-bucharest/
 * 
 
 ## Participation
-You can apply for refund of travelcost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
+You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
 
 ## Register
 
