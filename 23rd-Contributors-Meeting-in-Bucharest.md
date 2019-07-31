@@ -80,7 +80,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **9** | Raul RADU | 23.Aug | TBC  | 01.Sept | TBC | -| RO | - | Food: anything | raulgradu@gmail.com |
 | **10** | Marco Bernasocchi | 25.Aug | 12:00  | 30.Aug | TBC | -| CH | - | Food: anything | marco@opengis.ch |
 | **11** | Mario Baranzini | 25.Aug | 12:00  | 30.Aug? | TBC | -| CH | - | Food: anything | mario@opengis.ch |
-| **12** | Matthias Kuhn | 22.Aug? | 30.Aug?  | TBD | TBD | -| CH | - | Food: anything | matthias@opengis.ch |
+| **12** | Matthias Kuhn | 23. Aug | 15:20  | 31. Aug | 16:00 | -| CH | - | Food: anything | matthias@opengis.ch |
 | **13** | Denis Rouzaud | 22.Aug? | 26.Aug?  | TBD | TBD | -| CH | - | Food: anything | denis@opengis.ch |
 | **14** | Andreas Neumann | 23.Aug? | 26.Aug  | TBD | TBD | -| CH | - | Food: anything | andreas@qgis.org |
 | **15** | Raymond Nijssen | 22.Aug | 13:10 | 26.Aug | TBD | -| NL | - | Food: anything | r.nijssen@terglobo.nl |
