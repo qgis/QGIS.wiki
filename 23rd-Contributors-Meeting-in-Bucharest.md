@@ -95,6 +95,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **24** | Sergio Ramírez | 22.Aug | TBC  | 31.Aug | TBC | Room | CO | - | Food: anything | seralra96@gmail.com |
 | **25** | Carmen Díez | 25.Aug | TBC  | 30.Aug | TBC | Room | ES| - | Food: anything | carmen10maica@gmail.com |
 | **26** | Jürgen Fischer | 22. Aug. | 18:20 | 30. Aug | 19:25 | - | DE | - | Food: anything | jef@norbit.de |
+| **27** | Ismail Sunni | TBC | TBC | TBC | TBC | - | DE | - | Food: muslim halal food | imajimatika@gmail.com |
 
 ## Mentor streams
 
