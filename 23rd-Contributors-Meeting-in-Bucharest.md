@@ -89,7 +89,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **18** | David Erill | 23.Aug | TBD | 28.Aug | TBD | TBD | ES | - | Food: anything | daviderill79@gmail.com | 
 | **19** | Áron Gergely | 22.Aug | 13:10 | 26.Aug | TBD | Room | NL | Can share | Food: anything | aron.gergely@rasterra.nl | 
 | **20** | Claudia Dragoste | 25.Aug | 14:00  | 01.Sept | TBC | Airbnb | ES | - | Food: anything | claudiadragoste@yahoo.com |
-| **21** | Martin Dobias | TBC | TBC  | TBC | TBC | TBC | SK | - | Food: anything | wonder.sk@gmail.com |
+| **21** | Martin Dobias | 23.Aug | 18:00  | 31.Aug | 9:00 | Airbnb | SK | - | Food: anything | wonder.sk@gmail.com |
 | **22** | Peter Petrik | TBC | TBC  | TBC | TBC | TBC | SK | - | Food: anything | peter.petrik@lutraconsulting.co.uk |
 | **23** | Germán Carrillo | 22.Aug | TBC  | 1.Sep | TBC | Room | CO | - | Food: anything | gcarrillo@linuxmail.org |
 | **24** | Sergio Ramírez | 22.Aug | TBC  | 31.Aug | TBC | Room | CO | - | Food: anything | seralra96@gmail.com |
