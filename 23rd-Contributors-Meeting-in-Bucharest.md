@@ -100,6 +100,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **29** | Gavin Fleming | 22 Aug. | 14:30 | 30 Aug | 11:00 | Airbnb | ZA | - | Food: anything | gavin@kartoza.com |
 | **30** | Régis Haubourg | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel  | FR | - | Food: anything | 
 | **31** | Julien Cabieces | 24 Aug. | 15:00 | 29 Aug | 16:00 | Liad Hotel  | FR | - | Food: anything | cabieces.julien@gmail.com |
+| **32** | Éric Lemoine | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel | FR | - | Food: anything | eric.lemoine@oslandia.com |
 
 ## Mentor streams
 
