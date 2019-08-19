@@ -163,6 +163,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 3 | Raul RADU|raulgradu@gmail.com |
 | 4 | David Erill | daviderill79@gmail.com |
 | 5 | Áron Gergely | aron.gergely@rasterra.nl |
+| 6 | Rasmus Slot | rasmusslot@posteo.net |
 
 
 ### QGIS Certification Birds of a Feather
@@ -178,6 +179,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 3 |Tim Sutton| tim@kartoza.com |
 | 4 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 5 | Erik Meerburg | erik@geo-academie.nl |
+| 6 | Rasmus Slot | rasmusslot@posteo.net |
 
 ### The QGIS organization and how to become part of it
 
