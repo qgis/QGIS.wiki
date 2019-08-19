@@ -99,7 +99,8 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **28** | Matteo Ghetta | 22 Aug. | 12:45 | 26. Aug | 13:30 | Room | IT | - | Food: anything | matteo.ghetta@gmail.com |
 | **29** | Rosa Aguilar | 24 Aug. | 17:20 | 30 Aug | 15:05 | Room | NL | - | Food: anything | rosamaguilar@gmail.com |
 | **30** | Gavin Fleming | 22 Aug. | 14:30 | 30 Aug | 11:00 | Airbnb | ZA | - | Food: anything | gavin@kartoza.com |
-| **31** | Régis Haubourg | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel  | FR | - | Food: anything | regis.haubourg@gmail.com |
+| **31** | Régis Haubourg | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel  | FR | - | Food: anything | 
+| **32** | Julien Cabieces | 24 Aug. | 15:00 | 29 Aug | 16:00 | Liad Hotel  | FR | - | Food: anything | cabieces.julien@gmail.com |
 
 ## Mentor streams
 
