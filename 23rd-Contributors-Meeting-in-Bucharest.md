@@ -74,7 +74,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **3** | Tim Sutton    | TBC | TBC  | TBC | TBC | Room | PT || Food: vegetarian | tim@kartoza.com  |
 | **4** | Yoichi Kayama | 22.Aug | 11:55 | 31.Aug | 0:35 | Room | JP | - | Food:anything  | yoichi.kayama@gmail.com |
 | **5** | Alessandro Pasotti | 23.Aug | 12 | 27.Aug | TBC | Room | IT | - | Food: anything | apasotti@gmail.com |
-| **6** | Rasmus Slot | TBC | TBC  | TBC | TBC | TBC | DK | - | Food: vegan | rasmusslot@posteo.net |
+| **6** | Rasmus Slot | 23.Aug | 8:00  | 29.Aug | 12:00 | TBC | DK | - | Food: vegan | rasmusslot@posteo.net |
 | **7** | Jorge Gustavo Rocha | 23.Aug | IB3656 04:15am  | 31.Aug | AA792 6:40pm | AirBnB | PT| Can share | Food: anything | jgr@geomaster.pt |
 | **8** | Ion Alexandru MECA| 23.Aug | TBC  | 01.Sept | TBC | -| RO | - | Food: anything | meka_alex@yahoo.com |
 | **9** | Raul RADU | 23.Aug | TBC  | 01.Sept | TBC | -| RO | - | Food: anything | raulgradu@gmail.com |
