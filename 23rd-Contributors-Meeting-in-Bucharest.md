@@ -101,6 +101,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **30** | Régis Haubourg | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel  | FR | - | Food: anything | 
 | **31** | Julien Cabieces | 24 Aug. | 15:00 | 29 Aug | 16:00 | Liad Hotel  | FR | - | Food: anything | cabieces.julien@gmail.com |
 | **32** | Éric Lemoine | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel | FR | - | Food: anything | eric.lemoine@oslandia.com |
+| **33** | Stephen Knox | 26 Aug | 22:55 | 30 Aug | 15:35 | Athina Suites | UK | - | Food: anything. Keen to meet on Tuesday 27th if people still around | stephenknox73@gmail.com/stephen.knox@arup.com 
 
 ## Mentor streams
 
