@@ -183,6 +183,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 4 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 5 | Erik Meerburg | erik@geo-academie.nl |
 | 6 | Rasmus Slot | rasmusslot@posteo.net |
+| 7 | Kurt Menke | kurt@birdseyeviewgis.com |
 
 ### The QGIS organization and how to become part of it
 
