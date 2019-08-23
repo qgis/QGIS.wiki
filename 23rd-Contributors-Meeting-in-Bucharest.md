@@ -110,7 +110,7 @@ If you are coming to a QGIS Contributors event for the first time, you may be a 
 
 This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
-**Stream leader:** e.g. Alessandro Pasotti
+**Stream leader:** Alessandro Pasotti
 
 **Participants:** 
 
