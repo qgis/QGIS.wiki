@@ -96,7 +96,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **25** | Carmen Díez | 25.Aug | TBC  | 30.Aug | TBC | Room | ES| - | Food: anything | carmen10maica@gmail.com |
 | **26** | Jürgen Fischer | 22. Aug. | 18:20 | 30. Aug | 19:25 | Z-Hotel | DE | - | Food: anything | jef@norbit.de |
 | **27** | Ismail Sunni | 22. Aug | 19:25 | TBC | TBC | - | DE | - | Food: muslim halal food | imajimatika@gmail.com |
-| **28** | Rosa Aguilar | 24 Aug. | 17:20 | 30 Aug | 15:05 | Room | NL | - | Food: anything | rosamaguilar@gmail.com |
+| **28** | Rosa Aguilar | 24 Aug. | 17:20 | 27 Aug | TBC | -| NL | - | Food: anything | rosamaguilar@gmail.com |
 | **29** | Gavin Fleming | 22 Aug. | 14:30 | 30 Aug | 11:00 | Airbnb | ZA | - | Food: anything | gavin@kartoza.com |
 | **30** | Régis Haubourg | 24 Aug. | 14:30 | 31 Aug | 11:00 | Liad Hotel  | FR | - | Food: anything | 
 | **31** | Julien Cabieces | 24 Aug. | 15:00 | 29 Aug | 16:00 | Liad Hotel  | FR | - | Food: anything | cabieces.julien@gmail.com |
