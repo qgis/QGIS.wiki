@@ -171,6 +171,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 4 | David Erill | daviderill79@gmail.com |
 | 5 | Áron Gergely | aron.gergely@rasterra.nl |
 | 6 | Rasmus Slot | rasmusslot@posteo.net |
+| 7 | Yoichi Kayama | yoichi.kayama@gmail.com |
 
 
 ### QGIS Certification Birds of a Feather
