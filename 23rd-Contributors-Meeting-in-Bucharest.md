@@ -115,6 +115,8 @@ This is a mentored walkthrough of the entire process of getting your development
 
 **Stream leader:** Alessandro Pasotti
 
+**Video conference link:** https://zoom.us/j/146698758
+
 **Participants:** 
 
 | # | Name | Email |
@@ -129,6 +131,8 @@ This is a mentored walkthrough of the entire process of getting your development
 This is a mentored walkthrough of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 **Stream leader:** e.g. Yves Jacolin
+
+**Video conference link:** 
 
 **Participants:** 
 
