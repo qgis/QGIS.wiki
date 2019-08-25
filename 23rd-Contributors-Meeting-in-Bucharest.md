@@ -197,6 +197,21 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 8 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 | 9 | Paolo Cavallini | cavallini@faunalia.it |
 
+### QGIS Pythoon plugins management
+
+**Stream leader:** Paolo Cavallini
+
+**Video link:** Topic: https://zoom.us/????
+
+**Time:** Aug 25, 2019 04:00 PM Bucharest
+
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Paolo Cavallini | cavallini@faunalia.it |
+
 ### The QGIS organization and how to become part of it
 
 This is a presentation of the organization structure and different tasks within it. This should be a good starting point for first-time contributors meeting visitors who are looking for a way to be helpful in the project. 
