@@ -22,6 +22,7 @@ _Others? I suggest an advisory board consisting of other educators: Lene Fischer
 Training materials should be provided for review of their quality.
 Training materials should be using at least the latest QGIS LTR version.
 The review will be done by Kurt Menke and Hans van der Kwast
+Peer review by country user group
 
 _Any other criteria?_
 
