@@ -182,6 +182,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 
 **Time:** Aug 25, 2019 03:00 PM Bucharest
 
+**Wiki:** [Link](https://github.com/qgis/QGIS/wiki/Ideas-for-improving-the-QGIS-certification-programme)
 
 **Participants:** 
 
