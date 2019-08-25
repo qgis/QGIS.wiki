@@ -198,6 +198,8 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 8 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
 | 9 | Paolo Cavallini | cavallini@faunalia.it |
 | 10 | Germán Carrillo | gcarrillo@linuxmail.org |
+| 11 | Nathan Woodrow | woodrow.nathan@gmail.com |
+
 
 ### QGIS Python plugins management
 
