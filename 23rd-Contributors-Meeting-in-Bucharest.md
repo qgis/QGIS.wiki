@@ -198,14 +198,13 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 9 | Paolo Cavallini | cavallini@faunalia.it |
 | 10 | Germán Carrillo | gcarrillo@linuxmail.org |
 
-### QGIS Pythoon plugins management
+### QGIS Python plugins management
 
 **Stream leader:** Paolo Cavallini
 
 **Video link:** Topic: https://zoom.us/????
 
 **Time:** Aug 25, 2019 04:00 PM Bucharest
-
 
 **Participants:** 
 
