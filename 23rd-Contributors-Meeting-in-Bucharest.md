@@ -195,6 +195,7 @@ This is a mentored walkthrough of the entire process of creating and running tes
 | 6 | Rasmus Slot | rasmusslot@posteo.net |
 | 7 | Kurt Menke | kurt@birdseyeviewgis.com |
 | 8 | Giovanni Manghi | giovanni.manghi@naturalgis.pt |
+| 9 | Nathan Woodrow | woodrow.nathan@gmail.com |
 
 ### The QGIS organization and how to become part of it
 
