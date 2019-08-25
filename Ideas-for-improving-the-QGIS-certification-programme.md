@@ -120,9 +120,9 @@ We are planning to introduce an e-commerce system soon. When that is implemented
 
 _Currently there's no way to check credits and issued certificates. If the applicant issued a certificate, one credit will be removed. However, when this shouldn't be done if:_
 
-_There's an error in the name and a new certificate needs to be made for the attendee_
+_-There's an error in the name and a new certificate needs to be made for the attendee_
 
-_Courses where attendees need to receive the certificate on the last day of the course. In that case the certificates are generated and printed in advance of the course. If attendees drop out or there are no-shows, these should be removed without lowering the credits._
+_-Courses where attendees need to receive the certificate on the last day of the course. In that case the certificates are generated and printed in advance of the course. If attendees drop out or there are no-shows, these should be removed without lowering the credits._
 
 # Getting help
 If you have any problems using the certification platform please file an issue at [https://github.com/kartoza/projecta/issues](https://github.com/kartoza/projecta/issues). 
