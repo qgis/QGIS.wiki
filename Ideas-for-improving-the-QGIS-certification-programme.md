@@ -58,7 +58,7 @@ In the review phase the criteria mentioned above will be checked by the reviewer
 
 Once the organisation has passed approval, the organisation owner and managers will be able to proceed with setting up courses, conveners and so on using the management interface provided on Projecta. This is explained in the next section.
 
-_We need a timing of this phase_
+_We need a timing for this phase_
 
 _We need to decide how to distribute the review between the reviewers, maybe set criteria for that such as conflict of interest, language, course themes, etc. Suggestion to add Lene Fischer and Erik Meerburg as advisors_
 
@@ -116,8 +116,9 @@ We are planning to introduce an e-commerce system soon. When that is implemented
 
 _Currently there's no way to check credits and issued certificates. If the applicant issued a certificate, one credit will be removed. However, when this shouldn't be done if:_
 
-*_There's an error in the name and a new certificate needs to be made for the attendee_
-*_Courses where attendees need to receive the certificate on the last day of the course. In that case the certificates are generated and printed in advance of the course. If attendees drop out or there are no-shows, these should be removed without lowering the credits._
+_There's an error in the name and a new certificate needs to be made for the attendee_
+
+_Courses where attendees need to receive the certificate on the last day of the course. In that case the certificates are generated and printed in advance of the course. If attendees drop out or there are no-shows, these should be removed without lowering the credits._
 
 # Getting help
 If you have any problems using the certification platform please file an issue at [https://github.com/kartoza/projecta/issues](https://github.com/kartoza/projecta/issues). 
