@@ -178,6 +178,11 @@ This is a mentored walkthrough of the entire process of creating and running tes
 
 **Stream leader:** e.g. Tim Sutton
 
+**Video link:** Topic: https://zoom.us/j/817049561
+
+**Time:** Aug 25, 2019 03:00 PM Bucharest
+
+
 **Participants:** 
 
 | # | Name | Email |
