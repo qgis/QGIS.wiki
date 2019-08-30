@@ -6,11 +6,12 @@ Please **do not** use this wiki for documentation. The primary intent of this wi
 
 ### QGIS Grant Programme Calls
 
-Call # | Value | Date | Application Form | Call for proposals | Grant Announcement
+Call # | Value | Date | Application Form | Call for proposals | Results
 ------- | ----- | ---- | --------------- | ------------------ | ------------------
-3 | 25,000 EUR | April 2018 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSf99fT42MVWiNYyZGT2YWWY2DEJ8lk08ACBK1CSd_HxwSQ3Ww/closedform) | [Blog Post](http://blog.qgis.org/2018/04/15/qgis-grants-3-call-for-grant-proposals-2018/) | [Blog Post](http://blog.qgis.org/2018/06/22/qgis-grant-programme-2018-results/)
-2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog Post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Blog Post](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
-1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog Post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Blog Post](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
+4 | 20,000 EUR | Mai 2019 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSfXlSTr8l-ndUyLLv6BMqJYq7Ev7bJPipQw2o2UUZuqm9S3bg/closedform) | [Blog post](http://blog.qgis.org/2019/05/06/qgis-grants-4-call-for-grant-proposals-2019/) | [Results](http://blog.qgis.org/2019/06/30/qgis-grant-programme-2019-results/)
+3 | 25,000 EUR | April 2018 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSf99fT42MVWiNYyZGT2YWWY2DEJ8lk08ACBK1CSd_HxwSQ3Ww/closedform) | [Blog post](http://blog.qgis.org/2018/04/15/qgis-grants-3-call-for-grant-proposals-2018/) | [Results](http://blog.qgis.org/2018/06/22/qgis-grant-programme-2018-results/)
+2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Results](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
+1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Results](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
 
 ### QGIS Hackfests
 
