@@ -83,11 +83,11 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **12** | Matthias Kuhn | 23. Aug | 15:20  | 31. Aug | 16:00 | -| CH | - | Food: anything | matthias@opengis.ch |
 | **13** | Denis Rouzaud | 22.Aug? | 26.Aug?  | TBD | TBD | -| CH | - | Food: anything | denis@opengis.ch |
 | **14** | Andreas Neumann | 22.Aug | evening  | 30.Aug | evening | Z-Hotel | CH | - | Food: anything | andreas@qgis.org |
-| **15** | Raymond Nijssen | 22.Aug | 13:10 | 26.Aug | TBD | -| NL | - | Food: anything | r.nijssen@terglobo.nl |
+| **15** | Raymond Nijssen | | | | | | NL | | | |
 | **16** | Hans van der Kwast | 23.Aug | 17:20 | 25.Aug | TBD | AirBnB| NL | - | Food: anything | h.vanderkwast@un-ihe.org |  
 | **17** | Erik Meerburg | 23.Aug | 13:10 | 30.Aug | 18:10 | AirBnB| NL | - | Food: anything | erik@geo-academie.nl |  
 | **18** | David Erill | 23.Aug | TBD | 28.Aug | TBD | TBD | ES | - | Food: anything | daviderill79@gmail.com | 
-| **19** | Áron Gergely | 22.Aug | 13:10 | 26.Aug | TBD | Room | NL | Can share | Food: anything | aron.gergely@rasterra.nl | 
+| **19** | Áron Gergely | | | | | | NL | | | | 
 | **20** | Claudia Dragoste | 25.Aug | 14:00  | 01.Sept | TBC | Airbnb | ES | - | Food: anything | claudiadragoste@yahoo.com |
 | **21** | Martin Dobias | 23.Aug | 18:00  | 31.Aug | 9:00 | Airbnb | SK | - | Food: anything | wonder.sk@gmail.com |
 | **22** | Peter Petrik | TBC | TBC  | TBC | TBC | TBC | SK | - | Food: anything | peter.petrik@lutraconsulting.co.uk |
