@@ -3,7 +3,7 @@
 ## Period and location
 The QGIS contributors meeting (QCM) will take place **from 13 to 15 August**. The venue is the local office of the Netherlands Red Cross in **'s-Hertogenbosch**.
 
-[location](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
+[Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
 
 ## What is a contributors meeting?
 
@@ -15,9 +15,9 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-Raymond Nijssen
-Rosa Aguilar
-Aron Gergely
+* Raymond Nijssen
+* Rosa Aguilar
+* Aron Gergely
 
 ## Contact
 Raymond Nijssen r.nijssen@terglobo.nl
