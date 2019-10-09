@@ -57,9 +57,9 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning food. Also remember to add e-mail.
 
-| # | Name| Arrival | Time | Depart. | Time | Room | Country | Share with | Notes/Food | Email |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **1** | Raymond Nijssen | | | | | | NL | | | |
+| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Email |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
+| **1** | Raymond Nijssen | NL | | | | | | | r.nijssen@terglobo.nl |
 
 ## Mentor streams
 
