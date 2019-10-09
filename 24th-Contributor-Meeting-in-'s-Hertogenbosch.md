@@ -1,7 +1,7 @@
 # 24rd Contributor Meeting in 's-Hertogenbosch
 
 ## Period and location
-The QGIS contributors meeting (QCM) will take place **from 13 to 15 August**. The venue is the local office of the Netherlands Red Cross in **'s-Hertogenbosch**.
+The QGIS contributors meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local office of the Netherlands Red Cross in **'s-Hertogenbosch**.
 
 [Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
 
