@@ -60,6 +60,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Raymond Nijssen | NL | | | | | | | r.nijssen@terglobo.nl |
+| **2** | Aron Gergely | NL | | | | | | | aron.gergely@rasterra.nl |
 
 ## Mentor streams
 
