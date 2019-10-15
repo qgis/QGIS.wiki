@@ -75,7 +75,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Raymond Nijssen | NL | | | | | | | r.nijssen@terglobo.nl |
 | **2** | Aron Gergely | NL | | | | | | | aron.gergely@rasterra.nl |
-
+| **3** | Rosa Aguilar | NL | | | | | | | r.m.aguilardearchila@utwente.nl |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
