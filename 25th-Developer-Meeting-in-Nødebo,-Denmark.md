@@ -74,7 +74,7 @@ Please do not register at the official Conference page
 
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **#** | Jesper Cairo Westergaard | When it starts (I live on the same island) | - | I'm there for the duration | - | with family | DK | - | - | jcw@plen.ku.dk |
+| **#** | Jesper Cairo Westergaard | Day 1 | - | The last day | - | with family | DK | - | - | jcw@plen.ku.dk |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
