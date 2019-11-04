@@ -74,7 +74,7 @@ Please do not register at the official Conference page
 
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **#** | Jesper Cairo Westergaard | Day 1 | - | The last day | - | With family nearby | DK | - | Cell: +45 20268042 | jcw@plen.ku.dk |
+| **#** | Jesper Cairo Westergaard | Day 1 | - | The last day | - | With family nearby | DK | - | Cell: +45 20268042 - Gitter/GitHub: Westcairo | jcw@plen.ku.dk |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
