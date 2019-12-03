@@ -25,7 +25,7 @@ Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 25 | Switzerland - to be confirmed | spring 2021 | 
 24 | Nødebo| 8. August- 23. August 2020|[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)
-23 | 's-Hertogenbosch | (12)-13-14-15 March 2020 | ['s-Hertogenbosch 2020](../24th-Contributor-Meeting-in-'s-Hertogenbosch)
+23 | 's-Hertogenbosch | (12)-13-14-15 March 2020 | ['s-Hertogenbosch 2020](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch)
 22 | Bucharest | 2019 in parallel to 2019.FOSS4g.org| [Bucharest 2019](https://github.com/qgis/QGIS/wiki/23rd-Contributors-Meeting-in-Bucharest)
 21 | A Coruña | March 2019 | [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain) - wiki for the [UserConf](https://github.com/qgises/user_conf_2019_homepage/wiki/International-QGIS-User-Conference-in-A-Coru%C3%B1a,-Spain---March-4th-6th-2019)
 20 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
