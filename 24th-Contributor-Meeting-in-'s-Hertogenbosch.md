@@ -80,9 +80,26 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **5** | Maksim Rylov | DE | | | | | | | maksim.rylov@sap.com |
 | **6** | Stefan Uhrig | DE | | | | | | | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | | | | | | | mathias.kemeter@sap.com |
+| **8** | Alessandro Pasotti | IT | | | | | | | elpaso@itopen.it |
+
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+
+### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader**: Alessandro Pasotti (linux only)
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
+
+
+
 
 ## Individual Preparation 
 
