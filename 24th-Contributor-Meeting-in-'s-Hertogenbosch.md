@@ -81,6 +81,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **6** | Stefan Uhrig | DE | | | | | | | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | | | | | | | mathias.kemeter@sap.com |
 | **8** | Alessandro Pasotti | IT | | | | | | | elpaso@itopen.it |
+| **00001001** | Jorge Gustavo Rocha | PT | | | | | | | jgr@geomaster.pt |
 
 ## Mentor streams
 
@@ -98,7 +99,17 @@ This is a mentored walk through of the entire process of getting your developmen
 | - | --- | --- |
 | 1 | <name> | <email> |
 
+### Deploying you first QGIS Server
 
+This session will cover the process of testing and deploy an QGIS Server instance. We will learn how to debug QGIS Server requests. We will run it from the command line, from compiled sources and from packages. All issues related with the data sources (vector and raster) and resources (SVG, fonts, images) are covered. Apache + FCGI will be used for the deployment. Apache rewrite rules also be discussed to encapsulate the MAP parameter. For the client side, OpenLayers examples will be showed.
+
+**Stream leader**: Jorge Gustavo (linux only)
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
 
 
 ## Individual Preparation 
