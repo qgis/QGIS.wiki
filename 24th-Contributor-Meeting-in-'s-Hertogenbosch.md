@@ -35,7 +35,7 @@ Raymond Nijssen r.nijssen@terglobo.nl
 
 ### Titanium (€ 500)
 
-### Platinum (€ 500)
+### Platinum (€ 100)
 
 ## Program
 
