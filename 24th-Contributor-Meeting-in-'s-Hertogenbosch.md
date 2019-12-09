@@ -28,13 +28,20 @@ Raymond Nijssen r.nijssen@terglobo.nl
 * [Netherlands Red Cross](https://www.rodekruis.nl/)
 
 ## Sponsors
+* Sponsors needed! Please contact us if you wish to support the meeting.
 
-* QGIS.ORG
-* Sponsors needed!
+### Kryptonite (€ 1.000)
+* [OpenGeoGroep](https://www.opengeogroep.nl/)
+
+### Titanium (€ 500)
+
+### Platinum (€ 500)
 
 ## Program
 
-TBD
+**March 12** "Onboarding Day"
+
+**March 13-15** Contributor Meeting
 
 ## Accommodation
 
