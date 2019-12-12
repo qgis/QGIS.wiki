@@ -34,8 +34,10 @@ Raymond Nijssen r.nijssen@terglobo.nl
 * [OpenGeoGroep](https://www.opengeogroep.nl/)
 
 ### Titanium (€ 500)
+* [SAP](https://www.sap.com)
 
 ### Platinum (€ 100)
+* [Ana Leticia](https://twitter.com/AnaLeticiaGIS)
 
 ## Program
 
