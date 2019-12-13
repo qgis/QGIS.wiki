@@ -32,6 +32,7 @@ Raymond Nijssen r.nijssen@terglobo.nl
 
 ### Kryptonite (€ 1.000)
 * [OpenGeoGroep](https://www.opengeogroep.nl/)
+* [Van Oord](https://www.vanoord.com/)
 
 ### Titanium (€ 500)
 * [SAP](https://www.sap.com)
