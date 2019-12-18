@@ -95,6 +95,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **8** | Alessandro Pasotti | IT | | | | | | | elpaso@itopen.it |
 | **00001001** | Jorge Gustavo Rocha | PT | | | | | | | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | tudor.barascu@qtibia.ro |
+| **11** | Janneke van Dijk | NL | | | | | | | jvandijk@chanzo.nl |
 
 ## Mentor streams
 
