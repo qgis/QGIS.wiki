@@ -40,6 +40,7 @@ Raymond Nijssen r.nijssen@terglobo.nl
 ### Platinum (€ 100)
 * [Ana Leticia](https://twitter.com/AnaLeticiaGIS)
 * [HAS](https://has.nl)
+* [GeoNovation](https://www.geonovation.nl/)
 
 ## Program
 
