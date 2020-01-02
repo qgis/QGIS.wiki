@@ -71,7 +71,7 @@ Direct trains from the Schiphol airport to Den Bosch depart every 30 minutes and
 
 _From Eindhoven_:
 You can take an airport shuttle bus to Eindhoven station. Trains to Den Bosch depart every 10 minutes and take 20 minutes. 
-[schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=51.45721085427508,5.3909589538731755&vertrektype=geo&vertreklabel=Eindhoven, Airport&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
+[schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=51.45721085427508,5.3909589538731755&vertrektype=geo&vertreklabel=Eindhoven,Airport&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
 
 ## Topics 
 
