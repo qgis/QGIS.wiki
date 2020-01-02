@@ -66,12 +66,12 @@ _**By Plane**_: Den Bosch (or ‘s-Hertogenbosch) is located approximately 80 Km
 
 _From Schiphol_:
 The recommended way to travel to Den Bosch from Amsterdam Airport Schiphol is to take an intercity NS train from the airport to Den Bosch  ('s-Hertogenbosch). The ticket machines (in bright yellow) are located on the same floor in the arrival hall after you exit the baggage claim area. The machines accept cash and bank cards. Alternatively, you can buy the ticket at the desk, but this is a bit more expensive (and possibly slower). 
-Direct trains from the Schiphol airport to Den Bosch depart every 30 minutes and the entire trip takes about 1 hour. There are no trains scheduled between 12:02 a.m and 05:02 a.m. 
+Direct trains from the Schiphol airport to Den Bosch depart every 30 minutes and the  trip takes about 1 hour. There are no trains scheduled between 12:02 and 05:02 a.m. 
 [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=schiphol&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
 
 _From Eindhoven_:
 You can take an airport shuttle bus to Eindhoven station. Trains to Den Bosch depart every 10 minutes and take 20 minutes. 
-Check the website ns.nl or the mobile app (NS) for updated info.
+[schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=51.45721085427508,5.3909589538731755&vertrektype=geo&vertreklabel=Eindhoven, Airport&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
 
 ## Topics 
 
