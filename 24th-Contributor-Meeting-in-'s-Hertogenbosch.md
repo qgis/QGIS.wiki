@@ -3,7 +3,7 @@
 ## Period and location
 The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local office of  Red Cross in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
 
-![](http://terglobo.nl/downloads/red_cross_building.jpeg)
+![](http://terglobo.nl/downloads/red_cross_building.jpg)
 
 [Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
 
@@ -141,7 +141,7 @@ This session will cover the process of testing and deploy an QGIS Server instanc
 
 ## Individual Preparation 
 
-* Bring your own computer (and power supply!). Our sockets look like this:
+* Bring your own computer (and power supply!). Our sockets (230V/50Hz) look like this:
 
 ![](https://www.snowys.com.au/blog/wp-content/uploads/2012/08/Euro-Socket.jpg)
 
