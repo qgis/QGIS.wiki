@@ -87,19 +87,19 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning food. Also remember to add e-mail.
 
-| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Email |
+| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
-| **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | r.nijssen@terglobo.nl |
-| **2** | Aron Gergely | NL | | | | | | | aron.gergely@rasterra.nl |
-| **3** | Rosa Aguilar | NL | | | | | | | r.m.aguilardearchila@utwente.nl |
-| **4** | Hans van der Kwast | NL | | | | | | | h.vanderkwast@un-ihe.org |
-| **5** | Maksim Rylov | DE | | | | | | | maksim.rylov@sap.com |
-| **6** | Stefan Uhrig | DE | | | | | | | stefan.uhrig@sap.com |
-| **7** | Mathias Kemeter | DE | | | | | | | mathias.kemeter@sap.com |
-| **8** | Alessandro Pasotti | IT | | | | | | | elpaso@itopen.it |
-| **00001001** | Jorge Gustavo Rocha | PT | | | | | | | jgr@geomaster.pt |
-| **10** | Tudor Barascu | RO | | | | | | | tudor.barascu@qtibia.ro |
-| **11** | Janneke van Dijk | NL | | | | | | | jvandijk@chanzo.nl |
+| **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | No | r.nijssen@terglobo.nl |
+| **2** | Aron Gergely | NL | | | | | | | | aron.gergely@rasterra.nl |
+| **3** | Rosa Aguilar | NL | | | | | | | | r.m.aguilardearchila@utwente.nl |
+| **4** | Hans van der Kwast | NL | | | | | | | | h.vanderkwast@un-ihe.org |
+| **5** | Maksim Rylov | DE | | | | | | | | maksim.rylov@sap.com |
+| **6** | Stefan Uhrig | DE | | | | | | | | stefan.uhrig@sap.com |
+| **7** | Mathias Kemeter | DE | | | | | | | | mathias.kemeter@sap.com |
+| **8** | Alessandro Pasotti | IT | | | | | | | | elpaso@itopen.it |
+| **00001001** | Jorge Gustavo Rocha | PT | | | | | | | | jgr@geomaster.pt |
+| **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
+| **11** | Janneke van Dijk | NL | | | | | | | | jvandijk@chanzo.nl |
 
 ## Onboarding day
 
