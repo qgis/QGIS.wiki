@@ -36,7 +36,6 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Program
 
 **March 12** "Onboarding Day"
-
 **March 13-15** Contributor Meeting
 
 ## Accommodation
@@ -51,11 +50,7 @@ TBD
 
 ![](http://terglobo.nl/downloads/transport_nl.png)
 
-_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by
-* [NS train](https://www.ns.nl/en),
-* [Deutsche Bahn](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay),
-* [Thalys](https://www.thalys.com/nl/nl),
-* [SBB](https://www.sbb.ch/en/home.html), etc. 
+_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by [NS train](https://www.ns.nl/en), [DB](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay), [Thalys](https://www.thalys.com/nl/nl), [SBB](https://www.sbb.ch/en/home.html), etc. 
 
 Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) and Deventer [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=deventer&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek).
 
@@ -71,6 +66,10 @@ _From Eindhoven_:
 Eindhoven Airport is the second airport, hosting cheap airlines with flights to/from many European destinations.
 You can take a shuttle bus from Eindhoven airport to Eindhoven station and then take a train to 's-Hertogenbosch.
 [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=51.45721085427508,5.3909589538731755&vertrektype=geo&vertreklabel=Eindhoven,Airport&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
+
+_**By Car**_: Mind that the venue is located in the city centre and does not have parking space for us. The nearest parking is [St. Jan](https://www.parkeren-denbosch.nl/parkeergarage-st-jan) opened 24/7. (Hekellaan 25, 5211 LX 's-Hertogenbosch)
+
+_**By Bike :)**_: Most popular Dutch transportation method is of course a bike! Biking in 's-Hertogenbosch is convenient and fun, and will allow you to reach the cheaper hotels a bit further away from the venue.
 
 ## Topics
 
