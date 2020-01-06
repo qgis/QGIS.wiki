@@ -97,7 +97,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **6** | Stefan Uhrig | DE | | | | | | | | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | | | | | | | | mathias.kemeter@sap.com |
 | **8** | Alessandro Pasotti | IT | | | | | | | | elpaso@itopen.it |
-| **00001001** | Jorge Gustavo Rocha | PT | | | | | | | | jgr@geomaster.pt |
+|**00001001**| Jorge Gustavo Rocha | PT | | | | | | | | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | | jvandijk@chanzo.nl |
 
