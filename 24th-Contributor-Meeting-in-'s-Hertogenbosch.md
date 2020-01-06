@@ -71,7 +71,7 @@ You can take a shuttle bus from Eindhoven airport to Eindhoven station and then 
 
 _**By Car**_: Mind that the venue is located in the city centre and does not have parking space for us. The nearest parking is [St. Jan](https://www.parkeren-denbosch.nl/parkeergarage-st-jan) opened 24/7. (Hekellaan 25, 5211 LX 's-Hertogenbosch)
 
-_**By Bike :)**_: Most popular Dutch transportation method is of course a bike! Biking in 's-Hertogenbosch is convenient and fun, and will allow you to reach the cheaper hotels a bit further away from the venue.
+_**By Bike**_: Most popular Dutch transport is of course the bike! Biking in 's-Hertogenbosch is convenient and fun, and will allow you to reach the cheaper hotels a bit further away from the venue. If you would like to use a bike during your stay, please point it out in the registration table so we can count and **maybe** we can arrange a bunch in one deal. No promises!
 
 ## Topics
 
@@ -82,6 +82,8 @@ _**By Bike :)**_: Most popular Dutch transportation method is of course a bike! 
 You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
 
 ## Register
+
+The venue can facilitate working space for a maximum of 50 persons, so make sure to subscribe on time.
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning food. Also remember to add e-mail.
 
@@ -100,7 +102,6 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **11** | Janneke van Dijk | NL | | | | | | | jvandijk@chanzo.nl |
 
 ## Onboarding day
-
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
 
