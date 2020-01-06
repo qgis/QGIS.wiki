@@ -97,9 +97,20 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **10** | Tudor Barascu | RO | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | jvandijk@chanzo.nl |
 
-## Mentor streams
+## Onboarding day
+
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+
+We are still working on the program and workshops. Some of the ideas are:
+* How to translate the application, website and documentation?  
+* How to write documentation?
+* How to create issues and reproduce them?
+* How to compile QGIS from source?
+* How to make your 1st PR?
+* How does the QGIS community work?
+
+Please contact us if you would like to mentor (or assist with) a stream.
 
 ### Making your first Pull Request to QGIS
 
@@ -128,11 +139,11 @@ This session will cover the process of testing and deploy an QGIS Server instanc
 
 ## Individual Preparation 
 
-* Bring your own computer (and power supply!). Power socket etc.
+* Bring your own computer (and power supply!). Our sockets look like this:
+![](https://www.snowys.com.au/blog/wp-content/uploads/2012/08/Euro-Socket.jpg)
 
-## Run/Walk/Bike/Swim/Paddle
+## Run/Walk/Bike/Swim/Paddle/Climb
 
-
-## FAQ 
-
-*
+TBD
+Always bring your favourite sporting gear to contributor meetings and find out who will join you
+for a little exercise.
