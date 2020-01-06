@@ -91,7 +91,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
 | **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | No | r.nijssen@terglobo.nl |
 | **2** | Aron Gergely | NL | | | | | | | | aron.gergely@rasterra.nl |
-| **3** | Rosa Aguilar | NL | | | | | | | | r.m.aguilardearchila@utwente.nl |
+| **3** | Rosa Aguilar | NL | | | | | | |No | r.m.aguilardearchila@utwente.nl |
 | **4** | Hans van der Kwast | NL | | | | | | | | h.vanderkwast@un-ihe.org |
 | **5** | Maksim Rylov | DE | | | | | | | | maksim.rylov@sap.com |
 | **6** | Stefan Uhrig | DE | | | | | | | | stefan.uhrig@sap.com |
