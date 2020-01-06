@@ -150,3 +150,5 @@ This session will cover the process of testing and deploy an QGIS Server instanc
 
 Always bring your favourite sporting gear to contributor meetings and find out who will join you
 for a little exercise.
+
+You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm).  
