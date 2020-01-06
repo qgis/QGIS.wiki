@@ -1,13 +1,13 @@
 # 24th Contributor Meeting in 's-Hertogenbosch
 
 ## Period and location
-The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local office of  Red Cross in **'s-Hertogenbosch**, The Netherlands.
+The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local office of  Red Cross in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
 
 [Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
 
 ## What is a contributors meeting?
 
-A QGIS Contributor Meeting is a volunteer-driven event where contributors to the QGIS project from around the world get together in a common space - usually a university campus. The event is normally three days in duration and we hold two such events each year. During these events, contributors to the QGIS project take the opportunity to plan their work, hold face-to-face discussions and present new improvements to the QGIS project that they have been working on. Everybody attending the event donates their time to the project for the days of the event. As a project that is built primarily through online collaboration, these meetings provide a crucial ingredient to the future development of the QGIS project. The event is planned largely as an ‘unconference’ with minimal structured programme planning. We do this to allow attendees the freedom to meet dynamically with those they encounter at the event. Those sessions that are planned are advertised on the event web page and we try to enable remote participation through video conferencing software. Although our hosts are not funded and donate the working space to us, we show our appreciation by making one of our software release’s splash screens in honour of that host, which is a great way to gain exposure of your institution and country to the hundreds of thousands of users that make use of QGIS.
+A QGIS Contributor Meeting is a volunteer-driven event where contributors to the QGIS project from around the world get together in a common space. The event is normally three days in duration and we hold two such events each year. During these events, contributors to the QGIS project take the opportunity to plan their work, hold face-to-face discussions and present new improvements to the QGIS project that they have been working on. Everybody attending the event donates their time to the project for the days of the event. As a project that is built primarily through online collaboration, these meetings provide a crucial ingredient to the future development of the QGIS project. The event is planned largely as an ‘unconference’ with minimal structured programme planning. We do this to allow attendees the freedom to meet dynamically with those they encounter at the event. Those sessions that are planned are advertised on the event web page and we try to enable remote participation through video conferencing software. Although our hosts are not funded and donate the working space to us, we show our appreciation by making one of our software release’s splash screens in honour of that host, which is a great way to gain exposure of your institution and country to the hundreds of thousands of users that make use of QGIS.
 
 ## Code of conduct
 
@@ -15,12 +15,9 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-* Raymond Nijssen
+* Raymond Nijssen (r.nijssen@terglobo.nl)
 * Rosa Aguilar
 * Aron Gergely
-
-## Contact
-Raymond Nijssen r.nijssen@terglobo.nl
 
 ## Collaborators
 
