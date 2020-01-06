@@ -52,7 +52,7 @@ TBD
 
 ![](http://terglobo.nl/downloads/transport_nl.png)
 
-_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by [NS train](https://www.ns.nl/en), [DB](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay), [Thalys](https://www.thalys.com/nl/nl), [SBB](https://www.sbb.ch/en/home.html), etc. 
+_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by [NS](https://www.ns.nl/en), [NS international](https://www.nsinternational.nl/en), [DB](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay), [SBB](https://www.sbb.ch/en/home.html), etc.
 
 Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) and Deventer [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=deventer&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek).
 
