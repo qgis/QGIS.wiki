@@ -33,19 +33,6 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 | [Van Oord](https://www.vanoord.com/) |  | [HAS](https://has.nl) |
 |  |  | [GeoNovation](https://www.geonovation.nl/) |
 
-
-### Kryptonite (€ 1.000)
-* [OpenGeoGroep](https://www.opengeogroep.nl/)
-* [Van Oord](https://www.vanoord.com/)
-
-### Titanium (€ 500)
-* [SAP](https://www.sap.com)
-
-### Platinum (€ 100)
-* [Ana Leticia](https://twitter.com/AnaLeticiaGIS)
-* [HAS](https://has.nl)
-* [GeoNovation](https://www.geonovation.nl/)
-
 ## Program
 
 **March 12** "Onboarding Day"
@@ -54,7 +41,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Accommodation
 
-TBD
+Attendants need to organize their own accommodation. Hotels are not cheap in The Netherlands, double rooms starting from around 80 euros per night. Make sure you book early!
 
 ## Dining
 
@@ -64,9 +51,14 @@ TBD
 
 ![](http://terglobo.nl/downloads/transport_nl.png)
 
-_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by  [NS train](https://www.ns.nl/en),
-[Bahn](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay),
-[Thalys](https://www.thalys.com/nl/nl),  [SBB](https://www.sbb.ch/en/home.html), etc. Places to get off the international trains: Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Deventer [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=deventer&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek). <br>
+_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by
+* [NS train](https://www.ns.nl/en),
+* [Deutsche Bahn](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay),
+* [Thalys](https://www.thalys.com/nl/nl),
+* [SBB](https://www.sbb.ch/en/home.html), etc. 
+
+Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) and Deventer [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=deventer&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek).
+
 The website [treinreiziger](http://www.treinreiziger.nl) has information about cheaper train tickets.
 
 _**By Plane**_: ‘s-Hertogenbosch is located approximately 80 Km from Amsterdam Airport Schiphol, and 40 Km from Eindhoven Airport. Amsterdam Airport Schiphol has direct flights from a large number of destinations in he world. Eindhoven airport serves many cheap airlines from European destinations.
