@@ -62,10 +62,10 @@ _**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itinerari
 [Thalys](https://www.thalys.com/nl/nl),  [SBB](https://www.sbb.ch/en/home.html), etc. Places to get off the international trains: Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Deventer [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=deventer&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek). <br>
 The website [treinreiziger](http://www.treinreiziger.nl) has information about cheaper train tickets.
 
-_**By Plane**_: Den Bosch (or ‘s-Hertogenbosch) is located approximately 80 Km from Amsterdam Airport Schiphol, and 30 Km from Eindhoven Airport. Amsterdam Airport Schiphol has direct flights from a large number of destinations. Eindhoven airport server many cheap airlines.
+_**By Plane**_: ‘s-Hertogenbosch is located approximately 80 Km from Amsterdam Airport Schiphol, and 40 Km from Eindhoven Airport. Amsterdam Airport Schiphol has direct flights from a large number of destinations in he world. Eindhoven airport serves many cheap airlines from European destinations.
 
 _From Schiphol_:
-Amsterdam Schiphol is the main airport with many world wide connections. There is an intercity connection from the railway station (beneath the airport) to 's-Hertogenbosch. Direct trains depart every 30 minutes and the trip takes about 1 hour. There are no trains scheduled between 12:02 and 05:02 a.m. 
+There is an intercity connection from the railway station (beneath the airport) to 's-Hertogenbosch. Direct trains depart every 30 minutes and the trip takes about 1 hour.
 [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=schiphol&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
 
 _From Eindhoven_:
@@ -73,9 +73,10 @@ Eindhoven Airport is the second airport, hosting cheap airlines with flights to/
 You can take a shuttle bus from Eindhoven airport to Eindhoven station and then take a train to 's-Hertogenbosch.
 [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=51.45721085427508,5.3909589538731755&vertrektype=geo&vertreklabel=Eindhoven,Airport&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
 
-## Topics 
+## Topics
 
-* 
+* Improving the documentation workflow
+*
 
 ## Participation
 You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
