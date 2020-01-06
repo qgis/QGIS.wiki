@@ -140,10 +140,10 @@ This session will cover the process of testing and deploy an QGIS Server instanc
 ## Individual Preparation 
 
 * Bring your own computer (and power supply!). Our sockets look like this:
+
 ![](https://www.snowys.com.au/blog/wp-content/uploads/2012/08/Euro-Socket.jpg)
 
 ## Run/Walk/Bike/Swim/Paddle/Climb
 
-TBD
 Always bring your favourite sporting gear to contributor meetings and find out who will join you
 for a little exercise.
