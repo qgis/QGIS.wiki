@@ -88,7 +88,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning food. Also remember to add e-mail.
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Email |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
 | **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | No | r.nijssen@terglobo.nl |
 | **2** | Aron Gergely | NL | | | | | | | | aron.gergely@rasterra.nl |
 | **3** | Rosa Aguilar | NL | | | | | | | | r.m.aguilardearchila@utwente.nl |
