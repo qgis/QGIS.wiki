@@ -103,7 +103,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **12** | Harrissou Sant-anna | FR | | | | | | | | delazj[at]gmail[dot]com |
 | **13** | Zehra Jawaid | NL | | | | | | | | zehra.jawaid@vanoord.com |
 | **14** | Barend Köbben| NL | 13/3| |15/3 | | Family | | No | b.j.kobben@utwente.nl |
-| **15** | Paolo Cavallini | IT | TBD | | TBD | | TBD | | No | cavallini@faunalia.it |
+| **15** | Paolo Cavallini | IT | TBD | | TBD | | TBD | | Possibly | cavallini@faunalia.it |
 
 ## Onboarding day
 
