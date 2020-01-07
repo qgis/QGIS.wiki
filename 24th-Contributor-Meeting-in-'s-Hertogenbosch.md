@@ -144,13 +144,13 @@ This session will cover the process of testing and deploy an QGIS Server instanc
 
 ## Individual Preparation 
 
-* Bring your own computer (and power supply!). Our sockets (230V/50Hz) look like this:
+* Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
 
 ![](https://www.snowys.com.au/blog/wp-content/uploads/2012/08/Euro-Socket.jpg)
 
 ## Run/Walk/Bike/Swim/Paddle/Climb
 
-Always bring your favourite sporting gear to contributor meetings and find out who will join you
-for a little exercise.
+Always bring your favourite sports gear to contributor meetings and find out who will join you
+for some exercise.
 
 You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm).  
