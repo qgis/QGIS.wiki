@@ -101,6 +101,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | | jvandijk@chanzo.nl |
 | **12** | Harrissou Sant-anna | FR | | | | | | | | delazj[at]gmail[dot]com |
+| **13** | Zehra Jawaid | NL | | | | | | | | zehra.jawaid@vanoord.com |
 
 ## Onboarding day
 
