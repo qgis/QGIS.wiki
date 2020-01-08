@@ -13,7 +13,7 @@ A QGIS Contributor Meeting is a volunteer-driven event where contributors to the
 
 ## Theme
 
-This meeting we want to focus on **QGIS Documentation**! Our documentation really needs some extra love, as it is getting harder and harder to keep up with the rapid development of new QGIS features. Improving the documentation workflowto make it more accessible for newcomers and less an effort to edit content could also be helpful.
+This meeting we want to focus on **QGIS Documentation**! Our documentation really needs some extra love, as it is getting harder and harder to keep up with the rapid development of new QGIS features. Improving the documentation workflow to make it more accessible for newcomers and less an effort to edit content could also be helpful.
 
 ## Code of conduct
 
