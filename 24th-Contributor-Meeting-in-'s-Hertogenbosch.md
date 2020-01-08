@@ -31,7 +31,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 | Kryptonite (€ 1.000) | Titanium (€ 500) | Platinum (€ 100)|
 | --- | --- | --- |
-| [OpenGeoGroep](https://www.opengeogroep.nl/) | [SAP](https://www.sap.com) | [Ana Leticia](https://twitter.com/AnaLeticiaGIS) |
+| [OpenGeoGroep](https://www.opengeogroep.nl/) | [SAP](https://www.sap.com/hana) | [Ana Leticia](https://twitter.com/AnaLeticiaGIS) |
 | [Van Oord](https://www.vanoord.com/) |  | [HAS](https://has.nl) |
 |  |  | [GeoNovation](https://www.geonovation.nl/) |
 
