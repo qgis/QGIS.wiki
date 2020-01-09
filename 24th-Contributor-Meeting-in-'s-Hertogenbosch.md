@@ -109,6 +109,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **14** | Barend Köbben| NL | 13/3| |15/3 | | Family | | No | b.j.kobben@utwente.nl |
 | **15** | Paolo Cavallini | IT | TBD | | TBD | | TBD | | Possibly | cavallini@faunalia.it |
 | **16** | Martin Dobias | SK | | | | | | | | wonder.sk@gmail.com |
+| **17** | Luigi Pirelli | SP/IT | | | | | | | | luipir@gmail.com |
 
 ## Onboarding day
 
