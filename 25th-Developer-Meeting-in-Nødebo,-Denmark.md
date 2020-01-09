@@ -78,6 +78,7 @@ Please do not register at the official Conference page
 | **#** | Tim Sutton | Day 1 | - | The last day | - | With family nearby | PT | - |  | tim@kartoza.com |
 | **#** | Iryna Wasserberg | Day 1 | - | The last day | - | Room | DE | - | - | i.wasserberg@gds-team.de |
 | **#** | Andreas Steffens | Day 1 | - | The last day | - | Room | DE | - | - | a.steffens@gds-team.de |
+| **#** | Kurt Menke | Day 1 | - | The last day | - | Room | USA | - | - | kurt@birdseyeviewgis.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
