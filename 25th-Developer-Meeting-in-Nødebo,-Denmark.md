@@ -76,6 +76,8 @@ Please do not register at the official Conference page
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **#** | Jesper Cairo Westergaard | Day 1 | - | The last day | - | With family nearby | DK | - | Cell: +45 20268042 - Gitter/GitHub: Westcairo | jcw@plen.ku.dk |
 | **#** | Tim Sutton | Day 1 | - | The last day | - | With family nearby | PT | - |  | tim@kartoza.com |
+| **#** | Iryna Wasserberg | Day 1 | - | The last day | - | Room | DE | - | - | i.wasserberg@gds-team.de |
+| **#** | Andreas Steffens | Day 1 | - | The last day | - | Room | DE | - | - | a.steffens@gds-team.de |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
@@ -93,8 +95,8 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  ||
-
+| 1 | Andreas Steffens | a.steffens@gds-team.de |
+| 2 | Iryna Wasserberg | i.wasserberg@gds-team.de |
 
 ### Making your first Pull Request to QGIS Documentation
 
@@ -130,8 +132,8 @@ This is a mentored walk through of the entire process of creating and running te
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | | |
-
+| 1 | Andreas Steffens | a.steffens@gds-team.de |
+| 2 | Iryna Wasserberg | i.wasserberg@gds-team.de |
 
 ### QGIS Certification Birds of a Feather
 
