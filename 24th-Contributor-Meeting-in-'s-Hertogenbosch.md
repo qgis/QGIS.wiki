@@ -110,6 +110,9 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **15** | Paolo Cavallini | IT | TBD | | TBD | | TBD | | Possibly | cavallini@faunalia.it |
 | **16** | Martin Dobias | SK | | | | | | | | wonder.sk@gmail.com |
 | **17** | Luigi Pirelli | SP/IT | | | | | | | | luipir@gmail.com |
+| **18** | Marco Bernasocchi | CH | | | | | | | | marco@opengis.ch |
+| **19** | Matthias Kuhn | CH | | | | | | | | matthias@opengis.ch |
+| **20** | Denis Rouzaud | CH | | | | | | | | denis@opengis.ch |
 
 ## Onboarding day
 
