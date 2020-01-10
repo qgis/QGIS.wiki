@@ -4,7 +4,7 @@
 
 ## Period and location
 * The conference will take place August 2020
-* The developer meeting will take place August  2020
+* The developer meeting will take place August 2020
 * The longer workshops will take place August 2020
 * Location see more at https://www.youtube.com/channel/UCkMxV0zOlGU3jnq5lv-cZ8g/videos
 
@@ -24,7 +24,7 @@ Denmark
 
 ## Sponsors
 
-* University af Copenhagen
+* University of Copenhagen
 * QGIS.ORG
 * We seek more sponsors :-)
 
@@ -79,6 +79,7 @@ Please do not register at the official Conference page
 | **#** | Iryna Wasserberg | Day 1 | - | The last day | - | Room | DE | - | - | i.wasserberg@gds-team.de |
 | **#** | Andreas Steffens | Day 1 | - | The last day | - | Room | DE | - | - | a.steffens@gds-team.de |
 | **#** | Kurt Menke | Day 1 | - | The last day | - | Room | USA | - | - | kurt@birdseyeviewgis.com |
+| **#** | Martin Isenburg | Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlass.com |
 | **#** | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
