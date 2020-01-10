@@ -79,7 +79,7 @@ Please do not register at the official Conference page
 | **3** | Iryna Wasserberg | Day 1 | - | The last day | - | Room | DE | - | - | i.wasserberg@gds-team.de |
 | **4** | Andreas Steffens | Day 1 | - | The last day | - | Room | DE | - | - | a.steffens@gds-team.de |
 | **5** | Kurt Menke | Day 1 | - | The last day | - | Room | USA | - | - | kurt@birdseyeviewgis.com |
-| **6** | Martin Isenburg | Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlass.com |
+| **6** | Martin Isenburg | Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
