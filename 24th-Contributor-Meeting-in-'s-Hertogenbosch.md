@@ -113,6 +113,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **18** | Marco Bernasocchi | CH | | | | | | | | marco@opengis.ch |
 | **19** | Matthias Kuhn | CH | | | | | | | | matthias@opengis.ch |
 | **20** | Denis Rouzaud | CH | | | | | | | | denis@opengis.ch |
+| **21** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:| | |Yes | carlos.lopez@psig.es |
 
 ## Onboarding day
 
