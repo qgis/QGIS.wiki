@@ -115,6 +115,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **20** | Denis Rouzaud | CH | | | | | | | | denis@opengis.ch |
 | **21** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | carlos.lopez@psig.es |
 | **22** | Andreas Neumann | CH |TBD|TBD |TBD|TBD| | |TBD | andreas@qgis.org |
+| **23** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
 
 
 ## Onboarding day
