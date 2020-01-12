@@ -3,7 +3,15 @@
 
 
 ## Period and location
-
+| Date| Event 1|Event 2| 
+| --- | --- | --- | 
+|Saturday 15| Contributor meeting||
+|Sunday 16| Contributor meeting|Fair|
+|Monday 17 Contributor meeting|Workshops|
+|Tuesday 18| Contributor meeting|Workshops|
+|Wednesday 19| Conference||
+|Thursday 20| Conference||
+|Monday 24| FOSS4G Conference Calgary||
 			
 * Location see more at https://www.youtube.com/channel/UCkMxV0zOlGU3jnq5lv-cZ8g/videos
 
