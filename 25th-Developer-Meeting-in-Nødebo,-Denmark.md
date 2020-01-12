@@ -83,7 +83,6 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 ## Register
 
-Please do not register at the official Conference page
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
 
 | # | Name| Arrival |Time| Depart.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
