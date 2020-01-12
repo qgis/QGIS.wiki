@@ -42,6 +42,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Program
 
 **March 12** "Onboarding Day"
+
 **March 13-15** Contributor Meeting
 
 ## Accommodation
@@ -53,6 +54,8 @@ Attendants need to organize their own accommodation. Hotels are not cheap in The
 TBD
 
 ## Transportation - How to arrive
+
+Good to know, **'s-Hertogenbosch == Den Bosch**. Both place names are used a lot and refer to the exact same town. 's-Hertogenbosch is the official, snobby ;) name while Den Bosch is easier to spell and short.
 
 ![](http://terglobo.nl/downloads/transport_nl.png)
 
@@ -116,7 +119,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **21** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | carlos.lopez@psig.es |
 | **22** | Andreas Neumann | CH |TBD|TBD |TBD|TBD| | |TBD | andreas@qgis.org |
 | **23** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
-| **24** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ivan.ivanov@suricactus.com |
+| **24** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ouafaemoudni@cementys.com |
 
 ## Onboarding day
 
