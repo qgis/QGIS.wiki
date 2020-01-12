@@ -93,7 +93,8 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **3** | Iryna Wasserberg || Day 1 | - | The last day | - | Room | DE | - | - | i.wasserberg@gds-team.de |
 | **4** | Andreas Steffens || Day 1 | - | The last day | - | Room | DE | - | - | a.steffens@gds-team.de |
 | **5** | Kurt Menke |1/0| Day 1 | - | The last day | - | Room | USA | - | - | kurt@birdseyeviewgis.com |
-| **6** | Martin Isenburg |0/0| Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
+| **6** | Giovanni Manghi |1/2| Day 1 | - | The last day | - | Room | PT | - | no plastic | giovanni.manghi@naturalgis.pt | 
+| **7** | Martin Isenburg |0/0| Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
 | # | Name| Extra persons Adult/Children|Arrival date |Time| Depart. date|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
