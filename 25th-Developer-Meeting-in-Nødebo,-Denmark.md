@@ -3,6 +3,12 @@
 
 
 ## Period and location
+
+We open the summer camp Saturday 8. and start a Summer school using mostly Free and Open Source programs and data. Topics Capture data using UVA and manipulating data. Web page with more info later...
+
+We occupy 50 % of the rooms for this event. Contributers are welcome to come and stay. There are room to work too.
+
+The QGIS event are in the period Saturday 15 - Thursday 20.
 | Date| Event 1|Event 2| 
 | --- | --- | --- | 
 |Saturday 15| Contributor meeting||
@@ -52,6 +58,7 @@ It is possible to bring a family member to share your room/tent/shelter
 ## Dining
 
 * Food in 'Spisehuset' https://www.youtube.com/watch?v=2Z8o_708bUA
+Outside the main QGIS event it is possible to buy food at the local supermarket or in 'Spisehuset' Price from 'Spisehuset' is 300 DKK/day.
 
 ## Transportation. How to arrive
 
