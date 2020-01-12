@@ -85,15 +85,15 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
 
-| # | Name|Family no.| Arrival date |Time| Depart date.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| # | Name|Extra persons Adult/Children| Arrival date |Time| Depart date.|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 | --- | --- |---| --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Jesper Cairo Westergaard || Day 1 | - | The last day | - | With family nearby | DK | - | Cell: +45 20268042 - Gitter/GitHub: Westcairo | jcw@plen.ku.dk |
-| **2** | Tim Sutton || Day 1 | - | The last day | - | With family nearby | PT | - |  | tim@kartoza.com |
+| **2** | Tim Sutton |1/1| Day 1 | - | The last day | - | With family nearby | PT | - |  | tim@kartoza.com |
 | **3** | Iryna Wasserberg || Day 1 | - | The last day | - | Room | DE | - | - | i.wasserberg@gds-team.de |
 | **4** | Andreas Steffens || Day 1 | - | The last day | - | Room | DE | - | - | a.steffens@gds-team.de |
-| **5** | Kurt Menke || Day 1 | - | The last day | - | Room | USA | - | - | kurt@birdseyeviewgis.com |
-| **6** | Martin Isenburg || Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
-| # | Name| Family no.|Arrival date |Time| Depart. date|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
+| **5** | Kurt Menke |1/0| Day 1 | - | The last day | - | Room | USA | - | - | kurt@birdseyeviewgis.com |
+| **6** | Martin Isenburg |0/0| Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
+| # | Name| Extra persons Adult/Children|Arrival date |Time| Depart. date|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
 ## Mentor streams
