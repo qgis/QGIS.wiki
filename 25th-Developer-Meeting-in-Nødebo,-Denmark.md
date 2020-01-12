@@ -9,6 +9,7 @@ We open the summer camp Saturday 8. and start a Summer school using mostly Free 
 We occupy 50 % of the rooms for this event. Contributers are welcome to come and stay. There are room to work too.
 
 The QGIS event are in the period Saturday 15 - Thursday 20.
+
 | Date| Event 1|Event 2| 
 | --- | --- | --- | 
 |Saturday 15| Contributor meeting||
