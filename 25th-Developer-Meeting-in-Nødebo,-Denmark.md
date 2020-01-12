@@ -131,7 +131,7 @@ This is a mentored walk through of the entire process of getting your documentat
 
 This is a mentored walk through of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
 
-**Stream leader:** e.g. Giovanni Manghi
+**Stream leader:** Giovanni Manghi
 
 **Participants:** 
 
