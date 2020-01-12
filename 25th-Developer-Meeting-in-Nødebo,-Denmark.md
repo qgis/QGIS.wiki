@@ -3,24 +3,7 @@
 
 
 ## Period and location
-|Day|8|Event|Arrival||||
-|Saturday|8|ISPRS Open Source Summer camp|Arrival|||QGIS Summer camp Contributors|
-|Sunday|9|ISPRS Open Source Summer camp|Lectures|||QGIS Summer camp Contributors|
-|Monday|10|ISPRS Open Source Summer camp|Lectures|||QGIS Summer camp Contributors|
-|Tuesday|11|ISPRS Open Source Summer camp|Excursion|||QGIS Summer camp Contributors|
-|Wednesday|12|ISPRS Open Source Summer camp|Lectures|||QGIS Summer camp Contributors|
-|Thursday|13|ISPRS Open Source Summer camp|Lectures|||QGIS Summer camp Contributors|
-|Friday|14|ISPRS Open Source Summer camp|Departure|||QGIS Summer camp Contributors|
-|Saturday|15||Contributer meeting|||QGIS Summer camp Contributors|
-|Sunday|16|Fair|Contributer meeting|||QGIS Summer camp Contributors|
-|Monday|17|Workshop|Contributer meeting|||QGIS Summer camp Contributors|
-|Tuesday|18|Workshop|Contributer meeting|||QGIS Summer camp Contributors|
-|Wednesday|19|Conference||||QGIS Summer camp Contributors|
-|Thursday|20|Conference||||QGIS Summer camp Contributors|
-|Friday|21|||||QGIS Summer camp Contributors|
-|Saturday|22|||||QGIS Summer camp Contributors|
-|Sunday|23|||||QGIS Summer camp Contributors|
-|Monday|24|FOSS4G 2020|||||
+
 			
 * Location see more at https://www.youtube.com/channel/UCkMxV0zOlGU3jnq5lv-cZ8g/videos
 
