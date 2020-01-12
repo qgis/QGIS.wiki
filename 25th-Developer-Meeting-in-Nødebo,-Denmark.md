@@ -7,7 +7,7 @@
 | --- | --- | --- | 
 |Saturday 15| Contributor meeting||
 |Sunday 16| Contributor meeting|Fair|
-|Monday 17 Contributor meeting|Workshops|
+|Monday 17 | Contributor meeting|Workshops|
 |Tuesday 18| Contributor meeting|Workshops|
 |Wednesday 19| Conference||
 |Thursday 20| Conference||
