@@ -120,6 +120,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **22** | Andreas Neumann | CH |TBD|TBD |TBD|TBD| | |TBD | andreas@qgis.org |
 | **23** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
 | **24** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ouafaemoudni@cementys.com |
+| **25** | Marco Duiker | NL |13/3| 09.00 |16/3| 20.00 |home| | NO | marco.duiker@landgoed.it |
 
 ## Onboarding day
 
