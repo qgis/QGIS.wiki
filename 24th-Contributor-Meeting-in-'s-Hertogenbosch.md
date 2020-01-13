@@ -123,6 +123,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **25** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO | marco.duiker@landgoed.it |
 | **26** | Paulo Almeida | PT | 11/3 | | 15/3 | | AirBnB | | Yes | pda@geomaster.pt |
 | **27** | Nuno Amorim   | PT | 11/3 | | 15/3 | | AirBnB | | Yes | nta@geomaster.pt |
+| **28** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
 
 ## Onboarding day
 
