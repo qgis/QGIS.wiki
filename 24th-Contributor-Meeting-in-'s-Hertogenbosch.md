@@ -1,7 +1,7 @@
 # 24th Contributor Meeting in 's-Hertogenbosch
 
 ## Period and location
-The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local office of  Red Cross in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
+The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local Red Cross office in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
 
 ![](http://terglobo.nl/downloads/red_cross_building.jpg)
 
@@ -55,7 +55,7 @@ TBD
 
 ## Transportation - How to arrive
 
-Good to know, **'s-Hertogenbosch == Den Bosch**. Both place names are used a lot and refer to the exact same town. 's-Hertogenbosch is the official, snobby ;) name while Den Bosch is easier to spell and short.
+Good to know, **'s-Hertogenbosch == Den Bosch**. Both place names are used a lot and refer to the exact same town. 's-Hertogenbosch is the official, snobby ;) name while Den Bosch is short and easier to spell.
 
 ![](http://terglobo.nl/downloads/transport_nl.png)
 
