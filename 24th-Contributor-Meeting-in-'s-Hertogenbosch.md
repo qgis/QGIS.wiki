@@ -126,6 +126,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **27** | Nuno Amorim   | PT | 11/3 | | 15/3 | | AirBnB | | Yes | nta@geomaster.pt |
 | **28** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
 | **29** | David Signer | CH | 13/3 | | 15/3 | | TBD | | TBD | david@opengis.ch |
+| **30** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
 
 ## Onboarding day
 
