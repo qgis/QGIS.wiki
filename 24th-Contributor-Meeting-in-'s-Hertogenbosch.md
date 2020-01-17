@@ -114,9 +114,9 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **15** | Paolo Cavallini | IT | TBD | | TBD | | TBD | | Possibly | cavallini@faunalia.it |
 | **16** | Martin Dobias | SK | | | | | | | | wonder.sk@gmail.com |
 | **17** | Luigi Pirelli | SP/IT |9/3|19:55 |16/3|20:45| | |Yes | luipir@gmail.com |
-| **18** | Marco Bernasocchi | CH | | | | | | | | marco@opengis.ch |
-| **19** | Matthias Kuhn | CH | | | | | | | | matthias@opengis.ch |
-| **20** | Denis Rouzaud | CH | | | | | | | | denis@opengis.ch |
+| **18** | Marco Bernasocchi | CH | 13/3 | evening | 15/3 | morning| | | | marco@opengis.ch |
+| **19** | Matthias Kuhn | CH | 10/3 | evening | 15/3 |morning | | | | matthias@opengis.ch |
+| **20** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | denis@opengis.ch |
 | **21** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | carlos.lopez@psig.es |
 | **22** | Andreas Neumann | CH |TBD|TBD |TBD|TBD| | |TBD | andreas@qgis.org |
 | **23** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
@@ -125,8 +125,9 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **26** | Paulo Almeida | PT | 11/3 | | 15/3 | | AirBnB | | Yes | pda@geomaster.pt |
 | **27** | Nuno Amorim   | PT | 11/3 | | 15/3 | | AirBnB | | Yes | nta@geomaster.pt |
 | **28** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
-| **29** | David Signer | CH | 13/3 | | 15/3 | | TBD | | TBD | david@opengis.ch |
+| **29** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
 | **30** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
+| **31** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
 
 ## Onboarding day
 
