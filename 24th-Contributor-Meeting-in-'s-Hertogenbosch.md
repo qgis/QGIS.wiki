@@ -128,6 +128,8 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **29** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
 | **30** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
 | **31** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
+| **32** | Arnaud Morvan | FR | | | | | TBD | | TBD | arnaud.morvan@camptocamp.com |
+| **33** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
 
 ## Onboarding day
 
