@@ -91,7 +91,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 
 ## Register
 
-The venue can facilitate working space for a maximum of 50 persons, so make sure to subscribe on time.
+The venue can facilitate working space for a **maximum of 50 persons**, so make sure to subscribe on time.
 
 !!!IMPORTANT!!!! : Arrival and departure date/time for planning food. Also remember to add e-mail.
 
