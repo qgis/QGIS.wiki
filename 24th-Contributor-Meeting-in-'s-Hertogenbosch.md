@@ -130,6 +130,7 @@ The venue can facilitate working space for a maximum of 50 persons, so make sure
 | **31** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
 | **32** | Arnaud Morvan | FR | | | | | TBD | | TBD | arnaud.morvan@camptocamp.com |
 | **33** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
+| **34** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
 
 ## Onboarding day
 
