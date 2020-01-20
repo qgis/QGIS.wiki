@@ -133,6 +133,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **34** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
 | **35** | Loïc Bartoletti | FR | | | | | TBD | | TBD | loic.bartoletti@oslandia.com |
 | **36** | Jürgen Fischer | DE |TBD|TBD |TBD|TBD| | |TBD | jef@norbit.de |
+| **37** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
 
 ## Onboarding day
 
