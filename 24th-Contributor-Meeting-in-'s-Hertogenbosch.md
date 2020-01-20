@@ -105,7 +105,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **6** | Stefan Uhrig | DE | | | | | | | | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | | | | | | | | mathias.kemeter@sap.com |
 | **8** | Alessandro Pasotti | IT | | | | | | | | elpaso@itopen.it |
-|**9**| Jorge Gustavo Rocha | PT | 11/3 | | 15/3 | | AirBnB | | Yes | jgr@geomaster.pt |
+|**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | | jvandijk@chanzo.nl |
 | **12** | Harrissou Sant-anna | FR | | | | | | | | delazj[at]gmail[dot]com |
@@ -122,8 +122,8 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **23** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
 | **24** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ouafaemoudni@cementys.com |
 | **25** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO | marco.duiker@landgoed.it |
-| **26** | Paulo Almeida | PT | 11/3 | | 15/3 | | AirBnB | | Yes | pda@geomaster.pt |
-| **27** | Nuno Amorim   | PT | 11/3 | | 15/3 | | AirBnB | | Yes | nta@geomaster.pt |
+| **26** | Paulo Almeida | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | pda@geomaster.pt |
+| **27** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | nta@geomaster.pt |
 | **28** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
 | **29** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
 | **30** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
