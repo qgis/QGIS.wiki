@@ -132,6 +132,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **33** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
 | **34** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
 | **35** | Loïc Bartoletti | FR | | | | | TBD | | TBD | loic.bartoletti@oslandia.com |
+| **36** | Jürgen Fischer | DE |TBD|TBD |TBD|TBD| | |TBD | jef@norbit.de |
 
 ## Onboarding day
 
