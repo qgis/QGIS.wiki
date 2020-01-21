@@ -104,7 +104,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **5** | Maksim Rylov | DE | | | | | | | | maksim.rylov@sap.com |
 | **6** | Stefan Uhrig | DE | | | | | | | | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | | | | | | | | mathias.kemeter@sap.com |
-| **8** | Alessandro Pasotti | IT | | | | | | | | elpaso@itopen.it |
+| **8** | Alessandro Pasotti | IT | 11/3 | evening | 16/3 | morning | | | | elpaso@itopen.it |
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | | jvandijk@chanzo.nl |
