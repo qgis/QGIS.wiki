@@ -101,9 +101,9 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **2** | Aron Gergely | NL |  12/3 | | 15/3 | | Home | | No | aron.gergely@rasterra.nl |
 | **3** | Rosa Aguilar | NL | 12/3 | | 15/3 | | TBC | | No | r.m.aguilardearchila@utwente.nl |
 | **4** | Hans van der Kwast | NL | | | | | | | | h.vanderkwast@un-ihe.org |
-| **5** | Maksim Rylov | DE | 12/3 | | 15/3 | | Hotel | | | maksim.rylov@sap.com |
-| **6** | Stefan Uhrig | DE | 12/3 | | 15/3 | | Hotel | | | stefan.uhrig@sap.com |
-| **7** | Mathias Kemeter | DE | 12/3 | | 15/3 | | Hotel | | | mathias.kemeter@sap.com |
+| **5** | Maksim Rylov | DE | 12/3 | morning | 15/3 | evening | Hotel | | | maksim.rylov@sap.com |
+| **6** | Stefan Uhrig | DE | 12/3 | morning | 15/3 | evening | Hotel | | | stefan.uhrig@sap.com |
+| **7** | Mathias Kemeter | DE | 12/3 | morning | 15/3 | evening | Hotel | | | mathias.kemeter@sap.com |
 | **8** | Alessandro Pasotti | IT | 11/3 | evening | 16/3 | morning | | | | elpaso@itopen.it |
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
