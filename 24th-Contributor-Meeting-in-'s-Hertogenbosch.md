@@ -37,7 +37,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 | --- | --- | --- |
 | [OpenGeoGroep](https://www.opengeogroep.nl/) | [SAP](https://www.sap.com/hana) | [Ana Leticia](https://twitter.com/AnaLeticiaGIS) |
 | [Van Oord](https://www.vanoord.com/) | [Provincie Zeeland](https://www.zeeland.nl/) | [HAS](https://has.nl) |
-|  | GeoCat (https://www.geocat.net/) | [GeoNovation](https://www.geonovation.nl/) |
+|  | [GeoCat](https://www.geocat.net/) | [GeoNovation](https://www.geonovation.nl/) |
 |  |  | [Dirk](https://www.linkedin.com/in/dirk-voets-2117023/) |
 
 ## Program
