@@ -12,7 +12,7 @@ The QGIS event are in the period Saturday 15 - Thursday 20.
 | Date| Event 1|Event 2| 
 | --- | --- | --- | 
 |Saturday 15| Contributor meeting||
-|Sunday 16| Contributor meeting|Fair|
+|Sunday 16| Contributor meeting||
 |Monday 17 | Contributor meeting|Workshops|
 |Tuesday 18| Contributor meeting|Workshops|
 |Wednesday 19| Conference||
