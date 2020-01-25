@@ -4,9 +4,8 @@
 
 ## Period and location
 
-We open the summer camp Saturday 8. and start a Summer school using mostly Free and Open Source programs and data. Topics Capture data using UVA and manipulating data. Web page with more info later...
-
-We occupy 50 % of the rooms for this event. Contributers are welcome to come and stay. There are room to work too.
+We open the summer camp Saturday 8. August
+Contributers are welcome to come and stay. There are room to work too.
 
 The QGIS event are in the period Saturday 15 - Thursday 20.
 
@@ -18,7 +17,7 @@ The QGIS event are in the period Saturday 15 - Thursday 20.
 |Tuesday 18| Contributor meeting|Workshops|
 |Wednesday 19| Conference||
 |Thursday 20| Conference||
-|Monday 24| FOSS4G Conference Calgary||
+|Monday 24| _FOSS4G Conference Calgary_||
 			
 * Location see more at https://www.youtube.com/channel/UCkMxV0zOlGU3jnq5lv-cZ8g/videos
 
