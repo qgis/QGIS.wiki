@@ -98,7 +98,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
 | **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | No | r.nijssen@terglobo.nl |
-| **2** | Aron Gergely | NL |  12/3 | | 15/3 | | Home | | No | aron.gergely@rasterra.nl |
+| **2** | Aron Gergely | NL |  12/3 | | 15/3 | | Raymond's place | | No | aron.gergely@rasterra.nl |
 | **3** | Rosa Aguilar | NL | 12/3 | | 15/3 | | TBC | | No | r.m.aguilardearchila@utwente.nl |
 | **4** | Hans van der Kwast | NL | | | | | | | | h.vanderkwast@un-ihe.org |
 | **5** | Maksim Rylov | DE | 12/3 | morning | 15/3 | evening | Hotel | | | maksim.rylov@sap.com |
