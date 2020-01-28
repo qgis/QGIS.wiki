@@ -132,7 +132,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **33** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
 | **34** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
 | **35** | Loïc Bartoletti | FR | | | | | TBD | | TBD | loic.bartoletti@oslandia.com |
-| **36** | Jürgen Fischer | DE |TBD|TBD |TBD|TBD| | |TBD | jef@norbit.de |
+| **36** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| jef@norbit.de |
 | **37** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
 | **38** | Sébastien Peillet | FR | | | | | TBD | | TBD | sebastien.peillet@oslandia.com |
 
