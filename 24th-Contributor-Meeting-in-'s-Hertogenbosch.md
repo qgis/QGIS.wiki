@@ -39,6 +39,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 | [Van Oord](https://www.vanoord.com/) | [Provincie Zeeland](https://www.zeeland.nl/) | [HAS](https://has.nl) |
 |  | [GeoCat](https://www.geocat.net/) | [GeoNovation](https://www.geonovation.nl/) |
 |  | [Merkator](https://www.merkator.com/) | [Dirk](https://www.linkedin.com/in/dirk-voets-2117023/) |
+|  | [Geodan](https://www.geodan.com/) |  |
 
 ## Program
 
