@@ -136,6 +136,8 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **36** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| jef@norbit.de |
 | **37** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
 | **38** | Sébastien Peillet | FR | | | | | TBD | | TBD | sebastien.peillet@oslandia.com |
+| **39** | Edgar Fusté | ES |12/3|15/3| | | TBD | | TBD | efuste@bgeo.es |
+| **40** | Xavier Torret | ES |12/3|15/3| | | TBD | | TBD | xtorret@giswater.org |
 
 ## Onboarding day
 
