@@ -112,7 +112,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **12** | Harrissou Sant-anna | FR | | | | | | | | delazj[at]gmail[dot]com |
 | **13** | Zehra Jawaid | NL | | | | | | | | zehra.jawaid@vanoord.com |
 | **14** | Barend Köbben| NL | 13/3| |15/3 | | Family | | No | b.j.kobben@utwente.nl |
-| **15** | Paolo Cavallini | IT | TBD | | TBD | | TBD | | Possibly | cavallini@faunalia.it |
+| **15** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | cavallini@faunalia.it |
 | **16** | Martin Dobias | SK | | | | | | | | wonder.sk@gmail.com |
 | **17** | Luigi Pirelli | SP/IT |9/3|19:55 |16/3|20:45| | |Yes | luipir@gmail.com |
 | **18** | Marco Bernasocchi | CH | 13/3 | evening | 15/3 | morning| | | | marco@opengis.ch |
