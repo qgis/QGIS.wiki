@@ -138,6 +138,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **38** | Sébastien Peillet | FR | | | | | TBD | | TBD | sebastien.peillet@oslandia.com |
 | **39** | Edgar Fusté | ES |12/3| |15/3| | TBD | |Yes, please| efuste@bgeo.es |
 | **40** | Xavier Torret | ES |12/3| |15/3 | | TBD | |Yes, please| xtorret@giswater.org |
+| **41** | Larissa Junek | DE |11/3|20:06|15/3|14:54| |Sense suites| |Yes, please| l.junek@gmx.net |
 
 ## Onboarding day
 
