@@ -109,36 +109,35 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | | jvandijk@chanzo.nl |
-| **12** | Harrissou Sant-anna | FR | | | | | | | | delazj[at]gmail[dot]com |
-| **13** | Zehra Jawaid | NL | | | | | | | | zehra.jawaid@vanoord.com |
-| **14** | Barend Köbben| NL | 13/3| |15/3 | | Family | | No | b.j.kobben@utwente.nl |
-| **15** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | cavallini@faunalia.it |
-| **16** | Martin Dobias | SK | | | | | | | | wonder.sk@gmail.com |
-| **17** | Luigi Pirelli | SP/IT |9/3|19:55 |16/3|20:45| | |Yes | luipir@gmail.com |
-| **18** | Marco Bernasocchi | CH | 13/3 | evening | 15/3 | morning| | | | marco@opengis.ch |
-| **19** | Matthias Kuhn | CH | 10/3 | evening | 15/3 |morning | | | | matthias@opengis.ch |
-| **20** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | denis@opengis.ch |
-| **21** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | carlos.lopez@psig.es |
-| **22** | Andreas Neumann | CH |13/3|15:06|16/3|12:55| | |TBD | andreas@qgis.org |
-| **23** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
-| **24** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ouafaemoudni@cementys.com |
-| **25** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO | marco.duiker@landgoed.it |
-| **26** | Paulo Almeida | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | pda@geomaster.pt |
-| **27** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | nta@geomaster.pt |
-| **28** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
-| **29** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
-| **30** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
-| **31** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
-| **32** | Arnaud Morvan | FR | | | | | TBD | | TBD | arnaud.morvan@camptocamp.com |
-| **33** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
-| **34** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
-| **35** | Loïc Bartoletti | FR | 11/3 | evening| 15/3 | afternoon | TBD | | TBD | loic.bartoletti@oslandia.com |
-| **36** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| jef@norbit.de |
-| **37** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
-| **38** | Sébastien Peillet | FR | | | | | TBD | | TBD | sebastien.peillet@oslandia.com |
-| **39** | Edgar Fusté | ES |12/3| |15/3| | TBD | |Yes, please| efuste@bgeo.es |
-| **40** | Xavier Torret | ES |12/3| |15/3 | | TBD | |Yes, please| xtorret@giswater.org |
-| **41** | Larissa Junek | DE |11/3|20:06|15/3|14:54|Sense suites||Yes| l.junek@gmx.net |
+| **12** | Zehra Jawaid | NL | | | | | | | | zehra.jawaid@vanoord.com |
+| **13** | Barend Köbben| NL | 13/3| |15/3 | | Family | | No | b.j.kobben@utwente.nl |
+| **14** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | cavallini@faunalia.it |
+| **15** | Martin Dobias | SK | | | | | | | | wonder.sk@gmail.com |
+| **16** | Luigi Pirelli | SP/IT |9/3|19:55 |16/3|20:45| | |Yes | luipir@gmail.com |
+| **17** | Marco Bernasocchi | CH | 13/3 | evening | 15/3 | morning| | | | marco@opengis.ch |
+| **18** | Matthias Kuhn | CH | 10/3 | evening | 15/3 |morning | | | | matthias@opengis.ch |
+| **19** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | denis@opengis.ch |
+| **20** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | carlos.lopez@psig.es |
+| **21** | Andreas Neumann | CH |13/3|15:06|16/3|12:55| | |TBD | andreas@qgis.org |
+| **22** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
+| **23** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ouafaemoudni@cementys.com |
+| **24** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO | marco.duiker@landgoed.it |
+| **25** | Paulo Almeida | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | pda@geomaster.pt |
+| **26** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | nta@geomaster.pt |
+| **27** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
+| **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
+| **29** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
+| **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
+| **31** | Arnaud Morvan | FR | | | | | TBD | | TBD | arnaud.morvan@camptocamp.com |
+| **32** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
+| **33** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
+| **34** | Loïc Bartoletti | FR | 11/3 | evening| 15/3 | afternoon | TBD | | TBD | loic.bartoletti@oslandia.com |
+| **35** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| jef@norbit.de |
+| **36** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
+| **37** | Sébastien Peillet | FR | | | | | TBD | | TBD | sebastien.peillet@oslandia.com |
+| **38** | Edgar Fusté | ES |12/3| |15/3| | TBD | |Yes, please| efuste@bgeo.es |
+| **39** | Xavier Torret | ES |12/3| |15/3 | | TBD | |Yes, please| xtorret@giswater.org |
+| **40** | Larissa Junek | DE |11/3|20:06|15/3|14:54|Sense suites||Yes| l.junek@gmx.net |
 
 ## Onboarding day
 
