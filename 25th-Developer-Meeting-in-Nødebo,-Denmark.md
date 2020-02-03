@@ -95,6 +95,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **6** | Giovanni Manghi |1/2| Day 1 | - | The last day | - | Room | PT | - |  | giovanni.manghi@naturalgis.pt | 
 | **7** | Martin Isenburg |0/0| Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
 | **8** | Jorge Gustavo |0/3| Day 1 | - | The last day | - | With family nearby | PT | - |  | jgr@geomaster.pt |
+| **9** | Alessandro Pasotti |1/1| Day 1 | - | The last day | - | With family nearby | IT | - |  |apasotti@gmail.com |
 | # | Name| Extra persons Adult/Children|Arrival date |Time| Depart. date|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
@@ -106,7 +107,7 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 
 This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
-**Stream leader:** e.g. Nyall Dawson
+**Stream leader:** Alessandro Pasotti
 
 **Participants:** 
 
