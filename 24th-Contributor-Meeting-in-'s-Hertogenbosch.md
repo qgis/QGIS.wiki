@@ -131,10 +131,10 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **31** | Arnaud Morvan | FR | | | | | TBD | | TBD | arnaud.morvan@camptocamp.com |
 | **32** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
 | **33** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
-| **34** | Loïc Bartoletti | FR | 11/3 | evening| 15/3 | afternoon | TBD | | TBD | loic.bartoletti@oslandia.com |
+| **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | TBD | | TBD | loic.bartoletti@oslandia.com |
 | **35** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| jef@norbit.de |
 | **36** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
-| **37** | Sébastien Peillet | FR | | | | | TBD | | TBD | sebastien.peillet@oslandia.com |
+| **37** | Sébastien Peillet | FR |12/3|evening|15/3|afternoon|  | | TBD | sebastien.peillet@oslandia.com |
 | **38** | Edgar Fusté | ES |12/3| |15/3| | TBD | |Yes, please| efuste@bgeo.es |
 | **39** | Xavier Torret | ES |12/3| |15/3 | | TBD | |Yes, please| xtorret@giswater.org |
 | **40** | Larissa Junek | DE |11/3|20:06|15/3|14:54|Sense suites||Yes| l.junek@gmx.net |
