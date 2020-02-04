@@ -118,7 +118,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **18** | Matthias Kuhn | CH | 10/3 | evening | 15/3 |morning | | | | matthias@opengis.ch |
 | **19** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | denis@opengis.ch |
 | **20** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | carlos.lopez@psig.es |
-| **21** | Andreas Neumann | CH |13/3|15:06|16/3|12:55| | |TBD | andreas@qgis.org |
+| **21** | Andreas Neumann | CH |13/3|15:06|16/3|12:55|Best Western Plus City Centre Hotel Den Bosch| |No | andreas@qgis.org |
 | **22** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | ivan.ivanov@suricactus.com |
 | **23** | MOUDNI Ouafae | MA |12/3| |16/3| | hostel | |YES | ouafaemoudni@cementys.com |
 | **24** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO | marco.duiker@landgoed.it |
