@@ -167,11 +167,19 @@ This is a mentored walk through of the entire process of getting your developmen
 | - | --- | --- |
 | 1 | <name> | <email> |
 
-### Deploying you first QGIS Server
+### Create QGIS issues and feature requests
 
-This session will cover the process of testing and deploy an QGIS Server instance. We will learn how to debug QGIS Server requests. We will run it from the command line, from compiled sources and from packages. All issues related with the data sources (vector and raster) and resources (SVG, fonts, images) are covered. Apache + FCGI will be used for the deployment. Apache rewrite rules also be discussed to encapsulate the MAP parameter. For the client side, OpenLayers examples will be shown.
+Reporting issues is a very nice way to start contributing to QGIS. It can be scary at the beginning, but soon as you start receiving feedback and see issues being solved, it is so rewarding!
 
-**Stream leader**: Jorge Gustavo (linux only)
+In this workshop we will see how to report an issue properly. We will check good and bad examples from the QGIS issue queue. We will try to reproduce existing issues to improve bug triage.
+
+New comers should create a github account before the workshop, if possible. 
+
+The excepted duration is: 90'.
+Material: bring you computer with QGIS installed.
+New comers: please create a github account before the workshop, if possible. 
+
+**Stream leader**: Jorge Gustavo
 
 **Participants:** 
 
