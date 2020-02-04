@@ -139,6 +139,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **39** | Xavier Torret | ES |12/3| |15/3 | | TBD | |Yes, please| xtorret@giswater.org |
 | **40** | Larissa Junek | DE |11/3|20:06|15/3|14:54|Sense suites||Yes| l.junek@gmx.net |
 | **41** | Abdeljalil NAHLI | FR |||||hostel||Yes|Abdeljalil.Nahli.Etu@univ-lemans.fr|
+| **42** | Etienne Trimaille | FR |12/03||15/3|evening|Hotel|||etrimaille@3liz.com|
 
 ## Onboarding day
 
