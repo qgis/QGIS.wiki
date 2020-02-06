@@ -142,6 +142,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **42** | Etienne Trimaille | FR |12/03||15/3|evening|Hotel|||etrimaille@3liz.com|
 | **43** | Erik Meerburg | NL |12/03||15/3|||||erik.meerburg@landgoed.it|
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | olivier@opengis.ch |
+| **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | lucie@opengis.ch |
 
 ## Onboarding day
 
