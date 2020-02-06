@@ -143,6 +143,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **43** | Erik Meerburg | NL |12/03||15/3|||||erik.meerburg@landgoed.it|
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | olivier@opengis.ch |
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | lucie@opengis.ch |
+| **46** | Rosita Bluhm | DE |12/03||15/3||||yes|br@wigeogis.com|
 
 ## Onboarding day
 
