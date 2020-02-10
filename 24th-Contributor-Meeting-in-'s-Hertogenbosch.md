@@ -145,6 +145,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | olivier@opengis.ch |
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | lucie@opengis.ch |
 | **46** | Rosita Bluhm | DE |12/03||15/3||||yes|br@wigeogis.com|
+| **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No|p.van.der.kroft@raap.nl|
 
 ## Onboarding day
 
