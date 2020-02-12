@@ -3,6 +3,26 @@
 ## Period and location
 The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local Red Cross office in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
 
+||Docs track||Devs track|
+||subject|mentor (assistants)|subject|mentor (assistants)
+||---|---|---|---
+|9:00|building open|||
+|9:30|Welcome and Intro to QGIS|PSC?||
+|10:00|coffee and meet & greet|||
+|10:30|Translating QGIS|Rosa|Compiling QGIS|Denis
+|11:00|Documentation system and process|Larissa||
+|11:30||||
+|12:00|lunch|||
+|12:30||||
+|13:00|Picking an issue and edit online on github|Larissa|Making your first PR|Alessandro
+|13:30||||
+|14:00||||
+|14:30|coffee|||
+|15:00|Building your own documentation on your local machine and using git to make PR's|Tudor|Creating issues and feature requests|Jorge
+|15:30||||
+|16:00||||
+|16:30|drinks|||
+
 ![](http://terglobo.nl/downloads/red_cross_building.jpg)
 
 [Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
