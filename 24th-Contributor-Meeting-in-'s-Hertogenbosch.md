@@ -7,11 +7,9 @@ The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**.
 ||subject|mentor|subject|mentor
 |---|---|---|---|---
 |9:00|building open|||
-
-
-
 |9:30|Welcome and Intro to QGIS|PSC?||
 |10:00|coffee and meet & greet|||
+
 |10:30|Translating QGIS|Rosa|Compiling QGIS|Denis
 |11:00|Documentation system and process|Larissa||
 |11:30||||
