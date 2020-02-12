@@ -164,19 +164,7 @@ We are still working on the program and workshops. Some of the ideas are:
 * How to make your 1st PR?
 * How does the QGIS community work?
 
-+-------+-----------------+-------------+-----------------+-----------+
-+ test  + DOCS                          + DEVS                        +
-+-------+=================+=============+=================+===========+
-|       | workshop        | mentor      | workshop        | mentor    |
-+=======+=================+=============+=================+===========+
-|  9:00 | doors open                                                  |
-+-------+-----------------+-------------+-----------------+-----------+
-|  9:30 | Welcome & Intro | PSC?        | Compiling       | Denis     |
-+-------+-----------------+-------------+-----------------+-----------+
-| 10:00 | coffee and meet & greet                                     |
-+-------+-----------------+-------------+-----------------+-----------+
-|  9:30 | Translating     | Rosa        | Compiling       | Denis     |
-+-------+-----------------+-------------+-----------------+-----------+
+
 
 
 Please contact us if you would like to mentor (or assist with) a stream.
