@@ -129,9 +129,9 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
 | **29** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
 | **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
-| **31** | Arnaud Morvan | FR | | | | | TBD | | TBD | arnaud.morvan@camptocamp.com |
-| **32** | Julien Waddle | FR | | | | | TBD | | TBD | julien.waddle@camptocamp.com |
-| **33** | Andrea Borghi | CH | | | | | TBD | | TBD | andrea.borghi@camptocamp.com |
+| **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | arnaud.morvan@camptocamp.com |
+| **32** | Julien Waddle | FR | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | julien.waddle@camptocamp.com |
+| **33** | Andrea Borghi | CH | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | andrea.borghi@camptocamp.com |
 | **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | TBD | | TBD | loic.bartoletti@oslandia.com |
 | **35** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| jef@norbit.de |
 | **36** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | huyminh.nguyen@here.com |
