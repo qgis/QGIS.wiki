@@ -164,15 +164,68 @@ The onboarding day programm (Thursday March 12) has 2 parallel tracks:
 |9:30|**Welcome and Intro to QGIS**|PSC?||
 |10:00|coffee and meet & greet|||
 |10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|Denis
-|11:00|**Documentation system and process**|Larissa||
+|11:00|**Documentation system and process**|Larissa|**"**|**"**
 |12:00|lunch|||
 |13:00|**Picking an issue and edit online on github**|Larissa|**Making your first PR**|Alessandro
 |14:30|coffee|||
 |15:00|**Building documentation on your local machine and using git to make a PR**|Tudor|**Creating issues and feature requests**|Jorge
 |16:30|drinks|||
 
+### Translating QGIS (30 minutes)
 
-Please contact us if you would like to mentor (or assist with) a stream.
+The goal of this workshop is getting you up and running in QGIS' online translation process.
+
+**Stream leader**: Rosa
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
+
+### Documentation system and process
+
+Introduction to the documentation system and the process of writing or editing documentation.
+
+**Stream leader**: Larissa Junek
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
+
+### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader**: Alessandro Pasotti (linux only)
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
+
+### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader**: Alessandro Pasotti (linux only)
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
+
+**Stream leader**: Alessandro Pasotti (linux only)
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
 
 ### Making your first Pull Request to QGIS
 
