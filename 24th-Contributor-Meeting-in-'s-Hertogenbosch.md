@@ -164,25 +164,25 @@ We are still working on the program and workshops. Some of the ideas are:
 * How to make your 1st PR?
 * How does the QGIS community work?
 
-|Docs track||Devs track|
-|subject|mentor (assistants)|subject|mentor (assistants)
-|---:|:---|:---|:---|:---
-9:00|building open|||
-9:30|Welcome and Intro to QGIS|PSC?||
-10:00|coffee and meet & greet|||
-10:30|Translating QGIS|Rosa|Compiling QGIS|Denis
-11:00|Documentation system and process|Larissa||
-11:30||||
-12:00|lunch|||
-12:30||||
-13:00|Picking an issue and edit online on github|Larissa|Making your first PR|Alessandro
-13:30||||
-14:00||||
-14:30|coffee|||
-15:00|Building your own documentation on your local machine and using git to make PR's|Tudor|Creating issues and feature requests|Jorge
-15:30||||
-16:00||||
-16:30|drinks
+||Docs track||Devs track|
+||subject|mentor (assistants)|subject|mentor (assistants)
+||---:|:---|:---|:---|:---
+|9:00|building open|||
+|9:30|Welcome and Intro to QGIS|PSC?||
+|10:00|coffee and meet & greet|||
+|10:30|Translating QGIS|Rosa|Compiling QGIS|Denis
+|11:00|Documentation system and process|Larissa||
+|11:30||||
+|12:00|lunch|||
+|12:30||||
+|13:00|Picking an issue and edit online on github|Larissa|Making your first PR|Alessandro
+|13:30||||
+|14:00||||
+|14:30|coffee|||
+|15:00|Building your own documentation on your local machine and using git to make PR's|Tudor|Creating issues and feature requests|Jorge
+|15:30||||
+|16:00||||
+|16:30|drinks
 
 
 Please contact us if you would like to mentor (or assist with) a stream.
