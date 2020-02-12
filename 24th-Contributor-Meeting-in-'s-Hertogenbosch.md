@@ -156,7 +156,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community.
 
-The onboarding day programm (Thursday March 12) has 2 parallel tracks:
+The onboarding day programm (Thursday March 12) has workshops in 2 parallel tracks. Please register to the workshops you'd like to attend by putting your name and email in the participants list.
 
 ||subject|mentor|subject|mentor
 |---:|---|---|---|---
@@ -166,7 +166,7 @@ The onboarding day programm (Thursday March 12) has 2 parallel tracks:
 |10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|Denis
 |11:00|**Documentation system and process**|Larissa|**"**|**"**
 |12:00|lunch|||
-|13:00|**Picking an issue and edit online on github**|Larissa|**Making your first PR**|Alessandro
+|13:00|**Edit the documentation online on github**|Larissa|**Making your first PR**|Alessandro
 |14:30|coffee|||
 |15:00|**Building documentation on your local machine and using git to make a PR**|Tudor|**Creating issues and feature requests**|Jorge
 |16:30|drinks|||
@@ -183,7 +183,7 @@ The goal of this workshop is getting you up and running in QGIS' online translat
 | - | --- | --- |
 | 1 | <name> | <email> |
 
-### Documentation system and process
+### Documentation system and process (60 minutes)
 
 Introduction to the documentation system and the process of writing or editing documentation.
 
@@ -195,23 +195,11 @@ Introduction to the documentation system and the process of writing or editing d
 | - | --- | --- |
 | 1 | <name> | <email> |
 
-### Making your first Pull Request to QGIS
+### Edit the documentation online on github (90 minutes)
 
-This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+Pick an issue and write or edit the documentation online on the github website. 
 
-**Stream leader**: Alessandro Pasotti (linux only)
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | <name> | <email> |
-
-### Making your first Pull Request to QGIS
-
-This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
-
-**Stream leader**: Alessandro Pasotti (linux only)
+**Stream leader**: Larissa Junek
 
 **Participants:** 
 
@@ -219,7 +207,23 @@ This is a mentored walk through of the entire process of getting your developmen
 | - | --- | --- |
 | 1 | <name> | <email> |
 
-**Stream leader**: Alessandro Pasotti (linux only)
+### Building documentation on your local machine and using git to make a PR (90 minutes)
+
+Building documentation on your local machine and using git to make a PR. 
+
+**Stream leader**: Tudor Barascu
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | <name> | <email> |
+
+### Compiling QGIS (90 minutes)
+
+Build the QGIS Desktop application on your own machine.
+
+**Stream leader**: Denis Rouzaud
 
 **Participants:** 
 
