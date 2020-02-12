@@ -3,19 +3,6 @@
 ## Period and location
 The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local Red Cross office in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
 
-||subject|mentor|subject|mentor
-|---:|---|---|---|---
-|9:00|building open|||
-|9:30|**Welcome and Intro to QGIS**|PSC?||
-|10:00|coffee and meet & greet|||
-|10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|Denis
-|11:00|**Documentation system and process**|Larissa||
-|12:00|lunch|||
-|13:00|**Picking an issue and edit online on github**|Larissa|**Making your first PR**|Alessandro
-|14:30|coffee|||
-|15:00|**Building documentation on your local machine and using git to make a PR**|Tudor|**Creating issues and feature requests**|Jorge
-|16:30|drinks|||
-
 ![](http://terglobo.nl/downloads/red_cross_building.jpg)
 
 [Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
@@ -167,35 +154,22 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 
 ## Onboarding day
 
-If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community.
 
-We are still working on the program and workshops. Some of the ideas are:
-* How to translate the application, website and documentation?  
-* How to write documentation?
-* How to create issues and reproduce them?
-* How to compile QGIS from source?
-* How to make your 1st PR?
-* How does the QGIS community work?
+The onboarding day programm (Thursday March 12) has 2 parallel tracks:
 
-||Docs track||Devs track|
-||subject|mentor (assistants)|subject|mentor (assistants)
-||---:|:---|:---|:---|:---
+||subject|mentor|subject|mentor
+|---:|---|---|---|---
 |9:00|building open|||
-|9:30|Welcome and Intro to QGIS|PSC?||
+|9:30|**Welcome and Intro to QGIS**|PSC?||
 |10:00|coffee and meet & greet|||
-|10:30|Translating QGIS|Rosa|Compiling QGIS|Denis
-|11:00|Documentation system and process|Larissa||
-|11:30||||
+|10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|Denis
+|11:00|**Documentation system and process**|Larissa||
 |12:00|lunch|||
-|12:30||||
-|13:00|Picking an issue and edit online on github|Larissa|Making your first PR|Alessandro
-|13:30||||
-|14:00||||
+|13:00|**Picking an issue and edit online on github**|Larissa|**Making your first PR**|Alessandro
 |14:30|coffee|||
-|15:00|Building your own documentation on your local machine and using git to make PR's|Tudor|Creating issues and feature requests|Jorge
-|15:30||||
-|16:00||||
-|16:30|drinks
+|15:00|**Building documentation on your local machine and using git to make a PR**|Tudor|**Creating issues and feature requests**|Jorge
+|16:30|drinks|||
 
 
 Please contact us if you would like to mentor (or assist with) a stream.
