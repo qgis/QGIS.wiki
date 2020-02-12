@@ -177,7 +177,7 @@ We will finish the day with some well deserved drinks. They taste better!
 
 The goal of this workshop is getting you up and running in QGIS' online translation process.
 
-**Stream leader**: Rosa
+**Stream leader**: Rosa Aguilar
 
 **Participants:** 
 
