@@ -158,6 +158,8 @@ If you are coming to a QGIS Contributors event for the first time, you may be a 
 
 The onboarding day programm (Thursday March 12) has workshops in 2 parallel tracks. Please register to the workshops you'd like to attend by putting your name and email in the participants list.
 
+We will finish the day with some well deserved drinks. They taste better!
+
 ||subject|mentor|subject|mentor
 |---:|---|---|---|---
 |9:00|building open|||
@@ -231,7 +233,7 @@ Build the QGIS Desktop application on your own machine.
 | - | --- | --- |
 | 1 | <name> | <email> |
 
-### Making your first Pull Request to QGIS
+### Making your first Pull Request to QGIS (90 minutes)
 
 This is a mentored walk through of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
@@ -243,7 +245,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | - | --- | --- |
 | 1 | <name> | <email> |
 
-### Create QGIS issues and feature requests
+### Create QGIS issues and feature requests (90 minutes)
 
 Reporting issues is a very nice way to start contributing to QGIS. It can be scary at the beginning, but soon as you start receiving feedback and see issues being solved, it is so rewarding!
 
