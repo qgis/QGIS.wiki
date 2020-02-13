@@ -5,7 +5,7 @@ The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**.
 
 ![](http://terglobo.nl/downloads/red_cross_building.jpg)
 
-[Location on OSM](https://www.openstreetmap.org/#map=19/51.68564/5.30826)
+[Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
 
 ## What is a contributors meeting?
 
