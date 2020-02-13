@@ -54,7 +54,7 @@ Attendants need to organize their own accommodation. Hotels are not cheap in The
 
 ## Dining
 
-TBD
+Saturday evening @ biercafe [Het Groote Genoegen](https://grootegenoegen.nl/)
 
 ## Transportation - How to arrive
 
@@ -93,9 +93,9 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 
 ## Register
 
-The venue can facilitate working space for a **maximum of 50 persons**, so make sure to subscribe on time.
+The venue can facilitate working space for a **maximum of 50 persons**. You can subscribe as number 51 and after, but we cannot guarantee a place.
 
-!!!IMPORTANT!!!! : Arrival and departure date/time for planning food. Also remember to add e-mail.
+If you'd like to attend workshops at the Onboarding Day, please subscribe for those at the bottom of this page.
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
