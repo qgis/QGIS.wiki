@@ -146,7 +146,7 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | lucie@opengis.ch |
 | **46** | Rosita Bluhm | DE |12/03||15/3||||yes|br@wigeogis.com|
 | **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No|p.van.der.kroft@raap.nl|
-| **48** |  |  |  |  |  |  |  |  |  |  |
+| **48** | Jordi Castells | ES | 12/03 | morning | 15/3 | evening | TBD |  | YES  | jordi.kstells@gmail.com |
 | **49** |  |  |  |  |  |  |  |  |  |  |
 | **50** |  |  |  |  |  |  |  |  |  |  |
 | -- | --- FULL --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,7 +169,7 @@ You can find practical information about the city, what to see and to do at [www
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community.
 
-The onboarding day programm (Thursday March 12) has workshops in 2 parallel tracks. Please register to the workshops you'd like to attend by putting your name and email in the participants list.
+The onboarding day program (Thursday March 12) has workshops in 2 parallel tracks. Please register to the workshops you'd like to attend by putting your name and email in the participants list.
 
 We will finish the day with some well deserved drinks. They taste better!
 
@@ -232,7 +232,7 @@ Building documentation on your local machine and using git to make a PR.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Jordi Castells | jordi.kstells@gmail.com |
 
 ### Compiling QGIS (90 minutes)
 
@@ -244,7 +244,7 @@ Build the QGIS Desktop application on your own machine.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Jordi Castells | jordi.kstells@gmail.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -256,7 +256,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Jordi Castells | jordi.kstells@gmail.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
