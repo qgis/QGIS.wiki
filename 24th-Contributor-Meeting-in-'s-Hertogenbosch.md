@@ -152,7 +152,20 @@ The venue can facilitate working space for a **maximum of 50 persons**, so make 
 | -- | --- FULL --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **51** |  |  |  |  |  |  |  |  |  |  |
 
-## Onboarding day
+## Individual Preparation 
+
+* Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
+
+![](https://www.snowys.com.au/blog/wp-content/uploads/2012/08/Euro-Socket.jpg)
+
+## Run/Walk/Bike/Swim/Paddle/Climb
+
+Always bring your favourite sports gear to contributor meetings and find out who will join you
+for some exercise.
+
+You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm).  
+
+# Onboarding day
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community.
 
@@ -264,15 +277,4 @@ In this workshop we will see how to report an issue properly. We will check good
 | 1 | <name> | <email> |
 
 
-## Individual Preparation 
 
-* Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
-
-![](https://www.snowys.com.au/blog/wp-content/uploads/2012/08/Euro-Socket.jpg)
-
-## Run/Walk/Bike/Swim/Paddle/Climb
-
-Always bring your favourite sports gear to contributor meetings and find out who will join you
-for some exercise.
-
-You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm).  
