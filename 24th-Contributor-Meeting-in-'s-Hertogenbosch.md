@@ -102,7 +102,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | No | r.nijssen@terglobo.nl |
 | **2** | Aron Gergely | NL |  12/3 | | 15/3 | | Raymond's place | | No | aron.gergely@rasterra.nl |
 | **3** | Rosa Aguilar | NL | 12/3 | | 15/3 | | Raymond's place | | Yes | r.m.aguilardearchila@utwente.nl |
-| **4** | Hans van der Kwast | NL | | | | | | | | h.vanderkwast@un-ihe.org |
+| **4** | Hans van der Kwast | NL | 12/3 | | 15/3 | Home | | | | h.vanderkwast@un-ihe.org |
 | **5** | Maksim Rylov | DE | 12/3 | morning | 15/3 | evening | Hotel | | | maksim.rylov@sap.com |
 | **6** | Stefan Uhrig | DE | 12/3 | morning | 15/3 | evening | Hotel | | | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | 12/3 | morning | 15/3 | evening | Hotel | | | mathias.kemeter@sap.com |
