@@ -208,7 +208,7 @@ Introduction to the documentation system and the process of writing or editing d
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 
 ### Edit the documentation online on github (90 minutes)
 
@@ -220,7 +220,7 @@ Pick an issue and write or edit the documentation online on the github website.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
 
@@ -233,6 +233,7 @@ Building documentation on your local machine and using git to make a PR.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
+| 2 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 
 ### Compiling QGIS (90 minutes)
 
