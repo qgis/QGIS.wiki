@@ -147,7 +147,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **46** | Rosita Bluhm | DE |12/03|morning|15/3|noon|Sense suites||yes|br@wigeogis.com|
 | **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No|p.van.der.kroft@raap.nl|
 | **48** | Jordi Castells | ES | 12/03 | morning | 15/3 | evening | TBD |  | YES  | jordi.kstells@gmail.com |
-| **49** |  |  |  |  |  |  |  |  |  |  |
+| **49** | Jeffrey Horn Lopes | NL | 12/03 | morning | 15/3 | evening | TBD |  | NO | jeffrey@ixwind.com | 
 | **50** |  |  |  |  |  |  |  |  |  |  |
 | -- | --- FULL --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **51** |  |  |  |  |  |  |  |  |  |  |
