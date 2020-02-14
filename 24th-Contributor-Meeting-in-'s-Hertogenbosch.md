@@ -144,7 +144,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **43** | Erik Meerburg | NL |12/03||15/3|||||erik.meerburg@landgoed.it|
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | olivier@opengis.ch |
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | lucie@opengis.ch |
-| **46** | Rosita Bluhm | DE |12/03||15/3||||yes|br@wigeogis.com|
+| **46** | Rosita Bluhm | DE |12/03|morning|15/3|noon|Sense suites||yes|br@wigeogis.com|
 | **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No|p.van.der.kroft@raap.nl|
 | **48** | Jordi Castells | ES | 12/03 | morning | 15/3 | evening | TBD |  | YES  | jordi.kstells@gmail.com |
 | **49** |  |  |  |  |  |  |  |  |  |  |
@@ -246,6 +246,7 @@ Build the QGIS Desktop application on your own machine.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
+| 2 | Rosita Bluhm | br@wigeogis.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -258,6 +259,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
+| 2 | Rosita Bluhm | br@wigeogis.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
@@ -275,7 +277,7 @@ In this workshop we will see how to report an issue properly. We will check good
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Rosita Bluhm | br@wigeogis.com |
 
 
 
