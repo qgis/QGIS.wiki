@@ -96,6 +96,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **7** | Martin Isenburg |0/0| Day 1 | - | The last day | - | Room | DE | - | no plastic | martin@rapidlasso.com |
 | **8** | Jorge Gustavo |0/3| Day 1 | - | The last day | - | With family nearby | PT | - |  | jgr@geomaster.pt |
 | **9** | Alessandro Pasotti |1/1| Day 1 | - | The last day | - | With family nearby | IT | - |  |apasotti@gmail.com |
+| **10** | Peter Gipper |0/0| Day 1 | - | The last day | - | Room | DE | - | - | peter.gipper@wheregroup.com |
 | # | Name| Extra persons Adult/Children|Arrival date |Time| Depart. date|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
@@ -115,6 +116,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | - | --- | --- |
 | 1 | Andreas Steffens | a.steffens@gds-team.de |
 | 2 | Iryna Wasserberg | i.wasserberg@gds-team.de |
+| 3 | Peter Gipper | peter.gipper@wheregroup.com |
 
 ### Making your first Pull Request to QGIS Documentation
 
@@ -152,6 +154,7 @@ This is a mentored walk through of the entire process of creating and running te
 | - | --- | --- |
 | 1 | Andreas Steffens | a.steffens@gds-team.de |
 | 2 | Iryna Wasserberg | i.wasserberg@gds-team.de |
+| 3 | Peter Gipper | peter.gipper@wheregroup.com |
 
 ### QGIS Certification Birds of a Feather
 
