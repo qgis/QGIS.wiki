@@ -25,10 +25,11 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * Rosa Aguilar
 * Aron Gergely
 
-## Collaborators
+## Support
 
 * [QGIS.ORG](http://www.qgis.org)
-* [Netherlands Red Cross](https://www.rodekruis.nl/)
+* [Netherlands Red Cross](https://www.rodekruis.nl/): venue
+* [EventInfra](https://eventinfra.org/): network infrastructure
 
 ## Sponsors
 * Sponsors needed! Please contact us if you wish to support the meeting.
