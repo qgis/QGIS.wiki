@@ -151,7 +151,12 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **49** | Jeffrey Horn Lopes | NL | 12/03 | morning | 15/3 | evening | TBD |  | NO | jeffrey@ixwind.com | 
 | **50** | Richard Duivenvoorde | NL | 13/3 | morning | 15/3 | morning | TBD |  | NO | richard@duif.net |
 | -- | --- FULL --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **51** |  |  |  |  |  |  |  |  |  |  |
+
+## **Reserve** register list 
+(Can only attend if people from the list above decide not to come.)
+| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Email |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
+| **1** |  |  |  |  |  |  |  |  |  |  |
 
 ## Individual Preparation 
 
