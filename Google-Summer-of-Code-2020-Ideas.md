@@ -1,4 +1,4 @@
-QGIS project would like to participate in Google Summer of Code 2019 under the umbrella of OSGeo.
+QGIS project would like to participate in Google Summer of Code 2020 under the umbrella of OSGeo.
 
 - https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2020
 - https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2020_Ideas
