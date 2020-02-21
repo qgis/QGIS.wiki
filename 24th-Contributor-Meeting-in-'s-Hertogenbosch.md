@@ -156,7 +156,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 (Can only attend if people from the list above decide not to come.)
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---|
-| **1** |  |  |  |  |  |  |  |  |  |  |
+| **51** |  |  |  |  |  |  |  |  |  |  |
 
 ## Individual Preparation 
 
