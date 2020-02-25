@@ -91,13 +91,13 @@ bonds within our very welcoming community.
 In 2013 i was lucky enough to have a release named after a suggestion I
 saved you all from having QGIS 2.0 - Hönggerberg and giving you instead
 QGIS 2.0 - Dufour 
+
+In 2018 I've been honored to be nominated Co-chair of the QGIS PSC, since then I've been taking care of GitHub, running votes, elections, doing some small work on the website, giving more talks on opensource advocacy and foremost helping in the day to day work needed to help our amazing project keep on growing.
  
 Beside my long story with QGIS as **user** and **passionate advocate** I
 have a long story as **QGIS service provider** where we are fully
 committed to its stability, feature richness and sustainable
-development. Furthermore, as WorldBank consultant I am lucky enough to
-be sent now and then to **spread the QGIS goodness in less fortunate
-countries**.
+development. For that in 2019 we started our own QGIS sustainability initiative financed through our support contracts.
  
 **Motivation:**
 
