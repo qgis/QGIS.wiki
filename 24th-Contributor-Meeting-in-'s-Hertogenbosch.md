@@ -128,7 +128,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **26** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | nta@geomaster.pt |
 | **27** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | matteo.ghetta@faunalia.eu |
 | **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | david@opengis.ch |
-| **29** | Lene Fischer | DK | TBD | | TBD | | TBD | | TBD | lfi@ign.ku.dk |
+| **29** |  |  |  | |  | |  | |  |  |
 | **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | mario@opengis.ch |
 | **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | arnaud.morvan@camptocamp.com |
 | **32** | Julien Waddle | FR | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | julien.waddle@camptocamp.com |
