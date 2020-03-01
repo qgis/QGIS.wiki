@@ -136,7 +136,7 @@ baseline to help me keep this straight.
 **Candidate name:** Paolo Cavallini
 
 **Introduction / main QGIS related activities:**
-I got involved in QGIS long ago, first as an user, then more and more deeply in various activities, initiating and supporting various plugins and core functions (e.g. GDAL Tools, DB Manager), opening and managing bugs, taking care of GRASS modules, handling the trademark registration, etc . I acted as Finance and Marketing Advisor for several years. Currently I manage the plugin approval process.
+I got involved in QGIS long ago, first as an user, then more and more deeply in various activities, initiating and supporting various plugins and core functions (e.g. GDAL Tools, DB Manager), opening and managing bugs, taking care of GRASS modules, handling the trademark registration, etc . I acted as Finance and Marketing Advisor for several years. Currently I manage the plugin approval process and I Chair the board.
 
 **Motivation:** 
 It's such a pleasure building up, in a truly cooperative and democratic way, together with truly intelligent people, a tool that enables people to freely do their job or pursue their interests, that I cannot resist helping as much as I can.
