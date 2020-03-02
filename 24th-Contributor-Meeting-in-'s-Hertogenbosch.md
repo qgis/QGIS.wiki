@@ -98,7 +98,7 @@ The venue can facilitate working space for a **maximum of 50 persons**. You can 
 
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those at the bottom of this page.
 
-| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Wants bike | Email |
+| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
 | **1** | Raymond Nijssen | NL | 12/3 | | 15/3 | | Home | | No | m | r.nijssen@terglobo.nl |
 | **2** | Aron Gergely | NL |  12/3 | | 15/3 | | Raymond's place | | No | | aron.gergely@rasterra.nl |
