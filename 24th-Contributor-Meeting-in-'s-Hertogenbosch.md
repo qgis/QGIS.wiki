@@ -202,7 +202,7 @@ The goal of this workshop is getting you up and running in QGIS' online translat
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | <name> | <email> |
+| 1 | Irene Pleizier | irene.pleizier@vanoord.com |
 
 ### Documentation system and process (60 minutes)
 
