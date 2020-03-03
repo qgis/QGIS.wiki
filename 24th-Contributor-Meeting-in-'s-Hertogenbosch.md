@@ -113,7 +113,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **11** | Janneke van Dijk | NL | | | | | | | | | jvandijk@chanzo.nl |
 | **12** | Zehra Jawaid | NL | | | | | | | | | zehra.jawaid@vanoord.com |
 | **13** | Barend Köbben| NL | 13/3|morning |14/3 |evening | Family | | No | | b.j.kobben@utwente.nl |
-| **14** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | | cavallini@faunalia.it |
+| **14** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | L | cavallini@faunalia.it |
 | **15** | Martin Dobias | SK | 12/3 | afternoon | 15/3 | morning | Airbnb | | Yes | | wonder.sk@gmail.com |
 | **16** | Luigi Pirelli | SP/IT |9/3|19:55 |16/3|20:45| | |Yes | | luipir@gmail.com |
 | **17** | Marco Bernasocchi | CH | 13/3 | evening | 15/3 | morning| | | | | marco@opengis.ch |
