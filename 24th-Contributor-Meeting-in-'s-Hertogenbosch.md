@@ -82,7 +82,7 @@ You can take a shuttle bus from Eindhoven airport to Eindhoven station and then 
 
 _**By Car**_: Mind that the venue is located in the city centre and does not have parking space for us. The nearest parking is [St. Jan](https://www.parkeren-denbosch.nl/parkeergarage-st-jan) opened 24/7. (Hekellaan 25, 5211 LX 's-Hertogenbosch)
 
-_**By Bike**_: Most popular Dutch transport is of course the bike! Biking in 's-Hertogenbosch is convenient and fun, and will allow you to reach the cheaper hotels a bit further away from the venue. If you would like to use a bike during your stay, please point it out in the registration table so we can count and **maybe** we can arrange a bunch in one deal. No promises!
+_**By Bike**_: Most popular Dutch transport is of course the bike! Biking in 's-Hertogenbosch is convenient and fun, and will allow you to reach the cheaper hotels a bit further away from the venue. If you would like to use a bike during your stay, please point it out in the registration table. Mind that the rental costs about 20 euros per bike, so please only book one if you are going to use it.
 
 ## Topics
 
