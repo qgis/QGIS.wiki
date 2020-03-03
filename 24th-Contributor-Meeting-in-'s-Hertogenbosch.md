@@ -129,7 +129,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **27** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | | matteo.ghetta@faunalia.eu |
 | **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| TBD | | TBD | | david@opengis.ch |
 | **29** |  |  |  | |  | |  | |  |  | |
-| **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | mario@opengis.ch |
+| **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | M | mario@opengis.ch |
 | **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | | arnaud.morvan@camptocamp.com |
 | **32** | Julien Waddle | FR | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | | julien.waddle@camptocamp.com |
 | **33** | Andrea Borghi | CH | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | | andrea.borghi@camptocamp.com |
