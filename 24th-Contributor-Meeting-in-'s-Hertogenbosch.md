@@ -254,6 +254,7 @@ Build the QGIS Desktop application on your own machine.
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Rosita Bluhm | br@wigeogis.com |
 | 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
+| 4 | Julien Waddle | julien.waddle@camptocamp.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -268,6 +269,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Rosita Bluhm | br@wigeogis.com |
 | 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
+| 4 | Julien Waddle | julien.waddle@camptocamp.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
