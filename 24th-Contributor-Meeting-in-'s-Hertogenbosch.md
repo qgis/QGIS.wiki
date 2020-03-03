@@ -189,7 +189,8 @@ We will finish the day with some well deserved drinks. They taste better!
 |12:00|lunch|||
 |13:00|**Edit the documentation online on github**|Larissa|**Making your first PR**|Alessandro
 |14:30|coffee|||
-|15:00|**Building documentation on your local machine and using git to make a PR**|Tudor|**Creating issues and feature requests**|Jorge
+|15:00|||**Creating issues and feature requests**|Jorge
+|16:00|**Building documentation on your local machine and using git to make a PR**|Tudor||
 |16:30|drinks|||
 
 ### Translating QGIS (30 minutes)
