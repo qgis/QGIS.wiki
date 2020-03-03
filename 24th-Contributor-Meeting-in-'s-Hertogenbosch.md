@@ -111,7 +111,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | | tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL | | | | | | | | | jvandijk@chanzo.nl |
-| **12** | Zehra Jawaid | NL | | | | | | | | | zehra.jawaid@vanoord.com |
+| **12** | Zehra Jawaid | NL |12/3 |morning |15/3| afternoon |Raymond's | | |M| zehra.jawaid@vanoord.com |
 | **13** | Barend Köbben| NL | 13/3|morning |14/3 |evening | Family | | No | | b.j.kobben@utwente.nl |
 | **14** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | L | cavallini@faunalia.it |
 | **15** | Martin Dobias | SK | 12/3 | afternoon | 15/3 | morning | Airbnb | | Yes | | wonder.sk@gmail.com |
@@ -271,6 +271,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 2 | Rosita Bluhm | br@wigeogis.com |
 | 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
+| 5 | Zehra Jawaid | zehra.jawaid@vanoord.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
