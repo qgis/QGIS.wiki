@@ -204,6 +204,7 @@ The goal of this workshop is getting you up and running in QGIS' online translat
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Irene Pleizier | irene.pleizier@vanoord.com |
+| 2 | Xavier Torret | xtorret@bgeo.es |
 
 ### Documentation system and process (60 minutes)
 
@@ -217,7 +218,8 @@ Introduction to the documentation system and the process of writing or editing d
 | - | --- | --- |
 | 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 2 | Erik Meerburg | erik.meerburg@landgoed.it |
-| 3 | Erik Meerburg | erik.meerburg@landgoed.it |
+| 3 | Xavier Torret | xtorret@bgeo.es |
+
 ### Edit the documentation online on github (90 minutes)
 
 Pick an issue and write or edit the documentation online on the github website. 
@@ -230,6 +232,7 @@ Pick an issue and write or edit the documentation online on the github website.
 | - | --- | --- |
 | 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 2 | Erik Meerburg | erik.meerburg@landgoed.it |
+
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
 
@@ -244,7 +247,8 @@ Building documentation on your local machine and using git to make a PR.
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 3 | Ivan Ivanov | ivan.ivanov@suricactus.com |
-| 2 | Erik Meerburg | erik.meerburg@landgoed.it |
+| 4 | Erik Meerburg | erik.meerburg@landgoed.it |
+| 5 | Xavier Torret | xtorret@bgeo.es |
 
 ### Compiling QGIS (90 minutes)
 
