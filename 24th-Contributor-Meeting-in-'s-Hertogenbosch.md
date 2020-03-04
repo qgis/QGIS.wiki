@@ -250,6 +250,7 @@ Building documentation on your local machine and using git to make a PR.
 | 3 | Ivan Ivanov | ivan.ivanov@suricactus.com |
 | 4 | Erik Meerburg | erik.meerburg@landgoed.it |
 | 5 | Xavier Torret | xtorret@bgeo.es |
+| 6 | Edgar Fuste | efuste@bgeo.es |
 
 ### Compiling QGIS (90 minutes)
 
@@ -266,6 +267,7 @@ Build the QGIS Desktop application on your own machine.
 | 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
 | 5 | Ivan Ivanov | ivan.ivanov@suricactus.com |
+| 6 | Edgar Fuste | efuste@bgeo.es |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
