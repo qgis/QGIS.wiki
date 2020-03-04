@@ -97,6 +97,7 @@ You can apply for refund of travelcost to finance@qgis.org - Deadline for applic
 | **8** | Jorge Gustavo |0/3| Day 1 | - | The last day | - | With family nearby | PT | - |  | jgr@geomaster.pt |
 | **9** | Alessandro Pasotti |1/1| Day 1 | - | The last day | - | With family nearby | IT | - |  |apasotti@gmail.com |
 | **10** | Peter Gipper |0/0| Day 1 | - | The last day | - | Room | DE | - | - | peter.gipper@wheregroup.com |
+| **11** | Peter Petrik |1/2| Day 1 | - | The last day | - | With family nearby | CZ | - | - | peter.petrik@lutraconsulting.co.uk |
 | # | Name| Extra persons Adult/Children|Arrival date |Time| Depart. date|Time| Room/Shelter/Tent|Country|Share with|Notes/Food|Email|
 
 
