@@ -126,7 +126,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **24** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO |m| marco.duiker@landgoed.it |
 | **25** | Paulo Almeida | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | pda@geomaster.pt |
 | **26** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | nta@geomaster.pt |
-| **27** | Matteo Ghetta | IT | TBD | | TBD | | TBD | | Yes | | matteo.ghetta@faunalia.eu |
+| **27** | Matteo Ghetta | IT | 13/03 | evening | 16/03 | morning | Hotel Julien | | Yes | M | matteo.ghetta@faunalia.eu |
 | **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| AirBnB | | TBD | M | david@opengis.ch |
 | **29** |  |  |  | |  | |  | |  |  | |
 | **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | M | mario@opengis.ch |
