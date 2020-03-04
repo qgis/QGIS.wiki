@@ -104,8 +104,8 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **2** | Aron Gergely | NL |  12/3 | morning | 15/3 | evening | Raymond's place | | No | m | aron.gergely@rasterra.nl |
 | **3** | Rosa Aguilar | NL | 12/3 | morning | 15/3 | evening | Raymond's place | | No | s | r.m.aguilardearchila@utwente.nl |
 | **4** | Hans van der Kwast | NL | 12/3 | morning | 15/3 | evening | Home | | No | m | h.vanderkwast@un-ihe.org |
-| **5** | Maksim Rylov | DE | 12/3 | morning | 15/3 | evening | Hotel | | | | maksim.rylov@sap.com |
-| **6** | Stefan Uhrig | DE | 12/3 | morning | 15/3 | evening | Hotel | | | | stefan.uhrig@sap.com |
+| **5** | Maksim Rylov | DE | 12/3 | morning | 15/3 | evening | Hotel | | | M | maksim.rylov@sap.com |
+| **6** | Stefan Uhrig | DE | 12/3 | morning | 15/3 | evening | Hotel | | | M | stefan.uhrig@sap.com |
 | **7** | Mathias Kemeter | DE | 12/3 | morning | 15/3 | evening | Hotel | | | | mathias.kemeter@sap.com |
 | **8** | Alessandro Pasotti | IT | 11/3 | evening | 16/3 | morning | | | | M | elpaso@itopen.it |
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | jgr@geomaster.pt |
