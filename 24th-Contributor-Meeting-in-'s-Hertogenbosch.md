@@ -121,7 +121,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **19** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | | denis@opengis.ch |
 | **20** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | | carlos.lopez@psig.es |
 | **21** | Andreas Neumann | CH |13/3|15:06|16/3|12:55|Best Western Plus City Centre Hotel Den Bosch| |No | | andreas@qgis.org |
-| **22** | Ivan Ivanov | BG |12/3| morning |15/3| evening | CouchSurfing | | L | NO | ivan.ivanov@suricactus.com |
+| **22** | Ivan Ivanov | BG |12/3| morning |15/3| evening | CouchSurfing | | NO | M | ivan.ivanov@suricactus.com |
 | **23** | MOUDNI Ouafae | MA |12/3| |16/3| | AirBnB | |YES | | ouafaemoudni@cementys.com |
 | **24** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO |m| marco.duiker@landgoed.it |
 | **25** | Paulo Almeida | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | pda@geomaster.pt |
