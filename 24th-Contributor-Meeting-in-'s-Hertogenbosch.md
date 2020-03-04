@@ -133,7 +133,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
 | **32** | Julien Waddle | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | M | julien.waddle@camptocamp.com |
 | **33** | Andrea Borghi | CH | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | | andrea.borghi@camptocamp.com |
-| **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | TBD | | TBD | | loic.bartoletti@oslandia.com |
+| **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | AirBnB | | Yes, please | M | loic.bartoletti@oslandia.com |
 | **35** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| | jef@norbit.de |
 | **36** | Minh Nguyen | DE |12/3| |15/3| | | |TBD | L | huyminh.nguyen@here.com |
 | **37** | Sébastien Peillet | FR |12/3|evening|15/3|afternoon|  | | TBD | | sebastien.peillet@oslandia.com |
