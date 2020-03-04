@@ -142,7 +142,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **40** | Larissa Junek | DE |11/3|20:06|15/3|14:54|Sense suites||Yes| | l.junek@gmx.net |
 | **41** | Abdeljalil NAHLI | FR |||||hostel||Yes| |Abdeljalil.Nahli.Etu@univ-lemans.fr|
 | **42** | Etienne Trimaille | FR |12/03||15/3|evening|Hotel||| |etrimaille@3liz.com|
-| **43** | Erik Meerburg | NL |12/03||15/3||||| |erik.meerburg@landgoed.it|
+| **43** | Erik Meerburg | NL |12/03| morning |15/3| | | | NO | L |erik.meerburg@landgoed.it|
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | olivier@opengis.ch |
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | lucie@opengis.ch |
 | **46** | Rosita Bluhm | DE |12/03|morning|15/3|noon|Sense suites||yes| |br@wigeogis.com|
@@ -216,6 +216,7 @@ Introduction to the documentation system and the process of writing or editing d
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
+| 2 | Erik Meerburg | erik.meerburg@landgoed.it |
 
 ### Edit the documentation online on github (90 minutes)
 
@@ -228,6 +229,7 @@ Pick an issue and write or edit the documentation online on the github website.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
+| 2 | Erik Meerburg | erik.meerburg@landgoed.it |
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
 
@@ -242,6 +244,7 @@ Building documentation on your local machine and using git to make a PR.
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 3 | Ivan Ivanov | ivan.ivanov@suricactus.com |
+| 2 | Erik Meerburg | erik.meerburg@landgoed.it |
 
 ### Compiling QGIS (90 minutes)
 
@@ -294,6 +297,7 @@ In this workshop we will see how to report an issue properly. We will check good
 | - | --- | --- |
 | 1 | Rosita Bluhm | br@wigeogis.com |
 | 2 | Ivan Ivanov | ivan.ivanov@suricactus.com |
+| 2 | Erik Meerburg | erik.meerburg@landgoed.it |
 
 
 
