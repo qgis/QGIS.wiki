@@ -141,7 +141,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **39** | Xavier Torret | ES |11/3| morning |14/3 | morning | TBD | |Yes, please| | xtorret@giswater.org |
 | **40** | Larissa Junek | DE |11/3|20:06|15/3|14:54|Sense suites||Yes| | l.junek@gmx.net |
 | **41** | Abdeljalil NAHLI | FR |||||hostel||Yes| |Abdeljalil.Nahli.Etu@univ-lemans.fr|
-| **42** | Etienne Trimaille | FR |12/03||15/3|evening|Hotel||| |etrimaille@3liz.com|
+| **42** | Etienne Trimaille | FR |12/03|evening |15/3|evening|AirBnb||| L |etrimaille@3liz.com|
 | **43** | Erik Meerburg | NL |12/03| morning |15/3| | | | NO | L |erik.meerburg@landgoed.it|
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | olivier@opengis.ch |
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | lucie@opengis.ch |
