@@ -110,7 +110,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **8** | Alessandro Pasotti | IT | 11/3 | evening | 16/3 | morning | | | | M | elpaso@itopen.it |
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO | | | | | | | | | tudor.barascu@qtibia.ro |
-| **11** | Janneke van Dijk | NL | | | | | | | | | jvandijk@chanzo.nl |
+| **11** | Janneke van Dijk | NL |12/3 |morning |15/3 |noon |Home | |No | s| jvandijk@chanzo.nl |
 | **12** | Zehra Jawaid | NL |12/3 |morning |15/3| afternoon |Raymond's | | |M| zehra.jawaid@vanoord.com |
 | **13** | Barend Köbben| NL | 13/3|morning |14/3 |evening | Family | | No | L | b.j.kobben@utwente.nl |
 | **14** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | L | cavallini@faunalia.it |
