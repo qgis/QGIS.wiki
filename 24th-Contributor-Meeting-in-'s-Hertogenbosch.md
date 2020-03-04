@@ -217,7 +217,7 @@ Introduction to the documentation system and the process of writing or editing d
 | - | --- | --- |
 | 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 2 | Erik Meerburg | erik.meerburg@landgoed.it |
-
+| 3 | Erik Meerburg | erik.meerburg@landgoed.it |
 ### Edit the documentation online on github (90 minutes)
 
 Pick an issue and write or edit the documentation online on the github website. 
