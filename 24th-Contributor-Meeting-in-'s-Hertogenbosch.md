@@ -285,6 +285,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
 | 5 | Zehra Jawaid | zehra.jawaid@vanoord.com |
 | 6 | Ivan Ivanov | ivan.ivanov@suricactus.com |
+| 7 | Edgar Fuste | efuste@bgeo.es |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
@@ -304,7 +305,8 @@ In this workshop we will see how to report an issue properly. We will check good
 | - | --- | --- |
 | 1 | Rosita Bluhm | br@wigeogis.com |
 | 2 | Ivan Ivanov | ivan.ivanov@suricactus.com |
-| 2 | Erik Meerburg | erik.meerburg@landgoed.it |
+| 3 | Erik Meerburg | erik.meerburg@landgoed.it |
+| 4 | Edgar Fuste | efuste@bgeo.es |
 
 
 
