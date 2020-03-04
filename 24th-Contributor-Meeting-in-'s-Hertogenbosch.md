@@ -121,7 +121,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **19** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | | denis@opengis.ch |
 | **20** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | | carlos.lopez@psig.es |
 | **21** | Andreas Neumann | CH |13/3|15:06|16/3|12:55|Best Western Plus City Centre Hotel Den Bosch| |No | | andreas@qgis.org |
-| **22** | Ivan Ivanov | BG |12/3| |15/3| | | |TBD | | ivan.ivanov@suricactus.com |
+| **22** | Ivan Ivanov | BG |12/3| |15/3| | morning | evening | CouchSurfing | NO | ivan.ivanov@suricactus.com |
 | **23** | MOUDNI Ouafae | MA |12/3| |16/3| | AirBnB | |YES | | ouafaemoudni@cementys.com |
 | **24** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO |m| marco.duiker@landgoed.it |
 | **25** | Paulo Almeida | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | pda@geomaster.pt |
@@ -241,6 +241,7 @@ Building documentation on your local machine and using git to make a PR.
 | - | --- | --- |
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
+| 3 | Ivan Ivanov | ivan.ivanov@suricactus.com |
 
 ### Compiling QGIS (90 minutes)
 
@@ -256,6 +257,7 @@ Build the QGIS Desktop application on your own machine.
 | 2 | Rosita Bluhm | br@wigeogis.com |
 | 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
+| 5 | Ivan Ivanov | ivan.ivanov@suricactus.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -272,6 +274,7 @@ This is a mentored walk through of the entire process of getting your developmen
 | 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
 | 5 | Zehra Jawaid | zehra.jawaid@vanoord.com |
+| 6 | Ivan Ivanov | ivan.ivanov@suricactus.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
