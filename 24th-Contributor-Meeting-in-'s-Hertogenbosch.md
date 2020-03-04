@@ -144,7 +144,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **42** | Etienne Trimaille | FR |12/03|evening |15/3|evening|AirBnb||| L |etrimaille@3liz.com|
 | **43** | Erik Meerburg | NL |12/03| morning |15/3| | | | NO | L |erik.meerburg@landgoed.it|
 | **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | olivier@opengis.ch |
-| **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | | lucie@opengis.ch |
+| **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | S | lucie@opengis.ch |
 | **46** | Rosita Bluhm | DE |12/03|morning|15/3|noon|Sense suites||yes| |br@wigeogis.com|
 | **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No| |p.van.der.kroft@raap.nl|
 | **48** | Jordi Castells | ES | 12/03 | morning | 15/3 | evening | TBD |  | YES  |  |jordi.kstells@gmail.com |
