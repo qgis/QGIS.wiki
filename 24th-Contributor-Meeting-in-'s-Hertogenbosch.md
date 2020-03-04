@@ -101,7 +101,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
 | **1** | Raymond Nijssen | NL | 12/3 | morning | 15/3 | evening | Home | | No | m | r.nijssen@terglobo.nl |
-| **2** | Aron Gergely | NL |  12/3 | morning | 15/3 | evening | Raymond's place | | No | | aron.gergely@rasterra.nl |
+| **2** | Aron Gergely | NL |  12/3 | morning | 15/3 | evening | Raymond's place | | No | m | aron.gergely@rasterra.nl |
 | **3** | Rosa Aguilar | NL | 12/3 | morning | 15/3 | evening | Raymond's place | | No | s | r.m.aguilardearchila@utwente.nl |
 | **4** | Hans van der Kwast | NL | 12/3 | morning | 15/3 | evening | Home | | No | m | h.vanderkwast@un-ihe.org |
 | **5** | Maksim Rylov | DE | 12/3 | morning | 15/3 | evening | Hotel | | | | maksim.rylov@sap.com |
