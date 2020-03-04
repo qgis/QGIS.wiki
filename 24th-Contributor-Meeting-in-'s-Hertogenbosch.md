@@ -232,6 +232,7 @@ Pick an issue and write or edit the documentation online on the github website.
 | - | --- | --- |
 | 1 | Hans van der Kwast | h.vanderkwast@un-ihe.org |
 | 2 | Erik Meerburg | erik.meerburg@landgoed.it |
+| 3 | Xavier Torret | xtorret@bgeo.es |
 
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
