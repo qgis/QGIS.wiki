@@ -55,7 +55,7 @@ Sponsors needed! Please contact us if you wish to support the meeting.
 * We are following the local government and red cross for information
 * We will organize precautionary measurements (disinfection, hand-washing, etc.)
 * Participants should decide themselves if it is responsible to come. If they come from a high-risk region (e.g. from some parts of Italy) or feel sick, it might be better to stay at home. 
-* In case of cancelling, please strike your name in the table (`~your name~`) and inform the organizers.
+* In case of cancelling, make an empty line in the table and inform the organizers.
 
 ## Accommodation
 
