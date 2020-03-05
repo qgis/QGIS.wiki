@@ -156,7 +156,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 (Can only attend if people from the list above decide not to come.)
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size |Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
-| **51** |  |  |  |  |  |  |  |  |  |  | |
+| **51** | Willem Hoffmans | NL | 12/03 | morning | 14/03 | evening | Home |  | no | S | info@ruimtemaatwerk.nl |
 
 ## Individual Preparation 
 
