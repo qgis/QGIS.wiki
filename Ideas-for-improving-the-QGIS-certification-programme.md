@@ -144,3 +144,13 @@ We need to prioritize issues. We might make a budget available for the sustainab
 # Other discussion points
 We have concluded that QGIS User Groups are not allowed to issue certificates for their trainings.
 
+# Roadmap Items
+
+* Feed for training centers, previous and upcoming courses etc. (https://github.com/kartoza/prj.app/pull/1162)
+* Map on QGIS.org for training centers and upcoming training centers
+* Onramping instructions for new orgs (already added Certification -> Learn about certification)
+* Certifying org expiry every 3 years
+* Post training anonymous survey to establish ratings for orgs
+
+
+
