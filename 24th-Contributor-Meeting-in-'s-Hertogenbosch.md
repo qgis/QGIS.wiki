@@ -63,7 +63,9 @@ Attendants need to organize their own accommodation. Hotels are not cheap in The
 
 ## Dining
 
-Saturday evening @ biercafe [Het Groote Genoegen](https://grootegenoegen.nl/)
+* Friday evening @ Chinese/Indonesian [New Golden Rose](https://www.newgoldenrose.nl/)
+
+* Saturday evening @ Biercafe [Het Groote Genoegen](https://grootegenoegen.nl/)
 
 ## Transportation - How to arrive
 
