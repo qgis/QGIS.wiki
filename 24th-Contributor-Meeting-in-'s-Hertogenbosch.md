@@ -32,7 +32,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 * [EventInfra](https://eventinfra.org/): network infrastructure
 
 ## Sponsors
-* Sponsors needed! Please contact us if you wish to support the meeting.
+Sponsors needed! Please contact us if you wish to support the meeting.
 
 | Kryptonite (€ 1.000) | Titanium (€ 500) | Platinum (€ 100)|
 | --- | --- | --- |
@@ -46,6 +46,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Program
 
 **March 12** "Onboarding Day"
+
 **March 13-15** Contributor Meeting
 
 ## COVID-19 (Corona) virus
