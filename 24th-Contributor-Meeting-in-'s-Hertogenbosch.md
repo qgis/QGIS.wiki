@@ -128,7 +128,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **26** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | nta@geomaster.pt |
 | **27** | Matteo Ghetta | IT | 13/03 | evening | 16/03 | morning | Hotel Julien | | Yes | M | matteo.ghetta@faunalia.eu |
 | **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| AirBnB | | No | M | david@opengis.ch |
-| **29** |  |  |  | |  | |  | |  |  | |
+| **29** | Willem Hoffmans | NL | 12/03 | morning | 14/03 | evening | Home |  | no | S | info@ruimtemaatwerk.nl |
 | **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| AirBnB | | No | M | mario@opengis.ch |
 | **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
 | **32** | Julien Waddle | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | M | julien.waddle@camptocamp.com |
@@ -156,7 +156,6 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 (Can only attend if people from the list above decide not to come.)
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size |Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
-| **51** | Willem Hoffmans | NL | 12/03 | morning | 14/03 | evening | Home |  | no | S | info@ruimtemaatwerk.nl |
 
 ## Individual Preparation 
 
