@@ -46,8 +46,15 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Program
 
 **March 12** "Onboarding Day"
-
 **March 13-15** Contributor Meeting
+
+## COVID-19 (Corona) virus
+
+* The meeting takes place
+* We are following the local government and red cross for information
+* We will organize precautionary measurements (disinfection, hand-washing, etc.)
+* Participants should decide themselves if it is responsible to come. If they come from a high-risk region (e.g. from some parts of Italy) or feel sick, it might be better to stay at home. 
+* In case of cancelling, please remove your registration from the Wiki and inform the organizers.
 
 ## Accommodation
 
