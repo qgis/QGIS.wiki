@@ -221,6 +221,7 @@ Introduction to the documentation system and the process of writing or editing d
 | 2 | Erik Meerburg | erik.meerburg@landgoed.it |
 | 3 | Xavier Torret | xtorret@bgeo.es |
 | 4 | Jeffrey Horn Lopes | jeffrey.hornlopes@ixwind.com |
+| 5 | Willem Hoffmans | info@ruimtemaatwerk.nl |
 
 ### Edit the documentation online on github (90 minutes)
 
@@ -236,6 +237,7 @@ Pick an issue and write or edit the documentation online on the github website.
 | 2 | Erik Meerburg | erik.meerburg@landgoed.it |
 | 3 | Xavier Torret | xtorret@bgeo.es |
 | 4 | Jeffrey Horn Lopes | jeffrey.hornlopes@ixwind.com |
+| 5 | Willem Hoffmans | info@ruimtemaatwerk.nl |
 
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
@@ -255,6 +257,7 @@ Building documentation on your local machine and using git to make a PR.
 | 5 | Xavier Torret | xtorret@bgeo.es |
 | 6 | Edgar Fuste | efuste@bgeo.es |
 | 7 | Jeffrey Horn Lopes | jeffrey.hornlopes@ixwind.com |
+| 8 | Willem Hoffmans | info@ruimtemaatwerk.nl |
 
 ### Compiling QGIS (90 minutes)
 
@@ -312,6 +315,7 @@ In this workshop we will see how to report an issue properly. We will check good
 | 3 | Erik Meerburg | erik.meerburg@landgoed.it |
 | 4 | Edgar Fuste | efuste@bgeo.es |
 | 5 | Jeffrey Horn Lopes | jeffrey.hornlopes@ixwind.com |
+| 6 | Willem Hoffmans | info@ruimtemaatwerk.nl |
 
 
 
