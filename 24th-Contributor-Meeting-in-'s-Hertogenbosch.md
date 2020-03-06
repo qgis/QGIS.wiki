@@ -118,7 +118,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **6** | | | | | | | | | | | |
 | **7** | Mathias Kemeter | DE | 12/3 | morning | 15/3 | evening | Hotel | | | XL | mathias.kemeter@sap.com |
 | **8** | Alessandro Pasotti | IT | 11/3 | evening | 16/3 | morning | | | | M | elpaso@itopen.it |
-|**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | jgr@geomaster.pt |
+|**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | M | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO |12/3|afternoon|15/3|morning|AirBNB| | |M| tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL |12/3 |morning |15/3 |noon |Home | |No | s| jvandijk@chanzo.nl |
 | **12** | Zehra Jawaid | NL |12/3 |morning |15/3| afternoon |Raymond's | | |M| zehra.jawaid@vanoord.com |
