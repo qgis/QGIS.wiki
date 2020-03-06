@@ -62,6 +62,12 @@ Auxillary Hackfest # | Venue | Date | Page
 
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
+**2020**
+
+* [March 2020](https://docs.google.com/document/d/1DtjeRUoq9AMu6urKKuGEuCGc94rKn-y2LK5xMkMgfr4/edit?usp=sharing)
+* [February 2020](https://docs.google.com/document/d/12c9nfVm3hdNx-DQNP8_jq66anpNX8uAW-YIxCtqxJsY/edit?usp=sharing)
+* [January 2020](https://docs.google.com/document/d/1Mvto14JCKmPGk4rouL5bmFykxeBzy86k8WS1FQmyndw/edit?usp=sharing)
+
 **2019**
 
 * [December 2019](https://docs.google.com/document/d/1mUH4Paoy7-_0lnRPATidlQ_QlmsL7U0gfI5GwLvyhnM/edit?usp=sharing)
