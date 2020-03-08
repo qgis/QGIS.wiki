@@ -218,6 +218,7 @@ The goal of this workshop is getting you up and running in QGIS' online translat
 | 4 | Peter Kaspers | pkaspers@nieuwland.nl |
 | 5 | Wierc Berkvens | wberkvens@nieuwland.nl |
 | 6 | Jonna Bosch | jbosch@nieuwland.nl |  
+| 7 | Leo Jansen | ljansenota@gmail.com |
 
 
 ### Documentation system and process (60 minutes)
@@ -237,7 +238,9 @@ Introduction to the documentation system and the process of writing or editing d
 | 5 | Willem Hoffmans | info@ruimtemaatwerk.nl |
 | 6 | Peter Kaspers | pkaspers@nieuwland.nl |
 | 7 | Wierc Berkvens | wberkvens@nieuwland.nl |
-| 8 | Jonna Bosch | jbosch@nieuwland.nl |  
+| 8 | Jonna Bosch | jbosch@nieuwland.nl |
+| 9 | Diethard Jansen | diethard.jansen@gmail.com |
+| 10 | Leo Jansen | ljansenota@gmail.com |  
 
 ### Edit the documentation online on github (90 minutes)
 
@@ -257,7 +260,7 @@ Pick an issue and write or edit the documentation online on the github website.
 | 6 | Peter Kaspers | pkaspers@nieuwland.nl |
 | 7 | Wierc Berkvens | wberkvens@nieuwland.nl |
 | 8 | Jonna Bosch | jbosch@nieuwland.nl |  
-
+| 9 | Leo Jansen | ljansenota@gmail.com |
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
 
@@ -280,6 +283,8 @@ Building documentation on your local machine and using git to make a PR.
 | 9 | Peter Kaspers | pkaspers@nieuwland.nl |
 | 10 | Wierc Berkvens | wberkvens@nieuwland.nl |
 | 11 | Jonna Bosch | jbosch@nieuwland.nl |  
+| 12 | Diethard Jansen | diethard.jansen@gmail.com |
+| 13 | Leo Jansen | ljansenota@gmail.com |
 
 ### Compiling QGIS (90 minutes)
 
@@ -341,5 +346,3 @@ In this workshop we will see how to report an issue properly. We will check good
 | 7 | Peter Kaspers | pkaspers@nieuwland.nl |
 | 8 | Wierc Berkvens | wberkvens@nieuwland.nl |
 | 9 | Jonna Bosch | jbosch@nieuwland.nl |  
-
-
