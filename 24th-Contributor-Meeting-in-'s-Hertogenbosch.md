@@ -194,7 +194,7 @@ We will finish the day with some well deserved drinks. They taste better!
 ||subject|mentor|subject|mentor
 |---:|---|---|---|---
 |9:00|building open|||
-|9:30|**Welcome and Intro to QGIS**|PSC?||
+|9:30|**Welcome and Intro to QGIS**|Raymond||
 |10:00|coffee and meet & greet|||
 |10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|Denis
 |11:00|**Documentation system and process**|Larissa|**"**|**"**
