@@ -51,7 +51,7 @@ Sponsors needed! Please contact us if you wish to support the meeting.
 
 ## COVID-19 (Corona) virus
 
-* The meeting is still expected to take place.
+* The meeting is expected to take place.
 * Participants who are feeling sick should not show up at the meeting.
 * We are following directions and measurements from the government and red cross.
 * We will organize precautionary measurements (disinfection, hand-washing, etc.)
