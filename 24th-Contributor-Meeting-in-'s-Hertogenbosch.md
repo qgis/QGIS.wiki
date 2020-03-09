@@ -157,7 +157,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | No | S | lucie@opengis.ch |
 | **46** | Rosita Bluhm | DE |12/03|morning|15/3|noon|Sense suites||yes| S |br@wigeogis.com|
 | **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No| |p.van.der.kroft@raap.nl|
-| **48** | Jordi Castells | ES | 12/03 | morning | 15/3 | evening | TBD |  | YES  | M |jordi.kstells@gmail.com |
+| **48** | Jordi Castells | ES | 12/03 | morning | 14/3 | evening | TBD |  | YES  | M |jordi.kstells@gmail.com |
 | **49** | Jeffrey Horn Lopes | NL | 12/03 | morning | 15/3 | evening | BnB |  | NO | S | jeffrey@ixwind.com | 
 | **50** | Richard Duivenvoorde | NL | 13/3 | morning | 15/3 | morning | TBD |  | NO | L | richard@duif.net |
 | -- | --- FULL --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
