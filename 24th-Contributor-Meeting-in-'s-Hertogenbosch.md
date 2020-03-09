@@ -51,11 +51,14 @@ Sponsors needed! Please contact us if you wish to support the meeting.
 
 ## COVID-19 (Corona) virus
 
-* The meeting takes place
-* We are following the local government and red cross for information
+* The meeting is still expected to take place.
+* Participants who are feeling sick should not show up at the meeting.
+* We are following directions and measurements from the government and red cross.
 * We will organize precautionary measurements (disinfection, hand-washing, etc.)
-* Participants should decide themselves if it is responsible to come. If they come from a high-risk region (e.g. from some parts of Italy) or feel sick, it might be better to stay at home. 
-* In case of cancelling, make an empty line in the table and inform the organizers.
+* If they come from a high-risk region (e.g. from some parts of Italy), it might be better to stay at home.
+* In case of cancelling, make an empty line in the registration table and inform the organizers.
+
+Official information from the Dutch government: [rivm.nl](https://www.rivm.nl/en/news/current-information-about-novel-coronavirus-covid-19)
 
 ## Accommodation
 
