@@ -145,6 +145,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| AirBnB | | No | M | mario@opengis.ch |
 | **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
 | **32** | ~~Julien Waddle~~ | FR | 11/3 | cancelled | 15/3 | cancelled | AirBnB | | Yes please | M | julien.waddle@camptocamp.com |
+| **33** | |  |  |  |  |  |  | |  |  | |
 | **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | AirBnB | | Yes, please | M | loic.bartoletti@oslandia.com |
 | **35** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| | jef@norbit.de |
 | **36** | | | | | | | | | | | |
