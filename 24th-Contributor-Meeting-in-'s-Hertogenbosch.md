@@ -51,9 +51,9 @@ Sponsors needed! Please contact us if you wish to support the meeting.
 
 ## COVID-19 (Corona) virus
 
-* The meeting is expected to take place.
+* **The meeting is considered to be cancelled.** We expect to decide on this before the end of Tuesday.
 * Participants who are feeling sick should not show up at the meeting.
-* We are following directions and measurements from the government and red cross.
+* We are following directions and measurements from the local government.
 * We will organize precautionary measurements (disinfection, hand-washing, etc.)
 * If they come from a high-risk region (e.g. from some parts of Italy), it might be better to stay at home.
 * In case of cancelling, make an empty line in the registration table and inform the organizers.
@@ -65,8 +65,6 @@ Official information from the Dutch government: [rivm.nl](https://www.rivm.nl/en
 Attendants need to organize their own accommodation. Hotels are not cheap in The Netherlands, double rooms starting from around 80 euros per night. Make sure you book early!
 
 ## Dining
-
-* Friday evening @ Chinese/Indonesian [New Golden Rose](https://www.newgoldenrose.nl/)
 
 * Saturday evening @ Biercafe [Het Groote Genoegen](https://grootegenoegen.nl/)
 
@@ -120,7 +118,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **5** | Diethard Jansen | NL | 12/3 | morning | 13/3 | evening | B&amp;B | | No | s | diethard.jansen@gmail.com |
 | **6** | Leo Jansen | NL | 12/3 | morning | 13/3 | evening | B&amp;B | | No | s | ljansenota@gmail.com |
 | **7** | Mathias Kemeter | DE | 12/3 | morning | 15/3 | evening | Hotel | | | XL | mathias.kemeter@sap.com |
-| **8** |  | |  |  |  |  | | | |  |  |
+| **8** | Jörn Gutzeit | DE |  |  |  |  | | | |  | j.gutzeit@umwelt-it.de |
 |**9**| Jorge Gustavo Rocha | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | M | jgr@geomaster.pt |
 | **10** | Tudor Barascu | RO |12/3|afternoon|15/3|morning|AirBNB| | |M| tudor.barascu@qtibia.ro |
 | **11** | Janneke van Dijk | NL |12/3 |morning |15/3 |noon |Home | |No | s| jvandijk@chanzo.nl |
