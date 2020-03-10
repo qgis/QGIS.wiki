@@ -141,7 +141,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **28** |  | |  |  |  |  | | | |  |  |
 | **29** | Willem Hoffmans | NL | 12/03 | morning | 14/03 | evening | Home |  | no | S | info@ruimtemaatwerk.nl |
 | **8** |  | |  |  |  |  | | | |  |  |
-| **30** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
+| **30** | ~~Arnaud Morvan~~ | ~~FR~~ | ~~11/3~~ | ~~evening~~ | ~~15/3~~ | ~~morning~~ | ~~AirBnB~~ | | ~~Yes please~~ | ~~L~~ | ~~arnaud.morvan@camptocamp.com~~ |
 | **32** | ~~Julien Waddle~~ | FR | 11/3 | cancelled | 15/3 | cancelled | AirBnB | | Yes please | M | julien.waddle@camptocamp.com |
 | **33** | |  |  |  |  |  |  | |  |  | |
 | **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | AirBnB | | Yes, please | M | loic.bartoletti@oslandia.com |
