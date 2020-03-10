@@ -1,5 +1,8 @@
 # 24th Contributor Meeting in 's-Hertogenbosch
 
+# **MEETING HAS BEEN CANCELLED DUE TO COVID-19**
+
+
 ## Period and location
 The QGIS Contributor Meeting (QCM) will take place **from 13 to 15 March 2020**. The venue is the local Red Cross office in **'s-Hertogenbosch**, The Netherlands. On March 12 there will be an "onboarding day" for newcomers.
 
@@ -51,12 +54,7 @@ Sponsors needed! Please contact us if you wish to support the meeting.
 
 ## COVID-19 (Corona) virus
 
-* **The meeting is considered to be cancelled.** We expect to decide on this before the end of Tuesday.
-* Participants who are feeling sick should not show up at the meeting.
-* We are following directions and measurements from the local government.
-* We will organize precautionary measurements (disinfection, hand-washing, etc.)
-* If they come from a high-risk region (e.g. from some parts of Italy), it might be better to stay at home.
-* In case of cancelling, make an empty line in the registration table and inform the organizers.
+**The meeting has been cancelled.** It will be postponed with a year until March 2021.
 
 Official information from the Dutch government: [rivm.nl](https://www.rivm.nl/en/news/current-information-about-novel-coronavirus-covid-19)
 
