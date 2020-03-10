@@ -140,7 +140,6 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **25** | | | | | | | | | | | |
 | **26** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | nta@geomaster.pt |
 | **27** |  | |  |  |  |  | | | |  |  |
-matteo.ghetta@faunalia.eu |
 | **28** |  | |  |  |  |  | | | |  |  |
 | **29** | Willem Hoffmans | NL | 12/03 | morning | 14/03 | evening | Home |  | no | S | info@ruimtemaatwerk.nl |
 | **8** |  | |  |  |  |  | | | |  |  |
