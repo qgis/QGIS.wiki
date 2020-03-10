@@ -126,12 +126,12 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **11** | Janneke van Dijk | NL |12/3 |morning |15/3 |noon |Home | |No | s| jvandijk@chanzo.nl |
 | **12** | Zehra Jawaid | NL |12/3 |morning |15/3| afternoon |Raymond's | | |M| zehra.jawaid@vanoord.com |
 | **13** | Barend Köbben| NL | 13/3|morning |14/3 |evening | Family | | No | L | b.j.kobben@utwente.nl |
-| **14** | Paolo Cavallini | IT | 12/3 | 18:00 | 15/3 | 18:00 | TBD | | Yes please | L | cavallini@faunalia.it |
+| **14** |  | |  |  |  |  | | | |  |  |
 | **15** |  | | | | | | | | | | |
 | **16** | Luigi Pirelli | SP/IT |9/3|19:55 |16/3|20:45| | |Yes | L | luipir@gmail.com |
-| **17** | Marco Bernasocchi | CH | 13/3 | evening | 15/3 | morning| | | | | marco@opengis.ch |
-| **18** | Matthias Kuhn | CH | 10/3 | evening | 15/3 |morning | | | | M | matthias@opengis.ch |
-| **19** | Denis Rouzaud | CH | 10/3| evening | 15/3 | morning| | | | M | denis@opengis.ch |
+| **17** |  | |  |  |  |  | | | |  |  |
+| **18** |  | |  |  |  |  | | | |  |  |
+| **19** |  | |  |  |  |  | | | |  |  |
 | **20** | Carlos Lopez Quintanilla | CAT |11/3|9:30 |16/3|7:05| | |Yes | L | carlos.lopez@psig.es |
 | **21** | Andreas Neumann | CH |13/3|15:06|16/3|12:55|Best Western Plus City Centre Hotel Den Bosch| |No | M | andreas@qgis.org |
 | **22** | Ivan Ivanov | BG |12/3| morning |15/3| evening | CouchSurfing | | NO | M | ivan.ivanov@suricactus.com |
@@ -139,11 +139,12 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **24** | Marco Duiker | NL |13/3| 09.00 |15/3| 20.00 |home| | NO |m| marco.duiker@landgoed.it |
 | **25** | | | | | | | | | | | |
 | **26** | Nuno Amorim   | PT | 11/3 | 13:40(@EIN) | 15/3 | 14:05(@EIN) | AirBnB | | Yes | | nta@geomaster.pt |
-| **27** | Matteo Ghetta | IT | 13/03 | evening | 16/03 | morning | Hotel Julien | | Yes | M | matteo.ghetta@faunalia.eu |
-| **28** | David Signer | CH | 13/3 | morning | 15/3 | morning| AirBnB | | No | M | david@opengis.ch |
+| **27** |  | |  |  |  |  | | | |  |  |
+matteo.ghetta@faunalia.eu |
+| **28** |  | |  |  |  |  | | | |  |  |
 | **29** | Willem Hoffmans | NL | 12/03 | morning | 14/03 | evening | Home |  | no | S | info@ruimtemaatwerk.nl |
-| **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| AirBnB | | No | M | mario@opengis.ch |
-| **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
+| **8** |  | |  |  |  |  | | | |  |  |
+| **30** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
 | **32** | ~~Julien Waddle~~ | FR | 11/3 | cancelled | 15/3 | cancelled | AirBnB | | Yes please | M | julien.waddle@camptocamp.com |
 | **33** | |  |  |  |  |  |  | |  |  | |
 | **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | AirBnB | | Yes, please | M | loic.bartoletti@oslandia.com |
@@ -156,8 +157,8 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **41** | Abdeljalil NAHLI | FR |||||hostel||Yes| |Abdeljalil.Nahli.Etu@univ-lemans.fr|
 | **42** | Etienne Trimaille | FR |12/03|evening |15/3|evening|AirBnb||| L |etrimaille@3liz.com|
 | **43** | Erik Meerburg | NL |12/03| morning |15/3| | | | NO | L |erik.meerburg@landgoed.it|
-| **44** | Olivier Dalang | CH | 10/3 |evening | 15/3 | morning| TBD | | TBD | M | olivier@opengis.ch |
-| **45** | Lucie Nicolier | CH | 10/3 |evening | 15/3 | morning| TBD | | No | S | lucie@opengis.ch |
+| **44** |  | |  |  |  |  | | | |  |  |
+| **45** |  | |  |  |  |  | | | |  |  |
 | **46** | Rosita Bluhm | DE |12/03|morning|15/3|noon|Sense suites||yes| S |br@wigeogis.com|
 | **47** | Paul van der Kroft | NL |12/03||15/3||Hotel||No| |p.van.der.kroft@raap.nl|
 | **48** | Jordi Castells | ES | 12/03 | morning | 14/3 | evening | TBD |  | YES  | M |jordi.kstells@gmail.com |
