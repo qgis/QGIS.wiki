@@ -145,7 +145,6 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | **30** | Mario Baranzini | CH | 10/3 |evening | 15/3 | morning| AirBnB | | No | M | mario@opengis.ch |
 | **31** | Arnaud Morvan | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | L | arnaud.morvan@camptocamp.com |
 | **32** | Julien Waddle | FR | 11/3 | evening | 15/3 | morning | AirBnB | | Yes please | M | julien.waddle@camptocamp.com |
-| **33** | Andrea Borghi | CH | 11/3 | evening | 15/3 | morning | AirBnB | | TBD | | andrea.borghi@camptocamp.com |
 | **34** | Loïc Bartoletti | FR | 12/3 | evening| 15/3 | afternoon | AirBnB | | Yes, please | M | loic.bartoletti@oslandia.com |
 | **35** | Jürgen Fischer | DE |13.3|afternoon|15.3| afternoon| Golden Tulip ||| | jef@norbit.de |
 | **36** | | | | | | | | | | | |
@@ -301,7 +300,6 @@ Build the QGIS Desktop application on your own machine.
 | - | --- | --- |
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Rosita Bluhm | br@wigeogis.com |
-| 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
 | 5 | Ivan Ivanov | ivan.ivanov@suricactus.com |
 | 6 | Edgar Fuste | efuste@bgeo.es |
@@ -318,7 +316,6 @@ This is a mentored walk through of the entire process of getting your developmen
 | - | --- | --- |
 | 1 | Jordi Castells | jordi.kstells@gmail.com |
 | 2 | Rosita Bluhm | br@wigeogis.com |
-| 3 | Andrea Borghi | andrea.borghi@camptocamp.com |
 | 4 | Julien Waddle | julien.waddle@camptocamp.com |
 | 5 | Zehra Jawaid | zehra.jawaid@vanoord.com |
 | 6 | Ivan Ivanov | ivan.ivanov@suricactus.com |
