@@ -134,7 +134,7 @@ I will always strive to guarantee QGIS will remain free and open for all, foreve
 
 ---
 
-**Candidate name:** Jürgen Fisher
+**Candidate name:** Jürgen Fischer
 
 **Introduction / main QGIS related activities:**
 
