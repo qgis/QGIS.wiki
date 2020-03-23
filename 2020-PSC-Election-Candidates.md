@@ -141,3 +141,19 @@ I got involved in QGIS very long ago, first as an user, then more and more deepl
 **Motivation:** 
 It's such a pleasure building up, in a truly cooperative and democratic way, together with truly intelligent people, a tool that enables people to freely do their job or pursue their interests, that I cannot resist helping as much as I can.
 I will always strive to guarantee QGIS will remain free and open for all, forever.
+
+---
+
+**Candidate name:** Juergen Fisher
+
+**Introduction / main QGIS related activities:**
+
+**Motivation:**
+
+---
+
+**Candidate name:** Nyall Dawson
+
+**Introduction / main QGIS related activities:**
+
+**Motivation:**
