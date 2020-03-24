@@ -101,9 +101,9 @@ become even more the reference** [Open Source] GIS project.
 I am currently chair of the French OSGeo local chapter, and main organizer of the QGIS-FR users days. 
 Passionate of outdoor sports, I live in the French Alps in a natural area close to the city of Grenoble. 
 
-I studied agronomics, envrionnemental sciences, hydrology, geology, I discovered GIS by using it. As a DIYer enthusiast, I fell into coding my first GIS application for research application, and then for waster management. 
+I studied agronomics, envrionnemental sciences, hydrology, geology, I discovered GIS by using it. As a DIYer enthusiast, I fell into coding my first GIS application for research application, and then for water management. 
 I spent eleven years managing GIS for a water basin agency, dealing with reference database production, deploying desktop and web GIS, teaching, training and supporting. I had the opportunity to fund several feature or fixes in QGIS and got definitly addicted to Free software contribution and community. 
-I am now a GIS expert at Oslandia, a full remote GIS open source company. I work daily with QGIS core committers and a very wide range of users, with a special focus on waster network applications. Thanks to Oslandia's support, I am able to participate in most of the hackfest, FOSS4G and also PostgreSQL events. Yeah, I probably became a database admin nerd too :)
+I am now a GIS expert at Oslandia, a full remote GIS open source company. I work daily with QGIS core committers and a very wide range of users, with a special focus on water network applications. Thanks to Oslandia's support, I am able to participate in most of the hackfest, FOSS4G and also PostgreSQL events. Yeah, I probably became a database admin nerd too :)
 
 
 **Motivation:**
