@@ -1,4 +1,4 @@
-# 25th QGIS User Conference and Developer Meeting in Nødebo, August 8-23 2020
+# **Cancelled...**25th QGIS User Conference and Developer Meeting in Nødebo, August 8-23 2020
 
 
 
