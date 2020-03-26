@@ -139,11 +139,3 @@ I will always strive to guarantee QGIS will remain free and open for all, foreve
 **Introduction / main QGIS related activities:**
 
 **Motivation:**
-
----
-
-**Candidate name:** Nyall Dawson
-
-**Introduction / main QGIS related activities:**
-
-**Motivation:**
