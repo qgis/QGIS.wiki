@@ -39,7 +39,7 @@ I’ve been using QGIS since 0.6 ‘Simon’ and teaching it since 1.0 ‘Kore�
 
 **Candidate name:** Andreas Neumann
 
-**Introduction / main QGIS related activities:** I'm a geographer (specialized in cartography and GIS) and long time QGIS user (since about 2005). In my main job I am a GIS project manager at the Canton of Zug in Switzerland and partially a developer of smaller Python plugins or Python code useful for our inhouse projects. Prior to working in Zug, I was the responsible GIS manager at the City of Uster and Switzerland, and prior to that I was working as a research assistant and PhD student at the Cartographic Institute at ETH in Zurich.
+**Introduction / main QGIS related activities:** I'm a geographer (specialized in cartography and GIS) and long time QGIS user (since about 2005). In my main job I am a GIS project manager at the Canton of Solothurn in Switzerland and partially a developer of smaller Python plugins or Python code useful for our inhouse projects. Prior positions include: project manager in the Canton of Zug, responsible GIS manager at the City of Uster in Switzerland, research assistant and PhD student at the Institute of Cartography at ETH in Zurich.
 
 Regarding QGIS, I helped to introduce QGIS in public authorities, companies and NGOs in Switzerland and co-founded the Swiss QGIS user group. Since a few years I manage the financial resources of the QGIS.ORG project. Together with the PSC colleagues I helped establish "QGIS.ORG" as a legal entity in Switzerland.
 
