@@ -32,7 +32,11 @@ Over the years I've made minor contributions to several open source projects and
 
 ---
 
-**Candidate name:** Kurt Menke (@geomenke)
+**Candidate name:** Kurt Menke (https://www.birdseyeviewgis.com/; https://www.osgeo.org/member/menke-kurt/; @geomenke)
+
+| Available as  | Location  |  Pic |  
+|---|---|---|
+| PSC   | [Albuquerque, USA](https://www.openstreetmap.org/way/502124351#map=18/35.06831/-106.60890)  | ![profile_128x128](https://secure.gravatar.com/avatar/3a8a57678be04869ad6964fa2b551b62?s=200&d=https%3A%2F%2Fwww.osgeo.org%2Fwp-content%2Fuploads%2FMenkeHeadshot-258x250.jpg)  | 
 
 **Introduction / main QGIS related activities**: I’m a consultant, QGIS certified educator and author based out of Albuquerque, New Mexico, USA. For the last 12 years I have operated my own small (me) GIS consultancy, **Bird’s Eye View** (http://www.birdseyeviewgis.com/). I primarily work for non-profits on ecological conservation and public health issues. I have been doing GIS for 20+ years and was an early QGIS and FOSS4G adopter. I began using MapServer, GRASS and PostGIS for web apps in the early 2000’s. I am also a co-founder of the **QCooperative**, an umbrella organization offering QGIS support services.
 
