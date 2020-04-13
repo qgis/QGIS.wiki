@@ -6,9 +6,14 @@ On this page our PSC and Board candidates briefly introduce themselves and share
  
 **Candidate name:** Anita Graser (http://anitagraser.com)
 
+| Targeted position  | Location  |  Pic |  
+|---|---|---|
+| PSC   | [Vienna, Austria](https://www.openstreetmap.org/node/17328659)  | ![profile_128x128](https://user-images.githubusercontent.com/590385/79105191-6dca3900-7d70-11ea-835c-e61b252eb9f7.png)  | 
+
+
 **Introduction / main QGIS related activities:** 
 I am a scientist, open source GIS advocate, and author. 
-My background is in computer science with a specialization in geographic information science and I am currently working with the Center for Mobility Systems at the Austrian Institute of Technology in Vienna. I’m teaching QGIS classes at UNIGIS Salzburg and, since 2013, I serve on the QGIS project steering committee. From 2015 to 2017, I served on the OSGeo board of directors. I’ve published several books about QGIS, including “Learning QGIS” (currently 3rd edition), “QGIS Map Design”, and “QGIS 2 Cookbook”. Furthermore, I develop tools such as Time Manager and pgRoutingLayer plugin for QGIS. As PSC Design Advisor, I managed the design process for the new QGIS3 logo and I take care of release name selection and preparing related graphics for installers, splash screens, and website. 
+My background is in computer science with a specialization in geographic information science and I am currently working with the Center for Mobility Systems at the Austrian Institute of Technology in Vienna. I’m teaching QGIS classes at UNIGIS Salzburg and, since 2013, I serve on the QGIS project steering committee. From 2015 to 2017, I served on the OSGeo board of directors. I’ve published several books about QGIS, including “Learning QGIS” (currently 3rd edition), “QGIS Map Design”, and “QGIS 2 Cookbook”. Furthermore, I develop tools such as Time Manager and pgRoutingLayer plugin for QGIS. As PSC Design Adviser, I managed the design process for the new QGIS3 logo and I take care of release name selection and preparing related graphics for installers, splash screens, and website. 
 
 **Motivation:** 
 My goal is to continue my work on the PSC. At the monthly meetings, I aim to be a voice of our user community, being a power user myself, as well as a moderator on GIS.stackexchange.org where I get a good overview of the issues users encounter on a regular basis.
