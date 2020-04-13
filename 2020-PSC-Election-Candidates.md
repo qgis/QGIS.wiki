@@ -1,6 +1,6 @@
 # 2020 PSC Election Candidates
 
-On this page our PSC and Board candidates briefly introduce themselves and share a short motivation as to why they would like to serve on the board and what they would like to achieve.
+On this page, our PSC and Board candidates briefly introduce themselves and share a short motivation as to why they would like to serve on the board and what they would like to achieve.
 
 ---
  
@@ -55,7 +55,12 @@ Regarding QGIS, I helped to introduce QGIS in public authorities, companies and 
 **Motivation:** I appreciate being involved with and working with the QGIS and FOSS4G community and love seeing the progress of the project(s) as a whole. Happy to contribute a small bit to the success of the project. I'd like to continue my work on the PSC and board, as I think it makes sense to have some continuity, esp. with legal and financial issues. I do believe that FOSS4G software enables certain groups in our society with high-quality decision making or documentation tools that otherwise wouldn't be available to them, because they couldn't afford them. As an employee of a public authority I like the ability to influence future directions of the software and to get changes in the software in a reasonable amount of time (compared with some proprietary alternatives where a small customer can't influence future directions of the software development). As a side-effect we help spending tax money wisely.
 
 ---
-**Candidate name:** Marco Bernasocchi (http://berna.io @mbernasocchi)
+**Candidate name:** Marco Bernasocchi (http://berna.io, https://opengis.ch, https://wiki.osgeo.org/wiki/Mbernasocchi, @mbernasocchi)
+
+| Targeted position  | Location  |  Pic |  
+|---|---|---|
+| Board Chairperson, Board Vice-Chairperson, PSC member  | [Laax, Switzerland](https://www.openstreetmap.org/relation/1684097)  | ![profile_128x128](https://www.opengis.ch/wp-content/uploads/2020/04/casual_marco_500px-300x300-1-e1586785956573.jpg)  | 
+
  
 **Introduction / main QGIS related activities:** I am an open source
 advocate, consultant, teacher and developer. My background is in
