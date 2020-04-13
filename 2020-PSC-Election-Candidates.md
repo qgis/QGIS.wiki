@@ -4,7 +4,7 @@ On this page our PSC and Board candidates briefly introduce themselves and share
 
 ---
  
-**Candidate name:** Anita Graser (http://anitagraser.com)
+**Candidate name:** Anita Graser (http://anitagraser.com & https://wiki.osgeo.org/wiki/User:Anitagraser)
 
 | Targeted position  | Location  |  Pic |  
 |---|---|---|
