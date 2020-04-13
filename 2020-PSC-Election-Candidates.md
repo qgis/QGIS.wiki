@@ -32,7 +32,7 @@ Over the years I've made minor contributions to several open source projects and
 
 ---
 
-**Candidate name:** Kurt Menke (https://www.birdseyeviewgis.com/; https://www.osgeo.org/member/menke-kurt/; @geomenke)
+**Candidate name:** Kurt Menke (https://www.birdseyeviewgis.com/; https://wiki.osgeo.org/wiki/Kurt_Menke; @geomenke)
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
