@@ -65,7 +65,7 @@ Regarding QGIS, I helped to introduce QGIS in public authorities, companies and 
 **Motivation:** I appreciate being involved with and working with the QGIS and FOSS4G community and love seeing the progress of the project(s) as a whole. Happy to contribute a small bit to the success of the project. I'd like to continue my work on the PSC and board, as I think it makes sense to have some continuity, esp. with legal and financial issues. I do believe that FOSS4G software enables certain groups in our society with high-quality decision making or documentation tools that otherwise wouldn't be available to them, because they couldn't afford them. As an employee of a public authority I like the ability to influence future directions of the software and to get changes in the software in a reasonable amount of time (compared with some proprietary alternatives where a small customer can't influence future directions of the software development). As a side-effect we help spending tax money wisely.
 
 ---
-**Candidate name:** Marco Bernasocchi (http://berna.io, https://opengis.ch, https://wiki.osgeo.org/wiki/Mbernasocchi, @mbernasocchi)(#mbernasocchi)
+**Candidate name:** [Marco Bernasocchi](#mbernasocchi) (http://berna.io, https://opengis.ch, https://wiki.osgeo.org/wiki/Mbernasocchi, @mbernasocchi) 
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
