@@ -59,7 +59,8 @@ Auxillary Hackfest # | Venue | Date | Page
 1 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
 
 
-### PSC Meeting Minutes
+### PSC Meetings
+PSC calendar: https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com
 
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
