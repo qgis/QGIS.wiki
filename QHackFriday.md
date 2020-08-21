@@ -4,7 +4,7 @@ A QHackFriday (pronounced KwakFriday) is an informal virtual meeting to hack aro
 There is no formal agenda, fixed schedule nor moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QHackFriday
 
 ## Discussion topics
-If you want to plan a topic to discuss during the day, just add it here so that other interested community members could join
+If you want to discuss a topic or present something during the day, just add it here so that other interested community members can join
 
 ### QHackFriday 1 - 28.08.2020
 * 
