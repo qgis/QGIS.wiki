@@ -1,10 +1,7 @@
-## Welcome to the QGIS wiki!
-
-
 Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular hackfests and other regular community events. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. 
 
 
-### QGIS Grant Programme Calls
+## QGIS Grant Programme Calls
 
 Call # | Value | Date | Application Form | Call for proposals | Results
 ------- | ----- | ---- | --------------- | ------------------ | ------------------
@@ -14,9 +11,17 @@ Call # | Value | Date | Application Form | Call for proposals | Results
 2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Results](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
 1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Results](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
 
+## Events
+Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
+[subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
+
+### QHackFriday (pronounced KwakFriday)
+
+Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no agenda nor fixed schedule, simply join the meeting on jitsi and say hi! https://meet.jit.si/QHackFriday
+
 ### QGIS Hackfests
 
-Older event wiki pages have removed.
+Older event wiki pages have been removed.
 
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
 * Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
@@ -25,8 +30,8 @@ Older event wiki pages have removed.
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 25 | Switzerland - to be confirmed | spring 2021 | 
-24 | Nødebo| 8. August- 23. August 2020|[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)
-23 | 's-Hertogenbosch | (12)-13-14-15 March 2020 | ['s-Hertogenbosch 2020](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch)
+24 | ~Nødebo~| ~8. August- 23. August 2020~|~[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)~
+23 | ~'s-Hertogenbosch~| ~(12)-13-14-15 March 2020~ | ~['s-Hertogenbosch 2020](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch)~
 22 | Bucharest | 2019 in parallel to 2019.FOSS4g.org| [Bucharest 2019](https://github.com/qgis/QGIS/wiki/23rd-Contributors-Meeting-in-Bucharest)
 21 | A Coruña | March 2019 | [A Coruña 2019](https://github.com/qgis/QGIS/wiki/22nd-Developer-Meeting-in-A-Coru%C3%B1a,-Spain) - wiki for the [UserConf](https://github.com/qgises/user_conf_2019_homepage/wiki/International-QGIS-User-Conference-in-A-Coru%C3%B1a,-Spain---March-4th-6th-2019)
 20 | Zanzibar | 22-26 August 2018| [Zanzibar 2018](https://github.com/qgis/QGIS/wiki/21st-Developer-Meeting-in-Zanzibar)
@@ -52,15 +57,18 @@ Hackfest # | Venue | Date | Page
 0 | Karlsruhe |  |
 
 
-
+### Auxillary QGIS Hackfests
 Auxillary Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 2 | Noosa (AU) | ~11 May 2017 | [Noosa 2017](https://nyalldawson.net/2017/05/the-inaugural-qgis-australia-hackfest-noosa-2017/)
 1 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
 
 
-### PSC Meetings
-PSC calendar: https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com
+## PSC Meetings
+Every first Tuesday of the month, the PSC meets on https://meet.jit.si/QGIS-PSC
+
+PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
+[subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
 
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
