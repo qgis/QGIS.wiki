@@ -7,7 +7,7 @@ There is no formal agenda, fixed schedule nor moderators, simply join the meetin
 If you want to discuss a topic or present something during the day, just add it here so that other interested community members can join
 
 ### QHackFriday 1 - 28.08.2020
-* 
+* 12h00 (UTC) - Changes to QGIS Changelog Management
 
 ### QHackFriday 2 - 25.09.2020
 
