@@ -1,7 +1,7 @@
 If you would like to discuss topics on our Kwakfriday, please add sections below for each discussion along with proposed time and agenda.
 
 
-# QGIS Changelog - How to help make the next release the most awesome one ever!!!
+## QGIS Changelog - How to help make the next release the most awesome one ever!!!
 
 **Stream leader:** Charles Dixon-Paver
 
@@ -19,7 +19,7 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 | 2 | Tim Sutton | tim@kartoza.com |
 | 3 | Your name here | helper@elf.com |
 
-## Background:
+### Background:
 
 Recently we proposed changes in the workflows used for producing the QGIS changelog with each release:
 
@@ -29,7 +29,7 @@ In this session we would like to help to onramp more editors and content manager
 
 **Note:** We will record the Jitsi room for this session so you can watch it again later!
 
-## Agenda:
+### Agenda:
 
 * Walk through of the current process (as described in the wiki page above), and improve the clarity of the workflow description.
 * Demo of adding a new feature to the changelog.
