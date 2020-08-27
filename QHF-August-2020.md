@@ -1,7 +1,7 @@
 If you would like to discuss topics on our Kwakfriday, please add sections below for each discussion along with proposed time and agenda.
 
 
-### QGIS Changelog - How to help make the next release the most awesome one ever!!!
+# QGIS Changelog - How to help make the next release the most awesome one ever!!!
 
 **Stream leader:** Charles Dixon-Paver
 
