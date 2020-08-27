@@ -20,9 +20,9 @@ Regular events throughout the year can be found on the QGIS.org calendar ([view]
 Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no formal agenda (you can add topics that interest you in the event pages below, nor fixed schedule or moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QHackFriday
 
 
-Event Page| Venue | Date
+Event Page | Venue | Date
 ---------- | ----- | ----
-[August-2020](August-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 29.04.2020
+[August-2020](QHF-August-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 28.08.2020
 
 ### QGIS Hackfests
 
