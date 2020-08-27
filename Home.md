@@ -17,7 +17,7 @@ Regular events throughout the year can be found on the QGIS.org calendar ([view]
 
 ### QHackFriday (pronounced KwakFriday)
 
-Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no formal agenda (you can add topics that interest you [here](https://github.com/qgis/QGIS/wiki/QHackFriday)) nor fixed schedule or moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QHackFriday
+Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no formal agenda (you can add topics that interest you in the event pages below, nor fixed schedule or moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QHackFriday
 
 
 Event Page| Venue | Date
