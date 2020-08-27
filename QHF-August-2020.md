@@ -7,7 +7,7 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 
 **Video link:** Topic: https://meet.jit.si/QHackFriday
 
-**Time:** Aug 28, 2020 12h00 UTC
+**Time:** Aug 28, 2020 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=08&day=28&hour=12&min=0&sec=0)
 
 **Wiki:** 
 
@@ -17,7 +17,8 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 | - | --- | --- |
 | 1 | Charles Dixon-Paver (Convener) | charles@kartoza.com |
 | 2 | Tim Sutton | tim@kartoza.com |
-| 3 | Your name here | helper@elf.com |
+| 3 | Jeff McKenna (lurking) | jmckenna(at)gatewaygeomatics.com |
+| 4 | Your name here | helper@elf.com |
 
 ### Background:
 
