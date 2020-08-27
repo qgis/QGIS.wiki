@@ -8,53 +8,6 @@ If you want to discuss a topic or present something during the day, just add it 
 
 ### QHackFriday 1 - 28.08.2020
 
-### Making your first Pull Request to QGIS Documentation
-
-This is a mentored walkthrough of the entire process of getting your documentation environment set up, building QGIS docs and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
-
-**Stream leader:** e.g. Yves Jacolin
-
-**Video conference link:** 
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Rasmus Slot | rasmusslot@posteo.net |
-| 2 | Ion Alexandru MECA| meka_alex@yahoo.com |
-| 3 | Raul RADU | raulgradu@gmail.com |
-| 4 | Erik Meerburg | erik@geo-academie.nl |
-### Reporting and validating bug reports
-
-This is a mentored walkthrough of the entire process of creating a new issue on the QGIS issue tracker, verifying existing issues and generally participating in the effort to triage the issue queue.
-
-**Stream leader:** e.g. Giovanni Manghi
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Rasmus Slot | rasmusslot@posteo.net |
-| 2 | Ion Alexandru Meca | meka_alex@yahoo.com |
-| 3 | Raul RADU | raulgradu@gmail.com |
-### Writing tests for QGIS
-
-This is a mentored walkthrough of the entire process of creating and running tests for QGIS. Contributing tests to QGIS can hugely help improve the quality of the code base and prevent regressions from coming into the code. you should already have python or C++ skills and a working QGIS development environment to participate in this stream.
-
-**Stream leader:** e.g. Matthias Kuhn
-
-**Participants:** 
-
-| # | Name | Email |
-| - | --- | --- |
-| 1 | Shiva Reddy Koti|kotishiva@gmail.com |
-| 2 | Ion Alexandru Meca|meka_alex@yahoo.com |
-| 3 | Raul RADU|raulgradu@gmail.com |
-| 4 | David Erill | daviderill79@gmail.com |
-| 5 | Áron Gergely | aron.gergely@rasterra.nl |
-| 6 | Rasmus Slot | rasmusslot@posteo.net |
-| 7 | Yoichi Kayama | yoichi.kayama@gmail.com |
-
 
 ### QGIS Changelog - How to help make the next release the most awesome one ever!!!
 
