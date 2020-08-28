@@ -4,9 +4,10 @@ This workflow outlines the processing steps taken by changelog maintainers to en
 
 ![QGIS-Changelog-Workflow](https://user-images.githubusercontent.com/178003/91617367-cb59cd80-e97f-11ea-9928-8d1a50da6b49.png)
 
-Diagrams.net source file for above image: ([QGIS-Changelog-Workflow.zip](https://github.com/qgis/QGIS/files/5144291/QGIS-Changelog-Workflow.zip)) (scrub formward to around 3 minutes 30 seconds for the actual walk through to start).
+Diagrams.net source file for above image: ([QGIS-Changelog-Workflow.zip](https://github.com/qgis/QGIS/files/5144291/QGIS-Changelog-Workflow.zip)).
 
-[![Changelog walkthrough by Charles Dixon-Paver](https://img.youtube.com/vi/iC36BN0SWTE/0.jpg)](https://www.youtube.com/watch?v=iC36BN0SWTE)
+[![Changelog walk through by Charles Dixon-Paver](https://img.youtube.com/vi/iC36BN0SWTE/0.jpg)](https://www.youtube.com/watch?v=iC36BN0SWTE)
+(scrub forward to around 3 minutes 30 seconds for the actual walk through to start)
 
 ## General Workflow
 
