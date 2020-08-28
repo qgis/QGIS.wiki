@@ -18,7 +18,8 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 | 1 | Charles Dixon-Paver (Convener) | charles@kartoza.com |
 | 2 | Tim Sutton | tim@kartoza.com |
 | 3 | Jeff McKenna (lurking) | jmckenna(at)gatewaygeomatics.com |
-| 4 | Your name here | helper@elf.com |
+| 4| Enock Seth Nyamador | open(at)enockseth.co |
+| 5 | Your name here | helper@elf.com |
 
 ### Background:
 
