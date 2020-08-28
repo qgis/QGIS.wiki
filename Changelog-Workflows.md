@@ -7,7 +7,8 @@ This workflow outlines the processing steps taken by changelog maintainers to en
 Diagrams.net source file for above image: ([QGIS-Changelog-Workflow.zip](https://github.com/qgis/QGIS/files/5144291/QGIS-Changelog-Workflow.zip)).
 
 [![Changelog walk through by Charles Dixon-Paver](https://img.youtube.com/vi/iC36BN0SWTE/0.jpg)](https://www.youtube.com/watch?v=iC36BN0SWTE)
-(scrub forward to around 3 minutes 30 seconds for the actual walk through to start)
+
+Click the image above to play a YouTube video containing a walk through by Charles Dixon-Paver (scrub forward to around 3 minutes 30 seconds for the actual walk through to start).
 
 ## General Workflow
 
