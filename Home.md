@@ -22,6 +22,7 @@ Every last Friday of the month we hold an informal virtual meeting to hack aroun
 
 Event Page | Venue | Date
 ---------- | ----- | ----
+[September-2020](QHF-September-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 25.09.2020
 [August-2020](QHF-August-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 28.08.2020
 
 ### QGIS Hackfests
