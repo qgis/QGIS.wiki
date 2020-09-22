@@ -1,5 +1,29 @@
 If you would like to discuss topics on our Kwakfriday, please add sections below for each discussion along with proposed time and agenda.
 
+## Event promotion message:
+
+Dear Users of our beloved QGIS Project
+
+This Friday is KwakFriday! What is KwakFriday you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
+
+Giovanni Manghi (world renowned QGIS expert) and I will be hosting a 2 hour AMA (ask me anything) session on friday morning WET. You can find out more about it here:
+
+https://github.com/qgis/QGIS/wiki/QHF-September-2020
+
+The session will be recorded so if you can't watch live, you can still feel free to submit your QGIS brain teasers and burning questions for Giovanni to answer.
+
+We really encourage others to follow our initiative, using the above wiki page to organise your plans (just add a section below our AMA one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+
+Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
+
+https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html
+https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html
+
+We look forward to seeing you there!
+
+
+
+
 
 ## QGIS AMA (Ask Me Anything)!!!
 
@@ -19,3 +43,5 @@ In this session we will answer any random QGIS questions! If you need us to work
 * Send a tweet to @timlinux
 * Add it at the bottom of this list
 * Add it to the YouTube chat at https://youtu.be/S_Av0zeW_XA
+
+## Please add more virtual meetup initiatives below!
