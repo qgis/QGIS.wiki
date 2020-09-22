@@ -31,7 +31,7 @@ We look forward to seeing you there!
 
 **Video link:** https://youtu.be/S_Av0zeW_XA
 
-**Time:** Aug 28, 2020 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=09&day=25&hour=10&min=0&sec=0), duration 2 hours.
+**Time:** 25 September 2020 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=09&day=25&hour=10&min=0&sec=0), duration 2 hours.
 
 ### Background:
 
