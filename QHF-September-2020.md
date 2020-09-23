@@ -44,5 +44,6 @@ In this session we will answer any random QGIS questions! If you need us to work
 * Add it at the bottom of this list
 * Add it to the YouTube chat at https://youtu.be/S_Av0zeW_XA
 * Hi, is there any plan to create native custom style sharing option in QGIS? E.g. I have some styles others might appreciate and want make them available for others. There is the "QGIS Resource Sharing" plugin but might be useful to have this built-in natively... Thanks :-)
+* What's the recommended way to set defaults for the Map Composer? i.e. font and alignment for text boxes, parameters for the coordinate grid, fonts in the legend, scalebar settings etc. If this can be achieved by saving templates, then please elaborate...
 
 ## Please add more virtual meetup initiatives below!
