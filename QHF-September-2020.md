@@ -63,5 +63,6 @@ In this session we will answer any random QGIS questions! If you need us to work
 * **Hans van der Kwast** ​In older QGIS versions we could choose output raster formats in the processing tools. Now the SAGA tools for example only outputs sdat. Was there a reason for this choice?
 * **Luigi Pirelli** ​I'm facing db table (from postgis) input in processing model and I can't have it as input to load in a project or to do other acion as layer
 * **Geojuffie** ​Is it possible to create a globe in QGIS which you can turn around?
+* **Ismail Sunni** is it possible to re-orientate the map view so that up is not North?
 
 ## Please add more virtual meetup initiatives below!
