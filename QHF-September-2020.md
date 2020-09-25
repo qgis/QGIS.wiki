@@ -47,6 +47,8 @@ In this session we will answer any random QGIS questions! If you need us to work
 * What's the recommended way to set defaults for the Map Composer? i.e. font and alignment for text boxes, parameters for the coordinate grid, fonts in the legend, scalebar settings etc. If this can be achieved by saving templates, then please elaborate...
 * Juan Carlos Bravo @Juanco_Bravo : Auto projection doesn’t always work, converting to WGS84 works most of the time but pseudomercator or other projections that use metric units (allowing elevation visualizing) don’t. Appreciate resources to help me resolve the issue. Q3.14 on MacOS. One dataset I struggle with: https://databasin.org/datasets/3dce4bb7978a4fbfbe2f8abb5e2b98c4 
 * Halo, how can I create polygons for existing buildings and walkways after importing a CSV file with lat-long-z ?? Thanks. I wanna produce a site survey sheet
-* Nguyen Tan Thai Hung @Hung_TT_Nguyen #QGIS wizards, how do I show coordinates with degree symbol and suffix, but without the minutes, on map axes? "Decimal with suffix" doesn't show the degree symbol, and "Degree, Minute with Suffix" shows the extra minutes value. @hansakwast
+* Nguyen Tan Thai Hung @Hung_TT_Nguyen #QGIS wizards, how do I show coordinates with degree symbol and suffix, but without the minutes, on map axes? "Decimal with suffix" doesn't show the degree symbol, and "Degree, Minute with Suffix" shows the extra minutes value. I also tried "Custom", and in the dialogue I see to_dm() and to_dms() but nothing like to_degree().
+* 
+
 
 ## Please add more virtual meetup initiatives below!
