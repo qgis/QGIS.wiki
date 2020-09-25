@@ -50,6 +50,8 @@ In this session we will answer any random QGIS questions! If you need us to work
 * Can you give a quick example of how to build your own processing model?
 * Can you explain all this projection grid stuff that pops up when you open a layer?
 * Can you show all the new 3D stuff coming in the next release?
+* how to use geometry generator to draw the charts based on field values ?
+* 
 * Hi, is there any plan to create native custom style sharing option in QGIS? E.g. I have some styles others might appreciate and want make them available for others. There is the "QGIS Resource Sharing" plugin but might be useful to have this built-in natively... Thanks :-)
 * What's the recommended way to set defaults for the Map Composer? i.e. font and alignment for text boxes, parameters for the coordinate grid, fonts in the legend, scalebar settings etc. If this can be achieved by saving templates, then please elaborate...
 * Juan Carlos Bravo @Juanco_Bravo : Auto projection doesn’t always work, converting to WGS84 works most of the time but pseudomercator or other projections that use metric units (allowing elevation visualizing) don’t. Appreciate resources to help me resolve the issue. Q3.14 on MacOS. One dataset I struggle with: https://databasin.org/datasets/3dce4bb7978a4fbfbe2f8abb5e2b98c4 
