@@ -61,7 +61,7 @@ In this session we will answer any random QGIS questions! If you need us to work
 * Halo, how can I create polygons for existing buildings and walkways after importing a CSV file with lat-long-z ?? Thanks. I wanna produce a site survey sheet
 * Nguyen Tan Thai Hung @Hung_TT_Nguyen #QGIS wizards, how do I show coordinates with degree symbol and suffix, but without the minutes, on map axes? "Decimal with suffix" doesn't show the degree symbol, and "Degree, Minute with Suffix" shows the extra minutes value. I also tried "Custom", and in the dialogue I see to_dm() and to_dms() but nothing like to_degree().
 
-
+> Giovanni: Solution is to use "decimal with suffix" and "coordinate precision" equal to 0.
 
 * **German Vargas**: ​Is it possible to add custom Python code into a workstream created in the Graphic Modeler?
 * **Geohub Nepal**: ​how to solve this type of problems in QGIS: Where should the manufacturing plant be located to minimize overall transportation costs? Arcgis has solid sets of tools on location allocation problems.
