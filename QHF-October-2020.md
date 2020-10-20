@@ -16,8 +16,8 @@ We really encourage others to follow our initiative, using the above wiki page t
 
 Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
 
-https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html
-https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html
+* https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html
+* https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html
 
 We look forward to seeing you there!
 
