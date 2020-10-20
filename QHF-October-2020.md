@@ -47,4 +47,19 @@ In this session we will answer any random QGIS questions! If you need us to work
 **Questions**
 
 
+
+## What's new in QGIS Server
+
+**Stream leader:** Alessandro Pasotti
+
+**Time:** 30 October 2020 [13h00 WET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=10&day=30&hour=13&min=0&sec=0), duration 1 hour.
+
+### Topics:
+
+* The landing page
+* OGC API for Features (aka: WFS3)
+* Standalone development server
+
+
+
 ## Please add more virtual meetup initiatives below!
