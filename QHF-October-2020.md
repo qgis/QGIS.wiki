@@ -10,7 +10,7 @@ Marco Bernasocchi (QGIS Project Chair) and I will be hosting a 2 hour AMA (ask m
 
 https://github.com/qgis/QGIS/wiki/QHF-October-2020
 
-The session will be recorded so if you can't watch live, you can still feel free to submit your QGIS brain teasers and burning questions for Giovanni to answer.
+The session will be recorded so if you can't watch live, you can still feel free to submit your QGIS brain teasers and burning questions for Marco to answer.
 
 We really encourage others to follow our initiative, using the above wiki page to organise your plans (just add a section below our AMA one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
 
