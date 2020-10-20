@@ -56,7 +56,7 @@ Programme
 
 1) AMA With Marco Bernasocchi
 
-Marco Bernasocchi (QGIS Project Chair) and I will be hosting a 2 hour AMA (ask me anything) session on friday morning 10am WET. You can find out more about it here. The session will be recorded so if you can't watch live, you can still feel free to submit your QGIS brain teasers and burning questions for Marco to answer (use this form to quickly share a question: https://cloud.kartoza.com/apps/forms/7AMg9qXfEA8Rratk)
+Marco Bernasocchi (QGIS Project Chair) and I will be hosting a 2 hour AMA (ask me anything) session. The session will be recorded so if you can't watch live, you can still feel free to submit your QGIS brain teasers and burning questions for Marco to answer (use this form to quickly share a question: https://cloud.kartoza.com/apps/forms/7AMg9qXfEA8Rratk).
 
 2) QGIS Server Updates with Alessandro Pasotti
 
