@@ -31,7 +31,7 @@ We look forward to seeing you there!
 
 **Video link:** https://youtu.be/V5q4dUTP8d4 
 
-**Time:** 30 October 2020 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=10&day=30&hour=10&min=0&sec=0), duration 2 hours.
+**Time:** 30 October 2020 [10h00 WET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=10&day=30&hour=10&min=0&sec=0), duration 2 hours.
 
 ### Background:
 
