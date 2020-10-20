@@ -48,7 +48,7 @@ In this session we will answer any random QGIS questions! If you need us to work
 
 Dear Users of our beloved QGIS Project
 
-Friday 30 October 2020 is KwakFriday! What is KwakFriday you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
+Friday, 30 October 2020 is KwakFriday! What is 'KwakFriday' you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
 
 -----------
 Programme
@@ -65,7 +65,7 @@ Alessandro will be showing off all the fantastic new features in QGIS Server esp
 
 3) More may still be announced
 
-See where to watch below for the link to the wiki pages, additional sessions on the day may be announced there.
+See where to watch below for the link to the wiki page with session times etc., additional sessions on the day may be announced there.
 
 --------------
 Where to watch
