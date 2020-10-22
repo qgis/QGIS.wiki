@@ -1,4 +1,4 @@
-If you would like to discuss topics on our Kwakfriday, please add sections below for each discussion along with proposed time and agenda.
+If you would like to discuss topics on our [QHackFriday (Kwakfriday)](http://blog.qgis.org/2020/08/21/say-hello-to-the-qhackfriday/), please add sections below for each discussion along with proposed time and agenda.
 
 
 
