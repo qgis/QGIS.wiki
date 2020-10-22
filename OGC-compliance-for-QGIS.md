@@ -2,7 +2,7 @@
 [What is OGC compliance](#what-is-ogc-compliance-)  
 [Certification Process](#certification-process)  
 [Status and plans for QGIS server](#status-and-plans-for-qgis-server)  
-[Status and plans for QGIS Desktop client](status-and-plans-for-qgis-desktop-client)
+[Status and plans for QGIS Desktop client](#status-and-plans-for-qgis-desktop-client)
 
 # What is OGC compliance ?
 
