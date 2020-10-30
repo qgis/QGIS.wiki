@@ -23,7 +23,9 @@ We look forward to seeing you there!
 
 
 ## Presentations
-###Plugin ci
+
+### Plugin ci
+
 @3nids
 
 ## QGIS AMA (Ask Me Anything)!!!
