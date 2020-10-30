@@ -24,9 +24,10 @@ We look forward to seeing you there!
 
 ## Presentations
 
-### Plugin ci
+### QGIS Plugin ci
 
 @3nids
+https://github.com/opengisch/qgis-plugin-ci
 
 ## QGIS AMA (Ask Me Anything)!!!
 
