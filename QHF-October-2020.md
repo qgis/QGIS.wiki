@@ -28,6 +28,8 @@ In this session we will answer any random QGIS questions! If you need us to work
 
 **Stream leader:** Alessandro Pasotti
 
+**Video link** https://meet.jit.si/QHackFriday
+
 **Time:** 30 October 2020 [13h00 WET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=10&day=30&hour=13&min=0&sec=0), duration 1 hour.
 
 ### Topics:
