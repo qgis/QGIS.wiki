@@ -29,6 +29,8 @@ We look forward to seeing you there!
 @3nids
 https://github.com/opengisch/qgis-plugin-ci
 
+Time: 14h00 CET, duration 30 minutes.
+
 ## QGIS AMA (Ask Me Anything)!!!
 
 **Stream leader:** 
