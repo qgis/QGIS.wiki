@@ -4,7 +4,7 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 
 Dear Users of our beloved QGIS Project
 
-This Friday is KwakFriday! What is KwakFriday you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
+Friday November 27 is KwakFriday! What is KwakFriday you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
 
 Giovanni Manghi (world renowned QGIS expert) and I will be hosting a 2 hour AMA (ask me anything) session on friday morning WET. You can find out more about it here:
 
@@ -46,7 +46,21 @@ In this session we will answer any random QGIS questions! If you need us to work
 
 ### How to submit a question:
 
-
 **Questions**
+
+
+## QGIS User Group session
+
+Information sharing about the different national user groups and their approaches.
+- How to communicate with the users? Email, chat, which software?
+- What kind of events have taken place, and which were successful (and which not)?
+- How to deal with corona now? Any nice suggestions or solutions for events?
+- Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, et cetera. 
+
+Time: 15h00 CET, duration 60 minutes.
+
+Please put your name and user group here if you'd like to join the discussion:
+* Raymond (Netherlands User Group)
+
 
 ## Please add more virtual meetup initiatives below!
