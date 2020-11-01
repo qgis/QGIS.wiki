@@ -56,11 +56,13 @@ Information sharing about the different national user groups and their approache
 - What kind of events have taken place, and which were successful (and which not)?
 - How to deal with corona now? Any nice suggestions or solutions for events?
 - Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, et cetera. 
+- Behavior towards other user groups (hey! this is a community).
 
 Time: 15h00 CET, duration 60 minutes.
 
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
+* Germán (Colombia User Group)
 
 
 ## Please add more virtual meetup initiatives below!
