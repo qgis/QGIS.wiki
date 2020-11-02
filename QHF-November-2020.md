@@ -6,7 +6,7 @@ Dear Users of our beloved QGIS Project
 
 Friday November 27 is KwakFriday! What is KwakFriday you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
 
-Giovanni Manghi (world renowned QGIS expert) and I will be hosting a 2 hour AMA (ask me anything) session on friday morning WET. You can find out more about it here:
+XXX (world renowned QGIS expert) and I will be hosting a 2 hour AMA (ask me anything) session on friday morning WET. You can find out more about it here:
 
 https://github.com/qgis/QGIS/wiki/QHF-November-2020
 
@@ -21,10 +21,19 @@ https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystate
 
 We look forward to seeing you there!
 
+Programme overview:
+
+No | Name | Time | Coordinator
+---|------|------|------------
+1 | 10 Awesome things to do in QGIS | 11h00 CET | Ujaval Gandhi, Tim Sutton
+2 | QGIS Plugin CI | 14h00 CET | Denis Rouzard
+3 | QGIS User Group Session | 15h00 CET | Raymond Nijssen
+4 | QGIS Mesh and 3D Deep Dive | 16h00 CET | Vincent Cloarec, Tim Sutton (to be confirmed)
+
 
 ## Presentations
 
-### QGIS Plugin ci
+### QGIS Plugin CI
 
 @3nids
 https://github.com/opengisch/qgis-plugin-ci
@@ -63,6 +72,8 @@ Time: 15h00 CET, duration 60 minutes.
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombia User Group)
+
+
 
 
 ## Please add more virtual meetup initiatives below!
