@@ -21,7 +21,7 @@ https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystate
 
 We look forward to seeing you there!
 
-Programme overview:
+# Programme overview:
 
 No | Name | Time | Coordinator
 ---|------|------|------------
