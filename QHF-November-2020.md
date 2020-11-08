@@ -71,7 +71,7 @@ Please put your name and user group here if you'd like to join the discussion:
 
 In this session we will deep dive into mesh support in QGIS. Vincent will be giving us a tour de force of all the amazing things you can do in QGIS with meshes including visualisation, creation, analysis, temporal support and more!
 
-
+Note that the stream may drop for a few minutes at around the 1h30 mark. Stick around and we will bring it up again ASAP.
 
 ## Please add more virtual meetup initiatives below!
 
