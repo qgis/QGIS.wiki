@@ -13,14 +13,13 @@ No | Name | Time | Coordinator
 
 # Presentations
 
-## 10 Awesome things to do in QGIS 
+## QGIS Functions and Expressions for Advanced Spatial Analysis 
 
 **Time:** 27 November 2020 [11h00 CET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=11&min=0&sec=0&msg=Kwakfriday), duration 2 hours.
 **Duration:** 2 hours
 **Venue:** Watch the live YouTube stream here 
 **Presenter:** Ujaval Gandhi
 **Host:** Tim Sutton
-
 
 
 We are going to deep dive into some more advanced topics so that you can level up your QGIS skills! Ujaval Gandhi is a veteran QGIS user, trainer and blogger. Ujaval got his Masters in Geospatial Information Engineering from the University of Wisconsin-Madison, USA. He joined Google Inc. in 2005 as one of the early employees of the mapping group. He spent 15 years working on various projects at Google including leading Google's GIS teams in India. He started his company Spatial Thoughts in 2019 and now offers a wide range of training programs to address the learning needs of geospatial professionals.
