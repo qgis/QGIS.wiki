@@ -8,10 +8,26 @@ No | Name | Time | Coordinator
 1 | 10 Awesome things to do in QGIS | 11h00 CET | Ujaval Gandhi, Tim Sutton
 2 | QGIS Plugin CI | 14h00 CET | Denis Rouzard
 3 | QGIS User Group Session | 15h00 CET | Raymond Nijssen
-4 | QGIS Mesh and 3D Deep Dive | 16h00 CET | Vincent Cloarec, Tim Sutton (to be confirmed)
+4 | QGIS Mesh and 3D Deep Dive | 16h00 CET | Vincent Cloarec, Tim Sutton
 
 
-## Presentations
+# Presentations
+
+## 10 Awesome things to do in QGIS 
+
+**Time:** 27 November 2020 [11h00 CET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=11&min=0&sec=0&msg=Kwakfriday), duration 2 hours.
+**Duration:** 2 hours
+**Venue:** Watch the live YouTube stream here 
+**Presenter:** Ujaval Gandhi
+**Host:** Tim Sutton
+
+
+
+We are going to deep dive into some more advanced topics so that you can level up your QGIS skills! Ujaval Gandhi is a veteran QGIS user, trainer and blogger. Ujaval got his Masters in Geospatial Information Engineering from the University of Wisconsin-Madison, USA. He joined Google Inc. in 2005 as one of the early employees of the mapping group. He spent 15 years working on various projects at Google including leading Google's GIS teams in India. He started his company Spatial Thoughts in 2019 and now offers a wide range of training programs to address the learning needs of geospatial professionals.
+
+Note that the stream may drop for a few minutes at around the 1h30 mark. Stick around and we will bring it up again ASAP.
+
+
 
 ### QGIS Plugin CI
 
@@ -19,24 +35,6 @@ No | Name | Time | Coordinator
 https://github.com/opengisch/qgis-plugin-ci
 
 Time: 14h00 CET, duration 30 minutes.
-
-## QGIS AMA (Ask Me Anything)!!!
-
-**Stream leader:** 
-
-**Video link:** 
-
-**Time:** 
-
-### Background:
-
-In this session we will answer any random QGIS questions! If you need us to work with a sample dataset please make sure to package it up nicely so we can test with it. Giovanni Manghi is a world-leading expert in the use of QGIS and has an encyclopedic knowledge of the QGIS issue tracker. If there is something you are struggling with and you are not sure if it is a bug or 'just you', he is the one to ask! Any questions relating to using QGIS and the QGIS project in general are welcome!
-
-
-### How to submit a question:
-
-**Questions**
-
 
 ## QGIS User Group session
 
@@ -53,6 +51,18 @@ Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombia User Group)
 
+
+## QGIS Mesh Deep Dive with Vincent Cloarec 
+
+**Time:** 27 November 2020 [16h00 CET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=16&min=0&sec=0&msg=Kwakfriday), duration 2 hours.
+**Duration:** 2 hours
+**Venue:** Watch the live YouTube stream here 
+**Presenter:** Vincent Cloarec
+**Host:** Tim Sutton
+
+
+
+In this session we will deep dive into mesh support in QGIS. Vincent will be giving us a tour de force of all the amazing things you can do in QGIS with meshes including visualisation, creation, analysis, temporal support and more!
 
 
 
