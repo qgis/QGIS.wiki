@@ -5,7 +5,7 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 
 No | Name | Time | Coordinator
 ---|------|------|------------
-1 | 10 Awesome things to do in QGIS | 11h00 CET | Ujaval Gandhi, Tim Sutton
+1 | QGIS Expressions for Advanced Spatial Analysis | 11h00 CET | Ujaval Gandhi, Tim Sutton
 2 | QGIS Plugin CI | 14h00 CET | Denis Rouzard
 3 | QGIS User Group Session | 15h00 CET | Raymond Nijssen
 4 | QGIS Mesh and 3D Deep Dive | 16h00 CET | Vincent Cloarec, Tim Sutton
@@ -13,7 +13,7 @@ No | Name | Time | Coordinator
 
 # Presentations
 
-## QGIS Functions and Expressions for Advanced Spatial Analysis 
+## QGIS Expressions for Advanced Spatial Analysis 
 
 **Time:** 27 November 2020 [11h00 CET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=11&min=0&sec=0&msg=Kwakfriday), duration 2 hours.
 **Duration:** 2 hours
