@@ -16,9 +16,13 @@ No | Name | Time | Coordinator
 ## QGIS Expressions for Advanced Spatial Analysis 
 
 **Time:** 27 November 2020 [11h00 CET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=11&min=0&sec=0&msg=Kwakfriday), duration 2 hours.
+
 **Duration:** 2 hours
-**Venue:** Watch the live YouTube stream here 
+
+**Venue:** Watch the live YouTube stream here https://youtu.be/IraiAF4s5Tg (it will be recorded so you can also watch afterwards at the same URL).
+
 **Presenter:** Ujaval Gandhi
+
 **Host:** Tim Sutton
 
 
@@ -59,7 +63,7 @@ Please put your name and user group here if you'd like to join the discussion:
 
 **Time:** 27 November 2020 [16h00 CET](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=16&min=0&sec=0&msg=Kwakfriday), duration 2 hours.
 **Duration:** 2 hours
-**Venue:** Watch the live YouTube stream here 
+**Venue:** Watch the live YouTube stream here https://youtu.be/UjjD3DzPQYg (it will be recorded so you can also watch afterwards at the same URL).
 **Presenter:** Vincent Cloarec
 **Host:** Tim Sutton
 
