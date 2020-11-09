@@ -36,12 +36,12 @@ Note that the stream may drop for a few minutes at around the 1h30 mark. Stick a
 
 
 
-### QGIS Plugin CI
+## QGIS Plugin CI
 
 @3nids
 https://github.com/opengisch/qgis-plugin-ci
 
-Time: 13h00 UTC, duration 30 minutes.
+**Time:** 13h00 UTC, duration 30 minutes.
 
 ## QGIS User Group session
 
@@ -52,7 +52,8 @@ Information sharing about the different national user groups and their approache
 - Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, et cetera. 
 - Behavior towards other user groups (hey! this is a community).
 
-Time: 14h00 UTC, duration 60 minutes.
+**Time:** 14h00 UTC
+**Duration:** 1 hour
 
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
