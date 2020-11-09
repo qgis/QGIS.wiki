@@ -57,14 +57,19 @@ Time: 15h00 CET, duration 60 minutes.
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombia User Group)
+* Ismail Sunni (Indonesian User Group)
 
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
 
 **Time:** 27 November 2020 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=15&min=0&sec=0&msg=Kwakfriday)(click this link to find out the time in your local time zone), duration 2 hours.
+
 **Duration:** 2 hours
+
 **Venue:** Watch the live YouTube stream here https://youtu.be/UjjD3DzPQYg (it will be recorded so you can also watch afterwards at the same URL).
+
 **Presenter:** Vincent Cloarec
+
 **Host:** Tim Sutton
 
 
