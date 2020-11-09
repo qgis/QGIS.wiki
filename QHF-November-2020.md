@@ -5,10 +5,10 @@ If you would like to discuss topics on our Kwakfriday, please add sections below
 
 No | Name | Time | Coordinator
 ---|------|------|------------
-1 | QGIS Expressions for Advanced Spatial Analysis | 11h00 CET | Ujaval Gandhi, Tim Sutton
-2 | QGIS Plugin CI | 14h00 CET | Denis Rouzard
-3 | QGIS User Group Session | 15h00 CET | Raymond Nijssen
-4 | QGIS Mesh and 3D Deep Dive | 16h00 CET | Vincent Cloarec, Tim Sutton
+1 | QGIS Expressions for Advanced Spatial Analysis | 10h00 UTC | Ujaval Gandhi, Tim Sutton
+2 | QGIS Plugin CI | 13h00 UTC | Denis Rouzard
+3 | QGIS User Group Session | 14h00 UTC | Raymond Nijssen
+4 | QGIS Mesh and 3D Deep Dive | 15h00 UTC | Vincent Cloarec, Tim Sutton
 
 
 # Presentations
@@ -41,7 +41,7 @@ Note that the stream may drop for a few minutes at around the 1h30 mark. Stick a
 @3nids
 https://github.com/opengisch/qgis-plugin-ci
 
-Time: 14h00 CET, duration 30 minutes.
+Time: 13h00 UTC, duration 30 minutes.
 
 ## QGIS User Group session
 
@@ -52,7 +52,7 @@ Information sharing about the different national user groups and their approache
 - Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, et cetera. 
 - Behavior towards other user groups (hey! this is a community).
 
-Time: 15h00 CET, duration 60 minutes.
+Time: 14h00 UTC, duration 60 minutes.
 
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
