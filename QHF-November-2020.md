@@ -59,6 +59,7 @@ Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombia User Group)
 * Ismail Sunni (Indonesian User Group)
+* Werner (upcoming User Group Austria)
 
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
