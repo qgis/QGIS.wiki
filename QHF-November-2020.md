@@ -60,6 +60,7 @@ Please put your name and user group here if you'd like to join the discussion:
 * Germán (Colombia User Group)
 * Ismail Sunni (Indonesian User Group)
 * Werner (upcoming User Group Austria)
+* João Gaspar + Nelson (Portuguese User Group)
 
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
