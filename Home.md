@@ -15,7 +15,7 @@ Call # | Value | Date | Application Form | Call for proposals | Results
 Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
 
-### QHackFriday (pronounced KwakFriday)
+### QGISOpenDay (previously known as QHackFriday)
 
 Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no formal agenda (you can add topics that interest you in the event pages below, nor fixed schedule or moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QHackFriday
 
@@ -82,6 +82,8 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2020**
 
+* [November 2020](https://docs.google.com/document/d/1593CZz8cyRkoZ_a5g8Pn_HRacNFEjwOGnK6fVR4GtJU/edit?usp=sharing)
+* [October 2020](https://docs.google.com/document/d/18IZ5yOwQma1WRh8FREb5vWaIUGuYwJ0Thqa7hK-pATA/edit?usp=sharing)
 * [September 2020](https://docs.google.com/document/d/1Im-Z83byy1Wz93yd_v91TtkMxhMnsaHUkXwXXDpP924/edit?usp=sharing)
 * [August 2020](https://docs.google.com/document/d/15ayCexymb8WRZdGbQCkIFkYs06UyPO05tbd6za7VPNY/edit?usp=sharing)
 * [July 2020](https://docs.google.com/document/d/1sXZ8KVPcsOQ5GIywRzki2o3uNlECAImgMlT9XJdslSs/edit?usp=sharing)
