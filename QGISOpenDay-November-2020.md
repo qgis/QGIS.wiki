@@ -1,4 +1,4 @@
-If you would like to discuss topics on our Kwakfriday, please add sections below for each discussion along with proposed time and agenda.
+If you would like to discuss topics on our QGISOpenDay, please add sections below for each discussion along with proposed time and agenda.
 
 
 # Programme overview:
@@ -15,7 +15,7 @@ No | Name | Time | Coordinator
 
 ## QGIS Expressions for Advanced Spatial Analysis 
 
-**Time:** 27 November 2020 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=10&min=0&sec=0&msg=Kwakfriday) (click this link to find out the time in your local time zone), duration 2 hours.
+**Time:** 27 November 2020 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=10&min=0&sec=0&msg=QGISOpenDay) (click this link to find out the time in your local time zone), duration 2 hours.
 
 **Duration:** 2 hours
 
@@ -65,7 +65,7 @@ Please put your name and user group here if you'd like to join the discussion:
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
 
-**Time:** 27 November 2020 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=15&min=0&sec=0&msg=Kwakfriday)(click this link to find out the time in your local time zone), duration 2 hours.
+**Time:** 27 November 2020 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=27&hour=15&min=0&sec=0&msg=QGISOpenDay)(click this link to find out the time in your local time zone), duration 2 hours.
 
 **Duration:** 2 hours
 
@@ -94,9 +94,9 @@ Note that the stream may drop for a few minutes at around the 1h30 mark. Stick a
 
 Dear Users of our beloved QGIS Project
 
-Friday November 27 is KwakFriday! What is KwakFriday you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
+Friday November 27 is QGISOpenDay! What is QGISOpenDay, you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
 
-XXX (world renowned QGIS expert) and I will be hosting a 2 hour AMA (ask me anything) session on friday morning WET. You can find out more about it here:
+XXX (world renowned QGIS expert) and I will be hosting a 2 hour AMA (ask me anything) session on Friday morning WET. You can find out more about it here:
 
 https://github.com/qgis/QGIS/wiki/QHF-November-2020
 
