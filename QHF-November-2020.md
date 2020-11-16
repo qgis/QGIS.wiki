@@ -63,6 +63,7 @@ Please put your name and user group here if you'd like to join the discussion:
 * Ismail Sunni (Indonesian User Group)
 * Werner (upcoming User Group Austria)
 * João Gaspar + Nelson (Portuguese User Group)
+* Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website (www.qgis.es)
 
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
