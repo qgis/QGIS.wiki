@@ -65,7 +65,7 @@ Please put your name and user group here if you'd like to join the discussion:
 * João Gaspar + Nelson (Portuguese User Group)
 * Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website (www.qgis.es)
 * Ben Hur (upcoming/planned User Group Philippines)
-
+* Jana Michalkova (new Slovak QGIS User Group)
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
 
