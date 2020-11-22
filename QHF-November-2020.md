@@ -60,13 +60,12 @@ Information sharing about the different national user groups and their approache
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombia User Group)
-* Ismail Sunni (Indonesian User Group)
+* Ismail Sunni + Ridho Dwi (Indonesian User Group)
 * Werner (upcoming User Group Austria)
 * João Gaspar + Nelson (Portuguese User Group)
 * Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website (www.qgis.es)
 * Ben Hur (upcoming/planned User Group Philippines)
 * Jana Michalkova (new Slovak QGIS User Group)
-* Ridho Dwi (Indonesian User Group)
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
 
