@@ -71,6 +71,8 @@ Information sharing about the different national user groups and their approache
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombian User Group)
+  Slides: https://slides.com/qgis-co/qgis-co-user-group-session-nov/
+
 * Ismail Sunni + Ridho Dwi (Indonesian User Group). 
 
   Slide: https://docs.google.com/presentation/d/18KG61pCvPVJSftZsJx7csTmAcSRlmU5kF58cJNEybYU/edit?usp=sharing
