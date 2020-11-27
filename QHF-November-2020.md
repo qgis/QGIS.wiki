@@ -64,6 +64,7 @@ Information sharing about the different national user groups and their approache
 
 **Time:** 14h00 UTC
 **Duration:** 1 hour
+**venue:** https://meet.jit.si/qgisusergroupsession
 
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
