@@ -36,6 +36,8 @@ Ujaval Gandhi is a veteran QGIS user, trainer and blogger. Ujaval got his Master
 
 Note that the stream may drop for a few minutes at around the 1h30 mark. Stick around and we will bring it up again ASAP.
 
+Want to follow along? [Get the data and step-by-step instructions](https://bit.ly/qgis-advanced-expressions)
+
 
 
 ## QGIS Plugin CI
