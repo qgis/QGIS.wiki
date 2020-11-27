@@ -51,15 +51,14 @@ Information sharing about the different national user groups and their approache
 - How to communicate with the users? Email, chat, which software?
 - What kind of events have taken place, and which were successful (and which not)?
 - How to deal with corona now? Any nice suggestions or solutions for events?
-- Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, et cetera. 
-- Behavior towards other user groups (hey! this is a community).
+- Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, etcetera. 
 
 **Time:** 14h00 UTC
 **Duration:** 1 hour
 
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
-* Germán (Colombia User Group)
+* Germán (Colombian User Group)
 * Ismail Sunni + Ridho Dwi (Indonesian User Group)
 * Werner (upcoming User Group Austria)
 * João Gaspar + Nelson (Portuguese User Group)
