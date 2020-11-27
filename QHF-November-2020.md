@@ -74,7 +74,7 @@ Please put your name and user group here if you'd like to join the discussion:
 * Ismail Sunni + Ridho Dwi (Indonesian User Group)
 * Werner (upcoming User Group Austria)
 * João Gaspar + Nelson (Portuguese User Group)
-* Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website (www.qgis.es)
+* Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website ([www.qgis.es](https://www.qgis.es)): slides: https://slides.carloscamara.es/2020-11-27-qgises-website/#
 * Ben Hur (upcoming/planned User Group Philippines)
 * Jana Michalkova (new Slovak QGIS User Group)
 * Hans van der Kwast (Netherlands User Group)
