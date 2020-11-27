@@ -79,6 +79,7 @@ Please put your name and user group here if you'd like to join the discussion:
 * Jana Michalkova (new Slovak QGIS User Group)
 * Hans van der Kwast (Netherlands User Group)
 * Zoltan Siki (upcoming Hungarian QGIS User Group)
+* Sylvain POULAIN (Possibility of upcoming Mauritius Indian Ocean User Group)
 
 ## QGIS Mesh Deep Dive with Vincent Cloarec 
 
