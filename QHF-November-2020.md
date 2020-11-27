@@ -78,8 +78,8 @@ Please put your name and user group here if you'd like to join the discussion:
 * João Gaspar + Nelson (Portuguese User Group)
 * Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website ([www.qgis.es](https://www.qgis.es)): slides: https://slides.carloscamara.es/2020-11-27-qgises-website/#
 * Ben Hur (upcoming/planned User Group Philippines)
-* Jana Michalkova (new Slovak QGIS User Group)
-Slides: https://docs.google.com/presentation/d/1fatvY13_A8UF_O997F6VJSJsc5kxrao1fg7SnDAaFlc/edit?usp=sharing
+* Jana Michalkova (new Slovak QGIS User Group):
+slides: https://docs.google.com/presentation/d/1fatvY13_A8UF_O997F6VJSJsc5kxrao1fg7SnDAaFlc/edit?usp=sharing
 * Hans van der Kwast (Netherlands User Group)
 * Zoltan Siki (upcoming Hungarian QGIS User Group)
 * Sylvain POULAIN (Possibility of upcoming Mauritius Indian Ocean User Group)
