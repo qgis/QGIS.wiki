@@ -45,6 +45,13 @@ Want to follow along? [Get the data and step-by-step instructions](https://bit.l
 @3nids
 https://github.com/opengisch/qgis-plugin-ci
 
+An integrated CI tool to package and release your plugin with no efforts.
+
+**Venue:** Watch the live YouTube stream here https://www.youtube.com/watch?v=riiFnGl5O3k&feature=youtu.be
+ (it will be recorded so you can also watch afterwards at the same URL).
+
+**Presenter:** Denis Rouzaud, Opengisch
+
 **Time:** 13h00 UTC, duration 30 minutes.
 
 ## QGIS User Group session
