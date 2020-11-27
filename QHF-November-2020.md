@@ -71,7 +71,9 @@ Information sharing about the different national user groups and their approache
 Please put your name and user group here if you'd like to join the discussion:
 * Raymond (Netherlands User Group)
 * Germán (Colombian User Group)
-* Ismail Sunni + Ridho Dwi (Indonesian User Group)
+* Ismail Sunni + Ridho Dwi (Indonesian User Group). 
+
+  Slide: https://docs.google.com/presentation/d/18KG61pCvPVJSftZsJx7csTmAcSRlmU5kF58cJNEybYU/edit?usp=sharing
 * Werner (upcoming User Group Austria)
 * João Gaspar + Nelson (Portuguese User Group)
 * Carlos López Quintanilla (Spanish User Group) & Carlos Camara (webmaster): We want to show our new website ([www.qgis.es](https://www.qgis.es)): slides: https://slides.carloscamara.es/2020-11-27-qgises-website/#
