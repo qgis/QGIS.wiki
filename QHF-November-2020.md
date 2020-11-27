@@ -63,7 +63,9 @@ Information sharing about the different national user groups and their approache
 - Should user groups all be set up (or pushed) in some similar format? Or should they all be free and diverse according to the local cultures, etcetera. 
 
 **Time:** 14h00 UTC
+
 **Duration:** 1 hour
+
 **venue:** https://meet.jit.si/qgisusergroupsession
 
 Please put your name and user group here if you'd like to join the discussion:
