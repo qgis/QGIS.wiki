@@ -3,7 +3,7 @@ If you would like to discuss topics on our **QGISOpenDay**, please add sections 
 
 # Programme overview:
 
-**QGISOpenDay 23th November 2020**
+**QGISOpenDay 23th December 2020**
 
 No | Name | Time | Coordinator
 ---|------|------|------------
