@@ -7,10 +7,33 @@ If you would like to discuss topics on our **QGISOpenDay**, please add sections 
 
 No | Name | Time | Coordinator
 ---|------|------|------------
-1 | QGIS Website Design Planning Session | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=12&day=23&hour=10&min=0&sec=0&msg=QGISOpenDay-WebsiteDesign) | Tim Sutton, Richard Duivenvoorde
+1 | QGIS Quality Control Initiative | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=12&day=23&hour=9&min=0&sec=0&msg=QGISOpenDay-WebsiteDesign) | Tim Sutton, Alexander Neto
+2 | QGIS Website Design Planning Session | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=12&day=23&hour=10&min=0&sec=0&msg=QGISOpenDay-WebsiteDesign) | Tim Sutton, Richard Duivenvoorde
 
 
 # Presentations
+
+
+## QGIS Quality Control Initiative
+
+**Time:** 23 December 2020 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=12&day=23&hour=9&min=0&sec=0&msg=QGISOpenDay-WebsiteDesign) (click this link to find out the time in your local time zone), duration 1 hour.
+
+**Duration:** 1 hour
+
+**Venue:** QGIS Jitsi Room
+
+**Presenter:** QGIS Community
+
+**Host:** Tim Sutton
+
+A walkthrough of the new testing plugin by Alexander Neto. Here is the report about the QEP 180 (https://github.com/qgis/QGIS-Enhancement-Proposals/issues/180) QGIS Quality Assurance methodology and infrastructure. All the tasks described in the proposal have been implemented.
+
+Firstly, a Python plugin called Tester has been updated to run on QGIS 3.x and has been published in the QGIS Official Plugins repository (https://plugins.qgis.org/plugins/qgistester/). It allows to run automated and semi-automated tests and helps to conduct testing by providing step-by-step instructions to perform manual or verification tasks. An initial small set of tests for QGIS core functionality has been implemented as a separate QGIS Core Tests plugin which is also available from the QGIS Official Plugins repository (https://plugins.qgis.org/plugins/coretests/). 
+
+Secondly, a test management system based on KIWI TCMS has been set up at https://qgis.tenant.kiwitcms.org/. We are finalizing the creation of an initial test plan with several examples of test cases that can be used as a starting point during the testing process for the upcoming release of QGIS 3.18.
+
+Finally, documentation for testers has been created and published at https://github.com/qcooperative/qgis-testing. It covers all the steps needed to participate in the testing process, from setting up a clean environment to running tests and creating new test cases in the KIWI TCMS. Thanks a lot for this opportunity, we hope it's a huge step forward for QGIS QA!
+
 
 ## QGIS Website Design Planning Session
 
