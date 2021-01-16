@@ -7,7 +7,7 @@ To keep up to date with QGIS Open Day events, please join the [telegram channel]
 Virtual events will be taking place in an interactive [Jitsi Room](https://meet.jit.si/QHackFriday), with many events also being live streamed on youtube.
 
 
-**QGISOpenDay 23th December 2020**
+**QGISOpenDay 29th January 2020**
 
 No | Name | Time | Coordinator
 ---|------|------|------------
