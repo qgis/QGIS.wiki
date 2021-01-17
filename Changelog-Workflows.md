@@ -87,6 +87,7 @@ The following list outlines some basic guidelines for ensuring the entry content
 - In some instances, especially with complex functionality, additional details or media on the feature may be discussed within the comments of the original PR on GitHub, which should be reviewed where relevant and included in the changelog entry.
 - References to oneself should be changed to group pronouns (i.e. 'I' becomes 'we')
 - Each developer tends to have different styles and standards for the structure and format of the entry content. Where possible, we should endeavour to keep things as consistent with the other entries as possible.
+- In some instances, a feature may be refactored from the original work of an author and merged by core maintainers. This is typically denoted by a ```Supersedes #1234``` message. In these instances, changelog maintainers will need to try review the content from the original PR for changelog materials, and include some information that identifies the contributions of original authors.
 
 ## Get involved
 
