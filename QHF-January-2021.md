@@ -11,41 +11,59 @@ Virtual events will be taking place in an interactive [Jitsi Room](https://meet.
 
 No | Name | Time | Coordinator
 ---|------|------|------------
-1 | QGIS Dashboards - Next Level | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=1&min=0&sec=0&msg=QGISOpenDay-Dashboards) | Tim Sutton, Luis Eduardo
+1 | QGIS Dashboards - Next Level | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=10&min=0&sec=0&msg=QGISOpenDay-Dashboards) | Tim Sutton, Luis Eduardo
 2 | QGIS Point Clouds | [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) | Tim Sutton, Martin Dobias, Saber Razmjooei
 3 | QGIS Ask Me Anything | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) | Tim Sutton and various experts
 
 # Presentations
 
 
-## QGIS Quality Control Initiative
+## QGIS Dashboards Revisited
 
 **Time:** 29 January 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=1&min=0&sec=0&msg=QGISOpenDay-Dashboards) (click this link to find out the time in your local time zone), duration 1 hour.
 
 **Duration:** 1 hour
 
-**Venue:** QGIS Jitsi Room
+**Venue:** https://youtu.be/94CReK4BgoE YouTube Live Stream
 
-**Presenter:** QGIS Community
+**Presenter:** Luis Eduardo
 
 **Host:** Tim Sutton
 
-A walkthrough of the new testing plugin by Alexander Neto. Here is the report about the QEP 180 (https://github.com/qgis/QGIS-Enhancement-Proposals/issues/180) QGIS Quality Assurance methodology and infrastructure. All the tasks described in the proposal have been implemented.
-
-Firstly, a Python plugin called Tester has been updated to run on QGIS 3.x and has been published in the QGIS Official Plugins repository (https://plugins.qgis.org/plugins/qgistester/). It allows to run automated and semi-automated tests and helps to conduct testing by providing step-by-step instructions to perform manual or verification tasks. An initial small set of tests for QGIS core functionality has been implemented as a separate QGIS Core Tests plugin which is also available from the QGIS Official Plugins repository (https://plugins.qgis.org/plugins/coretests/). 
-
-Secondly, a test management system based on KIWI TCMS has been set up at https://qgis.tenant.kiwitcms.org/. We are finalizing the creation of an initial test plan with several examples of test cases that can be used as a starting point during the testing process for the upcoming release of QGIS 3.18.
-
-Finally, documentation for testers has been created and published at https://github.com/qcooperative/qgis-testing. It covers all the steps needed to participate in the testing process, from setting up a clean environment to running tests and creating new test cases in the KIWI TCMS. Thanks a lot for this opportunity, we hope it's a huge step forward for QGIS QA!
+Luis is going to give us a walkthrough of the advanced dashboard creation tool he has made for QGIS!
 
 
+## QGIS Point Cloud Walkthrough
+
+**Time:** 29 January 2021 [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) (click this link to find out the time in your local time zone), duration 1 hour.
+
+**Duration:** 1 hour
+
+**Venue:** https://youtu.be/Zpw4XfiB47E YouTube Live Stream
+
+**Presenter:** Martin Dobias, Saber Razmjooei
+
+**Host:** Tim Sutton
+
+Martin and Saber are going to walk us through the cool new Point Cloud features coming in QGIS 3.18!
 
 
-https://youtu.be/j2eFB856FF0 AMA
-https://youtu.be/Zpw4XfiB47E Martin
-https://youtu.be/94CReK4BgoE Luis
+## QGIS Point Cloud Walkthrough
 
-# Presentations
+**Time:** 29 January 2021 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) (click this link to find out the time in your local time zone), duration 1 hour.
+
+**Duration:** 2 hours
+
+**Venue:** https://youtu.be/j2eFB856FF0 YouTube Live Stream
+
+**Presenter:** Various QGIS Experts
+
+**Host:** Tim Sutton
+
+Another chance to ask us your questions relating to using QGIS! 
+
+
+
 
 
 
