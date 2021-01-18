@@ -108,7 +108,7 @@ Finally, we will open the point cloud in QGIS.
 
 **Host:** Tim Sutton
 
-Another chance to ask us your questions relating to using QGIS! 
+Another chance to ask us your questions relating to using QGIS! If you want to ask a question, please use [THIS FORM](https://cloud.kartoza.com/apps/forms/7AMg9qXfEA8Rratk)
 
 
 
