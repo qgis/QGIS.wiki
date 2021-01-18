@@ -11,9 +11,11 @@ Virtual events will be taking place in an interactive [Jitsi Room](https://meet.
 
 No | Name | Time | Coordinator
 ---|------|------|------------
-1 | QGIS Dashboards - Next Level | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=10&min=0&sec=0&msg=QGISOpenDay-Dashboards) | Tim Sutton, Luis Eduardo
-2 | QGIS Point Clouds | [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) | Tim Sutton, Martin Dobias, Saber Razmjooei, Nyall Dawson
-3 | QGIS Ask Me Anything | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) | Tim Sutton and various experts
+1 | QGIS Network Analysis | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=09&min=0&sec=0&msg=QGISOpenDay-Dashboards) **Time to be confirmed**| Ujaval Gandhi, Tim Sutton
+2 | QGIS Dashboards - Next Level | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=10&min=0&sec=0&msg=QGISOpenDay-Dashboards) | Luis Eduardo, Tim Sutton
+3 | QGIS Point Clouds | [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) | Martin Dobias, Saber Razmjooei, Nyall Dawson, Tim Sutton
+4 | Making Point Clouds with ODM | [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=12&min=30&sec=0&msg=QGISOpenDay-ODM) | Jorge Gustavo Rocha, Tim Sutton
+5 | QGIS Ask Me Anything | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) | Tim Sutton, Ujaval Gandhi, Jorge Gustavo Rocha and various experts
 
 # Presentations
 
