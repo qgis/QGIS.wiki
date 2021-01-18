@@ -25,7 +25,7 @@ No | Name | Time | Coordinator
 
 **Duration:** 1 hour 30 min
 
-**Venue:** https://youtu.be/fL7udaJQEm8 YouTube Live Stream
+**Venue:** [Livestream link coming soon] YouTube Live Stream
 
 **Presenter:** Ujaval Gandhi
 
