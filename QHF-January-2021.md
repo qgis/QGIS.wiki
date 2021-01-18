@@ -70,6 +70,25 @@ Luis is going to give us a walk through of the advanced dashboard creation tool 
 
 Martin, Saber and Nyall are going to walk us through the cool new Point Cloud features coming in QGIS 3.18!
 
+## Creating Point Clouds with Open Drone Map
+
+**Time:** 29 January 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=12&min=30&sec=0&msg=QGISOpenDay-ODM) (click this link to find out the time in your local time zone).
+
+**Duration:** 1 hour
+
+**Venue:** https://youtu.be/FYoEP7Sodnw YouTube Live Stream
+
+**Presenter:** Jorge Gustavo Rocha
+
+**Host:** Tim Sutton
+
+A walkthrough of  creating PointClouds using ODM (Open Drone Map) with Jorge Gustavo Rocha. Point Cloud support is coming to QGIS 3.18  (see our separate stream for a demonstration of these new features at https://youtu.be/Zpw4XfiB47E). See https://www.opendronemap.org/ for more information about the ODM project.
+
+
+
+
+
+
 
 ## QGIS AMA (Ask Me Anything)
 
