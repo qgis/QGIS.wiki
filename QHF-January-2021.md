@@ -12,7 +12,7 @@ Virtual events will be taking place in an interactive [Jitsi Room](https://meet.
 No | Name | Time | Coordinator
 ---|------|------|------------
 1 | QGIS Dashboards - Next Level | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=10&min=0&sec=0&msg=QGISOpenDay-Dashboards) | Tim Sutton, Luis Eduardo
-2 | QGIS Point Clouds | [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) | Tim Sutton, Martin Dobias, Saber Razmjooei
+2 | QGIS Point Clouds | [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) | Tim Sutton, Martin Dobias, Saber Razmjooei, Nyall Dawson
 3 | QGIS Ask Me Anything | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) | Tim Sutton and various experts
 
 # Presentations
@@ -20,7 +20,7 @@ No | Name | Time | Coordinator
 
 ## QGIS Dashboards Revisited
 
-**Time:** 29 January 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=1&min=0&sec=0&msg=QGISOpenDay-Dashboards) (click this link to find out the time in your local time zone), duration 1 hour.
+**Time:** 29 January 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=1&min=0&sec=0&msg=QGISOpenDay-Dashboards) (click this link to find out the time in your local time zone).
 
 **Duration:** 1 hour
 
@@ -35,22 +35,22 @@ Luis is going to give us a walkthrough of the advanced dashboard creation tool h
 
 ## QGIS Point Cloud Walkthrough
 
-**Time:** 29 January 2021 [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) (click this link to find out the time in your local time zone), duration 1 hour.
+**Time:** 29 January 2021 [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) (click this link to find out the time in your local time zone).
 
 **Duration:** 1 hour
 
 **Venue:** https://youtu.be/Zpw4XfiB47E YouTube Live Stream
 
-**Presenter:** Martin Dobias, Saber Razmjooei
+**Presenter:** Martin Dobias, Saber Razmjooei, Nyall Dawson
 
 **Host:** Tim Sutton
 
-Martin and Saber are going to walk us through the cool new Point Cloud features coming in QGIS 3.18!
+Martin, Saber and Nyall are going to walk us through the cool new Point Cloud features coming in QGIS 3.18!
 
 
-## QGIS Point Cloud Walkthrough
+## QGIS AMA (Ask Me Anything)
 
-**Time:** 29 January 2021 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) (click this link to find out the time in your local time zone), duration 1 hour.
+**Time:** 29 January 2021 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=14&min=0&sec=0&msg=QGISOpenDay-AMA) (click this link to find out the time in your local time zone).
 
 **Duration:** 2 hours
 
