@@ -117,10 +117,7 @@ On Friday, 29 January 2021 we will be holding our monthly QGIS Open Day! What is
 
 **Programme**
 
-No 	Name 	                        Time 	        Coordinator
-1 	QGIS Dashboards - Next Level 	10h00 UTC 	Tim Sutton, Luis Eduardo
-2 	QGIS Point Clouds 	        11h15 UTC 	Tim Sutton, Martin Dobias, Saber Razmjooei, Nyall Dawson
-3 	QGIS Ask Me Anything 	        14h00 UTC 	Tim Sutton and various experts (panel volunteers please contact me)
+https://github.com/qgis/QGIS/wiki/QHF-January-2021#programme-overview
 
 See "where to watch" below for the link to the wiki page with session times etc., additional sessions on the day may be announced there.
 
