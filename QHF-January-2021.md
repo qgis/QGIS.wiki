@@ -70,25 +70,29 @@ Luis is going to give us a walk through of the advanced dashboard creation tool 
 
 Martin, Saber and Nyall are going to walk us through the cool new Point Cloud features coming in QGIS 3.18!
 
-## Creating Point Clouds with Open Drone Map
+## Making Point Clouds with OpenDroneMap
 
-**Time:** 29 January 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=12&min=30&sec=0&msg=QGISOpenDay-ODM) (click this link to find out the time in your local time zone).
+**Time:** 29 January 2021 [12H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=12&min=30&sec=0&msg=QGISOpenDay-PointClouds) (click this link to find out the time in your local time zone).
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/FYoEP7Sodnw YouTube Live Stream
+**Venue:** https://youtu.be/Zpw4XfiB47E YouTube Live Stream
 
-**Presenter:** Jorge Gustavo Rocha
+**Presenter:** Jorge Gustavo
 
 **Host:** Tim Sutton
 
-A walkthrough of  creating PointClouds using ODM (Open Drone Map) with Jorge Gustavo Rocha. Point Cloud support is coming to QGIS 3.18  (see our separate stream for a demonstration of these new features at https://youtu.be/Zpw4XfiB47E). See https://www.opendronemap.org/ for more information about the ODM project.
+We will use [OpenDroneMap](https://www.opendronemap.org/) to get point clouds from images. OpenDroneMap can run from docker, so you don't have to install anything (you must have docker, of course). We will use WebODM, which is ODM with a nice web interface.
 
+We will cover the full life cycle, starting from surveying ground control points. Ground control points will be collected using an [ArduSimple](https://www.ardusimple.com/) precise GPS with live corrections. It costs around 400 €. We will use [SW Maps](https://play.google.com/store/apps/details?id=np.com.softwel.swmaps), made in Nepal. It is not open source. It is free and the author Avinab Malla answers emails. SW Maps enables the use of and eternal GPS and supports live differential corrections.
 
+They we will fly using Pix4D Capture. It is not open source. It is free and there is a community support forum. Any equivalent software can be used to get the pictures.
 
+We discuss some good practices for the flight, like flight height, image overlapping, camera angle, etc. Some flights will be made available using different configurations.
 
+Then we run OpenDroneMap. OpenDroneMap is a huge software stack. Processing images with full resolution requires lots of RAM and takes time. We will see how easy is to use multiple nodes to run it (so you can take advantage of computers near by). Before using the point cloud in QGIS, we will briefly introduce some nice visualizations tools already available in ODM.
 
-
+Finally, we will open the point cloud in QGIS.
 
 ## QGIS AMA (Ask Me Anything)
 
@@ -117,7 +121,10 @@ On Friday, 29 January 2021 we will be holding our monthly QGIS Open Day! What is
 
 **Programme**
 
-https://github.com/qgis/QGIS/wiki/QHF-January-2021#programme-overview
+No 	Name 	                        Time 	        Coordinator
+1 	QGIS Dashboards - Next Level 	10h00 UTC 	Tim Sutton, Luis Eduardo
+2 	QGIS Point Clouds 	        11h15 UTC 	Tim Sutton, Martin Dobias, Saber Razmjooei, Nyall Dawson
+3 	QGIS Ask Me Anything 	        14h00 UTC 	Tim Sutton and various experts (panel volunteers please contact me)
 
 See "where to watch" below for the link to the wiki page with session times etc., additional sessions on the day may be announced there.
 
