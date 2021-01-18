@@ -80,10 +80,11 @@ No 	Name 	                        Time 	        Coordinator
 2 	QGIS Point Clouds 	        11h15 UTC 	Tim Sutton, Martin Dobias, Saber Razmjooei, Nyall Dawson
 3 	QGIS Ask Me Anything 	        14h00 UTC 	Tim Sutton and various experts (panel volunteers please contact me)
 
-
-I would really love to see more events offered from our community, country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on the wiki page (see link below). The QGIS Open Day is also an ideal time to hold virtual country user group meet ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations.
-
 See "where to watch" below for the link to the wiki page with session times etc., additional sessions on the day may be announced there.
+
+**Adding more events**
+
+I would really love to see more events offered from our community, country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on the wiki page (see link below). The QGIS Open Day is also an ideal time to hold virtual country user group meet ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
 
 **Where to watch**
 
