@@ -109,7 +109,7 @@ Finally, we will open the point cloud in QGIS.
 
 **Venue:** https://youtu.be/j2eFB856FF0 YouTube Live Stream
 
-**Presenter:** Various QGIS Experts
+**Presenter:** Ujaval Gandhi, Jorge Gustavo Rocha, Régis Haubourg and various experts
 
 **Host:** Tim Sutton
 
