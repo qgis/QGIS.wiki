@@ -11,7 +11,7 @@ Virtual events will be taking place in an interactive [Jitsi Room](https://meet.
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
-1 | QGIS Network Analysis | [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=08&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Ujaval Gandhi, Tim Sutton | English
+1 | Network Analysis with QGIS | [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=08&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Ujaval Gandhi, Tim Sutton | English
 2 | QGIS Dashboards - Next Level | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=10&min=0&sec=0&msg=QGISOpenDay-Dashboards) | Luis Eduardo, Tim Sutton | Spanish
 3 | QGIS Point Clouds | [11h15 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=11&min=15&sec=0&msg=QGISOpenDay-PointClouds) | Martin Dobias, Saber Razmjooei, Nyall Dawson, Tim Sutton | English
 4 | Making Point Clouds with ODM | [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=12&min=30&sec=0&msg=QGISOpenDay-ODM) | Jorge Gustavo Rocha, Tim Sutton | English
@@ -32,6 +32,11 @@ No | Name | Time | Coordinator | Language
 **Host:** Tim Sutton
 
 We are going to deep dive into Network Analysis with QGIS!
+
+This session will go through built-in tools and plugins in QGIS to do a variety of network analysis tasks. We will cover the following applications and solve them using QGIS and open data
+1. Locating the nearest health facility for a large number of addresses
+2. Determining the service area of a public transit system 
+3. Location-allocation analysis to optimize the location of a new waste management facility.
 
 
 Ujaval Gandhi is a veteran QGIS user, trainer and blogger. Ujaval got his Masters in Geospatial Information Engineering from the University of Wisconsin-Madison, USA. He joined Google Inc. in 2005 as one of the early employees of the mapping group. He spent 15 years working on various projects at Google including leading Google's GIS teams in India. He started his company Spatial Thoughts in 2019 and now offers a wide range of training programs to address the learning needs of geospatial professionals.
