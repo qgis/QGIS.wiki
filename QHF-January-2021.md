@@ -40,7 +40,7 @@ This session will go through built-in tools and plugins in QGIS to do a variety 
 
 The session is suitable for beginners and we will cover network analysis from the very basics. The structure of the session is as follows
 
-* Introduction to networks and algorithms
+* Introduction to networks, graphs, and routing algorithms
 * Building a network graph from street networks and finding the shortest path between 2 points
 * Network analysis with your own data.
 * Break
