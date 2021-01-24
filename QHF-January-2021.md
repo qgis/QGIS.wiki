@@ -38,6 +38,15 @@ This session will go through built-in tools and plugins in QGIS to do a variety 
 2. Determining the service area of a public transit system 
 3. Location-allocation analysis to optimize the location of a new waste management facility.
 
+The session is suitable for beginners and we will cover network analysis from the very basics. The structure of the session is as follows
+
+* Introduction to networks and algorithms
+* Building a network graph from street networks and finding the shortest path between 2 points
+* Network analysis with your own data.
+* Break
+* Network analysis with OpenStreetMap data.
+* Q & A
+
 
 Ujaval Gandhi is a veteran QGIS user, trainer and blogger. Ujaval got his Masters in Geospatial Information Engineering from the University of Wisconsin-Madison, USA. He joined Google Inc. in 2005 as one of the early employees of the mapping group. He spent 15 years working on various projects at Google including leading Google's GIS teams in India. He started his company Spatial Thoughts in 2019 and now offers a wide range of training programs to address the learning needs of geospatial professionals.
 
