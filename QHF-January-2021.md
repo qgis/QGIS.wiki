@@ -25,7 +25,7 @@ No | Name | Time | Coordinator | Language
 
 **Duration:** 1 hour 30 min
 
-**Venue:** [Livestream link coming soon] YouTube Live Stream
+**Venue:** https://youtu.be/fL7udaJQEm8 YouTube Live Stream
 
 **Presenter:** Ujaval Gandhi
 
@@ -35,16 +35,17 @@ We are going to deep dive into Network Analysis with QGIS!
 
 This session will go through built-in tools and plugins in QGIS to do a variety of network analysis tasks. We will cover the following applications and solve them using QGIS and open data
 1. Locating the nearest health facility for a large number of addresses
-2. Determining the service area of a public transit system 
-3. Location-allocation analysis to optimize the location of a new waste management facility.
+2. Choosing the optimal location of a new waste management facility
+3. Determining the service area of a public transit system 
 
 The session is suitable for beginners and we will cover network analysis from the very basics. The structure of the session is as follows
 
 * Introduction to networks, graphs, and routing algorithms
-* Building a network graph from street networks and finding the shortest path between 2 points
-* Network analysis with your own data.
-* Break
-* Network analysis with OpenStreetMap data.
+* Building a network from a street network dataset
+* Routing between 2 points - shortest and fastest path
+* Routing between n:m points - distance matrix
+* Location-Allocation Analysis
+* Service Area Analysis
 * Q & A
 
 
