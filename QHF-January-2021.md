@@ -133,7 +133,7 @@ Another chance to ask us your questions relating to using QGIS! If you want to a
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/j2eFB856FF0 YouTube Live Stream
+**Venue:** https://youtu.be/VDnJ_ho7yn8  YouTube Live Stream
 
 **Presenter:** Hannah Dormido
 
