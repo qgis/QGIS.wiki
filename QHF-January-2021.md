@@ -98,7 +98,7 @@ Martin, Saber and Nyall are going to walk us through the cool new Point Cloud fe
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/Zpw4XfiB47E YouTube Live Stream
+**Venue:** https://youtu.be/FYoEP7Sodnw  YouTube Live Stream
 
 **Presenter:** Jorge Gustavo
 
