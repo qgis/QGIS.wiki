@@ -142,8 +142,18 @@ Another chance to ask us your questions relating to using QGIS! If you want to a
 Hannah will share how she uses QGIS for work and for her hand-drawn maps. She’ll show us her map-making process, maps made with QGIS, and the hand-drawn maps (which started their lives as QGIS maps).
 
 
+# Adding more events
 
-# About QGIS Open Day Promotion Materials
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+
+We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The QGIS Open Day is also an ideal time to hold virtual country user group meet ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
+
+
+# QGIS Open Day Promotion Materials
+
+You can spread the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
+
+**About QGIS Open Day**
 
 Dear QGIS Users
 
@@ -151,27 +161,24 @@ On Friday, 29 January 2021 we will be holding our monthly QGIS Open Day! What is
 
 **Programme**
 
-No 	Name 	                        Time 	        Coordinator
-1 	QGIS Dashboards - Next Level 	10h00 UTC 	Tim Sutton, Luis Eduardo
-2 	QGIS Point Clouds 	        11h15 UTC 	Tim Sutton, Martin Dobias, Saber Razmjooei, Nyall Dawson
-3 	QGIS Ask Me Anything 	        14h00 UTC 	Tim Sutton and various experts (panel volunteers please contact me)
-
-See "where to watch" below for the link to the wiki page with session times etc., additional sessions on the day may be announced there.
-
-**Adding more events**
-
-You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
-
-I would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on the wiki page (see link below). The QGIS Open Day is also an ideal time to hold virtual country user group meet ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
-
-
+* Network Analysis with QGIS
+* QGIS Dashboards - Next Level
+* QGIS Point Clouds
+* Making Point Clouds with ODM
+* QGIS Ask Me Anything
+* #MadewithQGIS: Using QGIS for Work and Art
 
 **Where to watch**
 
-Please see the event wiki page at https://github.com/qgis/QGIS/wiki/QHF-January-2021 for all the details of times and links for watching.
+Please see the event wiki page at https://github.com/qgis/QGIS/wiki/QHF-January-2021 for all the details of times and links for participation.
 
 
-**Code of Conduct**
+# Recordings
+
+Many of the events may be recorded and made available to users who couldn't make the live events. Be sure to check back here for updates!
+
+
+# Code of Conduct
 
 Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
 
