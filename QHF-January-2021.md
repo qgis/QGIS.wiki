@@ -1,3 +1,5 @@
+# QGIS Open Day
+
 If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with proposed time and agenda.
 
 To keep up to date with QGIS Open Day events, please join the [telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ).
