@@ -177,7 +177,13 @@ Please see the event wiki page at https://github.com/qgis/QGIS/wiki/QHF-January-
 
 # Recordings
 
-Many of the events may be recorded and made available to users who couldn't make the live events. Be sure to check back here for updates!
+Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catchup viewing. Be sure to check back here for updates!
+
+* QGIS Network Analysis: https://youtu.be/fL7udaJQEm8
+* QGIS Dashboards Revisited: https://youtu.be/94CReK4BgoE
+* Making Point Clouds with OpenDroneMap: https://youtu.be/Zpw4XfiB47E
+* QGIS AMA (Ask Me Anything): ttps://youtu.be/j2eFB856FF0
+* #MadewithQGIS: Using QGIS for Work and Art: https://youtu.be/VDnJ_ho7yn8
 
 
 # Code of Conduct
