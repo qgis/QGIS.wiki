@@ -36,6 +36,8 @@ No | Name | Time | Coordinator | Language
 
 We are going to deep dive into Network Analysis with QGIS!
 
+[Presentation Slide Deck](http://bit.ly/network-analysis-intro) contains links to step-by-step instructions and links to datasets.
+
 This session will go through built-in tools and plugins in QGIS to do a variety of network analysis tasks. We will cover the following applications and solve them using QGIS and open data
 1. Locating the nearest health facility for a large number of addresses
 2. Choosing the optimal location of a new waste management facility
