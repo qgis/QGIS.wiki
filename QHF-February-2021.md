@@ -1,0 +1,80 @@
+# QGIS Open Day
+
+If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with proposed time and agenda.
+
+To keep up to date with QGIS Open Day events, please join the [telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ).
+
+# Programme overview:
+
+Virtual events will be taking place in an interactive [Jitsi Room](https://meet.jit.si/QHackFriday) for those that wish to set up video conferencing meetings, in the telegram chat room, and with many events also being live streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+
+<!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
+
+
+**QGISOpenDay 26th February 2021**
+
+No | Name | Time | Coordinator | Language
+---|------|------|------------|-------
+1 | Sample event title | [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=1&day=29&hour=08&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Presenter Name, Host Name | English
+
+# Presentations
+
+## Sample event title
+
+**Time:** 26 February 2021 [08h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+
+**Duration:** 1 hour 30 min
+
+**Venue:** <URL> <Live Stream/ Jitsi Room>
+
+**Presenter:** Presenter Name
+
+**Host:** Host Name
+
+<Event description>
+
+# Adding more events
+
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+
+We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The QGIS Open Day is also an ideal time to hold virtual country user group meet ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
+
+
+# QGIS Open Day Promotion Materials
+
+You can spread the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
+
+**About QGIS Open Day**
+
+Dear QGIS Users
+
+On Friday, 29 January 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on a principle of self-organisation and community participation.
+
+**Programme**
+
+* Event Name
+
+**Where to watch**
+
+Please see the event wiki page at https://github.com/qgis/QGIS/wiki/QHF-February-2021 for all the details of times and links for participation.
+
+
+# Recordings
+
+Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catchup viewing. Be sure to check back here for updates!
+
+* Event: <URL>
+
+
+# Code of Conduct
+
+Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
+
+    https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html
+    https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html
+
+
+Please contact me (Tim Sutton) by email (tim@kartoza.com) or via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @timlinux_pt) if you have any queries or need help setting up events.
+
+
+We look forward to seeing you there!
