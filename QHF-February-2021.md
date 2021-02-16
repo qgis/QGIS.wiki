@@ -67,7 +67,7 @@ On Friday, 26 February 2021 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 
-* QGIS PLUGGED IN (the Open day for young mappers and newcomers)
+* QGIS PLUGGED IN (the open day for young mappers and newcomers )
 
 **Where to watch**
 
