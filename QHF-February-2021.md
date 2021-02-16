@@ -15,7 +15,7 @@ Virtual events will be taking place in an interactive [Jitsi Room](https://meet.
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
-1 | From QGIS newcomer to QGIS documented | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Rosa Aguilar, Kartoza interns | English
+1 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Rosa Aguilar, Kartoza interns | English
 2 | QGIS for dummies, our experience as Kartoza Interns | [TBD](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Kartoza interns, Kartoza interns | English
 
 # Presentations
