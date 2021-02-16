@@ -15,22 +15,22 @@ Virtual events will be taking place in an interactive [Jitsi Room](https://meet.
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
-1 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Rosa Aguilar, Kartoza interns | English
-2 | QGIS for dummies, our experience as Kartoza Interns | [TBD](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Kartoza interns, Kartoza interns | English
+1 | QGIS for dummies, our experience as Kartoza Interns | [TBD](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Kartoza interns, Kartoza interns | English
+2 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Rosa Aguilar, Kartoza interns | English
 
 # Presentations
 
-## Sample event title
+## QGIS for dummies, our experiences as Kartoza Interns
 
-**Time:** 26 February 2021 [08h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [TBD](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
 
-**Duration:** 1 hour 30 min
+**Duration:** 1 hour
 
 **Venue:** <URL> <Live Stream/ Jitsi Room>
 
-**Presenter:** Presenter Name
+**Presenter:** Kartoza interns
 
-**Host:** Host Name
+**Host:** Kartoza interns
 
 <Event description>
 
