@@ -6,7 +6,7 @@ To keep up to date with QGIS Open Day events, please join the [telegram channel]
 
 # Programme overview:
 
-Virtual events will be taking place in an interactive [Jitsi Room](https://meet.jit.si/QHackFriday) for those that wish to set up video conferencing meetings, in the telegram chat room, and with many events also being live streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+Virtual events will be taking place in an interactive [Jitsi Room](https://meet.jit.si/QHackFriday) for those that wish to set up video conferencing meetings, in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
@@ -17,7 +17,7 @@ No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
 1 | QGIS for dummies, our experience as Kartoza Interns | [TBD](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Kartoza interns, Kartoza interns | English
 2 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=QGISOpenDay-NetworkANalysis) | Rosa Aguilar, Kartoza interns | English
-
+3 | Open Education for QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis) | Hans van der Kwast, Kartoza interns | English
 # Presentations
 
 ## QGIS for dummies, our experiences as Kartoza Interns
@@ -48,6 +48,19 @@ No | Name | Time | Coordinator | Language
 
 <Event description>
 
+## Open Education for QGIS
+
+**Time:** 26 February 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+
+**Duration:** 1 hour
+
+**Venue:** <URL> <Live Stream/ Jitsi Room>
+
+**Presenter:** Hans van der Kwast
+
+**Host:** Kartoza interns
+
+<Event description>
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
