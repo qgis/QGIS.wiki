@@ -25,9 +25,9 @@ No | Name | Time | Coordinator | Language
 
 No | Name | Role | Contact
 ---|------|------|-------
-1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @Amz 
+1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> 
 2 | Zinzi and Christopher | Publishing platform and workflows | link
-3 | Nicholas | Event promotion - via mailing lists | Contact Nicholas via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @Nicholas 
+3 | Nicholas | Event promotion - via mailing lists | Contact Nicholas via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Nicholas</ins>
 4 | Seabilwe | Social Media |link
 
 
@@ -146,7 +146,7 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
 
-Please contact me (Zinziswa Xakayi) by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @zinzixakayi if you have any queries or need help setting up events.
+Please contact me, <ins>Zinziswa Xakayi</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
 
 
 We look forward to seeing you there!
