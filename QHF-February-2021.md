@@ -64,6 +64,21 @@ No | Name | Time | Coordinator | Language
 **Host:** Kartoza interns
 
 <Event description>
+
+## Working with Vector Tile in QGIS
+
+**Time:** 26 February 2021 [11Hoo UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis)
+
+**Duration:** 1 hour
+
+**Venue:** <URL> <Live Stream/ Jitsi Room>
+
+**Presenter:** Azile Mdleleni
+
+**Host:** Kartoza interns
+
+
+<Event description>
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
