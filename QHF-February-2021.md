@@ -67,7 +67,7 @@ No | Name | Time | Coordinator | Language
 
 ## Working with Vector Tile in QGIS
 
-**Time:** 26 February 2021 [11Hoo UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis)
+**Time:** 26 February 2021 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis)
 
 **Duration:** 1 hour
 
