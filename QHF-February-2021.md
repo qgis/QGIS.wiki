@@ -27,7 +27,7 @@ No | Name | Role | Contact
 ---|------|------|-------
 1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @Amz 
 2 | Zinzi and Christopher | Publishing platform and workflows | link
-3 | Nicholas | Event promotion - via mailing lists | link
+3 | Nicholas | Event promotion - via mailing lists | Contact Nicholas via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @Nicholas 
 4 | Seabilwe | Social Media |link
 
 
