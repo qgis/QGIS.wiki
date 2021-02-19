@@ -91,7 +91,19 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 <Event description>
 
+## From Hackathon to QGIS Plugin
 
+**Time:** 26 February 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+
+**Duration:** 1 hour
+
+**Venue:** <URL> <Live Stream>
+
+**Presenter:** Natalia Cárdenas Niño
+
+**Host:** Kartoza interns
+
+<Event description>
 
 # Adding more events
 
