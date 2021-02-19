@@ -23,12 +23,12 @@ No | Name | Time | Coordinator | Language
 
 # Organisers
 
-No | Name | Role | 
+No | Name | Role | Contact
 ---|------|------|-------
-1 | Riley and Amy | Session planning and speaker coordination
-2 | Zinzi and Christopher | Publishing platform and workflows
-3 | Nicholas | Event promotion - via mailing lists
-4 | Seabilwe | Social Media
+1 | Riley and Amy | Session planning and speaker coordination | link
+2 | Zinzi and Christopher | Publishing platform and workflows | link
+3 | Nicholas | Event promotion - via mailing lists | link
+4 | Seabilwe | Social Media |link
 
 
 
