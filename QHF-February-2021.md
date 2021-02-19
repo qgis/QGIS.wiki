@@ -68,7 +68,7 @@ No | Name | Role | Contact
 
 **Duration:** 1 hour
 
-**Venue:** <URL> <Live Stream/ Jitsi Room>
+**Venue:** <URL> <Live Stream>
 
 **Presenter:** Hans van der Kwast
 
