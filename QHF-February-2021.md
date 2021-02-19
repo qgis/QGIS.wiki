@@ -2,7 +2,7 @@
 
 If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with proposed time and agenda.
 
-To keep up to date with QGIS Open Day events, please join the [telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ).
+To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
 
 # Programme overview:
 
@@ -15,17 +15,17 @@ Virtual events will be taking place on online (see links below) and in the teleg
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
-1 | QGIS for dummies, our experience as Kartoza Interns | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-QGISForDummies) | Kartoza interns, Kartoza interns | English
-2 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=FromQGISnewcomertoQGISdocumenter) | Rosa Aguilar, Kartoza interns | English
-3 | Open Education for QGIS | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation) | Hans van der Kwast, Kartoza interns | English
-4 | Working with Vector Tiles in QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-VectorTiles) | Azile Mdleleni, Kartoza interns | English
-5 | From Hackathon to QGIS Plugin | [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=FromHackathontoQGISPlugin) | Natalia Cárdenas Niño, Kartoza interns | English
+1 | QGIS for dummies, our experience as Kartoza Interns | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-QGISForDummies "click this link to find out the time in your local time zone") | Kartoza interns, Kartoza interns | English
+2 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=FromQGISnewcomertoQGISdocumenter "click this link to find out the time in your local time zone") | Rosa Aguilar, Kartoza interns | English
+3 | Open Education for QGIS | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation "click this link to find out the time in your local time zone") | Hans van der Kwast, Kartoza interns | English
+4 | Working with Vector Tiles in QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-VectorTiles "click this link to find out the time in your local time zone") | Azile Mdleleni, Kartoza interns | English
+5 | From Hackathon to QGIS Plugin | [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=FromHackathontoQGISPlugin "click this link to find out the time in your local time zone") | Natalia Cárdenas Niño, Kartoza interns | English
 
 # Organisers
 
 No | Name | Role | Contact
 ---|------|------|-------
-1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @Amz) 
+1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @Amz 
 2 | Zinzi and Christopher | Publishing platform and workflows | link
 3 | Nicholas | Event promotion - via mailing lists | link
 4 | Seabilwe | Social Media |link
@@ -34,9 +34,9 @@ No | Name | Role | Contact
 
 # Presentations
 
-## QGIS for dummies, our experiences as Kartoza Interns
+## QGIS for dummies, our experiences as Kartoza Internslick this link to find out the time in your local time zone
 
-**Time:** 26 February 2021 [TBD](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [TBD](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 1 hour
 
@@ -50,7 +50,7 @@ No | Name | Role | Contact
 
 ## From QGIS newcomer to QGIS documenter
 
-**Time:** 26 February 2021 [09h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [09h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
@@ -64,7 +64,7 @@ No | Name | Role | Contact
 
 ## Open Education for QGIS
 
-**Time:** 26 February 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation "click this link to find out the time in your local time zone").
 
 **Duration:** 1 hour
 
@@ -78,7 +78,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 ## Working with Vector Tile in QGIS
 
-**Time:** 26 February 2021 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis)
+**Time:** 26 February 2021 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis "click this link to find out the time in your local time zone")
 
 **Duration:** 1 hour
 
@@ -93,7 +93,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 ## From Hackathon to QGIS Plugin
 
-**Time:** 26 February 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=QGISOpenDay-Plugin) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=QGISOpenDay-Plugin "click this link to find out the time in your local time zone").
 
 **Duration:** 1 hour
 
@@ -128,7 +128,7 @@ On Friday, 26 February 2021 we will be holding our monthly QGIS Open Day! What i
 
 **Where to watch**
 
-Please see the event wiki page at https://github.com/qgis/QGIS/wiki/QHF-February-2021 for all the details of times and links for participation.
+Please see the event wiki page at [QHF-February-2021 Wiki](https://github.com/qgis/QGIS/wiki/QHF-February-2021) for all the details of times and links for participation.
 
 
 # Recordings
@@ -142,11 +142,11 @@ Many of the events may be recorded and made available to users who couldn't make
 
 Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
 
-    https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html
-    https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html
+- [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
+- [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
 
-Please contact me (Zinziswa Xakayi) by email (zeighxakayi@gmail.com) or via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @zinzixakayi) if you have any queries or need help setting up events.
+Please contact me (Zinziswa Xakayi) by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username @zinzixakayi if you have any queries or need help setting up events.
 
 
 We look forward to seeing you there!
