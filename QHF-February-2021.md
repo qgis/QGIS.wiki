@@ -25,7 +25,7 @@ No | Name | Time | Coordinator | Language
 
 No | Name | Role | Contact
 ---|------|------|-------
-1 | Riley and Amy | Session planning and speaker coordination | contact via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @Amz) 
+1 | Riley and Amy | Session planning and speaker coordination | Contact Amy via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @Amz) 
 2 | Zinzi and Christopher | Publishing platform and workflows | link
 3 | Nicholas | Event promotion - via mailing lists | link
 4 | Seabilwe | Social Media |link
