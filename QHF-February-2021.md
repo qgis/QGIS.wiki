@@ -74,7 +74,7 @@ Rosa Aguilar will talk about her journey from newcomer, translator, and later do
 
 **Host:** Kartoza interns
 
-Do you want to learn QGIS, but you don't know where to start? In a previous session you've already learned about the QGIS documentation. In this session we'll dive into available open educational resources (OER) for learning QGIS, such as websites and platforms with free tutorials and open courses. We'll also give an overview of useful YouTube channels worth subscribing to if you want to learn more about QGIS.
+Do you want to learn QGIS, but you don't know where to start? In a previous session, you've already learned about the QGIS documentation. In this session, we'll dive into available open educational resources (OER) for learning QGIS, such as websites and platforms with free tutorials and open courses. We'll also give an overview of useful YouTube channels worth subscribing to if you want to learn more about QGIS.
 
 ## Working with Vector Tile in QGIS
 
@@ -103,7 +103,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 **Host:** Kartoza interns
 
-<Event description>
+A panel discussion with the amazing team members that took an idea formed in a QGIS Hackathon and created a plug-in.  
 
 # Adding more events
 
