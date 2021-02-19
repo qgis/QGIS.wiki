@@ -64,7 +64,7 @@ No | Name | Role | Contact
 
 ## Open Education for QGIS
 
-**Time:** 26 February 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation) (click this link to find out the time in your local time zone).
 
 **Duration:** 1 hour
 
@@ -93,7 +93,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 ## From Hackathon to QGIS Plugin
 
-**Time:** 26 February 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedform.html) (click this link to find out the time in your local time zone).
+**Time:** 26 February 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=QGISOpenDay-Plugin) (click this link to find out the time in your local time zone).
 
 **Duration:** 1 hour
 
