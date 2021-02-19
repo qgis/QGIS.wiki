@@ -134,7 +134,7 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
     https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html
 
 
-Please contact me (Tim Sutton) by email (tim@kartoza.com) or via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @timlinux_pt) if you have any queries or need help setting up events.
+Please contact me (Zinziswa Xakayi) by email (zeighxakayi@gmail.com) or via the QGIS Open Day Telegram User Group (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ user @zinzixakayi) if you have any queries or need help setting up events.
 
 
 We look forward to seeing you there!
