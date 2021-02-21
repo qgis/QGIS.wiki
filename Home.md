@@ -85,7 +85,7 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2021**
 
-* [January 2021](https://docs.google.com/document/d/1AO8bmkcTJpWVQnU4mYKsobl26d0w5QqAYIaQb_W9_zo/edit?usp=sharing)
+* [January 2021](https://docs.google.com/document/d/1AO8bmkcTJpWVQnU4mYKsobl26d0w5QqAYIaQb_W9_zo/edit?usp=sharing) PDF:[QGIS-PSC-Meeting-05-January-2021.pdf](https://github.com/qgis/PSC/files/5867275/QGIS-PSC-Meeting-05-January-2021.pdf)
 
 **2020**
 
