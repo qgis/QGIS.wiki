@@ -121,18 +121,18 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2018**
 
-* [December 2018](https://docs.google.com/document/d/1TeVmd8W-vJ0NxKmrFybcAV4Sxci50WbNGyZhM5F4bZc/edit?usp=sharing)
-* [November 2018](https://docs.google.com/document/d/1XiIQ3Ep-ZGhbc73LA3-eQZteqJ6TfTIBqot48G2VmV0/edit?usp=sharing)
-* [October 2018](https://docs.google.com/document/d/17Lnlx5O9ExwDN5pHx7aOdq9Wl1JYln6p2KFVOcKWioo/edit?usp=sharing)
-* [September 2018](https://docs.google.com/document/d/1wcx1ioYj9kEHQKoNPO95acJPrabkZbeTaOj0GNQ4zI8/edit?usp=sharing)
-* [August 2018](https://docs.google.com/document/d/1P6-3SP_EYHlgo3kvPJQ_sXoFvF6jA91LUiJ45AY6Tfs/edit?usp=sharing)
-* [July 2018](https://docs.google.com/document/d/1ctX0Dxaiqdu8z2Dmwuv3IVQk9r4dhHnbzmfqxKMe_aw/edit?usp=sharing)
-* [June 2018](https://docs.google.com/document/d/1JqvlJRuTKj9q-JETEz6k3tpUzCaZAlrWHB9pyckF_SQ/edit?usp=sharing)
-* [May 2018](https://docs.google.com/document/d/1gdIzwOlzRhy9UHFk_u7LR24j9ZtxTYcOXbhWIgHJs-0/edit?usp=sharing)
-* [April 2018](https://docs.google.com/document/d/1YlQhHUkR0Bo9fzhJUFeHI7Prok5NiytRcFhxRaSgWS0/edit?usp=sharing)
-* [March 2018](https://docs.google.com/document/d/1eU9BV0Ij5sBkxr_oqAkZZtuJQ0BjfXBoGNkNRJ2mUf0/edit?usp=sharing)
-* [February 2018](https://docs.google.com/document/d/199eU5MnL6gNGMJXtChAq2T4_hjtknTGjpYKtYkja4xQ/edit?usp=sharing)
-* [January 2018](https://drive.google.com/open?id=1dwSy6FDq-uzV4OTpGIiLMzBu9FxiyMnpAPQjwwHyn2k)
+* [December 2018](https://docs.google.com/document/d/1TeVmd8W-vJ0NxKmrFybcAV4Sxci50WbNGyZhM5F4bZc/edit?usp=sharing) PDF: [December 2018.pdf](https://github.com/qgis/PSC/files/5866330/QGIS-PSC-Meeting-03-December-2018.pdf)
+* [November 2018](https://docs.google.com/document/d/1XiIQ3Ep-ZGhbc73LA3-eQZteqJ6TfTIBqot48G2VmV0/edit?usp=sharing) PDF: [November 2018.pdf](https://github.com/qgis/PSC/files/5866343/QGIS-PSC-Meeting-05-November-2018.pdf)
+* [October 2018](https://docs.google.com/document/d/17Lnlx5O9ExwDN5pHx7aOdq9Wl1JYln6p2KFVOcKWioo/edit?usp=sharing) PDF: [October 2018.pdf](https://github.com/qgis/PSC/files/5866361/QGIS-PSC-Meeting-01-October-2018.pdf)
+* [September 2018](https://docs.google.com/document/d/1wcx1ioYj9kEHQKoNPO95acJPrabkZbeTaOj0GNQ4zI8/edit?usp=sharing) PDF: [September 2018.pdf](https://github.com/qgis/PSC/files/5866365/QGIS-PSC-Meeting-10-September-2018.pdf)
+* [August 2018](https://docs.google.com/document/d/1P6-3SP_EYHlgo3kvPJQ_sXoFvF6jA91LUiJ45AY6Tfs/edit?usp=sharing) PDF: [August 2018.pdf](https://github.com/qgis/PSC/files/5866372/QGIS-PSC-Meeting-06-August-2018.pdf)
+* [July 2018](https://docs.google.com/document/d/1ctX0Dxaiqdu8z2Dmwuv3IVQk9r4dhHnbzmfqxKMe_aw/edit?usp=sharing) PDF: [July 2018.pdf](https://github.com/qgis/PSC/files/5866380/QGIS-PSC-Meeting-02-July-2018.pdf)
+* [June 2018](https://docs.google.com/document/d/1JqvlJRuTKj9q-JETEz6k3tpUzCaZAlrWHB9pyckF_SQ/edit?usp=sharing) PDF: [June 2018.pdf](https://github.com/qgis/PSC/files/5866388/QGIS-PSC-Meeting-06-June-2018.pdf)
+* [May 2018](https://docs.google.com/document/d/1gdIzwOlzRhy9UHFk_u7LR24j9ZtxTYcOXbhWIgHJs-0/edit?usp=sharing) PDF: [May 2018.pdf](https://github.com/qgis/PSC/files/5866406/QGIS-PSC-Meeting-05-May-2018.pdf)
+* [April 2018](https://docs.google.com/document/d/1YlQhHUkR0Bo9fzhJUFeHI7Prok5NiytRcFhxRaSgWS0/edit?usp=sharing) PDF: [April 2018.pdf](https://github.com/qgis/PSC/files/5866413/QGIS-PSC-Meeting-April-2018.pdf)
+* [March 2018](https://docs.google.com/document/d/1eU9BV0Ij5sBkxr_oqAkZZtuJQ0BjfXBoGNkNRJ2mUf0/edit?usp=sharing) PDF: [March 2018.pdf](https://github.com/qgis/PSC/files/5866419/QGIS-PSC-Meeting-March-2018.pdf)
+* [February 2018](https://docs.google.com/document/d/199eU5MnL6gNGMJXtChAq2T4_hjtknTGjpYKtYkja4xQ/edit?usp=sharing) PDF: [February 2018.pdf](https://github.com/qgis/PSC/files/5866427/QGIS-PSC-Meeting-02-February-2018.pdf)
+* [January 2018](https://drive.google.com/open?id=1dwSy6FDq-uzV4OTpGIiLMzBu9FxiyMnpAPQjwwHyn2k) PDF: [January 2018.pdf](https://github.com/qgis/PSC/files/5866437/QGIS-PSC-Meeting-01-January-2018.pdf)
 
 **2017**
 
