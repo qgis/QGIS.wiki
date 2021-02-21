@@ -85,24 +85,24 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2021**
 
-* [January 2021](https://docs.google.com/document/d/1AO8bmkcTJpWVQnU4mYKsobl26d0w5QqAYIaQb_W9_zo/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-05-January-2021.pdf](https://github.com/qgis/PSC/files/5867275/QGIS-PSC-Meeting-05-January-2021.pdf)
+* [January 2021](https://docs.google.com/document/d/1AO8bmkcTJpWVQnU4mYKsobl26d0w5QqAYIaQb_W9_zo/edit?usp=sharing) PDF: [January-2021.pdf](https://github.com/qgis/PSC/files/5867275/QGIS-PSC-Meeting-05-January-2021.pdf)
 
 **2020**
 
-* [December 2020](https://docs.google.com/document/d/1me5Mq0bdrkBY2eGA0dKCcquBTvLXN60x-YuIZTc7O1k/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-08-December-2020.pdf](https://github.com/qgis/PSC/files/5867078/QGIS-PSC-Meeting-08-December-2020.pdf)
-* [November 2020](https://docs.google.com/document/d/1593CZz8cyRkoZ_a5g8Pn_HRacNFEjwOGnK6fVR4GtJU/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-03-November-2020.pdf](https://github.com/qgis/PSC/files/5867089/QGIS-PSC-Meeting-03-November-2020.pdf)
-* [October 2020](https://docs.google.com/document/d/18IZ5yOwQma1WRh8FREb5vWaIUGuYwJ0Thqa7hK-pATA/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-06-October-2020.pdf](https://github.com/qgis/PSC/files/5867169/QGIS-PSC-Meeting-06-October-2020.pdf)
-* [September 2020](https://docs.google.com/document/d/1Im-Z83byy1Wz93yd_v91TtkMxhMnsaHUkXwXXDpP924/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-01-September-2020.pdf](https://github.com/qgis/PSC/files/5867171/QGIS-PSC-Meeting-01-September-2020.pdf)
-* [August 2020](https://docs.google.com/document/d/15ayCexymb8WRZdGbQCkIFkYs06UyPO05tbd6za7VPNY/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-04-August-2020.pdf](https://github.com/qgis/PSC/files/5867179/QGIS-PSC-Meeting-04-August-2020.pdf)
-* [July 2020](https://docs.google.com/document/d/1sXZ8KVPcsOQ5GIywRzki2o3uNlECAImgMlT9XJdslSs/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-07-July-2020.pdf](https://github.com/qgis/PSC/files/5867188/QGIS-PSC-Meeting-07-July-2020.pdf)
-* [June 2020](https://docs.google.com/document/d/1nQYoDpPcNUTvqWFMii-G14OS6L7zy9E0pvp_5ILHhQ8/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-02-June-2020.pdf](https://github.com/qgis/PSC/files/5867196/QGIS-PSC-Meeting-02-June-2020.pdf)
-* [May 2020 part 2](https://docs.google.com/document/d/1W6v-1o9yrK2Ac4zvOJAgP35IYVwp1exxfe5VayXi8wA/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-12-May-2020 part 2.pdf](https://github.com/qgis/PSC/files/5867231/QGIS-PSC-Meeting-12-May-2020.part.2.pdf)
-* [May 2020](https://docs.google.com/document/d/1wgV7oXBJz3zb4eat1532hsb3D38XY87sM9KkkR79tZU/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-5-May-2020.pdf](https://github.com/qgis/PSC/files/5867215/QGIS-PSC-Meeting-5-May-2020.pdf)
-* [April 2020](https://docs.google.com/document/d/1tUbsKOTmj8IJRctlKsx4cktr3_9A52oTRf9DdpydlMg/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-7-April-2020.pdf](https://github.com/qgis/PSC/files/5867221/QGIS-PSC-Meeting-7-April-2020.pdf)
-* [March 2020 part 2](https://docs.google.com/document/d/1jINPb0dQuW2Jqazuux2a_87PjEaO8OSgc8zGb5zCGGE/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-17-March-2020 part 2.pdf](https://github.com/qgis/PSC/files/5867226/QGIS-PSC-Meeting-17-March-2020.part.2.pdf)
-* [March 2020](https://docs.google.com/document/d/1DtjeRUoq9AMu6urKKuGEuCGc94rKn-y2LK5xMkMgfr4/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-3-March-2020.pdf](https://github.com/qgis/PSC/files/5867249/QGIS-PSC-Meeting-3-March-2020.pdf)
-* [February 2020](https://docs.google.com/document/d/12c9nfVm3hdNx-DQNP8_jq66anpNX8uAW-YIxCtqxJsY/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-4-February-2020.pdf](https://github.com/qgis/PSC/files/5867254/QGIS-PSC-Meeting-4-February-2020.pdf)
-* [January 2020](https://docs.google.com/document/d/1Mvto14JCKmPGk4rouL5bmFykxeBzy86k8WS1FQmyndw/edit?usp=sharing) PDF: [QGIS-PSC-Meeting-7-January-2020.pdf](https://github.com/qgis/PSC/files/5867256/QGIS-PSC-Meeting-7-January-2020.pdf)
+* [December 2020](https://docs.google.com/document/d/1me5Mq0bdrkBY2eGA0dKCcquBTvLXN60x-YuIZTc7O1k/edit?usp=sharing) PDF: [December-2020.pdf](https://github.com/qgis/PSC/files/5867078/QGIS-PSC-Meeting-08-December-2020.pdf)
+* [November 2020](https://docs.google.com/document/d/1593CZz8cyRkoZ_a5g8Pn_HRacNFEjwOGnK6fVR4GtJU/edit?usp=sharing) PDF: [November-2020.pdf](https://github.com/qgis/PSC/files/5867089/QGIS-PSC-Meeting-03-November-2020.pdf)
+* [October 2020](https://docs.google.com/document/d/18IZ5yOwQma1WRh8FREb5vWaIUGuYwJ0Thqa7hK-pATA/edit?usp=sharing) PDF: [October-2020.pdf](https://github.com/qgis/PSC/files/5867169/QGIS-PSC-Meeting-06-October-2020.pdf)
+* [September 2020](https://docs.google.com/document/d/1Im-Z83byy1Wz93yd_v91TtkMxhMnsaHUkXwXXDpP924/edit?usp=sharing) PDF: [September-2020.pdf](https://github.com/qgis/PSC/files/5867171/QGIS-PSC-Meeting-01-September-2020.pdf)
+* [August 2020](https://docs.google.com/document/d/15ayCexymb8WRZdGbQCkIFkYs06UyPO05tbd6za7VPNY/edit?usp=sharing) PDF: [August-2020.pdf](https://github.com/qgis/PSC/files/5867179/QGIS-PSC-Meeting-04-August-2020.pdf)
+* [July 2020](https://docs.google.com/document/d/1sXZ8KVPcsOQ5GIywRzki2o3uNlECAImgMlT9XJdslSs/edit?usp=sharing) PDF: [July-2020.pdf](https://github.com/qgis/PSC/files/5867188/QGIS-PSC-Meeting-07-July-2020.pdf)
+* [June 2020](https://docs.google.com/document/d/1nQYoDpPcNUTvqWFMii-G14OS6L7zy9E0pvp_5ILHhQ8/edit?usp=sharing) PDF: [June-2020.pdf](https://github.com/qgis/PSC/files/5867196/QGIS-PSC-Meeting-02-June-2020.pdf)
+* [May 2020 part 2](https://docs.google.com/document/d/1W6v-1o9yrK2Ac4zvOJAgP35IYVwp1exxfe5VayXi8wA/edit?usp=sharing) PDF: [May-2020 part 2.pdf](https://github.com/qgis/PSC/files/5867231/QGIS-PSC-Meeting-12-May-2020.part.2.pdf)
+* [May 2020](https://docs.google.com/document/d/1wgV7oXBJz3zb4eat1532hsb3D38XY87sM9KkkR79tZU/edit?usp=sharing) PDF: [May-2020.pdf](https://github.com/qgis/PSC/files/5867215/QGIS-PSC-Meeting-5-May-2020.pdf)
+* [April 2020](https://docs.google.com/document/d/1tUbsKOTmj8IJRctlKsx4cktr3_9A52oTRf9DdpydlMg/edit?usp=sharing) PDF: [April-2020.pdf](https://github.com/qgis/PSC/files/5867221/QGIS-PSC-Meeting-7-April-2020.pdf)
+* [March 2020 part 2](https://docs.google.com/document/d/1jINPb0dQuW2Jqazuux2a_87PjEaO8OSgc8zGb5zCGGE/edit?usp=sharing) PDF: [March-2020 part 2.pdf](https://github.com/qgis/PSC/files/5867226/QGIS-PSC-Meeting-17-March-2020.part.2.pdf)
+* [March 2020](https://docs.google.com/document/d/1DtjeRUoq9AMu6urKKuGEuCGc94rKn-y2LK5xMkMgfr4/edit?usp=sharing) PDF: [March-2020.pdf](https://github.com/qgis/PSC/files/5867249/QGIS-PSC-Meeting-3-March-2020.pdf)
+* [February 2020](https://docs.google.com/document/d/12c9nfVm3hdNx-DQNP8_jq66anpNX8uAW-YIxCtqxJsY/edit?usp=sharing) PDF: [February-2020.pdf](https://github.com/qgis/PSC/files/5867254/QGIS-PSC-Meeting-4-February-2020.pdf)
+* [January 2020](https://docs.google.com/document/d/1Mvto14JCKmPGk4rouL5bmFykxeBzy86k8WS1FQmyndw/edit?usp=sharing) PDF: [January-2020.pdf](https://github.com/qgis/PSC/files/5867256/QGIS-PSC-Meeting-7-January-2020.pdf)
 
 **2019**
 
