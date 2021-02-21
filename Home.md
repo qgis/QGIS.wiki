@@ -136,18 +136,18 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2017**
 
-* [December 2017](https://docs.google.com/document/d/17y78TQUwnml-VVskW1Mg7hvgssmN_6STMZBAuFqY4y0/edit?usp=sharing)
-* [November 2017](https://docs.google.com/document/d/1bUCDUBywqVgu6EqfBwIVoD_HgH7T1LogcFmyHiw1LiI/edit?usp=sharing)
-* [October 2017](https://docs.google.com/document/d/11mLpmyr9mueDv1NgsDLCrD68I9_3WU26pZoCNYUiTbw/edit?usp=sharing)
-* [September 2017](https://docs.google.com/document/d/1c6WHXQUpx_lgU1g1bGjRekTJHMlJeeC3WW7GLMFKSiA/edit?usp=sharing)
-* [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing)
-* [July 2017](https://docs.google.com/document/d/1KF6-FhfIBf8H8NBOJYAfeCg2xBJn17Y1LcpHidhXFC4/edit?usp=sharing)
-* [June 2017](https://docs.google.com/document/d/1s4mTD532sXNDh71mv6y0BQQLwyWKJR-EHO2oLHLY8zw/edit?usp=sharing)
-* [May 2017](https://docs.google.com/document/d/1ue2qhejZIQc-51cLG0k8MHgWP8xW7AeelxfhJZb_zNU/edit?usp=sharing)
-* [April 2017](https://docs.google.com/document/d/1rmzpn5WqNMr48drpPMh-NWtjKXnTgdrrMU36UVt2C5w/edit?usp=sharing)
-* [March 2017](https://docs.google.com/document/d/17rQ1bmnJaTCHxWIumphgiZ0jdBDw-0UBlgRG_rxCe8k/edit?usp=sharing)
-* [February 2017](https://docs.google.com/document/d/1J-4smr-o_xQUoOUvLI1O-ge3sBczElthGwvSZiKU5ZY/edit?usp=sharing)
-* [January 2017](https://docs.google.com/document/d/1OXlR0QBWQRAUYX0g7s72jZ_9hSU_S33FYoN1Iy3-wwE/edit?usp=sharing)
+* [December 2017](https://docs.google.com/document/d/17y78TQUwnml-VVskW1Mg7hvgssmN_6STMZBAuFqY4y0/edit?usp=sharing) PDF:
+* [November 2017](https://docs.google.com/document/d/1bUCDUBywqVgu6EqfBwIVoD_HgH7T1LogcFmyHiw1LiI/edit?usp=sharing) PDF:
+* [October 2017](https://docs.google.com/document/d/11mLpmyr9mueDv1NgsDLCrD68I9_3WU26pZoCNYUiTbw/edit?usp=sharing) PDF:
+* [September 2017](https://docs.google.com/document/d/1c6WHXQUpx_lgU1g1bGjRekTJHMlJeeC3WW7GLMFKSiA/edit?usp=sharing) PDF:
+* [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing) PDF:
+* [July 2017](https://docs.google.com/document/d/1KF6-FhfIBf8H8NBOJYAfeCg2xBJn17Y1LcpHidhXFC4/edit?usp=sharing) PDF:
+* [June 2017](https://docs.google.com/document/d/1s4mTD532sXNDh71mv6y0BQQLwyWKJR-EHO2oLHLY8zw/edit?usp=sharing) PDF:
+* [May 2017](https://docs.google.com/document/d/1ue2qhejZIQc-51cLG0k8MHgWP8xW7AeelxfhJZb_zNU/edit?usp=sharing) PDF:
+* [April 2017](https://docs.google.com/document/d/1rmzpn5WqNMr48drpPMh-NWtjKXnTgdrrMU36UVt2C5w/edit?usp=sharing) PDF:
+* [March 2017](https://docs.google.com/document/d/17rQ1bmnJaTCHxWIumphgiZ0jdBDw-0UBlgRG_rxCe8k/edit?usp=sharing) PDF:
+* [February 2017](https://docs.google.com/document/d/1J-4smr-o_xQUoOUvLI1O-ge3sBczElthGwvSZiKU5ZY/edit?usp=sharing) PDF:
+* [January 2017](https://docs.google.com/document/d/1OXlR0QBWQRAUYX0g7s72jZ_9hSU_S33FYoN1Iy3-wwE/edit?usp=sharing) PDF:
 
 **2016**
 
