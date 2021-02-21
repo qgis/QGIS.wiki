@@ -106,18 +106,18 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2019**
 
-* [December 2019](https://docs.google.com/document/d/1mUH4Paoy7-_0lnRPATidlQ_QlmsL7U0gfI5GwLvyhnM/edit?usp=sharing)
-* [November 2019](https://docs.google.com/document/d/1fsSHA1N0KK7enNpXRW3FJ26qa0SY0RHRoOj8_XSMHV8/edit?usp=sharing)
-* [October 2019](https://docs.google.com/document/d/1qeXinguVrNTuRucdqm86Fcunks3UHpEtRi-rO73Dc7o/edit?usp=sharing)
-* [September 2019](https://docs.google.com/document/d/1fecwgBHJ1VOGMpyf5QclIxmLJklvsc5a7Do_qKaWIos/edit?usp=sharing)
-* [August 2019](https://docs.google.com/document/d/1WY2S9IcIwYNUT_kzTrtYbe9ydR4hD35MEvZ75CT7Yg8/edit?usp=sharing)
-* [July 2019](https://docs.google.com/document/d/1gvJVA6FzZhak2W449SdhXVYRXCIv4a2XRjr6MPCdUvw/edit?usp=sharing)
-* [June 2019](https://docs.google.com/document/d/1pUGN5FfUQladPRH2OLPGDjTE6UVtlAvVqZcKn7xIgtM/edit?usp=sharing)
-* [May 2019](https://docs.google.com/document/d/1p5bZ5UCClw9gNX-ecbItIpu4Kk_PRDgU7xUvmlpeiU4/edit?usp=sharing)
-* [April 2019](https://docs.google.com/document/d/10oZxr18jvMcnwSlJZQz1wnTU-5lsKGQrYatDQIjU9XE/edit?usp=sharing)
-* [March 2019](https://docs.google.com/document/d/11rjKqsg4-JqmoGKS8vf_Rb3z3287KkEU4w_C2mwyihQ/edit?usp=sharing)
-* [February 2019](https://docs.google.com/document/d/1whnCeVwlWH9vtgDXOrSCrDt-7U4Tx9brVLP-PYCuBXg/edit?usp=sharing)
-* [January 2019](https://docs.google.com/document/d/1EghTqv5XtNkSUXPAsTPg7RTRcY_bq_8cmIuHZzMwXIQ/edit?usp=sharing)
+* [December 2019](https://docs.google.com/document/d/1mUH4Paoy7-_0lnRPATidlQ_QlmsL7U0gfI5GwLvyhnM/edit?usp=sharing) PDF: [December 2019.pdf](https://github.com/qgis/PSC/files/5866707/QGIS-PSC-Meeting-3-December-2019.pdf)
+* [November 2019](https://docs.google.com/document/d/1fsSHA1N0KK7enNpXRW3FJ26qa0SY0RHRoOj8_XSMHV8/edit?usp=sharing) PDF:[November 2019.pdf](https://github.com/qgis/PSC/files/5866721/QGIS-PSC-Meeting-19-November-2019.pdf)
+* [October 2019](https://docs.google.com/document/d/1qeXinguVrNTuRucdqm86Fcunks3UHpEtRi-rO73Dc7o/edit?usp=sharing) PDF: [October 2019.pdf](https://github.com/qgis/PSC/files/5866733/QGIS-PSC-Meeting-14-October-2019.pdf)
+* [September 2019](https://docs.google.com/document/d/1fecwgBHJ1VOGMpyf5QclIxmLJklvsc5a7Do_qKaWIos/edit?usp=sharing) 
+* [August 2019](https://docs.google.com/document/d/1WY2S9IcIwYNUT_kzTrtYbe9ydR4hD35MEvZ75CT7Yg8/edit?usp=sharing) PDF: [August 2019.pdf](https://github.com/qgis/PSC/files/5866743/QGIS-PSC-Meeting-26-August-2019.pdf)
+* [July 2019](https://docs.google.com/document/d/1gvJVA6FzZhak2W449SdhXVYRXCIv4a2XRjr6MPCdUvw/edit?usp=sharing) PDF: [July 2019.pdf](https://github.com/qgis/PSC/files/5866775/QGIS-PSC-Meeting-29-July-2019.pdf)
+* [June 2019](https://docs.google.com/document/d/1pUGN5FfUQladPRH2OLPGDjTE6UVtlAvVqZcKn7xIgtM/edit?usp=sharing) PDF: [June 2019.pdf](https://github.com/qgis/PSC/files/5866793/QGIS-PSC-Meeting-10-June-2019.pdf)
+* [May 2019](https://docs.google.com/document/d/1p5bZ5UCClw9gNX-ecbItIpu4Kk_PRDgU7xUvmlpeiU4/edit?usp=sharing) PDF: [May 2019.pdf](https://github.com/qgis/PSC/files/5866801/QGIS-PSC-Meeting-06-May-2019.pdf)
+* [April 2019](https://docs.google.com/document/d/10oZxr18jvMcnwSlJZQz1wnTU-5lsKGQrYatDQIjU9XE/edit?usp=sharing) PDF: [April 2019.pdf](https://github.com/qgis/PSC/files/5866819/QGIS-PSC-Meeting-08-April-2019.pdf)
+* [March 2019](https://docs.google.com/document/d/11rjKqsg4-JqmoGKS8vf_Rb3z3287KkEU4w_C2mwyihQ/edit?usp=sharing) PDF: [March 2019.pdf](https://github.com/qgis/PSC/files/5866839/QGIS-PSC-Meeting-08-March-2019.pdf)
+* [February 2019](https://docs.google.com/document/d/1whnCeVwlWH9vtgDXOrSCrDt-7U4Tx9brVLP-PYCuBXg/edit?usp=sharing) PDF: [February 2019.pdf](https://github.com/qgis/PSC/files/5866929/QGIS-PSC-Meeting-04-February-2019.pdf)
+* [January 2019](https://docs.google.com/document/d/1EghTqv5XtNkSUXPAsTPg7RTRcY_bq_8cmIuHZzMwXIQ/edit?usp=sharing) PDF: [January 2019.pdf](https://github.com/qgis/PSC/files/5866941/QGIS-PSC-Meeting-07-January-2019.pdf)
 
 **2018**
 
