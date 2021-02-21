@@ -154,8 +154,7 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 * [December 2016](https://docs.google.com/document/d/1dIEpigSPHH--agbMiBqbRpqTDbmlrNCXUTQkd5Qgxts/edit?usp=sharing) PDF: [December 2016.pdf](https://github.com/qgis/PSC/files/5855032/QGIS-PSC-Meeting-December2016.pdf)
 * [November 2016](https://docs.google.com/document/d/1STc6beUTtUjA6h_krobsS6F-jFbGVvTGGnGPmGMRtEA/edit?usp=sharing) PDF: [November 2016.pdf](https://github.com/qgis/PSC/files/5855042/QGIS-PSC-Meeting-November2016.pdf)
 * [October 2016](https://docs.google.com/document/d/1iGxx7N587CxGiXGlVlvrBFW7tVXltY4XXbVogWYJbsg/edit?usp=sharing) 
-* [September 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: 
- 
+* [September 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: [September 2016.pdf](https://github.com/qgis/PSC/files/6018393/QGIS-PSC-Meeting-September2016.pdf)
 * [August 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: [August 2016.pdf](https://github.com/qgis/PSC/files/5855107/QGIS-PSC-Meeting-August2016.pdf)
 * [July 2016](https://docs.google.com/document/d/1yY8uL4Bw9J5lQHmPOWbMzO4jb5Z9lB4XHp1eWM-c46M/edit?usp=sharing) PDF: [July 2016.pdf](https://github.com/qgis/PSC/files/5855127/QGIS-PSC-Meeting-July2016.pdf)
 * [June 2016](https://docs.google.com/document/d/19w6A4YQTiM5DRpJiiPRRQx0EJKWKxyBh6az_XYVo1qk/edit?usp=sharing) PDF: [June 2016.pdf](https://github.com/qgis/PSC/files/5855133/QGIS-PSC-Meeting-June2016.pdf)
