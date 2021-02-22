@@ -1,12 +1,14 @@
-# QGIS Open Day
+# QGIS Open Day (26.03.21)
 
-If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with proposed time and agenda.
+If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with the proposed time and agenda.
+
+Simply join the meeting on Jitsi and say hi! https://meet.jit.si/QGISOpenDay
 
 To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
 
-# Programme overview:March
+# Programme overview:
 
-Virtual events will be taking place on online (see links below) and in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+Virtual events will be taking place online (see links below) and in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
