@@ -40,7 +40,7 @@ No | Name | Role | Contact
 
 **Duration:** 1 hour
 
-**Venue:** <URL> <Live Stream/ Jitsi Room>
+**Venue:** https://youtu.be/vaW7ZrQnTOM 
 
 **Presenter:** Kartoza interns
 
@@ -54,7 +54,7 @@ No | Name | Role | Contact
 
 **Duration:** 30 minutes
 
-**Venue:** <URL> <Live Stream/ Jitsi Room>
+**Venue:** https://youtu.be/ckrAg6azip8
 
 **Presenter:** Rosa Aguilar
 
@@ -68,7 +68,7 @@ Rosa Aguilar will talk about her journey from newcomer, translator, and later do
 
 **Duration:** 1 hour
 
-**Venue:** <URL> <Live Stream>
+**Venue:** https://youtu.be/fxf7ydKigeY
 
 **Presenter:** Hans van der Kwast
 
@@ -82,7 +82,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 **Duration:** 1 hour
 
-**Venue:** <URL> <Live Stream/ Jitsi Room>
+**Venue:** https://youtu.be/AH0sJYQpYsw 
 
 **Presenter:** Azile Mdleleni
 
@@ -97,13 +97,13 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 **Duration:** 1 hour
 
-**Venue:** <URL> <Live Stream>
+**Venue:** https://youtu.be/Dqd_o01x1t0 
 
 **Presenter:** Natalia Cárdenas Niño
 
 **Host:** Kartoza interns
 
-Natalia Cárdenas Niño participated in the [WaPOR Hackathon "From Database to Application"](https://www.waterproductivity.org/) in November 2020. She worked with her amazing team on an idea to devevelop the WAPlugin. The WAPlugin will give easy access to open data from the [FAO WaPOR database](https://wapor.apps.fao.org/) from QGIS and can be used to calculate water accounting and water productivity indicators. The team was one of the winning teams and is currently continuing the development of the plugin. Natalia will give an inspiring presentation about her journey from hackathon to QGIS plugin. After the presentation there will be a panel discussion with the team.
+Natalia Cárdenas Niño participated in the [WaPOR Hackathon "From Database to Application"](https://www.waterproductivity.org/) in November 2020. She worked with her amazing team on an idea to develop the WAPlugin. The WAPlugin will give easy access to open data from the [FAO WaPOR database](https://wapor.apps.fao.org/) from QGIS and can be used to calculate water accounting and water productivity indicators. The team was one of the winning teams and is currently continuing the development of the plugin. Natalia will give an inspiring presentation about her journey from hackathon to QGIS plugin. After the presentation, there will be a panel discussion with the team.
 
 # Adding more events
 
