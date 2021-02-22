@@ -1,4 +1,4 @@
-# QGIS Open Day - Usergroup day 30.04.21
+# QGIS Open Day - Usergroup day (30.04.21)
 
 This month QGIS Open Day is dedicated to QGIS around the world. QGIS user groups are called to report on their activity and show off their QGIS awesomeness!
 
