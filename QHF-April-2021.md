@@ -1,6 +1,8 @@
-# QGIS Open Day - Usergroup day
+# QGIS Open Day - Usergroup day 30.04.21
 
 This month QGIS Open Day is dedicated to QGIS around the world. QGIS user groups are called to report on their activity and show off their QGIS awesomeness!
+
+Simply join the meeting on Jitsi and say hi! https://meet.jit.si/QGISOpenDay
 
 To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
 
