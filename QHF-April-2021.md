@@ -6,7 +6,7 @@ Simply join the meeting on Jitsi and say hi! https://meet.jit.si/QGISOpenDay
 
 To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
 
-# Programme overview:April
+# Programme overview:
 
 Virtual events will be taking place online (see links below) and in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
 
