@@ -18,7 +18,7 @@ No | Name | Time | Coordinator | Language
 1 | QGIS for dummies, our experience as Kartoza Interns | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-QGISForDummies "click this link to find out the time in your local time zone") | Kartoza interns, Kartoza interns | English
 2 | From QGIS newcomer to QGIS documenter | [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=09&min=30&sec=0&msg=FromQGISnewcomertoQGISdocumenter "click this link to find out the time in your local time zone") | Rosa Aguilar, Kartoza interns | English
 3 | Open Education for QGIS | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=10&min=0&sec=0&msg=QGISOpenDay-OpenEducation "click this link to find out the time in your local time zone") | Hans van der Kwast, Kartoza interns | English
-4 | Working with Vector Tiles in QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-VectorTiles "click this link to find out the time in your local time zone") | Azile Mdleleni, Kartoza interns | English
+4 | Data Visualisation in QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-VectorTiles "click this link to find out the time in your local time zone") | Azile Mdleleni, Kartoza interns | English
 5 | From Hackathon to QGIS Plugin | [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=12&min=30&sec=0&msg=FromHackathontoQGISPlugin "click this link to find out the time in your local time zone") | Natalia Cárdenas Niño, Kartoza interns | English
 
 # Organisers
@@ -76,7 +76,7 @@ Rosa Aguilar will talk about her journey from newcomer, translator, and later do
 
 Do you want to learn QGIS, but you don't know where to start? In a previous session, you've already learned about the QGIS documentation. In this session, Hans will guide you through available open educational resources (OER) for learning QGIS, such as websites and platforms with free tutorials and open courses. he'll also give an overview of useful YouTube channels worth subscribing to if you want to learn more about QGIS. And you'll have a chance to meet contributors to the [GIS OpenCourseWare platform](http://www.gisopencourseware.org)!
 
-## Working with Vector Tile in QGIS
+## Data Visualization in QGIS 
 
 **Time:** 26 February 2021 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=2&day=26&hour=11&min=0&sec=0&msg=QGISOpenDay-NetworkANalysis "click this link to find out the time in your local time zone")
 
@@ -88,6 +88,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 **Host:** Kartoza interns
 
+With so much data at our disposal these days, it is important to visualise it in a way that is accessible. Azile will walk you through some data visualisation tools and aids available in QGIS. This will range from customising vector tiles to creating 3D models.
 
 <Event description>
 
