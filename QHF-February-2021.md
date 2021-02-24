@@ -41,7 +41,7 @@ No | Name | Role | Contact
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/vaW7ZrQnTOM 
+**Venue:** [Youtube Live Stream Link](https://youtu.be/vaW7ZrQnTOM "Click Here and Set the Reminder ON to be notified before the livestream")  
 
 **Presenter:** Kartoza interns
 
@@ -55,7 +55,7 @@ Relative newcomers to QGIS talk about their experiences and challenges as intern
 
 **Duration:** 30 minutes
 
-**Venue:** https://youtu.be/ckrAg6azip8
+**Venue:** [Youtube Live Stream Link](https://youtu.be/ckrAg6azip8 "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Rosa Aguilar
 
@@ -69,7 +69,7 @@ Rosa Aguilar will talk about her journey from newcomer, translator, and later do
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/fxf7ydKigeY
+**Venue:** [Youtube Live Stream Link](https://youtu.be/fxf7ydKigeY "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Hans van der Kwast
 
@@ -83,7 +83,7 @@ Do you want to learn QGIS, but you don't know where to start? In a previous sess
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/AH0sJYQpYsw 
+**Venue:** [Youtube Live Stream Link](https://youtu.be/AH0sJYQpYsw "Click Here and Set the Reminder ON to be notified before the livestream") 
 
 **Presenter:** Azile Mdleleni
 
@@ -97,7 +97,7 @@ With so much data at our disposal these days, it is important to visualise it in
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/Dqd_o01x1t0 
+**Venue:** [Youtube Live Stream Link](https://youtu.be/Dqd_o01x1t0 "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Natalia Cárdenas Niño
 
@@ -111,13 +111,13 @@ Natalia Cárdenas Niño participated in the [WaPOR Hackathon "From Database to A
 
 **Duration:** 1 hour
 
-**Venue:** https://youtu.be/FpDrm985Tn8
+**Venue:** [Youtube Live Stream Link](https://youtu.be/FpDrm985Tn8 "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Chris Lambert
 
 **Host:** Kartoza interns
 
-Chris Lambert has been developing a workflow for drawing geological maps. The workflow involves drawing a structural framework from satellite data with is then turned into polygons and manipulated further to add attributes. The method is used to easily replace drawing polygons with an easily editable line network and return a polygon layer with no slithers or overlaps. 
+Chris Lambert has been developing a workflow for drawing geological maps. The workflow involves drawing a structural framework from satellite data which is then turned into polygons and manipulated further to add attributes. The method is used to easily replace drawing polygons with an easily editable line network and return a polygon layer with no slithers or overlaps. 
 
 # Adding more events
 
@@ -138,7 +138,7 @@ On Friday, 26 February 2021 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 
-* QGIS PLUGGED IN (the open day for young mappers and newcomers )
+* QGIS PLUGGED IN (*the open day for young mappers and newcomers*)
 
 **Where to watch**
 
@@ -149,7 +149,7 @@ Please see the event wiki page at [QHF-February-2021 Wiki](https://github.com/qg
 
 Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catchup viewing. Be sure to check back here for updates!
 
-* Event: <URL>
+* Event: *Click on the Youtube links above(in case you missed a live session) to rewatch the livestreams' session*
 
 
 # Code of Conduct
