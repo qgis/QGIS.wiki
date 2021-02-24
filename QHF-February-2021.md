@@ -47,7 +47,7 @@ No | Name | Role | Contact
 
 **Host:** Kartoza interns
 
-<Event description>
+Relative newcomers to QGIS talk about their experiences and challenges as interns at a geospatial company.
 
 ## From QGIS newcomer to QGIS documenter
 
