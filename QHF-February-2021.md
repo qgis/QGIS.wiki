@@ -149,7 +149,7 @@ Please see the event wiki page at [QHF-February-2021 Wiki](https://github.com/qg
 
 Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catchup viewing. Be sure to check back here for updates!
 
-* Event: *Click on the Youtube links above(in case you missed a live session) to rewatch the livestreams' session*
+* Event: View on Demand *Click on the Youtube links above(in case you missed a live session) to rewatch the livestreams' session*
 
 
 # Code of Conduct
