@@ -42,6 +42,7 @@ No | Name | Role | Contact
 **Duration:** 1 hour
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/vaW7ZrQnTOM "Click Here and Set the Reminder ON to be notified before the livestream")  
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vaW7ZrQnTOM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **Presenter:** Kartoza interns
 
