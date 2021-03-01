@@ -41,7 +41,7 @@ No | Name | Role | Contact
 
 **Duration:** 1 hour
 
-**Venue:**
+**Venue:** https://www.youtube.com/watch?v=vaW7ZrQnTOM&t
 
 **Presenter:** Kartoza interns
 
