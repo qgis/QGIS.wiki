@@ -17,11 +17,17 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
+1 | Using a drone and Qgis to map my smallholding| [07h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=07&min=00&sec=0&msg=QGISOpenDay-UsingadroneandQgistomapmysmallholding "click this link to find out the time in your local time zone") | Tim Sutton, Open day team| English
+2 | Using Qgis, Input, Mergin and Metabase in the Waterberg| [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-UsingQgis,Input,MerginandMetabaseintheWaterberg "click this link to find out the time in your local time zone") | Gavin Flemming, Open day team| English
 
 # Organisers
 
 No | Name | Role | Contact
 ---|------|------|-------
+1 | Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> 
+2 | Zinzi | Publishing platform and workflows | Contact Zinzi via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> 
+3 | Nicholas | Event promotion - via mailing lists | Contact Nicholas via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Nicholas</ins>
+4 | Seabilwe | Social Media |Contact Seabilwe via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Seabilwe</ins>
 
 
 
