@@ -30,9 +30,20 @@ No | Name | Role | Contact
 4 | Seabilwe | Social Media |Contact Seabilwe via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Seabilwe</ins>
 
 
-
 # Presentations
 
+## Using a drone and Qgis to map my smallholding
+
+**Time:** 26 February 2021 [07h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+
+**Duration:** 1 hour
+
+**Venue:** [Youtube Live Stream Link]
+
+**Presenter:** Tim Sutton
+
+**Host:** Open day team
+ 
 
 # Adding more events
 
