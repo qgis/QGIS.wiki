@@ -17,8 +17,8 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
-1 | Using a drone and Qgis to map my smallholding| [07h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=07&min=00&sec=0&msg=QGISOpenDay-UsingadroneandQgistomapmysmallholding "click this link to find out the time in your local time zone") | Tim Sutton, Open day team| English
-2 | Using Qgis, Input, Mergin and Metabase in the Waterberg| [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-UsingQgis,Input,MerginandMetabaseintheWaterberg "click this link to find out the time in your local time zone") | Gavin Flemming, Open day team| English
+1 | Using a drone and QGIS to map my smallholding| [07h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=07&min=00&sec=0&msg=QGISOpenDay-UsingadroneandQgistomapmysmallholding "click this link to find out the time in your local time zone") | Tim Sutton, Open day team| English
+2 | Using QGIS, Input, Mergin and Metabase in the Waterberg| [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-UsingQgis,Input,MerginandMetabaseintheWaterberg "click this link to find out the time in your local time zone") | Gavin Flemming, Open day team| English
 
 # Organisers
 
@@ -32,7 +32,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Using a drone and Qgis to map my smallholding
+## Using a drone and QGIS to map my smallholding
 
 **Time:** 26 February 2021 [07h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
