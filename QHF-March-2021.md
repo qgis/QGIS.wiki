@@ -47,7 +47,7 @@ No | Name | Role | Contact
 
 The app comes with a built-in synchronisation tool, called [Mergin service](https://public.cloudmergin.com), enabling users to collaboratively edit the same data. In addition, the Mergin service can:
 
-1- be accessed in QGIS ([through a plugin](https://github.com/lutraconsulting/qgis-mergin-plugin) to sync data from your PC
+1- be accessed in QGIS, [through a plugin](https://github.com/lutraconsulting/qgis-mergin-plugin) to sync data from your PC
 
 2- linked to a [Postgresql/PostGIS database](https://github.com/lutraconsulting/mergin-db-sync) for offline use
 
