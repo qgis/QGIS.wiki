@@ -69,6 +69,8 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 **Host:** Open Day team
 
+A practical example of how QGIS, the Input app, Mergin, and Metabase were used to map and collect data in the Waterberg, South Africa. 
+
 ## Seamless fieldwork with QField & QFieldCloud
 
 **Time:** 26 March 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
@@ -80,6 +82,8 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 **Presenter:** Marco Bernasocchi
 
 **Host:** Open Day team
+
+QField is an application that focuses on efficiently getting GIS fieldwork done. QField combines a minimal design with sophisticated technology to get data from the field to the office in a comfortable and easy way. QField works with QGIS allowing users to set up maps and forms in QGIS on their workstation, and deploy those in the field. Leveraging QGIS' data providers - OGR, GDAL, PostGIS, and more - QField supports a wide variety of vector and raster formats that can be locally stored or accessed remotely and synchronized with WiFi, USB cable or mobile network.
 
 # Adding more events
 
