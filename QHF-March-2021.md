@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 ## Input and Mergin: collect data, sync, and collaborate with ease
 
-**Time:** 26 February 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 26 March 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 1 hour
 
@@ -57,7 +57,7 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 ## Using QGIS, Input app, Mergin, and Metabase to map the Waterberg
 
-**Time:** 26 February 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 26 March 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 1 hour
 
@@ -69,7 +69,7 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 ## Seamless fieldwork with QField & QFieldCloud
 
-**Time:** 26 February 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
+**Time:** 26 March 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
 **Duration:** 1 hour
 
