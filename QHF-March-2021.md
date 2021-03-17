@@ -84,7 +84,7 @@ A practical example of how QGIS, the Input app, Mergin, and Metabase were used t
 
 **Host:** Open Day team
 
-![Saba 3D Model in plywood](saba_3d_wood_240px.jpeg)
+![Saba 3D model in plywood](https://terglobo.nl/downloads/saba_3d_wood_240px.jpeg)
 
 A bit of fun using QGIS to generate contour maps and other features and then converting the larger into a 3D model with the help of a laser cutter.
 
