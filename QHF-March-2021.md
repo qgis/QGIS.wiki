@@ -43,7 +43,7 @@ No | Name | Role | Contact
 
 **Presenter:** Saber Razmjooei
 
-"Input app is a free and open-source mobile app for Android and iOS. Input app is based on QGIS with a simplified and intuitive interface for easy data collection in the field.
+"[Input app](https://inputapp.io) is a free and open-source mobile app for Android and iOS. Input app is based on QGIS with a simplified and intuitive interface for easy data collection in the field.
 The app comes with a built-in synchronisation tool (called Mergin service), enabling users to collaboratively edit the same data. In addition, the Mergin service can:
 
 1- be accessed in QGIS (through a plugin) to sync data from your PC
