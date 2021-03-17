@@ -51,7 +51,7 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 2- linked to a [Postgresql/PostGIS database](https://github.com/lutraconsulting/mergin-db-sync) for offline use
 
-3- [generate work-packages](https://github.com/lutraconsulting/mergin-work-packages) for efficient survey team management"
+3- [generate work-packages](https://github.com/lutraconsulting/mergin-work-packages) for efficient survey "team management"
 
 **Host:** Open Day team
 
