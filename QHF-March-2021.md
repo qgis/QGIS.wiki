@@ -1,6 +1,6 @@
 # QGIS Open Day (26.03.21)
 
-Join in on the QGIS INTERGRADED open day. Our amazing lineup of presenters will show you how QGIS can work in a network with other software and programs to create dynamic and sharable spatial data, maps, and systems. 
+Join in on the QGIS INTEGRATED open day. Our amazing lineup of presenters will show you how QGIS can work in a network with other software and programs to create dynamic and sharable spatial data, maps, and systems. 
  
 If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with the proposed time and agenda.
 
