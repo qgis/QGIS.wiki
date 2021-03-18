@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
+1 | Giswater: A QGIS plugin for the complete management of water networks | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-InputandMergin:collectdata,syncandcollaboratewithease "click this link to find out the time in your local time zone") | Xavier Torret, Albert Bofill (BGEO OPEN GIS)| Spain | English
 
 # Organisers
 
