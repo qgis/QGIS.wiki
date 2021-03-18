@@ -122,7 +122,7 @@ On Friday, 26 March 2021 we will be holding our monthly QGIS Open Day! What is a
 
 **Programme**
 
-* QGIS PLUGGED IN (the open day for young mappers and newcomers )
+* QGIS INTEGRATED (The open day that shows QGIS working as part of with other software and programs to create dynamic and shareable spatial data, maps, and systems)
 
 **Where to watch**
 
