@@ -1,6 +1,6 @@
 # QGIS Open Day (26.03.21)
 
-Join in on the QGIS INTEGRATED open day. Our amazing lineup of presenters will show you how QGIS can work in a network with other software and programs to create dynamic and sharable spatial data, maps, and systems. 
+Join in on the QGIS INTEGRATED open day. Our amazing lineup of presenters will show you how QGIS can work in a network with other software and programs to create dynamic and shareable spatial data, maps, and systems. 
  
 If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with the proposed time and agenda.
 
@@ -10,7 +10,7 @@ To keep up to date with QGIS Open Day events, please join the [Telegram channel]
 
 # Programme overview:
 
-Virtual events will be taking place online (see links below) and in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+Virtual events will be taking place online (see links below) and in the Telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
@@ -20,7 +20,7 @@ Virtual events will be taking place online (see links below) and in the telegram
 No | Name | Time | Coordinator | Language
 ---|------|------|------------|-------
 1 | Input and Mergin: collect data, sync and collaborate with ease| [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-InputandMergin:collectdata,syncandcollaboratewithease "click this link to find out the time in your local time zone") | Saber Razmjooei| English
-2 | Using QGIS, Input, Mergin, and Metabase to map the Waterberg| [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=09&min=00&sec=0&msg=QGISOpenDay-UsingQgis,Input,MerginandMetabaseintheWaterberg "click this link to find out the time in your local time zone") | Gavin Fleming| English
+2 | Using QGIS, Input, Mergin, and Metabase to conduct a WASH survey in the Waterberg| [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=09&min=00&sec=0&msg=QGISOpenDay-UsingQgis,Input,MerginandMetabaseintheWaterberg "click this link to find out the time in your local time zone") | Gavin Fleming| English
 3 | Using QGIS and a laser cutter to make 3D contour models  | [10h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=10&min=30&sec=0&msg=QGISOpenDay-UsingQGISandalasercuttertomake3Dcontourmodels  "click this link to find out the time in your local time zone") | Raymond Nijssen| English
 4 | Seamless fieldwork with QField & QFieldCloud | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=3&day=26&hour=12&min=00&sec=0&msg=QGISOpenDay-SeamlessfieldworkwithQField&QFieldCloud  "click this link to find out the time in your local time zone") | Marco Bernasocchi | English
 
@@ -58,7 +58,7 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 **Host:** Open Day team
 
-## Using QGIS, Input app, Mergin, and Metabase to map the Waterberg
+## Using QGIS, Input app, Mergin, and Metabase to conduct a WASH survey in the Waterberg
 
 **Time:** 26 March 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedform.html "click this link to find out the time in your local time zone").
 
@@ -70,7 +70,7 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 **Host:** Open Day team
 
-A practical example of how QGIS, the Input app, Mergin, and Metabase were used to map and collect data in the Waterberg, South Africa. 
+A practical example of how QGIS, the Input app, Mergin, mergin-db-sync and Metabase were used to conduct a WASH (WAter, Sanitation and Hygiene) survey in the Waterberg district of Limpopo Province, South Africa. During 2020, Kartoza participated in a USAID Resilient Waters funded project to produce a Strategic Environmental Management Plan (SEMP) for the Waterberg Biosphere Reserve (WBR). Besides all the GIS analysis and map production we did with QGIS, PostGIS, GRASS and other FOSS tools, we were called into support the social component of the project. Biosphere Reserves are part of the UNESCO Mand and the Biosphere programme, which means human impacts and livelihoods are a critical component of Biosphere Reserve plans and objectives. The WBR supports a huge tourism industry and has many wealthy landowners yet many human settlements lack sufficient access to water and sanitation and still depend directly on natural resources for heating and cooking. We set up and managed a survey using these tools and trained three field workers. They spent three months in the field interviewing two thousand people in sixty settlements, with all survey data successfully synchronising so the project team could analyse and visualise it. 
 
 ## Using QGIS and a laser cutter to make 3D contour models
 
