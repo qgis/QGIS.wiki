@@ -42,7 +42,7 @@ No | Name | Role | Contact
 
 **Duration:** 1 hour
 
-**Venue:** [Youtube Live Stream Link]
+**Venue:** [Youtube Live Stream Link](https://youtu.be/UT5xcvcNQR0 "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Saber Razmjooei
 
@@ -64,7 +64,7 @@ The app comes with a built-in synchronisation tool, called [Mergin service](http
 
 **Duration:** 1 hour
 
-**Venue:** [Youtube Live Stream Link]
+**Venue:** [Youtube Live Stream Link](https://youtu.be/lxgUY7zcH1Q "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Gavin Fleming
 
@@ -78,7 +78,7 @@ A practical example of how QGIS, the Input app, Mergin, mergin-db-sync and Metab
 
 **Duration:** 1 hour
 
-**Venue:** [Youtube Live Stream Link]
+**Venue:** [Youtube Live Stream Link](https://youtu.be/Nj4QwNk0BQI "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Raymond Nijssen
 
