@@ -95,7 +95,7 @@ A bit of fun using QGIS to generate contour maps and other features and then con
 
 **Duration:** 1 hour
 
-**Venue:** [Youtube Live Stream Link]
+**Venue:** [Youtube Live Stream Link] https://youtu.be/h58EzJR7XwI
 
 **Presenter:** Marco Bernasocchi
 
