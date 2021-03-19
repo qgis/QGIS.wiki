@@ -131,10 +131,7 @@ Please see the event wiki page at [QHF-March-2021 Wiki](https://github.com/qgis/
 
 # Recordings
 
-Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catch-up viewing. Be sure to check back here for updates!
-
-* Event: <URL>
-
+All of the YouTube live-streamed events will be recorded and made available to users who couldn't make the live events. Youtube live streams sometimes take 24 hours to be available for catch-up viewing. Be sure to check back here for updates!
 
 # Code of Conduct
 
