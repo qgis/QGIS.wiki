@@ -4,7 +4,7 @@ Join in on the QGIS INTEGRATED open day. Our amazing lineup of presenters will s
  
 If you would like to discuss topics on our **QGISOpenDay**, please add sections below for each discussion along with the proposed time and agenda.
 
-Simply join the meeting on Jitsi and say hi! https://meet.jit.si/QGISOpenDay
+Simply join the meeting on Jitsi and say hi! https://meet.jit.si/QGISOpenDay (Note this room is just for organising. To watch the programme use the YouTube live stream links below)
 
 To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
 
