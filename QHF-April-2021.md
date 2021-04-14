@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
-1 | LiDAR in QGIS, the beginning of a beautiful friendship | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=10&min=00&sec=0&msg=QGISOpenDay-LiDAR+in+QGIS,+this+is+a+beginning+of+beautiful+friendship "click this link to find out the time in your local time zone") | Tibor Leiskovsky, Martin Dobias |  | English
+1 | LiDAR in QGIS, the beginning of a beautiful friendship | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=10&min=00&sec=0&msg=QGISOpenDay-LiDAR+in+QGIS,+this+is+a+beginning+of+beautiful+friendship "click this link to find out the time in your local time zone") | Tibor Lieskovsky, Martin Dobias | SK | English
 # Organisers
 
 No | Name | Role | Contact
