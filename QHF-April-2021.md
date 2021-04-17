@@ -18,11 +18,15 @@ Virtual events will be taking place online (see links below) and in the telegram
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
 1 | LiDAR in QGIS, the beginning of a beautiful friendship | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=10&min=00&sec=0&msg=QGISOpenDay-LiDAR+in+QGIS,+this+is+a+beginning+of+beautiful+friendship "click this link to find out the time in your local time zone") | Tibor Lieskovsky, Martin Dobias | SK | English
+
+2 | QGIS e R, estatística e análise de dados espaciais. | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGISOpenDay-QGIS+e+R%2C+estat%C3%ADstica+e+an%C3%A1lise+de+dados+espaciais&iso=20210430T11&p1=45&ah=1"click this link to find out the time in your local time zone") | Sidney Goveia | BR | Portuguese
 # Organisers
 
 No | Name | Role | Contact
 ---|------|------|-------
 1 | Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> 
+
+2 | Narcélio de Sá | Session planning and speaker coordination | Contact Narcélio de Sá via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@narceliodesa</ins> 
 
 
 
