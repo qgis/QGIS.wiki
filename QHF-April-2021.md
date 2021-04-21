@@ -33,6 +33,19 @@ No | Name | Role | Contact
 
 
 # Presentations
+## News from the Swiss QGIS User Group - how we work and what we're up to
+
+**Time:** 30 April 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-News+from+the+Swiss+QGIS+User+Group-how+we+work+and+what+we're+up+to "click this link to find out the time in your local time zone").
+
+**Duration:** 30 mins
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/7rwKJnSxoRg "Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Isabel Kiefer
+
+Catch up with the Swiss  QGIS User Group and see all the amazing QGIS work they are doing. 
+
+**Host:** Open Day team
 
 
 # Adding more events
@@ -54,7 +67,7 @@ On Friday, 30 April 2021 we will be holding our monthly QGIS Open Day! What is a
 
 **Programme**
 
-* QGIS PLUGGED IN (the open day for young mappers and newcomers )
+* QGIS AROUND THE WORLD (the open day for young mappers and newcomers )
 
 **Where to watch**
 
