@@ -47,6 +47,18 @@ Catch up with the Swiss  QGIS User Group and see all the amazing QGIS work they 
 
 **Host:** Open Day team
 
+## LiDAR in QGIS, the beginning of a beautiful friendship
+
+**Time:** 30 April 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=10&min=00&sec=0&msg=QGISOpenDay-LiDAR+in+QGIS,+this+is+a+beginning+of+beautiful+friendship "click this link to find out the time in your local time zone").
+
+**Duration:** 1 hour
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/SsoRDfhZzm0 "Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Tibor Lieskovsky, Martin Dobias
+
+**Host:** Open Day team
+
 
 # Adding more events
 
