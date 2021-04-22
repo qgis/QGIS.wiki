@@ -104,8 +104,8 @@ We'll share with all of you our history, organization, activities and contributi
 
 **Presenter:** Jocilene Barros
 
-Como o QGIS pode ser utilizado como ferramentas para análise de dados espaciais. Estudo de caso em pesquisas no Instituto Nacional de Pesquisas Espaciais do Brasil - INPE.
-(How QGIS can be used as tools for analyzing spatial data. Research case study at the National Institute for Space Research in Brazil - INPE.)
+Como o QGIS pode ser utilizado como ferramenta para análise de dados espaciais. Estudo de caso em pesquisas no Instituto Nacional de Pesquisas Espaciais do Brasil - INPE.
+(How QGIS can be used as a tool for analyzing spatial data. Research case study at the National Institute for Space Research in Brazil - INPE.)
 
 **Host:** QGIS Brasil Team
 
