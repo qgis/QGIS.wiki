@@ -102,7 +102,7 @@ Como o QGIS pode ser utilizado como ferramentas para análise de dados espaciais
 
 **Language:** Portuguese
 
-**Venue:** [Youtube Live Stream Link](https://www.youtube.com/watch?v=NQlh5gUrsJM"Click Here and Set the Reminder ON to be notified before the livestream")
+**Venue:** [Youtube Live Stream Link](https://www.youtube.com/watch?v=NQlh5gUrsJM "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Tiago Sousa
 
