@@ -75,6 +75,22 @@ Como criar scripts do R e fazer estatística de dados usando o Processing R Prov
 
 **Host:** QGIS Brasil Team
 
+
+## (Video) Presentation about QGIS Colombia
+
+**Time:** 30 April 2021 [17h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=%28Video%29+Presentation+about+QGIS+Colombia&iso=20210430T17&p1=1440&am=15 "Click this link to find out the time in your local time zone").
+
+**Duration:** 15 mins
+
+**Venue:** *We will post soon a YouTube link here.*
+
+**Presenter:** Lorena Posada
+
+We'll share with all of you our history, organization, activities and contributions around QGIS.
+
+**Host:** Open Day team
+
+
 ## Uso do QGIS na pesquisa socioambiental. (Use of QGIS in socio-environmental research.)
 
 
