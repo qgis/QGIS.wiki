@@ -57,6 +57,59 @@ Catch up with the Swiss  QGIS User Group and see all the amazing QGIS work they 
 
 **Host:** Open Day team
 
+## QGIS e R, estatística e análise de dados espaciais. (QGIS and R, statistics and spatial data analysis.)
+
+
+**Time:** 30 April 2021 [14h00](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGISOpenDay-QGIS+e+R%2C+estat%C3%ADstica+e+an%C3%A1lise+de+dados+espaciais&iso=20210430T11&p1=45&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** 60 mins
+
+**Language:** Portuguese
+
+**Venue:** [Youtube Live Stream Link](https://www.youtube.com/watch?v=PlOlaqNGuv8 "Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Sidney Goveia
+
+Como criar scripts do R e fazer estatística de dados usando o Processing R Provider.
+(How to create R scripts and make data statistics using the Processing R Provider.)
+
+**Host:** QGIS Brasil Team
+
+## Uso do QGIS na pesquisa socioambiental. (Use of QGIS in socio-environmental research.)
+
+
+**Time:** 30 April 2021 [17h00](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGISOpenDay-Uso+do+QGIS+na+pesquisa+socioambiental&iso=20210430T14&p1=45&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** 60 mins
+
+**Language:** Portuguese
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/AgS_Lyp0FbI "Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Jocilene Barros
+
+Como o QGIS pode ser utilizado como ferramentas para análise de dados espaciais. Estudo de caso em pesquisas no Instituto Nacional de Pesquisas Espaciais do Brasil - INPE.
+(How QGIS can be used as tools for analyzing spatial data. Research case study at the National Institute for Space Research in Brazil - INPE.)
+
+**Host:** QGIS Brasil Team
+
+## Design de Mapas e Mapeamento Afetivo com QGIS. (Map Design and Affective Mapping with QGIS..)
+
+
+**Time:** 30 April 2021 [19h00](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGISOpenDay-Design+de+Mapas+e+Mapeamento+Afetivo+com+QGIS&iso=20210430T20&p1=133&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** 60 mins
+
+**Language:** Portuguese
+
+**Venue:** [Youtube Live Stream Link](https://www.youtube.com/watch?v=NQlh5gUrsJM"Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Tiago Sousa
+
+Nessa apresentação, serão apresentadas algumas dicas técnicas para melhorar os mapas no QGIS, obtenção e representação de dados em uma escala local.
+(In this presentation, we will present some technical tips for improving maps in QGIS, obtaining and representing data on a local scale..)
+
+**Host:** QGIS Brasil Team
 
 # Adding more events
 
