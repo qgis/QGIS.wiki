@@ -85,7 +85,7 @@ Como criar scripts do R e fazer estatística de dados usando o Processing R Prov
 
 **Duration:** 15 mins
 
-**Venue:** *We will post soon a YouTube link here.*
+**Venue:** [Youtube Live Stream Link](https://youtu.be/lDwqshp0puA "Click Here and Set the Reminder ON to be notified before the livestream")
 
 **Presenter:** Lorena Posada
 
