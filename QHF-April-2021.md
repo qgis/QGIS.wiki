@@ -56,7 +56,7 @@ Catch up with the Swiss  QGIS User Group and see all the amazing QGIS work they 
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/SsoRDfhZzm0 "Click Here and Set the Reminder ON to be notified before the livestream")
 
-**Presenter:** Tibor Lieskovsky, Martin Dobias
+**Presenter:** Tibor Lieskovsky
 
 **Host:** Open Day team
 
