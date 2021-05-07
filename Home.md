@@ -1,5 +1,8 @@
 Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular hackfests and other regular community events. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. 
 
+## Archived wiki
+The old, now read-only QGIS wiki can be found at 
+https://issues.qgis.org/projects/qgis/wiki/index
 
 ## QGIS Grant Programme Calls
 
