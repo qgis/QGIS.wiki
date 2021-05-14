@@ -1,0 +1,87 @@
+# QGIS Open Day - QGIS Cutting Edge (2021-05-28)
+
+This month QGIS Open Day is dedicated to some of the amazing new and unique things you can do with QGIS. 
+
+Simply watch the Youtube Livestream on the day. 
+
+To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
+
+# Programme overview:
+
+Virtual events will be taking place online (see links below) and in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+
+<!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
+
+
+**QGISOpenDay 30th April 2021**
+
+No | Name | Time | Coordinator | Country | Language
+---|------|------|-------------|---------|---------
+1 | [News from the Swiss QGIS User Group - how we work and what we're up to](https://youtu.be/7rwKJnSxoRg) | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-News+from+the+Swiss+QGIS+User+Group-how+we+work+and+what+we're+up+to "click this link to find out the time in your local time zone") | Isabel Kiefer | CH | English
+
+# Organisers
+
+No | Name | Role | Contact
+---|------|------|-------
+  | Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins>
+
+
+# Presentations
+## title
+
+**Time:** 30 April 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-News+from+the+Swiss+QGIS+User+Group-how+we+work+and+what+we're+up+to "click this link to find out the time in your local time zone").
+
+**Duration:** 30 mins
+
+**Venue:** [Youtube Live Stream Link](link here "Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Name
+
+talk Info 
+
+
+# Adding more events
+
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+
+We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The QGIS Open Day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
+
+
+# QGIS Open Day Promotion Materials
+
+You can spread the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
+
+**About QGIS Open Day**
+
+Dear QGIS Users
+
+On Friday, 28th May 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+
+**Programme**
+
+* QGIS Cutting Edge
+
+**Where to watch**
+
+Please see the event wiki page at [QHF-May-2021 Wiki](https://github.com/qgis/QGIS/wiki/QHF-May-2021) for all the details of times and links for participation.
+
+
+# Recordings
+
+Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catch-up viewing. Be sure to check back here for updates!
+
+* Event: <URL>
+
+
+# Code of Conduct
+
+Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
+
+- [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
+- [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
+
+
+Please contact me, <ins>Zinziswa Xakayi</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
+
+
+We look forward to seeing you there!
