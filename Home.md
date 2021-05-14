@@ -26,6 +26,7 @@ Every last Friday of the month we hold an informal virtual meeting to hack aroun
 
 Event Page | Venue | Date
 ---------- | ----- | ----
+[May-2021](QHF-May-2021) | [Jitsi](https://meet.jit.si/QGISOpenDay) | 28.05.2021
 [April-2021](QHF-April-2021) | [Jitsi](https://meet.jit.si/QGISOpenDay) | 30.04.2021
 [March-2021](QHF-March-2021) | [Jitsi](https://meet.jit.si/QGISOpenDay) | 26.03.2021
 [February-2021](QHF-February-2021) | [Jitsi](https://meet.jit.si/QHackFriday) | 26.02.2021
