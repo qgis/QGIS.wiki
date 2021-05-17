@@ -15,9 +15,9 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 **QGISOpenDay 30th April 2021**
 
-No | Name | Time | Coordinator | Country | Language
+No | Name | Time | Coordinator | Language
 ---|------|------|-------------|---------|---------
-1 | QGIS project | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-QGIS+PROJECT"click this link to find out the time in your local time zone") | Tim Sutton | English
+1 | QGIS project | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-QGIS+PROJECT "click this link to find out the time in your local time zone") | Tim Sutton | English
 
 # Organisers
 
