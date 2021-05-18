@@ -13,7 +13,7 @@ Virtual events will be taking place online (see links below) and in the telegram
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
 
-**QGISOpenDay 30th April 2021**
+**QGISOpenDay 28th May 2021**
 
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
@@ -30,7 +30,7 @@ No | Name | Role | Contact
 # Presentations
 ## title
 
-**Time:** 30 April 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-News+from+the+Swiss+QGIS+User+Group-how+we+work+and+what+we're+up+to "click this link to find out the time in your local time zone").
+**Time:** 28 May 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-News+from+the+Swiss+QGIS+User+Group-how+we+work+and+what+we're+up+to "click this link to find out the time in your local time zone").
 
 **Duration:** 30 mins
 
