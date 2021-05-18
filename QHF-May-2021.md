@@ -19,7 +19,7 @@ No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Project | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 2 | Giswater - QGIS plugin to manage water networks | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Xavier Torret & Albert Bofill | Spain | English
-3 | QGIS in Conda - a use case with PCRaster tools | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Hans van der Kwast | The Netherlands | English
+3 | QGIS in Conda - A use case with PCRaster tools | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Hans van der Kwast | The Netherlands | English
 
 # Organisers
 
