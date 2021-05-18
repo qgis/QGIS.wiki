@@ -30,7 +30,7 @@ No | Name | Role | Contact
 # Presentations
 ## title
 
-**Time:** 28 May 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=4&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-News+from+the+Swiss+QGIS+User+Group-how+we+work+and+what+we're+up+to "click this link to find out the time in your local time zone").
+**Time:** 28 May 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-your+title+here "click this link to find out the time in your local time zone").
 
 **Duration:** 30 mins
 
