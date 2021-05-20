@@ -24,18 +24,18 @@ Regular events throughout the year can be found on the QGIS.org calendar ([view]
 Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no formal agenda (you can add topics that interest you in the event pages below, nor fixed schedule or moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QGISOpenDay
 
 
-Event Page | Venue | Date
----------- | ----- | ----
-[May-2021](QHF-May-2021) | [Jitsi](https://meet.jit.si/QGISOpenDay) | 28.05.2021
-[April-2021](QHF-April-2021) | [Jitsi](https://meet.jit.si/QGISOpenDay) | 30.04.2021
-[March-2021](QHF-March-2021) | [Jitsi](https://meet.jit.si/QGISOpenDay) | 26.03.2021
-[February-2021](QHF-February-2021) | [Jitsi](https://meet.jit.si/QHackFriday) | 26.02.2021
-[January-2021](QHF-January-2021) | [Jitsi](https://meet.jit.si/QHackFriday) | 29.01.2021
-[December-2020](QHF-December-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 23.12.2020
-[November-2020](QHF-November-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 27.11.2020
-[October-2020](QHF-October-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 30.10.2020
-[September-2020](QHF-September-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 25.09.2020
-[August-2020](QHF-August-2020) | [Jitsi](https://meet.jit.si/QHackFriday) | 28.08.2020
+Event Page |  Date
+---------- |  ----
+[May-2021](QHF-May-2021) |  28.05.2021
+[April-2021](QHF-April-2021) |  30.04.2021
+[March-2021](QHF-March-2021) |  26.03.2021
+[February-2021](QHF-February-2021) | 26.02.2021
+[January-2021](QHF-January-2021) | 29.01.2021
+[December-2020](QHF-December-2020) | 23.12.2020
+[November-2020](QHF-November-2020) | 27.11.2020
+[October-2020](QHF-October-2020) | 30.10.2020
+[September-2020](QHF-September-2020) | 25.09.2020
+[August-2020](QHF-August-2020) | 28.08.2020
 
 ### QGIS Hackfests
 
