@@ -25,7 +25,7 @@ No | Name | Time | Coordinator | Country | Language
 
 No | Name | Role | Contact
 ---|------|------|-------
-  | Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins>
+ 1 | Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins>
 
 
 # Presentations
