@@ -17,9 +17,9 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
-1 | QGIS Project | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=08&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
-2 | Giswater - QGIS plugin to manage water networks | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-QGISplugintomanagewaternetworks "click this link to find out the time in your local time zone") | Xavier Torret & Albert Bofill | Spain | English
-3 | QGIS in Conda - A use case with PCRaster tools | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-QGISinCondaAusecasewithPCRastertools "click this link to find out the time in your local time zone") | Hans van der Kwast | The Netherlands | English
+1 | GIS water - QGIS plugin to manage water networks | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-QGISplugintomanagewaternetworks "click this link to find out the time in your local time zone") | Xavier Torret & Albert Bofill | Spain | English
+2 | QGIS in Conda - A use case with PCRaster tools | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-QGISinCondaAusecasewithPCRastertools "click this link to find out the time in your local time zone") | Hans van der Kwast | The Netherlands | English
+3 | QGIS in an open source GIS stack | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=15&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 
 # Organisers
 
@@ -29,17 +29,7 @@ No | Name | Role | Contact
 
 
 # Presentations
-## QGIS Project
 
-**Time:** 28 May 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone").
-
-**Duration:** 90 mins
-
-**Venue:** [Youtube Live Stream Link](link here "Click Here and Set the Reminder ON to be notified before the livestream")
-
-**Presenter:** Tim Sutton
-
-A workflow on creating a dynamic QGIS atlas and creating a web map of your project. 
 
 ## Giswater - QGIS plugin to manage water networks
 
@@ -64,6 +54,20 @@ An open meeting and discussion about the QGIS plugin to manage water networks.
 **Presenter:** Hans van der Kwast
 
 With QGIS installed in a Conda environment, we can combine the power of QGIS with other available packages without much effort. In this session you'll see how easy it is to setup a Conda environment with QGIS. Next, as an example, we'll install [PCRaster](http://www.pcraster.eu), which provides modules for map algebra. In the QGIS Python console we can then import PCRaster, but it's also possible to write processing tools that integrate in the Processing Toolbox and can be used in the Graphical Modeler. Currently around [100 PCRaster tools](https://github.com/jvdkwast/qgisrepository) are available for QGIS in Conda and can be easily installed through the QGIS Resource Sharing Plugin. Some of these tools for environmental analysis and hydrological studies will be demonstrated.
+
+
+## QGIS in an open source GIS stack
+
+**Time:** 28 May 2021 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=15&min=00&sec=0&msg=QGISOpenDay-QGIS+Tim "click this link to find out the time in your local time zone").
+
+**Duration:** 90 mins
+
+**Venue:** [Youtube Live Stream Link](link here "Click Here and Set the Reminder ON to be notified before the livestream")
+
+**Presenter:** Tim Sutton
+
+Tim will be sharing how you can build a complete open source GIS stack with QGIS at the heart of the stack. He will show how docker and a mega docker-compose file can be used to integrate a whole range of different open source GIS technologies into one platform. Don't worry if you don't know much about docker, the focus will be on moving data and integration between the different parts of the stack which will include QGIS Server, Mergin, PostgreSQL, GeoServer, and more!
+
 
 # Adding more events
 
