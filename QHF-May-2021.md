@@ -70,7 +70,7 @@ Tim will be sharing how you can build a complete open source GIS stack with QGIS
 
 ***
 
-# Brazil Edition
+# Brazilian Edition
 **QGISOpenDay 29th May 2021**
 
 No | Name | Time | Speaker | Language | Tag
