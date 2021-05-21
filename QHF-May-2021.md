@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link](link here "Click Here and Set the Reminder ON to be notified before the livestream")
+**Venue:** [Youtube Live Stream Link](https://youtu.be/vzVVYC5tP_0)
 
 **Presenter:** Xavier Torret & Albert Bofill
 
@@ -49,7 +49,7 @@ An open meeting and discussion about the QGIS plugin to manage water networks.
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link](link here "Click Here and Set the Reminder ON to be notified before the livestream")
+**Venue:** [Youtube Live Stream Link](https://youtu.be/jSwWvsT2JGM)
 
 **Presenter:** Hans van der Kwast
 
@@ -62,7 +62,7 @@ With QGIS installed in a Conda environment, we can combine the power of QGIS wit
 
 **Duration:** 90 mins
 
-**Venue:** [Youtube Live Stream Link](link here "Click Here and Set the Reminder ON to be notified before the livestream")
+**Venue:** [Youtube Live Stream Link](https://youtu.be/EWeZkcbaiX0)
 
 **Presenter:** Tim Sutton
 
