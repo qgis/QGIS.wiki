@@ -68,6 +68,31 @@ With QGIS installed in a Conda environment, we can combine the power of QGIS wit
 
 Tim will be sharing how you can build a complete open source GIS stack with QGIS at the heart of the stack. He will show how docker and a mega docker-compose file can be used to integrate a whole range of different open source GIS technologies into one platform. Don't worry if you don't know much about docker, the focus will be on moving data and integration between the different parts of the stack which will include QGIS Server, Mergin, PostgreSQL, GeoServer, and more!
 
+***
+
+# Brazil Edition
+**QGISOpenDay 29th May 2021**
+
+No | Name | Time | Speaker | Language | Tag
+---|------|------|---------|----------|-----
+1 | QGIS e OpenStreetMap: softwares livres para o mapeamento | 12h00 UTC | Tatiana Pará | Portuguese | OSM
+2 | Uso do QGIS Server e banco de dados PostgreSQL em mapas interativos | 13h00 UTC | Fábio Rodrigo de Oliveira e Alex Joci dos Santos | Portuguese | Raspberry Pi4
+3 | Uso do QGIS na Acadêmia | 14h00 UTC | Leônidas Descovi | Portuguese | Academic
+4 | Possibilidades de PDI com QGIS | 17h00 UTC | Prof. Gustavo Batista | Portuguese | Satellite
+5 | SQL no QGIS | 18h00 UTC | Kyle Felipe | Portuguese | PostGIS
+6 | Interpolação por Krigagem e Machine Learning no QGIS 3.X | 19h00 UTC | Domingos Sárvio M. Valente | Portuguese | Smart-Map plugin
+7 | Uso do QGIS no Monitoramento e Fiscalização Ambiental | 20h00 UTC | Murilo Cardoso | Portuguese | Environment
+
+[Complete program (in portuguese)](https://qgisbrasil.org/2021/05/12/qgis-open-day-maio-2021)
+
+## Organisers
+
+No | Name | Role | Contact
+---|------|------|-------
+ 1 | Narcélio de Sá | Session planning and speaker coordination | Contact Narcélio de Sá via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@narceliodesa</ins>
+
+***
+
 
 # Adding more events
 
