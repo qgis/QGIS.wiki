@@ -62,7 +62,7 @@ With QGIS installed in a Conda environment, we can combine the power of QGIS wit
 
 **Duration:** 60 - 80 mins 
 
-**Venue:** Youtube Live Stream Link
+**Venue:** [Youtube Live Stream Link](https://youtu.be/kEBmoO-0hVU)
 
 **Presenter** Tibor Lieskovsky
 
