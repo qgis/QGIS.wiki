@@ -90,11 +90,11 @@ No | Name | Time | Speaker | Language | Tag
 ---|------|------|---------|----------|-----
 1 | QGIS e OpenStreetMap: softwares livres para o mapeamento | [12h00 UTC](https://youtu.be/NIXJTJj12FM) | Tatiana Pará | Portuguese | OSM
 2 | Uso do QGIS Server e banco de dados PostgreSQL em mapas interativos | [13h00 UTC](https://youtu.be/0yMXbew4tsA) | Fábio Rodrigo de Oliveira e Alex Joci dos Santos | Portuguese | Raspberry Pi4
-3 | Uso do QGIS na Acadêmia | 14h00 UTC | Leônidas Descovi | Portuguese | Academic
-4 | Possibilidades de PDI com QGIS | 17h00 UTC | Prof. Gustavo Batista | Portuguese | Satellite
-5 | SQL no QGIS | 18h00 UTC | Kyle Felipe | Portuguese | PostGIS
-6 | Interpolação por Krigagem e Machine Learning no QGIS 3.X | 19h00 UTC | Domingos Sárvio M. Valente | Portuguese | Smart-Map plugin
-7 | Uso do QGIS no Monitoramento e Fiscalização Ambiental | 20h00 UTC | Murilo Cardoso | Portuguese | Environment
+3 | Uso do QGIS na Acadêmia | [14h00 UTC](https://youtu.be/YDd3A2dSYZk) | Leônidas Descovi | Portuguese | Academic
+4 | Possibilidades de PDI com QGIS | [17h00 UTC](https://youtu.be/UWCvJnaDcy8) | Prof. Gustavo Batista | Portuguese | Satellite
+5 | SQL no QGIS | [18h00 UTC](https://youtu.be/xkOBzmW6XyY) | Kyle Felipe | Portuguese | PostGIS
+6 | Interpolação por Krigagem e Machine Learning no QGIS 3.X | [19h00 UTC](https://youtu.be/dzDDNxnwVkI) | Domingos Sárvio M. Valente | Portuguese | Smart-Map plugin
+7 | Uso do QGIS no Monitoramento e Fiscalização Ambiental | [20h00 UTC](https://youtu.be/c06drkjXx8g) | Murilo Cardoso | Portuguese | Environment
 
 [Complete program (in portuguese)](https://qgisbrasil.org/2021/05/12/qgis-open-day-maio-2021)
 
