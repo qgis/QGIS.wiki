@@ -88,8 +88,8 @@ Tim will be sharing how you can build a complete open source GIS stack with QGIS
 
 No | Name | Time | Speaker | Language | Tag
 ---|------|------|---------|----------|-----
-1 | QGIS e OpenStreetMap: softwares livres para o mapeamento | 12h00 UTC | Tatiana Pará | Portuguese | OSM
-2 | Uso do QGIS Server e banco de dados PostgreSQL em mapas interativos | 13h00 UTC | Fábio Rodrigo de Oliveira e Alex Joci dos Santos | Portuguese | Raspberry Pi4
+1 | QGIS e OpenStreetMap: softwares livres para o mapeamento | [12h00 UTC](https://youtu.be/NIXJTJj12FM) | Tatiana Pará | Portuguese | OSM
+2 | Uso do QGIS Server e banco de dados PostgreSQL em mapas interativos | [13h00 UTC](https://youtu.be/0yMXbew4tsA) | Fábio Rodrigo de Oliveira e Alex Joci dos Santos | Portuguese | Raspberry Pi4
 3 | Uso do QGIS na Acadêmia | 14h00 UTC | Leônidas Descovi | Portuguese | Academic
 4 | Possibilidades de PDI com QGIS | 17h00 UTC | Prof. Gustavo Batista | Portuguese | Satellite
 5 | SQL no QGIS | 18h00 UTC | Kyle Felipe | Portuguese | PostGIS
