@@ -58,7 +58,7 @@ With QGIS installed in a Conda environment, we can combine the power of QGIS wit
 
 ## LIDAR and QGIS - beginning of beautiful friendship - vol.2 - point clouds to rasters
 
-** 28 May 2021 12h30 UTC 
+**Time:** 28 May 2021 12h30 UTC 
 
 **Duration:** 60 - 80 mins 
 
