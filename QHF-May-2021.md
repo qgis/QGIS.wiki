@@ -19,7 +19,7 @@ No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
 1 | GIS water - QGIS plugin to manage water networks | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-QGISplugintomanagewaternetworks "click this link to find out the time in your local time zone") | Xavier Torret & Albert Bofill | Spain | English
 2 | QGIS in Conda - A use case with PCRaster tools | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-QGISinCondaAusecasewithPCRastertools "click this link to find out the time in your local time zone") | Hans van der Kwast | The Netherlands | English
-3 |LIDAR and QGIS - beginning of beautiful friendship - vol.2 - point clouds to rasters | 12:30 UTC | Tibor Lieskovsky | Slovakia | English
+3 |LIDAR and QGIS - beginning of beautiful friendship - vol.2 - point clouds to rasters | 12h30 UTC | Tibor Lieskovsky | Slovakia | English
 4 | QGIS in an open source GIS stack | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=15&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 
 # Organisers
@@ -58,7 +58,7 @@ With QGIS installed in a Conda environment, we can combine the power of QGIS wit
 
 ## LIDAR and QGIS - beginning of beautiful friendship - vol.2 - point clouds to rasters
 
-** 28 May 2021 12:30 UTC 
+** 28 May 2021 12h30 UTC 
 
 **Duration:** 60 - 80 mins 
 
