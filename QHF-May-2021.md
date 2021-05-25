@@ -19,7 +19,8 @@ No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
 1 | GIS water - QGIS plugin to manage water networks | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-QGISplugintomanagewaternetworks "click this link to find out the time in your local time zone") | Xavier Torret & Albert Bofill | Spain | English
 2 | QGIS in Conda - A use case with PCRaster tools | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-QGISinCondaAusecasewithPCRastertools "click this link to find out the time in your local time zone") | Hans van der Kwast | The Netherlands | English
-3 | QGIS in an open source GIS stack | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=15&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+3 |LIDAR and QGIS - beginning of beautiful friendship - vol.2 - point clouds to rasters | 12:30 UTC | Tibor Lieskovsky | Slovakia | English
+4 | QGIS in an open source GIS stack | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=15&min=00&sec=0&msg=QGISOpenDay-QGIS+Project "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 
 # Organisers
 
@@ -54,6 +55,18 @@ An open meeting and discussion about the QGIS plugin to manage water networks.
 **Presenter:** Hans van der Kwast
 
 With QGIS installed in a Conda environment, we can combine the power of QGIS with other available packages without much effort. In this session you'll see how easy it is to setup a Conda environment with QGIS. Next, as an example, we'll install [PCRaster](http://www.pcraster.eu), which provides modules for map algebra. In the QGIS Python console we can then import PCRaster, but it's also possible to write processing tools that integrate in the Processing Toolbox and can be used in the Graphical Modeler. Currently around [100 PCRaster tools](https://github.com/jvdkwast/qgisrepository) are available for QGIS in Conda and can be easily installed through the QGIS Resource Sharing Plugin. Some of these tools for environmental analysis and hydrological studies will be demonstrated.
+
+## LIDAR and QGIS - beginning of beautiful friendship - vol.2 - point clouds to rasters
+
+** 28 May 2021 12:30 UTC 
+
+**Duration:** 60 - 80 mins 
+
+**Venue:** Youtube Live Stream Link
+
+**Presenter** Tibor Lieskovsky
+
+This presentation shall focus on ways to convert point clouds to hi-resolution DEM with a discussion on the topic. There will be a few simple workflows on how to clean up the data as well. Finally the session will cover some visualization techniques for hi - resolution lidar. Workflow will be based on QGIS and FOSS (mainly on WhiteboxTools from John Lindsay).
 
 
 ## QGIS in an open source GIS stack
