@@ -19,9 +19,9 @@ Call # | Value | Date | Application Form | Call for proposals | Results
 Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
 
-### QGISOpenDay (previously known as QHackFriday)
+### QGIS Open Day
 
-Every last Friday of the month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. There is no formal agenda (you can add topics that interest you in the event pages below, nor fixed schedule or moderators, simply join the meeting on jitsi and say hi! https://meet.jit.si/QGISOpenDay
+On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. The agenda is dependent on the community - you can add topics that interest you in the event pages below.
 
 
 Event Page |  Date
