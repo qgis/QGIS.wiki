@@ -68,7 +68,7 @@ On Friday, 28th May 2021 we will be holding our monthly QGIS Open Day! What is a
 
 **Where to watch**
 
-Please see the event wiki page at [QHF-May-2021 Wiki](https://github.com/qgis/QGIS/wiki/QHF-May-2021) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-June-2021 Wiki](https://github.com/qgis/QGIS/wiki/QOD-June-2021) for all the details of times and links for participation.
 
 
 # Recordings
