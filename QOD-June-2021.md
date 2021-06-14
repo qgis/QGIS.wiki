@@ -13,11 +13,11 @@ Virtual events will be taking place online (see links below) and in the telegram
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
 
-**QGISOpenDay 28th May 2021**
+**QGISOpenDay 25th June 2021**
 
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
-1 | title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | speakers name | Country | Language 
+1 | title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=10&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | speakers name | Country | Language 
 
 # Organisers
 
@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 ## title
 
-**Time:** 25 June 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=5&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone").
+**Time:** 25 June 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=10&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone").
 
 **Duration:** 60 mins
 
@@ -60,7 +60,7 @@ You can spread the word! We have prepared the following materials so that you ma
 
 Dear QGIS Users
 
-On Friday, 28th May 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 25th June 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
 
