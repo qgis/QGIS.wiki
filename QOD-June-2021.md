@@ -18,6 +18,7 @@ Virtual events will be taking place online (see links below) and in the telegram
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Qasketball: spatial analysis and visualization of basketball with QGIS | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=10&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Ben Hur Pintor | Philippines | English
+2 | Azores Land Use Cartography automation: unveiling the tricks. | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Alexandre Neto | Portugal | English
 
 # Organisers
 
