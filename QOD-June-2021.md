@@ -2,7 +2,7 @@
 
 This month QGIS Open Day is dedicated to maps and more in QGIS. 
 
-Simply watch the Youtube Livestream on the day. 
+Simply watch the Youtube Livestream and comment on the day, or catch the recorded session if you can't make the session. 
 
 To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
 
