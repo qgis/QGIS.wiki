@@ -57,7 +57,7 @@ The presentation is about how QGIS (and other open source tools) can be used for
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link](https:)
+**Venue:** [Youtube Live Stream Link] (*Coming Soon*)
 
 **Presenter:** Ujaval Gandhi
 
