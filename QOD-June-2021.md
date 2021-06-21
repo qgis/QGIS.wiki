@@ -80,7 +80,7 @@ Please see the event wiki page at [QOD-June-2021 Wiki](https://github.com/qgis/Q
 
 Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catch-up viewing. Be sure to check back here for updates!
 
-* Event: <URL>
+* Event:[Youtube channel Link](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
 
 
 # Code of Conduct
