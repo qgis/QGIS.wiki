@@ -43,7 +43,7 @@ No | Name | Role | Contact
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link] *Coming Soon*
+**Venue:** [Youtube Live Stream Link] (https://youtu.be/HlLlJz9sghk)
 
 **Presenter:** Ben Hur Pintor 
 
@@ -57,7 +57,7 @@ The presentation is about how QGIS (and other open source tools) can be used for
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link] *Coming Soon*
+**Venue:** [Youtube Live Stream Link] (https://youtu.be/NCsnTt6uxXo)
 
 **Presenter:** Alexandre Neto
 
@@ -69,7 +69,7 @@ Cartography is not just layer styling, labeling, and layout design. This present
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link] (*Coming Soon*)
+**Venue:** [Youtube Live Stream Link] (https://youtu.be/8rOe-9A84O8)
 
 **Presenter:** Ujaval Gandhi
 
