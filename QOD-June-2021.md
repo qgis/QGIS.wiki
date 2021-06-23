@@ -61,7 +61,7 @@ The presentation is about how QGIS (and other open source tools) can be used for
 
 **Presenter:** Alexandre Neto
 
-Cartography is not just layer styling, labeling, and layout design. This presentation is about the production of Azores Land Use Cartography (COSA18) using QGIS and PostGIS. The project included the 9 Azorean islands, covered by 34 sheets in 3 different levels of detail (similar to CORINE Land Cover levels). As a bonus, two coordinate systems were used and not all sheets were regular or of the same size. Fortunately, QGIS features such as the atlas, expressions, and data-defined properties, allowed me fully automate the process. The presentation is primarily about the small "tricks" that saved my day(s).
+Cartography is not just layer styling, labeling, and layout design. This presentation is about the production of Azores Land Use Cartography (COSA18) using QGIS and PostGIS. The project included the 9 Azorean islands, covered by 34 sheets in 3 different levels of detail (similar to CORINE Land Cover levels). As a bonus, two coordinate systems were used and not all sheets were regular or of the same size. Fortunately, QGIS features such as the atlas, expressions, and data-defined properties, allowed me to fully automate the process. The presentation is primarily about the small "tricks" that saved my day(s).
 
 ## QGIS Actions Deep Dive
 
