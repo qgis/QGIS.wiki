@@ -51,6 +51,18 @@ The presentation is about how QGIS (and other open source tools) can be used for
 
 ![Range map of UAAP Season 81](https://github.com/benhur07b/cvph-uaap-season81-fibalivestats-shotchart-data/blob/main/img/qasketball-1.png?raw=true)
 
+## Azores Land Use Cartography automation: unveiling the tricks
+
+**Time:** 25 June 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone").
+
+**Duration:** 60 mins
+
+**Venue:** [Youtube Live Stream Link] *Coming Soon*
+
+**Presenter:** Alexandre Neto
+
+Cartography is not just layer styling, labeling, and layout design. This presentation is about the production of Azores Land Use Cartography (COSA18) using QGIS and PostGIS. The project included the 9 Azorean islands, covered by 34 sheets in 3 different levels of detail (similar to CORINE Land Cover levels). As a bonus, two coordinate systems were used and not all sheets were regular or of the same size. Fortunately, QGIS features such as the atlas, expressions, and data-defined properties, allowed me fully automate the process. The presentation is primarily about the small "tricks" that saved my day(s).
+
 ## QGIS Actions Deep Dive
 
 **Time:** 25 June 2021 [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=13&min=30&sec=0&msg=QGIS%20Actions%20Deep%20Dive "click this link to find out the time in your local time zone")
