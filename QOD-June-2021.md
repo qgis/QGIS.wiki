@@ -69,7 +69,7 @@ Cartography is not just layer styling, labeling, and layout design. This present
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/8rOe-9A84O8)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/TyfM0KY-RiA)
 
 **Presenter:** Tibor Lieskovsky
 
