@@ -43,7 +43,7 @@ No | Name | Role | Contact
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link] (https://youtu.be/HlLlJz9sghk)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/HlLlJz9sghk)
 
 **Presenter:** Ben Hur Pintor 
 
@@ -57,7 +57,7 @@ The presentation is about how QGIS (and other open source tools) can be used for
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link] (https://youtu.be/NCsnTt6uxXo)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/NCsnTt6uxXo)
 
 **Presenter:** Alexandre Neto
 
@@ -65,11 +65,23 @@ Cartography is not just layer styling, labeling, and layout design. This present
 
 ## QGIS Actions Deep Dive
 
+**Time:** 25 June 2021 [12h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=12&min=30&sec=0&msg=QGIS%20Actions%20Deep%20Dive "click this link to find out the time in your local time zone")
+
+**Duration:** 60 mins
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/8rOe-9A84O8)
+
+**Presenter:** Tibor Lieskovsky
+
+Next in a series of sessions demonstrating LiDAR visualization techniques used for cultural heritage.and the exporting of visualizations for computers and mobile devices. AS well as the optimalization of LiDAR data in raster form (because they are huge).
+
+## QGIS Actions Deep Dive
+
 **Time:** 25 June 2021 [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=6&day=25&hour=13&min=30&sec=0&msg=QGIS%20Actions%20Deep%20Dive "click this link to find out the time in your local time zone")
 
 **Duration:** 60 mins
 
-**Venue:** [Youtube Live Stream Link] (https://youtu.be/8rOe-9A84O8)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/8rOe-9A84O8)
 
 **Presenter:** Ujaval Gandhi
 
