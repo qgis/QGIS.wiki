@@ -12,11 +12,11 @@ Virtual events will be taking place online (see links below) and in the telegram
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 25th June 2021**
+**QGISOpenDay 30th July 2021**
 
 No | Name | Time | Coordinator | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=08&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | speaker name | country | language
+1 | Curve Number Generator Plugin - Journey From a GIS Workflow to QGIS Plugin | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=13&min=00&sec=0&msg=QGISOpenDay-Curve-Number-Generator-Plugin "click this link to find out the time in your local time zone") | Abdul Raheem Siddiqui | USA | English
 
 # Organisers
 
