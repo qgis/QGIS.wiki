@@ -29,14 +29,14 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
-**Time:** 30 July 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=08&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone").
+## Curve Number Generator Plugin - Journey From a GIS Workflow to QGIS Plugin
+**Time:** 30 July 2021 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=13&min=00&sec=0&msg=QGISOpenDay-Curve-Number-Generator- "click this link to find out the time in your local time zone").
 
-**Duration:** 60 mins
+**Duration:** 20 mins
 
 **Venue:** [Youtube Live Stream Link](link)
 
-**Presenter:** name
+**Presenter:** Abdul Raheem Siddiqui
 
 **Description:**
 
