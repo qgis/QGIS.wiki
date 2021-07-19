@@ -8,7 +8,7 @@ To keep up to date with QGIS Open Day events, please join the [Telegram channel]
 
 # Programme overview:
 
-Virtual events will be taking place online (see links below) and in the telegram chat room, and with many events also being live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+Virtual events will be taking place online (see links below) and in the links shared in the telegram group, all events are live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
