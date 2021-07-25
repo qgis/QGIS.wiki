@@ -40,7 +40,7 @@ No | Name | Role | Contact
 
 **Presenter:** Charlie
 
-**Description:** A whirlwind tour of the QGIS Graphical Modeler, a tool that provides powerful No-Code/ Low-Code functionality for spatial data processing pipelines and workflow design. The session will start off with describing what it is and how to use it, before digging into some of the elements and architecture in the surrounding ecosystem. By the conclusion of the session, all participants should have an idea on how to create their own models, as well as source community developed models and integrate them into their projects.
+**Description:** A whirlwind tour of the QGIS Graphical Modeler, a tool that provides powerful visual programming functionality for spatial data processing pipelines and workflow design. The session will start off with describing what it is and how to use it, before digging into some of the elements and architecture in the surrounding ecosystem. By the conclusion of the session, all participants should have an idea on how to create their own models, as well as source community developed models and integrate them into their projects.
 
 ## Curve Number Generator Plugin - Journey From a GIS Workflow to QGIS Plugin
 **Time:** 30 July 2021 [17h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=17&min=00&sec=0&msg=QGISOpenDay-Curve-Number-Generator- "click this link to find out the time in your local time zone").
