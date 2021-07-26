@@ -71,7 +71,10 @@ On Friday, 30th July 2021 we will be holding our monthly QGIS Open Day! What is 
 
 **Programme**
 
-* All things QGIS Graphical modeler
+* Touring the QGIS model builder and surrounding ecosystem
+* Curve Number Generator Plugin
+
+and more to come.
 
 **Where to watch**
 
