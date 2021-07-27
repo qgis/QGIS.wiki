@@ -63,7 +63,9 @@ No | Name | Role | Contact
 
 **Presenter:** Abdul Raheem Siddiqui
 
-**Description:** The functionality of the Curve Number Generator plugin; how can one download multiple datasets within the US with few clicks and create a Curve Number Grid. A high-level tour of the plugin development journey giving a beginner-level perspective on how one can turn a GIS workflow into a Published Plugin using Graphical Modeler, Plugin Builder, and other sources of help.
+**Description:** This talk will cover:
+- The functionality of the Curve Number Generator plugin; how can one download multiple datasets within the US with few clicks and create a Curve Number dataset.
+- A high-level tour of the plugin development journey giving a beginner-level perspective on how one can turn a GIS workflow into a Published Plugin using Graphical Modeler, Plugin Builder, and other sources of help.
 
 # Adding more events
 
