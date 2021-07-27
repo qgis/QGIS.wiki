@@ -1,6 +1,6 @@
 # QGIS Open Day (2021-07-30)
 
-This month QGIS Open Day is dedicated to All things QGIS Graphical Modeler. 
+This month QGIS Open Day is dedicated to All things QGIS Graphical Modeler and more. 
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
