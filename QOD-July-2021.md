@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/w6Z2bDfDIxw)
 
 **Presenter:** Charlie
 
@@ -48,7 +48,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/pFMkOn_E0kg)
 
 **Presenter:** Kevin Musungu
 
@@ -59,7 +59,7 @@ No | Name | Role | Contact
 
 **Duration:** 20 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/CluOP7A6J-Y)
 
 **Presenter:** Abdul Raheem Siddiqui
 
