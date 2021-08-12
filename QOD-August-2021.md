@@ -85,7 +85,6 @@ On Friday, 27th August 2021 we will be holding our monthly QGIS Open Day! What i
 **Programme**
 
 
-and more to come.
 
 **Where to watch**
 
