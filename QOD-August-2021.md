@@ -12,11 +12,11 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 30th July 2021**
+**QGISOpenDay 27 August 2021**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Charlie | ZA | Language
+1 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Speaker | Country | Language
 
 
 
@@ -32,39 +32,39 @@ No | Name | Role | Contact
 # Presentations
 
 ## Tile
-**Time:** 30 July 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone").
+**Time:** 27 August 2021  
 
-**Duration:** ~60 mins
+**Duration:** 
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/w6Z2bDfDIxw)
+**Venue:** [Youtube Live Stream Link]()
 
-**Presenter:** Charlie
+**Presenter:** 
 
-**Description:** A whirlwind tour of the QGIS Graphical Modeler, a tool that provides powerful visual programming functionality for spatial data processing pipelines and workflow design. The session will start off with describing what it is and how to use it, before digging into some of the elements and architecture in the surrounding ecosystem. By the conclusion of the session, all participants should have an idea on how to create their own models, as well as source community developed models and integrate them into their projects.
+**Description:** 
 
-## Remote Sensing of Vegetation: Philippi Horticultural Area
-**Time:** 30 July 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=12&min=00&sec=0&msg=QGISOpenDay-philippihorticulturalarea "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 mins
+## Title
+**Time:** 27 August 2021
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/pFMkOn_E0kg)
+**Duration:** 
 
-**Presenter:** Kevin Musungu
+**Venue:** [Youtube Live Stream Link]()
 
-**Description:** The Philippi Horticultural Area (PHA) in Southern Cape Town provides more than 50% of the Cape Town’s fresh produce. In addition, it is located over the Cape Flats Aquifer that has the potential to service more than one third of Cape Town’s drinking water needs. This is particularly important in light of recent drought conditions affecting the city. Development in the PHA, especially with surface hardening, could have significant effects on the food and water security for Cape Town. The aim of this study was to test four machine learning algorithms using the Semi-automatic and Dzetsaka Plugins in QGIS and establish the best one to use for change detection studies in the area.
+**Presenter:** 
 
-## Curve Number Generator Plugin - Journey From a GIS Workflow to QGIS Plugin
-**Time:** 30 July 2021 [17h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=7&day=30&hour=17&min=00&sec=0&msg=QGISOpenDay-Curve-Number-Generator- "click this link to find out the time in your local time zone").
+**Description:** 
 
-**Duration:** 20 mins
+## Title
+**Time:** 27 August 2021 
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/CluOP7A6J-Y)
+**Duration:** 
 
-**Presenter:** Abdul Raheem Siddiqui
+**Venue:** [Youtube Live Stream Link]()
 
-**Description:** This talk will cover:
-- The functionality of the Curve Number Generator plugin; how can one download multiple datasets within the US with few clicks and create a Curve Number dataset.
-- A high-level tour of the plugin development journey giving a beginner-level perspective on how one can turn a GIS workflow into a Published Plugin using Graphical Modeler, Plugin Builder, and other sources of help.
+**Presenter:** 
+
+**Description:** 
+
 
 # Adding more events
 
@@ -80,18 +80,16 @@ You can spread the word! We have prepared the following materials so that you ma
 
 Dear QGIS Users
 
-On Friday, 30th July 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 27th August 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
 
-* Touring the QGIS model builder and surrounding ecosystem
-* Curve Number Generator Plugin
 
 and more to come.
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-July-2021 Wiki](https://github.com/qgis/QGIS/wiki/QOD-July-2021) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-August-2021 Wiki](https://github.com/qgis/QGIS/wiki/QOD-August-2021) for all the details of times and links for participation.
 
 
 # Recordings
