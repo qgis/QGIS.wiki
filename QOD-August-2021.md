@@ -31,8 +31,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## saniBID RedBasica - plugin to assist in sewage collection
-networks projects
+## saniBID RedBasica - plugin to assist in sewage collection networks projects
 **Time:** 27 August 2021  
 
 **Duration:** ~30 mins
