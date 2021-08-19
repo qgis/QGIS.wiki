@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Speaker | Country | Language
+1 | saniBID RedBasica - plugin to assist in sewage collection
+networks projects | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Leonardo Nazareth | Brazil | English
 
 
 
@@ -31,16 +32,22 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Tile
+## saniBID RedBasica - plugin to assist in sewage collection
+networks projects
 **Time:** 27 August 2021  
 
-**Duration:** 
+**Duration:** ~30 mins
 
 **Venue:** [Youtube Live Stream Link]()
 
-**Presenter:** 
+**Presenter:** Leonardo Nazareth
 
-**Description:** 
+**Description:** The lack of access to safe drinking water and sanitation is one of the biggest problems the world has to face, especially when it comes to developing nations, it is estimated that:
+* 2.2 billion people lack access to safely managed drinking water services.
+* 4.2 billion people (Over half of the global population) lack safely managed sanitation services.
+
+The Open-Source philosophy can be very supportive, encouraging access to information or developing free and open access technologies, which I belive is the best way to train qualified professionals to face the problem.
+With that in mind, I joined my two passions, QGIS and sanitation, and I've been helping to develop a plugin called saniBID RedBasica that helps in the design and dimensioning of sewage collection networks and works for both Conventional and Condominial methodology, but which has exclusive tools for design condominium systems.
 
 
 ## Title
