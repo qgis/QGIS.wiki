@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** ~30 mins
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/1GWNg3zp8H0)
 
 **Presenter:** Leonardo Nazareth
 
