@@ -18,7 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | saniBID RedBasica - plugin to assist in sewage collection networks projects | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Leonardo Nazareth | Brazil | English
 2 | Creating 3D models for QGIS using ODM | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=12&min=00&sec=0&msg=QGISOpenDay-3DModels "click this link to find out the time in your local time zone") | Victoria Neema and Tim Sutton| Kenya | English
-2 | Creating 3D models for QGIS using ODM | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=15&min=00&sec=0&msg=QGISOpenDay-Feestyle "click this link to find out the time in your local time zone") | Tim Sutton and You!| Portugal | English
+2 | Creating 3D models for QGIS using ODM | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=14&min=00&sec=0&msg=QGISOpenDay-Feestyle "click this link to find out the time in your local time zone") | Tim Sutton and You!| Portugal | English
 
 # Organisers
 
