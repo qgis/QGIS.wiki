@@ -53,7 +53,7 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 
 **Duration:** ~1 hr 
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/Wel_kcf7KXw)
 
 **Presenter:** Victoria Neema and Tim Sutton
 
