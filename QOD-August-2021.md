@@ -80,7 +80,7 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 - You can follow along trying to replicate what I do or use your imagination to make your own fantasy map
 - At the end of the session share screenshots of work, and if possible the project and we will give a QGIS mug to the winner!
 
-https://www.qgis.org/en/_images/shop_mug_2017.png
+![Mug](https://www.qgis.org/en/_images/shop_mug_2017.png)
 
  
 
