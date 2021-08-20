@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | saniBID RedBasica - plugin to assist in sewage collection networks projects | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Leonardo Nazareth | Brazil | English
-2 | Creating 3D models for QGIS using ODM | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=12&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Victoria Neema | Kenya | English
+2 | Creating 3D models for QGIS using ODM | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=12&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Victoria Neema and Tim Sutton| Kenya | English
 
 
 # Organisers
@@ -48,16 +48,19 @@ The Open-Source philosophy can be very supportive, encouraging access to informa
 With that in mind, I joined my two passions, QGIS and sanitation, and I've been helping to develop a plugin called saniBID RedBasica that helps in the design and dimensioning of sewage collection networks and works for both Conventional and Condominial methodology, but which has exclusive tools for design condominium systems.
 
 
-## Title
+## Creating 3D Models for QGIS using ODM
 **Time:** 27 August 2021
 
-**Duration:** 
+**Duration:** ~1 hr 
 
 **Venue:** [Youtube Live Stream Link]()
 
-**Presenter:** 
+**Presenter:** Victoria Neema and Tim Sutton
 
-**Description:** 
+**Description:** This presentation will cover how to create a 3D model to use as a 3D symbol in QGIS using ODM. It will include: 
+- How to generate a 3D model of an object from a cellphone video using ODM. 
+- How to editing the 3D model using Blender. 
+- How to add the 3D model as a 3D symbol in QGIS. 
 
 ## Title
 **Time:** 27 August 2021 
