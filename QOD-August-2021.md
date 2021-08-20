@@ -32,7 +32,7 @@ No | Name | Role | Contact
 # Presentations
 
 ## saniBID RedBasica - plugin to assist in sewage collection networks projects
-**Time:** 27 August 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?)
+**Time:** 27 August 2021[11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?
 
 **Duration:** ~30 mins
 
