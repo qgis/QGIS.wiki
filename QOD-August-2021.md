@@ -17,8 +17,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | saniBID RedBasica - plugin to assist in sewage collection networks projects | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Leonardo Nazareth | Brazil | English
-2 | Creating 3D models for QGIS using ODM | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=12&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") | Victoria Neema and Tim Sutton| Kenya | English
-
+2 | Creating 3D models for QGIS using ODM | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=12&min=00&sec=0&msg=QGISOpenDay-3DModels "click this link to find out the time in your local time zone") | Victoria Neema and Tim Sutton| Kenya | English
+2 | Creating 3D models for QGIS using ODM | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=15&min=00&sec=0&msg=QGISOpenDay-Feestyle "click this link to find out the time in your local time zone") | Tim Sutton and You!| Portugal | English
 
 # Organisers
 
@@ -61,6 +61,29 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 - How to generate a 3D model of an object from a cellphone video using ODM. 
 - How to editing the 3D model using Blender. 
 - How to add the 3D model as a 3D symbol in QGIS. 
+
+
+## Freestyling with QGIS
+**Time:** 27 August 2021
+
+**Duration:** ~1 hr 
+
+**Venue:** 
+
+**Presenter:** Tim Sutton and You!
+
+**Description:** This is going to be something a little different: 
+- We are going to make a randomly generated DEM at the start of the session
+- The DEM will be shared on GitHub
+- You can follow along by downloading the DEM
+- What follows will be a freestyle session where I take the DEM and see how interesting a map I can make with it using only the DEM, datasets derived from it, or new data captured locally during the session.
+- You can follow along trying to replicate what I do or use your imagination to make your own fantasy map
+- At the end of the session share screenshots of work, and if possible the project and we will give a QGIS mug to the winner!
+
+https://www.qgis.org/en/_images/shop_mug_2017.png
+
+ 
+
 
 ## Title
 **Time:** 27 August 2021 
