@@ -32,7 +32,7 @@ No | Name | Role | Contact
 # Presentations
 
 ## saniBID RedBasica - plugin to assist in sewage collection networks projects
-**Time:** 27 August 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?
+**Time:** 27 August 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?)
 
 **Duration:** ~30 mins
 
@@ -49,7 +49,7 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 
 
 ## Creating 3D Models for QGIS using ODM
-**Time:** 27 August 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?
+**Time:** 27 August 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?)
 
 **Duration:** ~1 hr 
 
@@ -64,7 +64,7 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 
 
 ## Freestyling with QGIS
-**Time:** 27 August 2021 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?
+**Time:** 27 August 2021 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?)
 
 **Duration:** ~1 hr 
 
