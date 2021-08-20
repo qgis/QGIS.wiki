@@ -68,7 +68,7 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 
 **Duration:** ~1 hr 
 
-**Venue:** 
+**Venue:** [Youtube Live Stream Link](https://youtu.be/ZLmdft26seE)
 
 **Presenter:** Tim Sutton and You!
 
