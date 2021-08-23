@@ -120,8 +120,9 @@ Dear QGIS Users
 On Friday, 27th August 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-
-
+- saniBID RedBasica - plugin to assist in sewage collection networks projects with Leonardo Nazareth
+- Creating 3D Models for QGIS using ODM with Victoria Neema and Tim Sutton
+- Freestyling with QGIS with Tim Sutton
 
 **Where to watch**
 
@@ -130,10 +131,9 @@ Please see the event wiki page at [QOD-August-2021 Wiki](https://github.com/qgis
 
 # Recordings
 
-Many of the events may be recorded and made available to users who couldn't make the live events. Youtube live streams should automatically be available for catch-up viewing. Be sure to check back here for updates!
+All the events are recorded and made available to users who couldn't make the live events. Youtube live streams are automatically available for catch-up viewing. Be sure to check back here for updates!
 
 * Event:[Youtube channel Link](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
-
 
 # Code of Conduct
 
@@ -141,7 +141,6 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 
 - [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
-
 
 Please contact me, <ins>Zinziswa Xakayi</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
 
