@@ -42,7 +42,7 @@ No | Name | Role | Contact
 
 **Description:** The lack of access to safe drinking water and sanitation is one of the biggest problems the world has to face, especially when it comes to developing nations, it is estimated that:
 * 2 billion people lack access to safely managed drinking water services.
-* 3.6 billion people (Over half of the global population) lack safely managed sanitation services.
+* 3.6 billion people (almost half of the global population) lack safely managed sanitation services.
 
 The Open-Source philosophy can be very supportive, encouraging access to information or developing free and open access technologies, which I believe is the best way to train qualified professionals to face the problem.
 With that in mind, I joined my two passions, QGIS and sanitation, and I've been helping to develop a plugin called saniBID RedBasica that helps in the design and dimensioning of sewage collection networks and works for both Conventional and Condominial methodology, but which has exclusive tools for design condominium systems.
