@@ -38,6 +38,8 @@ No | Name | Role | Contact
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/1GWNg3zp8H0)
 
+[![QGIS 3D Models](https://img.youtube.com/vi/1GWNg3zp8H0/0.jpg)](https://www.youtube.com/watch?v=1GWNg3zp8H0)
+
 **Presenter:** Leonardo Nazareth
 
 **Description:** The lack of access to safe drinking water and sanitation is one of the biggest problems the world has to face, especially when it comes to developing nations, it is estimated that:
@@ -55,6 +57,8 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/Wel_kcf7KXw)
 
+[![QGIS 3D Models](https://img.youtube.com/vi/Wel_kcf7KXw/0.jpg)](https://www.youtube.com/watch?v=Wel_kcf7KXw)
+
 **Presenter:** Victoria Neema and Tim Sutton
 
 **Description:** This presentation will cover how to create a 3D model to use as a 3D symbol in QGIS using ODM. It will include: 
@@ -69,6 +73,8 @@ With that in mind, I joined my two passions, QGIS and sanitation, and I've been 
 **Duration:** ~1 hr 
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/ZLmdft26seE)
+
+[![QGIS Freestyle](https://img.youtube.com/vi/ZLmdft26seE/0.jpg)](https://www.youtube.com/watch?v=ZLmdft26seE)
 
 **Presenter:** Tim Sutton and You!
 
@@ -88,7 +94,7 @@ python3 dem_generator.py --width 2000 --height 2000 --waterratio 0.3 --island --
 
 ![Mug](https://www.qgis.org/en/_images/shop_mug_2017.png)
 
- 
+ To share your entries, and for more info, see the [Freestyle Page](https://github.com/timlinux/QGIS-Freestyle/blob/main/README.md)!
 
 
 ## Title
