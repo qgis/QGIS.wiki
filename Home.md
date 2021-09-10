@@ -1,20 +1,5 @@
 Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular hackfests and other regular community events. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. 
 
-## Archived wiki
-The old, now read-only, QGIS wiki can be found at 
-https://issues.qgis.org/projects/qgis/wiki/index
-
-## QGIS Grant Programme Calls
-
-Call # | Value | Date | Application Form | Call for proposals | Results
-------- | ----- | ---- | --------------- | ------------------ | ------------------
-6 | 25,000 EUR | April 2021 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLScU2vCTBaRXoA3UxnGXaVTz8stGbkNOspITIfMMijZJ3tP0VA) | [Blog post](https://blog.qgis.org/2021/02/21/qgis-grants-6-call-for-grant-proposals-2021/) | [Blog post](https://blog.qgis.org/2021/05/04/qgis-grant-programme-2021-results/)
-5 | 40,000 EUR | April 2020 | [Form closed](https://forms.gle/SpyyEStwqtorzB4D9) | [Blog post](http://blog.qgis.org/2020/04/26/qgis-grants-5-call-for-grant-proposals-2020/) | [Results](http://blog.qgis.org/2020/07/10/qgis-grant-programme-2020-results/)
-4 | 20,000 EUR | May 2019 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSfXlSTr8l-ndUyLLv6BMqJYq7Ev7bJPipQw2o2UUZuqm9S3bg/closedform) | [Blog post](http://blog.qgis.org/2019/05/06/qgis-grants-4-call-for-grant-proposals-2019/) | [Results](http://blog.qgis.org/2019/06/30/qgis-grant-programme-2019-results/)
-3 | 25,000 EUR | April 2018 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSf99fT42MVWiNYyZGT2YWWY2DEJ8lk08ACBK1CSd_HxwSQ3Ww/closedform) | [Blog post](http://blog.qgis.org/2018/04/15/qgis-grants-3-call-for-grant-proposals-2018/) | [Results](http://blog.qgis.org/2018/06/22/qgis-grant-programme-2018-results/)
-2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Results](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
-1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Results](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
-
 ## Events
 Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
@@ -41,12 +26,32 @@ Event Page |  Date
 [September-2020](QHF-September-2020) | 25.09.2020
 [August-2020](QHF-August-2020) | 28.08.2020
 
+
+## Archived wiki
+The old, now read-only, QGIS wiki can be found at 
+https://issues.qgis.org/projects/qgis/wiki/index
+
+## QGIS Grant Programme Calls
+
+Call # | Value | Date | Application Form | Call for proposals | Results
+------- | ----- | ---- | --------------- | ------------------ | ------------------
+6 | 25,000 EUR | April 2021 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLScU2vCTBaRXoA3UxnGXaVTz8stGbkNOspITIfMMijZJ3tP0VA) | [Blog post](https://blog.qgis.org/2021/02/21/qgis-grants-6-call-for-grant-proposals-2021/) | [Blog post](https://blog.qgis.org/2021/05/04/qgis-grant-programme-2021-results/)
+5 | 40,000 EUR | April 2020 | [Form closed](https://forms.gle/SpyyEStwqtorzB4D9) | [Blog post](http://blog.qgis.org/2020/04/26/qgis-grants-5-call-for-grant-proposals-2020/) | [Results](http://blog.qgis.org/2020/07/10/qgis-grant-programme-2020-results/)
+4 | 20,000 EUR | May 2019 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSfXlSTr8l-ndUyLLv6BMqJYq7Ev7bJPipQw2o2UUZuqm9S3bg/closedform) | [Blog post](http://blog.qgis.org/2019/05/06/qgis-grants-4-call-for-grant-proposals-2019/) | [Results](http://blog.qgis.org/2019/06/30/qgis-grant-programme-2019-results/)
+3 | 25,000 EUR | April 2018 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSf99fT42MVWiNYyZGT2YWWY2DEJ8lk08ACBK1CSd_HxwSQ3Ww/closedform) | [Blog post](http://blog.qgis.org/2018/04/15/qgis-grants-3-call-for-grant-proposals-2018/) | [Results](http://blog.qgis.org/2018/06/22/qgis-grant-programme-2018-results/)
+2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Results](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
+1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Results](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
+
+
 ### QGIS Hackfests
 
 Older event wiki pages have been removed.
 
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a developer meeting or user conference.
 * Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a hackfest.
+
+
+
 
 
 Hackfest # | Venue | Date | Page
