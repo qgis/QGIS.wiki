@@ -12,11 +12,11 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 27 August 2021**
+**QGISOpenDay 24 September 2021**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Name | Country | Language
+1 | QGIS Open Day Brazil| [21h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=21&min=30&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") |  Luísa Vieira Lucchese, Leonardo Nazareth, Luiz Motta, Angela Terumi Fushita, Leandro França  | Brazil | Portuguese 
 2 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Name | Country | Language
 
 # Organisers
@@ -29,6 +29,12 @@ No | Name | Role | Contact
 5 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## QGIS Open Day Brazil
+
+**Time:**  24 September 2021 [21h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=21&min=30&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone").
+
+**More infos:** https://qgisbrasil.org/2021/09/16/qgis-open-day-setembro-2021/
 
 ## Title
 **Time:** 24 September 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone").
