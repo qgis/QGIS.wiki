@@ -64,7 +64,7 @@ No | Name | Role | Contact
 
 **Presenter:** Luiz Motta
 
-**Description:** IBAMA Forestry Engineer Luiz Motta will share his experiences of his participation in QGIS Developers Meetings in Brighton (2013) and Zanzibar (2019).
+**Description:** IBAMA Forestry Engineer Luiz Motta will share his experiences of his participation in QGIS Developers Meetings in Brighton (2013) and Zanzibar (2018).
 
 # Adding more events
 
