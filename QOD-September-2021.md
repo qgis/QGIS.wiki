@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Open Day Brazil| [21h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=21&min=30&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") |  Luísa Vieira Lucchese, Leonardo Nazareth, Luiz Motta, Angela Terumi Fushita, Leandro França  | Brazil | Portuguese 
-2 | Implementation of web-based groundwater information mapping projects with QGIS and Lizmap | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Name | Country | Language
+2 | Implementation of web-based groundwater information mapping projects with QGIS and Lizmap | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Immo Blecher | South Africa | English
 
 # Organisers
 
@@ -36,16 +36,16 @@ No | Name | Role | Contact
 
 **More infos:** https://qgisbrasil.org/2021/09/16/qgis-open-day-setembro-2021/
 
-## Title
-**Time:** 24 September 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone").
+## Implementation of web-based groundwater information mapping projects with QGIS and Lizmap
+**Time:** 24 September 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
 
-**Duration:** 
+**Duration:** ~45min
 
 **Venue:** [Youtube Live Stream Link]()
 
-**Presenter:** 
+**Presenter:** Immo Blecher
 
-**Description:** 
+**Description:** The web-based mapping of groundwater information is becoming a big trend all over the world. Many countries have excellent mapping websites, often with WMS links, some updated regularly, others stagnant. But in Southern Africa groundwater mapping websites are scarce and often outdated due to the fact that groundwater data is sitting in various databases that don't "talk to each other" and is difficult to get by. Recent drought situations have prompted various projects to bring groundwater information to the web, primarily to educate the public en encourage participation, but also to initiate sound groundwater management practices and policies by creating public-private partnerships. This presentation demonstrates some background and a few live examples of what can be done with QGIS and Lizmap to bring groundwater data to the web.
 
 
 # Adding more events
