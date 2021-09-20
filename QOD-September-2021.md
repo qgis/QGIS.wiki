@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Open Day Brazil| [21h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=21&min=30&sec=0&msg=QGISOpenDay-Touringmodelbuilder "click this link to find out the time in your local time zone") |  Luísa Vieira Lucchese, Leonardo Nazareth, Luiz Motta, Angela Terumi Fushita, Leandro França  | Brazil | Portuguese 
-2 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Name | Country | Language
+2 | Implementation of web-based groundwater information mapping projects with QGIS and Lizmap | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=8&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-title "click this link to find out the time in your local time zone") | Name | Country | Language
 
 # Organisers
 
