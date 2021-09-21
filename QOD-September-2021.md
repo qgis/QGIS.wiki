@@ -49,7 +49,7 @@ No | Name | Role | Contact
 
 **Duration:** ~45 min
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/hnMncLhqmrk)
 
 **Presenter:** Immo Blecher
 
@@ -61,7 +61,7 @@ No | Name | Role | Contact
 
 **Duration:** ~40 min
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/fz6-94uBoig)
 
 **Presenter:** Jacob Levallius
 
