@@ -75,7 +75,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:** [Youtube Live Stream Link]() - Amy to Add
+**Venue:** [Youtube Live Stream Link](https://youtu.be/7U1I7j4O1-E) 
 
 **Presenter:** Tim Sutton
 
