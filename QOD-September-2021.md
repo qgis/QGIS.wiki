@@ -114,7 +114,7 @@ On Friday, 24th September 2021 we will be holding our monthly QGIS Open Day! Wha
 **Programme**
 * Implementation of web-based groundwater information mapping projects with QGIS and Lizmap
 * Automatic identification of ditches and streams in elevation data using raster algorithms
-* Track yaself! A case study of using OwnTracks, MQTT, Node-Red, PostGIS and QGIS to build your own personal tracking platform.
+* Track yaself! A case study of using OwnTracks, MQTT, Node-Red, PostGIS and QGIS to build your own personal tracking platform
 
 **Where to watch**
 
