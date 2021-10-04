@@ -11,6 +11,7 @@ On the last Friday of every month we hold an informal virtual meeting to hack ar
 
 Event Page |  Date
 ---------- |  ----
+[October-2021](QOD-October-2021) | 29.10.2021
 [September-2021](QOD-September-2021) | 24.09.2021
 [August-2021](QOD-August-2021) | 27.08.2021
 [July-2021](QOD-July-2021) | 30.07.2021
