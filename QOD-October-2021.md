@@ -12,7 +12,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 24 September 2021**
+**QGISOpenDay 29 October 2021**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Name
 
-**Time:** 24 September 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
+**Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
 
 **Duration:** 
 
