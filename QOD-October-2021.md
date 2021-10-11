@@ -1,6 +1,6 @@
 # QGIS Open Day (2021-10-29)
 
-This month QGIS Open Day is a Plugin Festival. 
+This month QGIS Open Day is a Plugin Festival. We are excited to showcase new plugins and new functionality in the plugins we all know and love. 
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
