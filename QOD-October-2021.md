@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Name |Country | Language
+1 | MapTiler plugin | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Adam Laza | Czech Republic | English
 
 # Organisers
 
@@ -28,6 +28,21 @@ No | Name | Role | Contact
 5 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## MapTiler plugin
+
+**Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
+
+**Duration:** 30 minutes
+
+**Venue:** [Youtube Live Stream Link]()
+
+**Presenter:** Adam Laza
+
+**Description:** QGIS added support for the native loading of vector tiles from QGIS 3.14. The easiest way to load them is via MapTiler plugin. The plugin allows anybody to easily load map data of the entire planet (from OpenStreetMap project), with details down to the street level from Cloud or any other URL. Plugin is an open-source project with code available at GitHub repository and open to any contribution from developers and users.
+The plugin offers maps of the entire world in vector or raster tiles, but can also open maps from any other URL. You can load high-resolution aerial imagery, hillshading and contour lines for outdoor maps or official government open data from various countries.
+A ready-to-use list of beautiful map styles is available to QGIS users. Those who prefer customized maps can make their own map design in a few clicks using the Customize tool. Users can set their own colors, fonts, or choose the language of map labels.
+Use the power of QGIS and reproject, rotate and export vector tiles to various formats (including PDF, SVG or DWG) or use Print Composer to create beautiful high-detailed maps to fit your needs.
 
 ## Name
 
