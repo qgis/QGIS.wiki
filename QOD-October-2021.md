@@ -44,7 +44,7 @@ The plugin offers maps of the entire world in vector or raster tiles, but can al
 A ready-to-use list of beautiful map styles is available to QGIS users. Those who prefer customized maps can make their own map design in a few clicks using the Customize tool. Users can set their own colors, fonts, or choose the language of map labels.
 Use the power of QGIS and reproject, rotate and export vector tiles to various formats (including PDF, SVG or DWG) or use Print Composer to create beautiful high-detailed maps to fit your needs.
 
-## Name
+## Title
 
 **Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
 
