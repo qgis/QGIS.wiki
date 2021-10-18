@@ -16,8 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | MapTiler plugin | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Adam Laza | Czech Republic | English
-2 | Walkability plugin OS-WALK-EU | [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Christian Gerten | Germany | English
+1 | MapTiler plugin | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=10&day=29&hour=08&min=00&sec=0&msg=QGISOpenDay-Laza "click this link to find out the time in your local time zone") | Adam Laza | Czech Republic | English
+2 | Walkability plugin OS-WALK-EU | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=10&day=29&hour=09&min=00&sec=0&msg=QGISOpenDay-Gerten "click this link to find out the time in your local time zone") | Christian Gerten | Germany | English
 
 # Organisers
 
@@ -32,7 +32,7 @@ No | Name | Role | Contact
 
 ## MapTiler plugin
 
-**Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
+**Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=10&day=29&hour=08&min=00&sec=0&msg=QGISOpenDay-Laza "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
@@ -47,7 +47,7 @@ Use the power of QGIS and reproject, rotate and export vector tiles to various f
 
 ## Walkability plugin OS-WALK-EU
 
-**Time:** 29 October 2021 [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
+**Time:** 29 October 2021 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=10&day=29&hour=08&min=00&sec=0&msg=QGISOpenDay-Gerten "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
