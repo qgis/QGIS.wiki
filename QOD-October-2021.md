@@ -47,7 +47,7 @@ Use the power of QGIS and reproject, rotate and export vector tiles to various f
 
 ## Walkability plugin OS-WALK-EU
 
-**Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
+**Time:** 29 October 2021 [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
 
 **Duration:** 30 minutes
 
