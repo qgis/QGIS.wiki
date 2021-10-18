@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | MapTiler plugin | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Adam Laza | Czech Republic | English
+2 | Walkability plugin OS-WALK-EU | [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone") | Christian Gerten | Germany | English
 
 # Organisers
 
@@ -44,17 +45,17 @@ The plugin offers maps of the entire world in vector or raster tiles, but can al
 A ready-to-use list of beautiful map styles is available to QGIS users. Those who prefer customized maps can make their own map design in a few clicks using the Customize tool. Users can set their own colors, fonts, or choose the language of map labels.
 Use the power of QGIS and reproject, rotate and export vector tiles to various formats (including PDF, SVG or DWG) or use Print Composer to create beautiful high-detailed maps to fit your needs.
 
-## Title
+## Walkability plugin OS-WALK-EU
 
 **Time:** 29 October 2021 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=9&day=24&hour=08&min=00&sec=0&msg=QGISOpenDay-IMMO "click this link to find out the time in your local time zone").
 
-**Duration:** 
+**Duration:** 30 minutes
 
 **Venue:** [Youtube Live Stream Link]()
 
-**Presenter:** Name
+**Presenter:** Christian Gerten
 
-**Description:** 
+**Description:** The experimental QGIS plugin OS-WALK-EU ("OS walk you") is an assessment tool to evaluate walkability at neighbourhood level. Based on existing measurement concepts, the tool combines different dimensions of walkability such as the provision of important infrastructure or the design of the street network. It uses native QGIS algorithms as well as the OpenRouteService (ORS) to perform network analyses. The analysis is based on open data, such as OSM or land use data from Copernicus. The weighting of the individual indicators and the selection of infrastructure can be determined by the user. Currently, the tool is published as a beta version on QGIS. Major developments to improve performance and select predefined profiles will be implemented early next year. 
 
 # Adding more events
 
