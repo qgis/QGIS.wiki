@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** 30 minutes
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/gyxmu9M6mUU)
 
 **Presenter:** Adam Laza
 
@@ -51,7 +51,7 @@ Use the power of QGIS and reproject, rotate and export vector tiles to various f
 
 **Duration:** 30 minutes
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/sOJoNhh4E90)
 
 **Presenter:** Christian Gerten
 
