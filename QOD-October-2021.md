@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** 30 minutes
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/9fWQZqPjPVk)
 
 **Presenter:** Hans van der Kwast
 
@@ -50,7 +50,7 @@ No | Name | Role | Contact
 
 **Duration:** 30 minutes
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/gyxmu9M6mUU)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/KqUD0Ywlcl0)
 
 **Presenter:** Dror Bogin
 
