@@ -55,6 +55,7 @@ No | Name | Role | Contact
 **Presenter:** Christian Gerten
 
 **Description:** The experimental QGIS plugin OS-WALK-EU ("OS walk you") is an assessment tool to evaluate walkability at neighbourhood level. Based on existing measurement concepts, the tool combines different dimensions of walkability such as the provision of important infrastructure or the design of the street network. It uses native QGIS algorithms as well as the OpenRouteService (ORS) to perform network analyses. The analysis is based on open data, such as OSM or land use data from Copernicus. The weighting of the individual indicators and the selection of infrastructure can be determined by the user. Currently, the tool is published as a beta version on QGIS. Major developments to improve performance and select predefined profiles will be implemented early next year. 
+
 ## MapTiler plugin
 
 **Time:** 29 October 2021 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=10&day=29&hour=13&min=00&sec=0&msg=QGISOpenDay-Laza "click this link to find out the time in your local time zone").
@@ -99,6 +100,10 @@ Dear QGIS Users
 On Friday, 29th October 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
+* Processing Provider plugins with Hans van der Kwast
+* Walkability plugin OS-WALK-EU with with Christian Gerten
+* MapTiler plugin with Adam Laza
+* qlyrx plugin with Dror Bogin
 
 **Where to watch**
 
@@ -111,14 +116,14 @@ All the events are recorded and made available to users who couldn't make the li
 
 * Event:[Youtube channel Link](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
 
-# Code of Conduct
+# Code of Conduct 
 
 Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
 
 - [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
-Please contact me, <ins>Zinziswa Xakayi</ins> by email <zeighxakayi@gmail.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@zinzixakayi</ins> if you have any queries or need help setting up events.
+Please contact me, <ins>Amy</ins> by email <amy@kartoza.com> or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
 
 
 We look forward to seeing you there!
