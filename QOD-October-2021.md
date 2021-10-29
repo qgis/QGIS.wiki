@@ -94,7 +94,7 @@ Use the power of QGIS and reproject, rotate and export vector tiles to various f
 
 **Presenter:** Tim Sutton
 
-**Description:** An informal meeting to discuss the new QGIS release open to all. please join in the Jitsi room or follow on the YouTube live stream and ask questions there. 
+**Description:** An informal open meeting to discuss the new QGIS release. Please join in the Jitsi room or follow on the YouTube live stream to ask questions and discuss all the QGIS awesomeness. 
 
 # Adding more events
 
