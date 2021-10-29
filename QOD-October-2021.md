@@ -90,7 +90,7 @@ Use the power of QGIS and reproject, rotate and export vector tiles to various f
 
 **Duration:** 40 minutes
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/L8smplTq2ks) [Jitsi Link] (https://meet.jit.si/SteadyReasonsHintAmazingly)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/L8smplTq2ks) [Jitsi Link](https://meet.jit.si/SteadyReasonsHintAmazingly)
 
 **Presenter:** Tim Sutton
 
