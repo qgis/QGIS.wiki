@@ -90,11 +90,11 @@ Use the power of QGIS and reproject, rotate and export vector tiles to various f
 
 **Duration:** 40 minutes
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/L8smplTq2ks) [Jitsi Link] (https://meet.jit.si/SteadyReasonsHintAmazingly)
 
 **Presenter:** Tim Sutton
 
-**Description:** An informal meeting to discuss the new QGIS release open to all. 
+**Description:** An informal meeting to discuss the new QGIS release open to all. please join in the Jitsi room or follow on the YouTube live stream and ask questions there. 
 
 # Adding more events
 
