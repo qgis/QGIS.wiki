@@ -101,10 +101,10 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2021**
-* [May 2021](https://docs.google.com/document/d/1l9KButT5FKVvQa17fG7N6N87mu7GlA3ZVJvEupmXgSU/edit?usp=sharing)
-* [April 2021](https://docs.google.com/document/d/1KlUCEuVH6IJm4AOfji-xWKRW6-fZtdNqqX1NFFoR_4A/edit?usp=sharing)
-* [March 2021](https://docs.google.com/document/d/1IMMyrtls8MRl6BOrQUns3-BeVzot0PienEHT_pcv7xM/edit?usp=sharing)
-* [February 2021](https://docs.google.com/document/d/1vlCaaI-X_rnqkVNNYJGyXWVMnl8Hgz1-6kWkHtwxWv4/edit?usp=sharing)
+* [May 2021](https://docs.google.com/document/d/1l9KButT5FKVvQa17fG7N6N87mu7GlA3ZVJvEupmXgSU/edit?usp=sharing) PDF: 
+* [April 2021](https://docs.google.com/document/d/1KlUCEuVH6IJm4AOfji-xWKRW6-fZtdNqqX1NFFoR_4A/edit?usp=sharing) PDF: 
+* [March 2021](https://docs.google.com/document/d/1IMMyrtls8MRl6BOrQUns3-BeVzot0PienEHT_pcv7xM/edit?usp=sharing) PDF: 
+* [February 2021](https://docs.google.com/document/d/1vlCaaI-X_rnqkVNNYJGyXWVMnl8Hgz1-6kWkHtwxWv4/edit?usp=sharing) PDF: 
 * [January 2021](https://docs.google.com/document/d/1AO8bmkcTJpWVQnU4mYKsobl26d0w5QqAYIaQb_W9_zo/edit?usp=sharing) PDF: [January 2021.pdf](https://github.com/qgis/PSC/files/5867275/QGIS-PSC-Meeting-05-January-2021.pdf)
 
 **2020**
