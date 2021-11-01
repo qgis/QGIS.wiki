@@ -160,20 +160,20 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 * [November 2017](https://docs.google.com/document/d/1bUCDUBywqVgu6EqfBwIVoD_HgH7T1LogcFmyHiw1LiI/edit?usp=sharing) PDF: [November 2017.pdf](https://github.com/qgis/PSC/files/5855277/QGIS-PSC-Meeting-November-2017.pdf)
 * [October 2017](https://docs.google.com/document/d/11mLpmyr9mueDv1NgsDLCrD68I9_3WU26pZoCNYUiTbw/edit?usp=sharing) PDF: [October 2017.pdf](https://github.com/qgis/PSC/files/5855281/QGIS-PSC-Meeting-October-2017.pdf)
 * [September 2017](https://docs.google.com/document/d/1c6WHXQUpx_lgU1g1bGjRekTJHMlJeeC3WW7GLMFKSiA/edit?usp=sharing) PDF: [September 2017.pdf](https://github.com/qgis/PSC/files/5855290/20170904-QGIS-PSC-Meeting-September-2017.pdf)
-* [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing)
+* [August 2017](https://docs.google.com/a/qgis.org/document/d/1u7_dH_PmPj2hxP8_bnrDzL4z7bN7ZyCAT1ZWG4Tyg4M/edit?usp=sharing) PDF: [August 2017.pdf](https://github.com/qgis/PSC/files/7453229/August.2017.pdf)
 * [July 2017](https://docs.google.com/document/d/1KF6-FhfIBf8H8NBOJYAfeCg2xBJn17Y1LcpHidhXFC4/edit?usp=sharing) PDF: [July 2017.pdf](https://github.com/qgis/PSC/files/5855305/QGIS-PSC-Meeting-July-2017.pdf)
 * [June 2017](https://docs.google.com/document/d/1s4mTD532sXNDh71mv6y0BQQLwyWKJR-EHO2oLHLY8zw/edit?usp=sharing) PDF: [June 2017.pdf](https://github.com/qgis/PSC/files/5855316/QGIS-PSC-Meeting-June-2017.pdf)
 * [May 2017](https://docs.google.com/document/d/1ue2qhejZIQc-51cLG0k8MHgWP8xW7AeelxfhJZb_zNU/edit?usp=sharing) PDF: [May 2017.pdf](https://github.com/qgis/PSC/files/5855329/QGIS-PSC-Meeting-May-2017.pdf)
 * [April 2017](https://docs.google.com/document/d/1rmzpn5WqNMr48drpPMh-NWtjKXnTgdrrMU36UVt2C5w/edit?usp=sharing) PDF: [April 2017.pdf](https://github.com/qgis/PSC/files/5855338/20170405-QGIS-PSC-Meeting-April-2017.pdf)
 * [March 2017](https://docs.google.com/document/d/17rQ1bmnJaTCHxWIumphgiZ0jdBDw-0UBlgRG_rxCe8k/edit?usp=sharing) PDF: [March 2017.pdf](https://github.com/qgis/PSC/files/5866304/QGIS-PSC-Meeting-March-2017.pdf)
-* [February 2017](https://docs.google.com/document/d/1J-4smr-o_xQUoOUvLI1O-ge3sBczElthGwvSZiKU5ZY/edit?usp=sharing) 
+* [February 2017](https://docs.google.com/document/d/1J-4smr-o_xQUoOUvLI1O-ge3sBczElthGwvSZiKU5ZY/edit?usp=sharing) PDF: [February 2017.pdf](https://github.com/qgis/PSC/files/7453228/February.2017.pdf)
 * [January 2017](https://docs.google.com/document/d/1OXlR0QBWQRAUYX0g7s72jZ_9hSU_S33FYoN1Iy3-wwE/edit?usp=sharing) PDF: [January 2017.pdf](https://github.com/qgis/PSC/files/5866317/QGIS-PSC-Meeting-January-2017.pdf)
 
 **2016**
 
 * [December 2016](https://docs.google.com/document/d/1dIEpigSPHH--agbMiBqbRpqTDbmlrNCXUTQkd5Qgxts/edit?usp=sharing) PDF: [December 2016.pdf](https://github.com/qgis/PSC/files/5855032/QGIS-PSC-Meeting-December2016.pdf)
 * [November 2016](https://docs.google.com/document/d/1STc6beUTtUjA6h_krobsS6F-jFbGVvTGGnGPmGMRtEA/edit?usp=sharing) PDF: [November 2016.pdf](https://github.com/qgis/PSC/files/5855042/QGIS-PSC-Meeting-November2016.pdf)
-* [October 2016](https://docs.google.com/document/d/1iGxx7N587CxGiXGlVlvrBFW7tVXltY4XXbVogWYJbsg/edit?usp=sharing) 
+* [October 2016](https://docs.google.com/document/d/1iGxx7N587CxGiXGlVlvrBFW7tVXltY4XXbVogWYJbsg/edit?usp=sharing) PDF: [October 2016.pdf](https://github.com/qgis/PSC/files/7453235/October.2016.pdf) 
 * [September 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: [September 2016.pdf](https://github.com/qgis/PSC/files/6018393/QGIS-PSC-Meeting-September2016.pdf)
 * [August 2016](https://docs.google.com/document/d/1-VNOuZWnPv7hZTHiGBTTHCskS52t73oKGR0t4A39gd0/edit?usp=sharing) PDF: [August 2016.pdf](https://github.com/qgis/PSC/files/5855107/QGIS-PSC-Meeting-August2016.pdf)
 * [July 2016](https://docs.google.com/document/d/1yY8uL4Bw9J5lQHmPOWbMzO4jb5Z9lB4XHp1eWM-c46M/edit?usp=sharing) PDF: [July 2016.pdf](https://github.com/qgis/PSC/files/5855127/QGIS-PSC-Meeting-July2016.pdf)
