@@ -131,7 +131,7 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 * [October 2019](https://docs.google.com/document/d/1qeXinguVrNTuRucdqm86Fcunks3UHpEtRi-rO73Dc7o/edit?usp=sharing) PDF: [October 2019.pdf](https://github.com/qgis/PSC/files/5866733/QGIS-PSC-Meeting-14-October-2019.pdf)
 * [September 2019](https://docs.google.com/document/d/1fecwgBHJ1VOGMpyf5QclIxmLJklvsc5a7Do_qKaWIos/edit?usp=sharing) PDF: [September 2019.pdf](https://github.com/qgis/PSC/files/5866743/QGIS-PSC-Meeting-26-August-2019.pdf)
 * [August 2019](https://docs.google.com/document/d/1WY2S9IcIwYNUT_kzTrtYbe9ydR4hD35MEvZ75CT7Yg8/edit?usp=sharing) PDF: [August 2019.pdf](https://github.com/qgis/PSC/files/5866775/QGIS-PSC-Meeting-29-July-2019.pdf)
-* [July 2019](https://docs.google.com/document/d/1gvJVA6FzZhak2W449SdhXVYRXCIv4a2XRjr6MPCdUvw/edit?usp=sharing) 
+* [July 2019](https://docs.google.com/document/d/1gvJVA6FzZhak2W449SdhXVYRXCIv4a2XRjr6MPCdUvw/edit?usp=sharing) PDF: [July 2019.pdf](https://github.com/qgis/PSC/files/7453287/July.2019.pdf)
 * [June 2019](https://docs.google.com/document/d/1pUGN5FfUQladPRH2OLPGDjTE6UVtlAvVqZcKn7xIgtM/edit?usp=sharing) PDF: [June 2019.pdf](https://github.com/qgis/PSC/files/5866793/QGIS-PSC-Meeting-10-June-2019.pdf)
 * [May 2019](https://docs.google.com/document/d/1p5bZ5UCClw9gNX-ecbItIpu4Kk_PRDgU7xUvmlpeiU4/edit?usp=sharing) PDF: [May 2019.pdf](https://github.com/qgis/PSC/files/5866801/QGIS-PSC-Meeting-06-May-2019.pdf)
 * [April 2019](https://docs.google.com/document/d/10oZxr18jvMcnwSlJZQz1wnTU-5lsKGQrYatDQIjU9XE/edit?usp=sharing) PDF: [April 2019.pdf](https://github.com/qgis/PSC/files/5866819/QGIS-PSC-Meeting-08-April-2019.pdf)
