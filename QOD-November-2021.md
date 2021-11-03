@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Talk title | [06h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=06&min=00&sec=0&msg=QGISOpenDay-Kwast "click this link to find out the time in your local time zone") | Name | Country | Language
+1 | Talk title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-name "click this link to find out the time in your local time zone") | Name | Country | Language
 
 # Organisers
 
