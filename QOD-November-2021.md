@@ -1,6 +1,6 @@
 # QGIS Open Day (2021-11-26)
 
-This month QGIS Open Day all more on plugins, amazing maps and QGIS wins.
+This month QGIS Open Day all about more on plugins, amazing maps and QGIS wins.
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
