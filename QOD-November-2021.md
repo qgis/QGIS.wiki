@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Tools to aid testing and linting QGIS plugins | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=10&min=00&sec=0&msg=QGISOpenDay-name "click this link to find out the time in your local time zone") | Joona Laine | Finland | English
+1 | Tools to aid testing and linting QGIS plugins | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=10&min=00&sec=0&msg=QGISOpenDay-Laine "click this link to find out the time in your local time zone") | Joona Laine | Finland | English
+2 | Accessing DE Africa datasets using QGIS|[11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=11&min=00&sec=0&msg=QGISOpenDay-Boamah "click this link to find out the time in your local time zone")|Edward Boamah|Ghana|English 
 
 # Organisers
 
@@ -30,7 +31,7 @@ No | Name | Role | Contact
 
 ## Tools to aid testing and linting QGIS plugins
 
-**Time:** 26 November 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=10&min=00&sec=0&msg=QGISOpenDay-Kwast "click this link to find out the time in your local time zone").
+**Time:** 26 November 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=10&min=00&sec=0&msg=QGISOpenDay-Laine "click this link to find out the time in your local time zone").
 
 **Duration:** ~30 mins
 
@@ -42,6 +43,18 @@ No | Name | Role | Contact
 
 * [pytest-qgis](https://github.com/GispoCoding/pytest-qgis/), a [Pytest](https://docs.pytest.org) plugin to make it easier to use Pytest for testing QGIS plugins
 * [flake8-qgis](https://github.com/GispoCoding/flake8-qgis/), a [flake8](https://github.com/PyCQA/flake8) plugin to check the style and quality of QGIS plugin code
+
+## Accessing DE Africa datasets using QGIS
+
+**Time:** 26 November 2021 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=11&min=00&sec=0&msg=QGISOpenDay-Boamah "click this link to find out the time in your local time zone").
+
+**Duration:** ~40 mins
+
+**Venue:** [Youtube Live Stream Link](link)
+
+**Presenter:** Edward Boamah
+
+**Description:** DE Africa provides a routine, reliable and operational service, using Earth observations to deliver decision-ready products. This presentation will cover how to access these datasets using QGIS.
 
 # Adding more events
 
