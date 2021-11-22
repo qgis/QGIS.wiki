@@ -19,6 +19,7 @@ No | Name | Time | Speaker | Country | Language
 1 | Tools to aid testing and linting QGIS plugins | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=10&min=00&sec=0&msg=QGISOpenDay-Laine "click this link to find out the time in your local time zone") | Joona Laine | Finland | English
 2 | Accessing DE Africa datasets using QGIS|[11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=11&min=00&sec=0&msg=QGISOpenDay-Boamah "click this link to find out the time in your local time zone")|Edward Boamah|Ghana|English 
 3 | How to use OSM data in QGIS|[12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=26&hour=11&min=00&sec=0&msg=QGISOpenDay-OSM "click this link to find out the time in your local time zone")|Etienne Trimaille|France|English 
+4 | #30DayMapChallenge Open Session|[15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=26&hour=14&min=00&sec=0&msg=QGISOpenDay-30DMC "click this link to find out the time in your local time zone")|Amy Burness|South Africa|English 
 
 # Organisers
 
@@ -69,6 +70,18 @@ No | Name | Role | Contact
 **Presenter:** Etienne Trimaille
 
 **Description:** This presentation will try to give an overview how it's possible to use OpenStreetMap data within QGIS according to different situations (TMS/WMS, Overpass-API, Docker, Plugins, PostgreSQL...)
+
+## 30 Day Map Challenge Open Session 
+
+**Time:** 26 November 2021 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=15&min=00&sec=0&msg=QGISOpenDay-30DMC "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 mins
+
+**Venue:** [Youtube Live Stream Link](link)
+
+**Presenter:** Amy Burness
+
+**Description:** An informal open meeting to discuss and show off amazing maps made during the #30DayMapChallenge. Please join in the Jitsi room or follow on the YouTube live stream to ask questions and discuss all the QGIS awesomeness.
 
 # Adding more events
 
