@@ -56,6 +56,19 @@ No | Name | Role | Contact
 
 **Description:** DE Africa provides a routine, reliable and operational service, using Earth observations to deliver decision-ready products. This presentation will cover how to access these datasets using QGIS.
 
+
+## How to OSM data in QGIS
+
+**Time:** 26 November 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=11&day=26&hour=12&min=00&sec=0&msg=QGISOpenDay-OSM "click this link to find out the time in your local time zone").
+
+**Duration:** ~25 mins
+
+**Venue:** [Youtube Live Stream Link](link)
+
+**Presenter:** Etienne Trimaille
+
+**Description:** This presentation will try to give an overview how it's possible to use OpenStreetMap data within QGIS according to different situations (TMS/WMS, Overpass-API, Docker, Plugins, PostgreSQL...)
+
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
