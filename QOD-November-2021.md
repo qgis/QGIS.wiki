@@ -80,9 +80,9 @@ No | Name | Role | Contact
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/ikw3o3umeBM)
 
-**Presenter:** Amy Burness
+**Presenter:** Amy Burness, Hanz van der Kwast, Klas Karlsson
 
-**Description:** An informal open meeting to discuss and show off amazing maps made during the #30DayMapChallenge. Please join in the Jitsi room or follow on the YouTube live stream to ask questions and discuss all the QGIS awesomeness.
+**Description:** An informal open meeting to discuss and show off amazing maps made during the #30DayMapChallenge. Please join in the Jitsi room or follow on the YouTube live stream to ask questions and discuss all the QGIS awesomeness. Hanz and Klas will be showing how to make amazing 3D maps in QGIS. Defiantly not to be missed!
 
 # Adding more events
 
