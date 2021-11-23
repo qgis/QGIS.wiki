@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** ~30 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/mvgr2Bknxnk)
 
 **Presenter:** Joona Laine
 
@@ -53,7 +53,7 @@ No | Name | Role | Contact
 
 **Duration:** ~40 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/SRI7ggKq_C0)
 
 **Presenter:** Edward Boamah
 
@@ -66,7 +66,7 @@ No | Name | Role | Contact
 
 **Duration:** ~25 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/zCdbtoBctM4)
 
 **Presenter:** Etienne Trimaille
 
@@ -78,7 +78,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](link)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/ikw3o3umeBM)
 
 **Presenter:** Amy Burness
 
