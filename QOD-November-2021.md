@@ -78,7 +78,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/ikw3o3umeBM)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/ikw3o3umeBM) , [JitI](https://meet.jit.si/AlienExilesCrackLoudly)
 
 **Presenter:** Amy Burness, Hans van der Kwast, Klas Karlsson
 
