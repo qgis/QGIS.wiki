@@ -104,12 +104,12 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 **2021**
 
 
-* [November 2021](https://docs.google.com/document/d/1xAiNhexXTdB5VpT1v1ZV1BjO0R2gO_1oZIo4JF54ZFk/edit?usp=sharing)
-* [October 2021](https://docs.google.com/document/d/1IWzHR9BVdHEo8PkmJcQfcVGZrRjaz_wxkbfWYBqIt2g/edit?usp=sharing)
-* [September 2021](https://docs.google.com/document/d/1mZITbmZghkbXZXK2I_xPGO_qjKU6Nokny7L0YY8GKDM/edit?usp=sharing)
-* [August 2021](https://docs.google.com/document/d/1EpME-TcY6rDYpsBajK-UQlBG4ctA__b8KQffdtiLFMY/edit?usp=sharing)
-* [July 2021](https://docs.google.com/document/d/1_qF7ysLgTdcsgrWWK6Mar6-eTY9bL5_HEl1ieu4H_Yw/edit?usp=sharing)
-* [June 2021](https://docs.google.com/document/d/1WP76f7x5Vw0NVNRUxVcR-gZFaCH8Z8X41DvQ5tpXTAk/edit?usp=sharing)
+* [November 2021](https://docs.google.com/document/d/1xAiNhexXTdB5VpT1v1ZV1BjO0R2gO_1oZIo4JF54ZFk/edit?usp=sharing) PDF: [November 2021.pdf](https://github.com/qgis/PSC/files/7656684/November.2021.pdf)
+* [October 2021](https://docs.google.com/document/d/1IWzHR9BVdHEo8PkmJcQfcVGZrRjaz_wxkbfWYBqIt2g/edit?usp=sharing) PDF: [October 2021.pdf](https://github.com/qgis/PSC/files/7656683/October.2021.pdf)
+* [September 2021](https://docs.google.com/document/d/1mZITbmZghkbXZXK2I_xPGO_qjKU6Nokny7L0YY8GKDM/edit?usp=sharing) PDF: [September 2021.pdf](https://github.com/qgis/PSC/files/7656682/September.2021.pdf)
+* [August 2021](https://docs.google.com/document/d/1EpME-TcY6rDYpsBajK-UQlBG4ctA__b8KQffdtiLFMY/edit?usp=sharing) PDF: [August 2021.pdf](https://github.com/qgis/PSC/files/7656679/August.2021.pdf)
+* [July 2021](https://docs.google.com/document/d/1_qF7ysLgTdcsgrWWK6Mar6-eTY9bL5_HEl1ieu4H_Yw/edit?usp=sharing) PDF: [July 2021.pdf](https://github.com/qgis/PSC/files/7656675/July.2021.pdf)
+* [June 2021](https://docs.google.com/document/d/1WP76f7x5Vw0NVNRUxVcR-gZFaCH8Z8X41DvQ5tpXTAk/edit?usp=sharing) PDF: [June 2021.pdf](https://github.com/qgis/PSC/files/7656674/June.2021.pdf)
 * [May 2021](https://docs.google.com/document/d/1l9KButT5FKVvQa17fG7N6N87mu7GlA3ZVJvEupmXgSU/edit?usp=sharing) PDF: [May 2021.pdf](https://github.com/qgis/PSC/files/7453188/May.2021.pdf)
 * [April 2021](https://docs.google.com/document/d/1KlUCEuVH6IJm4AOfji-xWKRW6-fZtdNqqX1NFFoR_4A/edit?usp=sharing) PDF: [April 2021.pdf](https://github.com/qgis/PSC/files/7453180/April.2021.pdf)
 * [March 2021](https://docs.google.com/document/d/1IMMyrtls8MRl6BOrQUns3-BeVzot0PienEHT_pcv7xM/edit?usp=sharing) PDF: [March 2021.pdf](https://github.com/qgis/PSC/files/7453175/March.2021.pdf)
