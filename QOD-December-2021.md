@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Open PSC Panel Session  | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=14&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
+1 | Open PSC Panel Session  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
 
 # Organisers
 
@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Open PSC Panel Session
 
-**Time:** 17 December 2021 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=14&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone").
+**Time:** 17 December 2021 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 mins
 
@@ -59,6 +59,7 @@ Dear QGIS Users
 On Friday, 17th December 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
+* Open PSC Panel Session
 
 **Where to watch**
 
