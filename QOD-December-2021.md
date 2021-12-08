@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/RKX1U4gbN-4), [Jitsi Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/RKX1U4gbN-4), [Jitsi Link](https://meet.jit.si/CriticalMastersPackageAgain)
 
 **Presenter:** Tim Sutton
 
