@@ -40,7 +40,7 @@ No | Name | Role | Contact
 **Presenter:** Tim Sutton
 
 **Description:** 
-An Open panel session where PSC member will be ready to answer any of your questions anout QGIS and the wider community.
+An Open panel session where PSC member will be ready to answer any of your questions about QGIS and the wider community.
 
 # Adding more events
 
