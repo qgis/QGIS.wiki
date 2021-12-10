@@ -30,6 +30,17 @@ No | Name | Role | Contact
 
 # Presentations
 
+## Festive Island Mapping
+
+**Time:** 17 December 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+
+**Presenter:** Nyall Dawson
+
+
 ## Open PSC Panel Session
 
 **Time:** 17 December 2021 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone").
