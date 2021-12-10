@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Time:** 17 December 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 mins
+**Duration:** ~90 mins
 
 **Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
 
