@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Festive Island Mapping | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone") | Nyall Dawson and QGIS Friends | Australia | English
+1 | Festive Freestyle Island Mapping | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone") | Nyall Dawson and QGIS Friends | Australia | English
 2 | Open PSC Panel Session  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
 
 # Organisers
@@ -30,7 +30,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Festive Island Mapping
+## Festive Freestyle Island Mapping
 
 **Time:** 17 December 2021 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone").
 
