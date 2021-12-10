@@ -40,6 +40,8 @@ No | Name | Role | Contact
 
 **Presenter:** Nyall Dawson
 
+**Description:** 
+Join Nyall Dawson and QGIS Friends for a festive session of island mapping. Learn new tips and tricks and create an awesome new map with the experts. 
 
 ## Open PSC Panel Session
 
