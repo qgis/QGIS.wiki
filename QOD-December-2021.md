@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Festive Freestyle Island Mapping | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone") | Nyall Dawson and QGIS Friends | Australia | English
+1 | Festive Freestyle Island Mapping | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone") | Tim Sutton, Nyall Dawson and QGIS Friends | Portugal, Australia | English
 2 | Open PSC Panel Session  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
 
 # Organisers
@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/HVU3DNavDy4), [Jitsi Link](https://meet.jit.si/DistinctiveReactionsConserveThankfully)
 
-**Presenter:** Nyall Dawson
+**Presenters:** Tim Sutton, Nyall Dawson
 
 **Description:** 
 Join Tim Sutton, Nyall Dawson and QGIS Friends for a festive session of island mapping. The session data is available here [Github link](Link). Learn new tips and tricks and create an awesome new map with the experts. Post your map on the session page and the creator of the winning festive island map will receive a cool QGIS Mug.
