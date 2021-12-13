@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** ~90 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/HVU3DNavDy4), [Jitsi Link](https://meet.jit.si/DistinctiveReactionsConserveThankfully)
 
 **Presenter:** Nyall Dawson
 
