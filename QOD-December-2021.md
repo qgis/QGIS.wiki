@@ -41,7 +41,7 @@ No | Name | Role | Contact
 **Presenters:** Tim Sutton, Nyall Dawson
 
 **Description:** 
-Join Tim Sutton, Nyall Dawson and QGIS Friends for a festive session of island mapping. The session data is available here [Github link](Link). Learn new tips and tricks and create an awesome new map with the experts. Post your map on the session page and the creator of the winning festive island map will receive a cool QGIS Mug.
+Join Tim Sutton, Nyall Dawson and QGIS Friends for a festive session of island mapping. Learn new tips and tricks and create an awesome new map with the experts. Post your map on the session page and the creator of the winning festive island map will receive a cool QGIS Mug.
 
 The session dataset and more details are provided [here](https://github.com/timlinux/QGIS-Freestyle/issues/2).
 
