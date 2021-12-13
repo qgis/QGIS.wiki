@@ -42,6 +42,8 @@ No | Name | Role | Contact
 
 **Description:** 
 Join Nyall Dawson and QGIS Friends for a festive session of island mapping. The session data is available here [Github link](Link). Learn new tips and tricks and create an awesome new map with the experts. Post your map on the session page and the creator of the winning festive island map will receive a cool QGIS Mug.
+
+
 ![Mug](https://www.qgis.org/en/_images/shop_mug_2017.png)
 
 ## Open PSC Panel Session
