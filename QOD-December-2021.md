@@ -53,12 +53,12 @@ The session dataset and more details are provided [here](https://github.com/timl
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/RKX1U4gbN-4), [Jitsi Link](https://meet.jit.si/CriticalMastersPackageAgain)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/RKX1U4gbN-4)
 
 **Presenter:** Tim Sutton
 
 **Description:** 
-An open panel session where PSC member will be ready to answer any of your questions about QGIS and the wider community.
+This session Features Gary Sherman (QGIS Project Founder) and some members of the QGIS Project Steering Committee for an end-of-year review of the activities within the QGIS project. The PSC members will be ready to answer any of the questions you post in the live chat about QGIS and the wider community.
 
 # Adding more events
 
