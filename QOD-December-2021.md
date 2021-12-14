@@ -77,8 +77,8 @@ Dear QGIS Users
 On Friday, 17th December 2021 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Open PSC Panel Session with PSC members 
-* Festive Freestyle Island Mapping with Nyall Dawson and friends.
+* Open QGIS Project Steering Committee Panel Session with PSC members. 
+* Festive Freestyle Island Mapping with Nyall Dawson and QGIS friends.
 
 **Where to watch**
 
