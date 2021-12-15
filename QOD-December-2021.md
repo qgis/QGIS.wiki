@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Festive Freestyle Island Mapping | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone") | Tim Sutton, Nyall Dawson and QGIS Friends | Portugal, Australia | English
-2 | Open Room just drop in and chat | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=12&min=00&sec=0&msg=QGISOpenDay-open "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+2 | Open Room Drop in for a Chat | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=12&min=00&sec=0&msg=QGISOpenDay-open "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 3 | Open PSC Panel Session  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
 
 # Organisers
