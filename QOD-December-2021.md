@@ -17,7 +17,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Festive Freestyle Island Mapping | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=10&min=00&sec=0&msg=QGISOpenDay-festive "click this link to find out the time in your local time zone") | Tim Sutton, Nyall Dawson and QGIS Friends | Portugal, Australia | English
-2 | Open PSC Panel Session  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
+2 | Open Room just drop in and chat | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=12&min=00&sec=0&msg=QGISOpenDay-open "click this link to find out the time in your local time zone") | Tim Sutton | Golbal | English
+3 | Open PSC Panel Session  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=15&min=00&sec=0&msg=QGISOpenDay-PSC "click this link to find out the time in your local time zone") | Panel | Global | English
 
 # Organisers
 
@@ -46,6 +47,19 @@ Join Tim Sutton, Nyall Dawson and QGIS Friends for a festive session of island m
 The session dataset and more details are provided [here](https://github.com/timlinux/QGIS-Freestyle/issues/2).
 
 ![Mug](https://www.qgis.org/en/_images/shop_mug_2017.png)
+
+## Open Room Just for a Chat
+
+**Time:** 17 December 2021 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2021&month=12&day=17&hour=12&min=00&sec=0&msg=QGISOpenDay-Open "click this link to find out the time in your local time zone").
+
+**Duration:** ~90 mins
+
+**Venue:** [Jitsi Link](https://meet.jit.si/DistinctiveReactionsConserveThankfully)
+
+**Presenters:** Tim Sutton
+
+**Description:** 
+Pop into this open room to chat to Tim and other QGIS enthusiasts. 
 
 ## Open PSC Panel Session
 
