@@ -54,7 +54,7 @@ The session dataset and more details are provided [here](https://github.com/timl
 
 **Duration:** ~90 mins
 
-**Venue:** [Jitsi Link](https://meet.jit.si/DistinctiveReactionsConserveThankfully)
+**Venue:** [Jitsi Link](https://meet.jit.si/HappyBonusBorderNaturally)
 
 **Presenters:** Tim Sutton
 
