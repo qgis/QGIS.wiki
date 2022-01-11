@@ -1,6 +1,6 @@
 # QGIS Open Day (2022-01-28)
 
-Happy New year! and welcome to the first QOD session of 2022.
+Happy new year! and welcome to the first QOD session of 2022.
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
