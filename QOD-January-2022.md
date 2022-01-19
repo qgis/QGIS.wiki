@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Presenter name | Country | English
+1 | Making a simple map and publishing on line using the OSGS stack | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Lesego Mohaule and Thiasha Vythilingam | South Africa | English
 
 # Organisers
 
@@ -29,17 +29,18 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## Making a simple map and publishing on line using the OSGS stack
 
-**Time:** 28 January 2022 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 January 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 mins
 
 **Venue:** [Youtube Live Stream Link]()
 
-**Presenters:** Name
+**Presenters:** Lesego Mohaule and Thiasha Vythilingam
 
 **Description:** 
+Awesome interns Lesego Mohaule and Thiasha Vythilingam are going to take us through making a simple map using QGIS and OSM and then publishing it to the web with an awesome blog article using the OSGS system.
 
 # Adding more events
 
