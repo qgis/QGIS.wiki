@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Making a simple map and publishing on line using the OSGS stack | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Lesego Mohaule and Thiasha Vythilingam | South Africa | English
+1 | Making a simple map and publishing online using the OSGS stack | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Lesego Mohaule and Thiasha Vythilingam | South Africa | English
 
 # Organisers
 
