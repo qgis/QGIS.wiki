@@ -64,7 +64,7 @@ On Friday, 28th January 2022 we will be holding our monthly QGIS Open Day! What 
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-December-2021 Wiki](https://github.com/qgis/QGIS/wiki/QOD-December-2021) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-January-2022 Wiki](https://github.com/qgis/QGIS/wiki/QOD-December-2021) for all the details of times and links for participation.
 
 # Recordings
 
