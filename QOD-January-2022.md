@@ -40,7 +40,7 @@ No | Name | Role | Contact
 **Presenters:** Lesego Mohaule and Thiasha Vythilingam
 
 **Description:** 
-Awesome interns Lesego Mohaule and Thiasha Vythilingam are going to take us through making a simple map using QGIS and OSM and then publishing it to the web with an awesome blog article using the OSGS system.
+Awesome interns Lesego Mohaule and Thiasha Vythilingam will take us through making a simple map using QGIS and OSM and then publishing it to the web with an awesome blog article using the OSGS system.
 
 # Adding more events
 
