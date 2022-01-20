@@ -17,6 +17,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Making a simple map and publishing online using the OSGS stack | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Lesego Mohaule and Thiasha Vythilingam | South Africa | English
+2 | Spatial data versioning with the Kart QGIS Plugin | [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=13&min=00&sec=30&msg=QGISOpenDay0128-session2 "click this link to find out the time in your local time zone") | 
+Victor Olaya | Spain | English
 
 # Organisers
 
@@ -41,6 +43,19 @@ No | Name | Role | Contact
 
 **Description:** 
 Awesome interns Lesego Mohaule and Thiasha Vythilingam will take us through making a simple map using QGIS and OSM and then publishing it to the web with an awesome blog article using the OSGS system.
+
+## Spatial data versioning with the Kart QGIS Plugin
+
+**Time:** 28 January 2022 [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=13&min=30&sec=0&msg=QGISOpenDay0128-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~30 mins
+
+**Venue:** [Youtube Live Stream Link]()
+
+**Presenters:** Victor Olaya
+
+**Description:** 
+We will present the Kart QGIS Plugin and show a full versioning workflow with sample data to demonstrate its capabilities.
 
 # Adding more events
 
