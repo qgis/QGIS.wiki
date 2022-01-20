@@ -73,8 +73,8 @@ Dear QGIS Users
 On Friday, 28th January 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1
-* Session 2
+* Session 1: Making a simple map and publishing online using the OSGS stack by Lesego Mohaule and Thiasha Vythilingam
+* Session 2: Spatial data versioning with the Kart QGIS Plugin by Victor Olaya
 
 **Where to watch**
 
