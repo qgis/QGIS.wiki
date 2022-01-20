@@ -12,7 +12,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 17 December 2021**
+**QGISOpenDay 28 January 2022**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
