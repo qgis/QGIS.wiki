@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/B3yiqtSBtpg)
 
 **Presenters:** Lesego Mohaule and Thiasha Vythilingam
 
@@ -50,7 +50,7 @@ Awesome interns Lesego Mohaule and Thiasha Vythilingam will take us through maki
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/ProbableReconstructionsArticulateThereafter)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/uXnAj3IqQsA), [Jitsi Link](https://meet.jit.si/ProbableReconstructionsArticulateThereafter)
 
 **Presenters:** Nyall Dawson and Tim Sutton
 
@@ -63,7 +63,7 @@ Nyall and Tim will be hosting an open session where you can ask any of your QGIS
 
 **Duration:** ~30 mins
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/B3yiqtSBtpg)
 
 **Presenters:** Victor Olaya
 
