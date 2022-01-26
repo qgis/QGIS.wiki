@@ -16,8 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Making a simple map and publishing online using the OSGS stack | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Lesego Mohaule and Thiasha Vythilingam | South Africa | English
-2 | Spatial data versioning with the Kart QGIS Plugin | [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=13&min=30&sec=00&msg=QGISOpenDay0128-session2 "click this link to find out the time in your local time zone") | Victor Olaya | Spain | English
+1 | Making a simple map and publishing online using the OSGS stack | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Lesego Mohaule and Thiasha Vythilingam | South Africa | English
+2 | Open Session, ask Nyll and Tim your QGIS questions | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session2 "click this link to find out the time in your local time zone") | Nyll Dawson and Tim Sutton | Australia and Portugal | English
+3 | Spatial data versioning with the Kart QGIS Plugin | [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=13&min=30&sec=00&msg=QGISOpenDay0128-session3 "click this link to find out the time in your local time zone") | Victor Olaya | Spain | English
 
 # Organisers
 
@@ -32,7 +33,7 @@ No | Name | Role | Contact
 
 ## Making a simple map and publishing on line using the OSGS stack
 
-**Time:** 28 January 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 January 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 mins
 
@@ -42,6 +43,19 @@ No | Name | Role | Contact
 
 **Description:** 
 Awesome interns Lesego Mohaule and Thiasha Vythilingam will take us through making a simple map using QGIS and OSM and then publishing it to the web with an awesome blog article using the OSGS system.
+
+## Open Session, ask Nyll and Tim your QGIS questions
+
+**Time:** 28 January 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/ProbableReconstructionsArticulateThereafter)
+
+**Presenters:** Nyall Dawson and Tim Sutton
+
+**Description:** 
+Nyall and Tim will be hosting an open session where you can ask any of your QGIS questions. Ask your questions on the YourTube live chat or join the meeting using the Jitsi link. 
 
 ## Spatial data versioning with the Kart QGIS Plugin
 
