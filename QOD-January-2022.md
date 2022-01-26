@@ -88,7 +88,8 @@ On Friday, 28th January 2022 we will be holding our monthly QGIS Open Day! What 
 
 **Programme**
 * Session 1: Making a simple map and publishing online using the OSGS stack by Lesego Mohaule and Thiasha Vythilingam
-* Session 2: Spatial data versioning with the Kart QGIS Plugin by Victor Olaya
+* Session 2: Open Session, ask Nyll Dawson and Tim Sutton your QGIS questions
+* Session 3: Spatial data versioning with the Kart QGIS Plugin by Victor Olaya
 
 **Where to watch**
 
