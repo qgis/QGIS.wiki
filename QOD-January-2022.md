@@ -44,7 +44,7 @@ No | Name | Role | Contact
 **Description:** 
 Awesome interns Lesego Mohaule and Thiasha Vythilingam will take us through making a simple map using QGIS and OSM and then publishing it to the web with an awesome blog article using the OSGS system.
 
-## Open Session, ask Nyll and Tim your QGIS questions
+## Open Session, ask Nyall and Tim your QGIS questions
 
 **Time:** 28 January 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
 
