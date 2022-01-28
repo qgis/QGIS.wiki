@@ -63,7 +63,7 @@ Nyall and Tim will be hosting an open session where you can ask any of your QGIS
 
 **Duration:** ~30 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/bXSqgtO5wD4)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/aABc3JrgJUY)
 
 **Presenters:** Victor Olaya
 
