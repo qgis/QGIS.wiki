@@ -50,7 +50,7 @@ Awesome interns Lesego Mohaule and Thiasha Vythilingam will take us through maki
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/uXnAj3IqQsA), [Jitsi Link](https://meet.jit.si/ProbableReconstructionsArticulateThereafter)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/bXSqgtO5wD4), [Jitsi Link](https://meet.jit.si/ProbableReconstructionsArticulateThereafter)
 
 **Presenters:** Nyall Dawson and Tim Sutton
 
