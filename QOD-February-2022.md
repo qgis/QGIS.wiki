@@ -40,7 +40,7 @@ No | Name | Role | Contact
 **Presenters:** Tim Sutton
 
 **Description:** 
-QGIS 3.24 was released on the 18th. join us for a 2 hour question and feature roulette session to explore all the awesome updates to the QGIS we know and love. 
+QGIS 3.24 released on the 18th February 2022 is packed with new features. Join us for a 2 hour question and feature roulette session to explore all the awesome updates to the QGIS we know and love. 
 
 # Adding more events
 
