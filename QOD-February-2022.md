@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=09&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Name | Country | Language
+1 | Release Party QGIS 3.24: join in for another feature roulette session | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 
 # Organisers
 
@@ -29,18 +29,18 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## Release Party QGIS 3.24: join in for another feature roulette session
 
-**Time:** 25 February 2022 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 February 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 mins
+**Duration:** ~120 mins
 
 **Venue:** [Youtube Live Stream Link]()
 
-**Presenters:** Name
+**Presenters:** Tim Sutton
 
 **Description:** 
-Description text.
+QGIS 3.24 was released on the 18th. join us for a 2 hour question and feature roulette session to explore all the awesome updates to the QGIS we know and love. 
 
 # Adding more events
 
