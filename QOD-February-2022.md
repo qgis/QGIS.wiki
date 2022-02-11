@@ -1,6 +1,6 @@
 # QGIS Open Day (2022-02-25)
 
-Welcome to the February QOD session all about community and QGIS.
+Welcome to the February QOD session join us to celebrate the release of QGIS 3.24.
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
