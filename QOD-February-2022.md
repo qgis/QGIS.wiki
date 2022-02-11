@@ -35,12 +35,12 @@ No | Name | Role | Contact
 
 **Duration:** ~120 mins
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link]()[Jitsi link](https://meet.jit.si/CountlessAnalystsRememberFinally)
 
 **Presenters:** Tim Sutton
 
 **Description:** 
-QGIS 3.24 released on the 18th February 2022 is packed with new features. Join us for a 2 hour question and feature roulette session to explore all the awesome updates to the QGIS we know and love. 
+QGIS 3.24 released on the 18th February 2022 is packed with new features. Join us for a 2 hour question and feature roulette session to explore all the awesome updates to the QGIS we know and love. This is an open session join us in the Jitsi room or in the live chat of YouTube session. 
 
 # Adding more events
 
