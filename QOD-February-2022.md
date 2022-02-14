@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Release Party QGIS 3.24: join in for another feature roulette open session
 
-**Time:** 25 February 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=01&day=28&hour=12&min=00&sec=0&msg=QGISOpenDay0128-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 February 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~120 mins
 
