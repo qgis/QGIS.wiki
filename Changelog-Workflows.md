@@ -5,11 +5,7 @@ This workflow outlines the processing steps taken by changelog maintainers to en
 
 ![QGIS-Changelog-Workflow drawio](https://user-images.githubusercontent.com/178003/153783290-0e24d94d-c351-4cbc-84e7-8134a77e37a8.png)
 
-
-
-Diagrams.net source file for above image: ([QGIS-Changelog-Workflow.zip](https://github.com/qgis/QGIS/files/8057091/QGIS-Changelog-Workflow.zip)).
-
-
+Diagrams.net source file for above image: ([QGIS-Changelog-Workflow.zip](https://github.com/qgis/QGIS/files/8063335/QGIS-Changelog-Workflow.zip)).
 
 
 [![Changelog walk through by Charles Dixon-Paver](https://img.youtube.com/vi/iC36BN0SWTE/0.jpg)](https://www.youtube.com/watch?v=iC36BN0SWTE)
