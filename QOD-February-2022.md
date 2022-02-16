@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~120 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi link](https://meet.jit.si/CountlessAnalystsRememberFinally)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/agEbt22DBxU), [Jitsi link](https://meet.jit.si/CountlessAnalystsRememberFinally)
 
 **Presenters:** Tim Sutton
 
