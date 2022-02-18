@@ -49,7 +49,7 @@ QGIS 3.24 released on the 18th February 2022 is packed with new features. Join u
 
 **Duration:** ~60 mins
 
-**Venue:** [Youtube Live Stream Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/C8J2DaBwu64)
 
 **Presenter:** Brett Heliker
 
