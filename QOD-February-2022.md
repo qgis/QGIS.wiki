@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Release Party QGIS 3.24: join in for another feature roulette open session | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+2 | Integrating AI/ML into QGIS with Modzy | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Brett Heliker | United States | English
 
 # Organisers
 
@@ -41,6 +42,19 @@ No | Name | Role | Contact
 
 **Description:** 
 QGIS 3.24 released on the 18th February 2022 is packed with new features. Join us for a 2 hour question and feature roulette session to explore all the awesome updates to the QGIS we know and love. This is an open session join us in the Jitsi room or in the live chat of YouTube session. 
+
+## Integrating AI/ML into QGIS with Modzy
+
+**Time:** 25 February 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 mins
+
+**Venue:** [Youtube Live Stream Link]()
+
+**Presenter:** Brett Heliker
+
+**Description:** 
+Modzy is a ModelOps platform that allows data scientists and developers to deploy, run, and monitor AI models in production, at scale, making it easy for teams to integrate AI-powered insights into geospatial analysis tools like QGIS. The integration between Modzy and QGIS that adds automatic vehicle detection to a QGIS dashboard. You can see [details](https://docs.modzy.com/docs/qgis), as well as a [demo](https://youtu.be/0CjHcPwdA0w), of the integration here.
 
 # Adding more events
 
