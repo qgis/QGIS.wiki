@@ -64,7 +64,7 @@ Modzy is a ModelOps platform that allows data scientists and developers to deplo
 
 **Duration:** ~30 mins
 
-**Venue:** [YouTube Live Stream Link](https://youtu.be/p0R7NPSgsI0)[Jitsi link](https://meet.jit.si/EffectiveHitsFaceIndoors)
+**Venue:** [YouTube Live Stream Link](https://youtu.be/p0R7NPSgsI0),[Jitsi link](https://meet.jit.si/EffectiveHitsFaceIndoors)
 
 **Presenter:** Ricardo Garcia Silva
 
