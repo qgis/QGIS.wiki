@@ -18,6 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Release Party QGIS 3.24: join in for another feature roulette open session | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 2 | Integrating AI/ML into QGIS with Modzy | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Brett Heliker | United States | English
+3 | Presenting the new QGIS GeoNode plugin | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Ricardo Garcia Silva | Portugal | English
 
 # Organisers
 
@@ -55,6 +56,19 @@ QGIS 3.24 released on the 18th February 2022 is packed with new features. Join u
 
 **Description:** 
 Modzy is a ModelOps platform that allows data scientists and developers to deploy, run, and monitor AI models in production, at scale, making it easy for teams to integrate AI-powered insights into geospatial analysis tools like QGIS. The integration between Modzy and QGIS that adds automatic vehicle detection to a QGIS dashboard. You can see [details](https://docs.modzy.com/docs/qgis), as well as a [demo](https://youtu.be/0CjHcPwdA0w), of the integration here.
+
+
+## Presenting the new QGIS GeoNode plugin
+
+**Time:** 25 February 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
+
+**Duration:** ~30 mins
+
+**Venue:** [Jitsi link](https://meet.jit.si/moderated/2d8cee93bb9876c7e709a409b8be5eda1c661f9108258603b1a7de38d2162027)
+
+**Presenter:** Ricardo Garcia Silva
+
+**Description:** The new [QGIS GeoNode plugin](https://kartoza.github.io/qgis_geonode/) is maturing rapidly, with version 1.0 just around the corner. In this presentation we will take a small tour of the plugin and its capabilities.
 
 # Adding more events
 
