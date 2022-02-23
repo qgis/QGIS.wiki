@@ -64,7 +64,7 @@ Modzy is a ModelOps platform that allows data scientists and developers to deplo
 
 **Duration:** ~30 mins
 
-**Venue:** [YouTube Live Stream Link](https://youtu.be/p0R7NPSgsI0)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/p0R7NPSgsI0)
 
 **Presenter:** Ricardo Garcia Silva
 
@@ -89,7 +89,7 @@ On Friday, 25th February 2022 we will be holding our monthly QGIS Open Day! What
 **Programme**
 * Session 1: Release Party QGIS 3.24: join in for another feature roulette open session with Tim Sutton [Youtube Live Stream Link](https://youtu.be/agEbt22DBxU)
 * Session 2: Integrating AI/ML into QGIS with Modzy with Brett Heliker [Youtube Live Stream Link](https://youtu.be/C8J2DaBwu64)
-* Session 3: Presenting the new QGIS GeoNode plugin with Ricardo Garcia Silva [YouTube Live Stream Link](https://youtu.be/p0R7NPSgsI0)
+* Session 3: Presenting the new QGIS GeoNode plugin with Ricardo Garcia Silva [Youtube Live Stream Link](https://youtu.be/p0R7NPSgsI0)
 
 **Where to watch**
 
