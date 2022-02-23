@@ -47,7 +47,7 @@ Opportunities for improvement: discussing little annoyances you meet in QGIS and
 
 ## Release Party QGIS 3.24: join in for another feature roulette open session
 
-**Time:** 25 February 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 February 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
 **Duration:** ~120 mins
 
@@ -60,7 +60,7 @@ QGIS 3.24 released on the 18th February 2022 is packed with new features. Join u
 
 ## Integrating AI/ML into QGIS with Modzy
 
-**Time:** 25 February 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 February 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 mins
 
@@ -74,7 +74,7 @@ Modzy is a ModelOps platform that allows data scientists and developers to deplo
 
 ## Presenting the new QGIS GeoNode plugin
 
-**Time:** 25 February 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
+**Time:** 25 February 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone").
 
 **Duration:** ~30 mins
 
