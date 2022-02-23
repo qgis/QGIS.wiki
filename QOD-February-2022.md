@@ -32,6 +32,19 @@ No | Name | Role | Contact
 
 # Presentations
 
+## Opportunities for improvement: discussing little annoyances you meet in QGIS and maybe finding solutions
+
+**Time:** 25 February 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/agEbt22DBxU), [Jitsi link](https://meet.jit.si/CountlessAnalystsRememberFinally)
+
+**Presenters:** Raymond Nijssen, Tim Sutton and Nyall Dawson
+
+**Description:** 
+Opportunities for improvement: discussing little annoyances you meet in QGIS and maybe finding solutions
+
 ## Release Party QGIS 3.24: join in for another feature roulette open session
 
 **Time:** 25 February 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
