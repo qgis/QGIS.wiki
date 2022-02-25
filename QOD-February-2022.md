@@ -114,9 +114,11 @@ Dear QGIS Users
 On Friday, 25th February 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Release Party QGIS 3.24: join in for another feature roulette open session with Tim Sutton [Youtube Live Stream Link](https://youtu.be/agEbt22DBxU)
-* Session 2: Integrating AI/ML into QGIS with Modzy with Brett Heliker [Youtube Live Stream Link](https://youtu.be/C8J2DaBwu64)
-* Session 3: Presenting the new QGIS GeoNode plugin with Ricardo Garcia Silva [Youtube Live Stream Link](https://youtu.be/p0R7NPSgsI0)
+* Session 1: Opportunities for improvement: discussing little annoyances you meet in QGIS and finding solutions with Raymond Nijssen, Tim Sutton and Nyall Dawson [Youtube Live Stream Link](https://youtu.be/5ITN3JVFWqU), [Jitsi link](https://meet.jit.si/TheatricalPrincipalsLimitPersonally)
+* Session 2: Release Party QGIS 3.24: join in for another feature roulette open session with Tim Sutton [Youtube Live Stream Link](https://youtu.be/agEbt22DBxU)
+* Session 3: Integrating AI/ML into QGIS with Modzy with Brett Heliker [Youtube Live Stream Link](https://youtu.be/C8J2DaBwu64)
+* Session 4: Presenting the new QGIS GeoNode plugin with Ricardo Garcia Silva [Youtube Live Stream Link](https://youtu.be/p0R7NPSgsI0)
+* Session 5: MapTiler plugin v3 - new vector basemaps and global DEM with Tom Armitage  [Youtube Live Stream Link](https://youtu.be/R-G5dftpmQc)
 
 **Where to watch**
 
