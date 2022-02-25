@@ -97,7 +97,7 @@ Modzy is a ModelOps platform that allows data scientists and developers to deplo
 
 **Description:** The MapTiler plugin is the easiest way to load styled vector tiles into QGIS. The plugin allows anybody to easily load map data of the entire planet (from OpenStreetMap), from MapTiler Cloud or any other URL. The latest version 3.0 brings several new features, maps and datasets. A new global DEM of the entire planet for terrain analysis. New maps - both in vector and raster - OpenStreetMap (the popular OSM Carto finally in vectors!), a Winter map for all wintertime activities, and Satellite based on our new 2021 cloudless satellite imagery with 10m resolution for the entire planet.
 
-
+#Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
 
