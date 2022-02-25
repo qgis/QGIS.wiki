@@ -20,6 +20,7 @@ No | Name | Time | Speaker | Country | Language
 2 | Release Party QGIS 3.24: join in for another feature roulette open session | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=12&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 3 | Integrating AI/ML into QGIS with Modzy | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=14&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Brett Heliker | United States | English
 4 | Presenting the new QGIS GeoNode plugin | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=15&min=00&sec=00&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone") | Ricardo Garcia Silva | Portugal | English
+5 | MapTiler plugin v3 - new vector basemaps and global DEM | [16h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=16&min=00&sec=00&msg=QGISOpenDay-session5 "click this link to find out the time in your local time zone") | Tom Armitage | UK | English
 
 # Organisers
 
@@ -71,7 +72,6 @@ QGIS 3.24 released on the 18th February 2022 is packed with new features. Join u
 **Description:** 
 Modzy is a ModelOps platform that allows data scientists and developers to deploy, run, and monitor AI models in production, at scale, making it easy for teams to integrate AI-powered insights into geospatial analysis tools like QGIS. The integration between Modzy and QGIS that adds automatic vehicle detection to a QGIS dashboard. You can see [details](https://docs.modzy.com/docs/qgis), as well as a [demo](https://youtu.be/0CjHcPwdA0w), of the integration here.
 
-
 ## Presenting the new QGIS GeoNode plugin
 
 **Time:** 25 February 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone").
@@ -84,7 +84,20 @@ Modzy is a ModelOps platform that allows data scientists and developers to deplo
 
 **Description:** The new [QGIS GeoNode plugin](https://kartoza.github.io/qgis_geonode/) is maturing rapidly, with version 1.0 just around the corner. In this presentation we will take a small tour of the plugin and its capabilities.
 
-# Adding more events
+
+## MapTiler plugin v3 - new vector basemaps and global DEM
+
+**Time:** 25 February 2022 [16h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=02&day=25&hour=16&min=00&sec=0&msg=QGISOpenDay-session5 "click this link to find out the time in your local time zone").
+
+**Duration:** ~30 mins
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/R-G5dftpmQc)
+
+**Presenter:** Tom Armitage
+
+**Description:** The MapTiler plugin is the easiest way to load styled vector tiles into QGIS. The plugin allows anybody to easily load map data of the entire planet (from OpenStreetMap), from MapTiler Cloud or any other URL. The latest version 3.0 brings several new features, maps and datasets. A new global DEM of the entire planet for terrain analysis. New maps - both in vector and raster - OpenStreetMap (the popular OSM Carto finally in vectors!), a Winter map for all wintertime activities, and Satellite based on our new 2021 cloudless satellite imagery with 10m resolution for the entire planet.
+
+
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
 
