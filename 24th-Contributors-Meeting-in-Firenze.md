@@ -58,7 +58,8 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
 | **2** | Marco Bernasocchi| TBC | TBC  | TBC | TBC | Room | CH | - | Food: anything | marco@opengis.ch |
 | **3** | Matteo Ghetta| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | matteo.ghetta@faunalia.eu |
-| **3** | Tudor Bărăscu| TBC | TBC  | TBC | TBC | Room | RO | - | Food: anything | tudor.barascu@qtibia.ro |
+| **4** | Tudor Bărăscu| TBC | TBC  | TBC | TBC | Room | RO | - | Food: anything | tudor.barascu@qtibia.ro |
+| **5** | Totò Fiandaca| TBC | TBC  | TBC | TBC | Room | RO | - | Food: anything | pigrecoinfinito@gmail.com |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
