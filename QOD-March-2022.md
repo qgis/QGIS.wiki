@@ -1,6 +1,6 @@
 # QGIS Open Day (2022-03-25)
 
-Welcome to the March QOD session join us to celebrate the 20th Birthday of QGIS. 
+Welcome to the March QOD session join us in celebrating 20 years of QGIS. 
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
