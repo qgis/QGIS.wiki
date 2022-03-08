@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Speaker name | Country | Language
+1 | QGIS Open Session: a walk through time and QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+2 | Title | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=12&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Speaker | Country | Language
 
 # Organisers
 
@@ -29,17 +30,17 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## QGIS Open Session: a walk through time and QGIS
 **Time:** 25 March 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
 **Venue:** [Youtube Live Stream Link](), [Jitsi link]()
 
-**Presenters:** Name/s
+**Presenters:** Tim Sutton
 
 **Description:** 
-
+A walk through of the most amazing and game changing features added to QGIS each year for the past 20 years. Happy Birthday QGIS!
 
 # Adding more events
 
