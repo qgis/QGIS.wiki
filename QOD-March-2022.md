@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM), [Jitsi link]()
 
 **Presenters:** Feye Andel & Arnalie Vicario
 
@@ -48,7 +48,7 @@ As women continue to face challenges in society, it is important to discuss how 
 
 **Duration:** ~ 120 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/stuJjUN8SpA), [Jitsi link]()
 
 **Presenters:** Tim Sutton & Gary Sherman
 
