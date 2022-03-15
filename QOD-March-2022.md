@@ -48,7 +48,7 @@ As women continue to face challenges in society, it is important to discuss how 
 
 **Duration:** ~ 120 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/stuJjUN8SpA), [Jitsi link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/stuJjUN8SpA), [Jitsi link](https://meet.jit.si/SpecialShamesExportAbout)
 
 **Presenters:** Tim Sutton & Gary Sherman
 
