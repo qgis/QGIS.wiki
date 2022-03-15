@@ -16,8 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | QGIS Open Session: a walk through time and QGIS | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
-2 | Title | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=12&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Speaker | Country | Language
+1 | #BreakTheBiasMap Initiative | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Feye Andel & Arnalie Vicario | Indonesia | English
+2 | QGIS Open Session: a walk through time and QGIS | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Tim Sutton & Gary Sherman | Portugal | English
+
 
 # Organisers
 
@@ -30,14 +31,26 @@ No | Name | Role | Contact
 
 # Presentations
 
-## QGIS Open Session: a walk through time and QGIS
-**Time:** 25 March 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+## #BreakTheBiasMap Initiative
+**Time:** 25 March 2022 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
 **Venue:** [Youtube Live Stream Link](), [Jitsi link]()
 
-**Presenters:** Tim Sutton
+**Presenters:** Feye Andel & Arnalie Vicario
+
+**Description:** 
+A walk through of the most amazing and game changing features added to QGIS each year for the past 20 years. Happy Birthday QGIS!
+
+## QGIS Open Session: a walk through time and QGIS
+**Time:** 25 March 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 120 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi link]()
+
+**Presenters:** Tim Sutton & Gary Sherman
 
 **Description:** 
 A walk through of the most amazing and game changing features added to QGIS each year for the past 20 years. Happy Birthday QGIS!
