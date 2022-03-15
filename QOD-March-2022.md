@@ -41,7 +41,7 @@ No | Name | Role | Contact
 **Presenters:** Feye Andel & Arnalie Vicario
 
 **Description:** 
-A walk through of the most amazing and game changing features added to QGIS each year for the past 20 years. Happy Birthday QGIS!
+As women continue to face challenges in society, it is important to discuss how we can change perceptions and challenge the conversation forward to create positive and social change. This year, we celebrate International Women’s Day with #BreaktheBias. We focused on a particular field where women still experience skewed representation and participation – mapping and OpenStreetMap (OSM).
 
 ## QGIS Open Session: a walk through time and QGIS
 **Time:** 25 March 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
