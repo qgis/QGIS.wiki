@@ -34,7 +34,7 @@ No | Name | Role | Contact
 ## #BreakTheBiasMap Initiative
 **Time:** 25 March 2022 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~ 60 mins
+**Duration:** ~ 90 mins
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM), [Jitsi link]()
 
