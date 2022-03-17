@@ -41,7 +41,7 @@ No | Name | Role | Contact
 **Presenters:** Feye Andel & Arnalie Vicario
 
 **Description:** 
-Diversity, inclusion and representation on platforms like OpenStreetMap and other mapping platforms is being campioned by intitatives like #BreaktheBias and @mapbeks who advocate for woman and the LGBTQ+ communities representation on mapping platforms. As minority and disadvantaged continue to face challenges in society, it is important to discuss how we can change perceptions and challenge the conversation forward to create positive social change. Join us for this unique panel session where we discuss the issues associated with diversity and mapping and go through how to use GIS platforms to encourage equality and representation. 
+Diversity, inclusion and representation on platforms like OpenStreetMap and other mapping platforms is being campioned by intitatives like #BreaktheBias and @mapbeks who advocate for woman and the LGBTQ+ communities representation on mapping platforms.  With International Woman day this month and as woman and minority groups continue to face challenges in society, it is important to discuss how we can change perceptions and challenge the conversation forward to create positive social change. Join us for this unique panel session where we discuss the issues associated with diversity and mapping and go through how to use GIS platforms to encourage equality and representation. 
 
 ## QGIS Open Session: a walk through time and QGIS
 **Time:** 25 March 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
