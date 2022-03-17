@@ -67,6 +67,7 @@ A walk through of the most amazing and game changing features added to QGIS each
 **Description:** 
 Social Network platforms provide a channel that allows the independent sharing and expansion of multiple topics or initiatives to a broader audience. However, that possibility comes with many challenges, taking a considerable amount of organizational and communication skills, but also time, passion and patience above all. The Facebook/Meta group "QGIS Community - Official Virtual Group" is an example of how to apply this recipe, being one of the most successful experiences to date, with over 50 thousand members across the globe, contributing in it's way to this project we all cherish.
 
+# Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
 
