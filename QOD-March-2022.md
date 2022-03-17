@@ -18,7 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | #BreakTheBiasMap Initiative | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Feye Andel & Arnalie Vicario | Indonesia | English
 2 | QGIS Open Session: a walk through time and QGIS | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Tim Sutton & Gary Sherman | Portugal | English
-
+3 | Connecting QGIS Users through Virtual Bridges | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Adelcides Varela | Cabo Verde, West Africa | English
 
 # Organisers
 
@@ -55,7 +55,18 @@ Diversity, inclusion and representation on platforms like OpenStreetMap and othe
 **Description:** 
 A walk through of the most amazing and game changing features added to QGIS each year for the past 20 years. Happy Birthday QGIS!
 
-# Adding more events
+## Connecting QGIS Users through Virtual Bridges
+**Time:** 25 March 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi link]()
+
+**Presenters:** Adelcides Varela - Geographer and GIS Analyst (Cabo Verde, West Africa)
+
+**Description:** 
+Social Network platforms provide a channel that allows the independent sharing and expansion of multiple topics or initiatives to a broader audience. However, that possibility comes with many challenges, taking a considerable amount of organizational and communication skills, but also time, passion and patience above all. The Facebook/Meta group "QGIS Community - Official Virtual Group" is an example of how to apply this recipe, being one of the most successful experiences to date, with over 50 thousand members across the globe, contributing in it's way to this project we all cherish.
+
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
 
