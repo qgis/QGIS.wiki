@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 90 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM), [Jitsi link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM)
 
 **Presenters:** Feye Andel & Arnalie Vicario
 
@@ -60,7 +60,7 @@ A walk through of the most amazing and game changing features added to QGIS each
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi link]()
+**Venue:** [Youtube Live Stream Link]()
 
 **Presenters:** Adelcides Varela - Geographer and GIS Analyst (Cabo Verde, West Africa)
 
