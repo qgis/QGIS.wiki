@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 90 mins
 
-**Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM), [Jitsi Link](https://meet.jit.si/GlobalLoyaltiesLaughEver)
 
 **Presenters:** Feye Andel & Arnalie Vicario
 
