@@ -17,6 +17,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Rosa Aguilar | yes | yes | |
 | Aron Gergely | yes | yes | |
 | Andreas Neumann | no | no | |
+| Tudor Barascu | yes | yes | |
 
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
