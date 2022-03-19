@@ -20,6 +20,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Tudor Barascu | yes | yes | |
 | Tim Sutton | yes? | no | |
 | Anita Graser | no | no | |
+| Marco Bernasocchi | no :(| no :( | |
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
 
