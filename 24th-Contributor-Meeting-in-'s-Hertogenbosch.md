@@ -20,7 +20,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Tudor Barascu | yes | yes | |
 | Tim Sutton | yes? | no | |
 | Anita Graser | no | no | |
-| Marco Bernasocchi | no :(| no :( | |
+| Marco Bernasocchi | no :(| no :( |🍼 |
 | Matthias Kuhn | no :(| no :( | ⛷️|
 | Richard Duivenvoorde | yes | yes | |
 | Kurt Menke | no | no | |
