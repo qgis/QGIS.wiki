@@ -26,6 +26,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Kurt Menke | no | no | |
 | Hans van der Kwast | yes | yes | |
 | Carlos Lopez Quintanilla | no | yes | |
+| Damiano Lombardi | maybe | yes | |
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
 
