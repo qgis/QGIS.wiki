@@ -17,7 +17,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Rosa Aguilar | yes | yes | |
 | Aron Gergely | yes | yes | |
 | Andreas Neumann | no | no | |
-| Tudor Barascu | yes | yes | |
+| Tudor Barascu | yes | yes | prefer the second option|
 | Tim Sutton | yes? | no | |
 | Anita Graser | no | no | |
 | Marco Bernasocchi | no :(| no :( |🍼 |
