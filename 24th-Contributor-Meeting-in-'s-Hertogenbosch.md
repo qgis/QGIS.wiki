@@ -30,6 +30,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Björn Hinkeldey | no | yes | |
 | Martin Dobias | no | no | |
 | AlessandroPasotti | no | no | |
+| Dirk Voets | yes | yes | |
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
 
