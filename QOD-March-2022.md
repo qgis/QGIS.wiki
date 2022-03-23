@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | #BreakTheBiasMap Initiative | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Feye Andel & Arnalie Vicario | Indonesia | English
+1 | #BreakTheBiasMap Initiative | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Feye Andal, Arnalie Vicario, Honey Fombuena | Philippines | English
 2 | QGIS Open Session: a walk through time and QGIS | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Tim Sutton & Gary Sherman | Portugal | English
 3 | Connecting QGIS Users through Virtual Bridges | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Adelcides Varela | Cabo Verde, West Africa | English
 
@@ -38,10 +38,10 @@ No | Name | Role | Contact
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/msdEpZdnAEM), [Jitsi Link](https://meet.jit.si/GlobalLoyaltiesLaughEver)
 
-**Presenters:** Feye Andel & Arnalie Vicario
+**Presenters:** Feye Andal, Arnalie Vicario, Honey Fombuena
 
 **Description:** 
-Diversity, inclusion and representation on platforms like OpenStreetMap and other mapping platforms is being campioned by intitatives like #BreaktheBiasMap and @mapbeks who advocate for woman and the LGBTQ+ communities representation on mapping platforms respectivly. With International Woman day this month and as woman and minority groups continue to face challenges in society, it is important to discuss how we can change perceptions and challenge the conversation forward to create positive social change. Join us for this unique panel session where the woman of the #BreakTheBiasMap will discuss the issues associated with diversity and mapping and go through how to use GIS platforms to encourage equality and representation. 
+Diversity, inclusion and representation on platforms like OpenStreetMap and other mapping platforms is being campioned by intitatives like #BreaktheBiasMap which advocate for women's representation on mapping platforms respectivly. With International Woman day this month and as woman and minority groups continue to face challenges in society, it is important to discuss how we can change perceptions and challenge the conversation forward to create positive social change. Join us for this unique panel session where the woman of the #BreakTheBiasMap will discuss the issues associated with diversity and mapping and go through how to use GIS platforms to encourage equality and representation. 
 
 ## QGIS Open Session: a walk through time and QGIS
 **Time:** 25 March 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=03&day=25&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
