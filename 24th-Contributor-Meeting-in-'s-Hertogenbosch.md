@@ -31,6 +31,7 @@ would be able to attend. Please fill out this table with yes/no/maybe.
 | Martin Dobias | no | no | |
 | AlessandroPasotti | no | no | |
 | Dirk Voets | yes | yes | |
+| Felix von Studsinske | yes | yes | prefer first option |
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
 
