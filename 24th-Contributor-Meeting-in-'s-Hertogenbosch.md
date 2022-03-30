@@ -1,4 +1,4 @@
-# 24th Contributor Meeting in 's-Hertogenbosch, The Netherlands
+# ~~24th Contributor Meeting~~ **Hackday** in 's-Hertogenbosch, The Netherlands
 
 Dear community, we evaluated the options for an international contributors meeting in Den Bosch and that will be organized in Spring 2023. Meanwhile we will host a "hackday" on Friday April 29, 2022. We have capacity for 20 people so, if you are willing to gather and contribute to the project.. run  and save your spot!
 
