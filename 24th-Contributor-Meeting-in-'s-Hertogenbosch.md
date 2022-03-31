@@ -28,7 +28,7 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 | ---| --- | --- | --- |
 | 1 | Raymond Nijssen | r.nijssen@terglobo.nl |  |
 | 2 | Rosa Aguilar |  |  |
-| 3 | Aron Gergely |  |  |
+| 3 | Aron Gergely | aron.gergely@rasterra.nl |  |
 | 4 | Richard Duivenvoorde |  |  |
 | 5 | Dirk Voets |  |  |
 | 6 | Hans van der Kwast | jvdkwast@yahoo.com |  |
