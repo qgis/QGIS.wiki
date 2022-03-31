@@ -35,9 +35,7 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 
 ## Organizers:
 
-* Raymond Nijssen (r.nijssen@terglobo.nl)
-* Rosa Aguilar
-* Aron Gergely
+The meeting will be organized and funded by the Netherlands QGIS User Group.
 
 ## Individual Preparation 
 
