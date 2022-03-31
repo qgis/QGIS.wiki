@@ -30,7 +30,7 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 | 2 | Rosa Aguilar |  |  |
 | 3 | Aron Gergely |  |  |
 | 4 | Richard Duivenvoorde |  |  |
-| ? |  |  |  |
+| 5 | Dirk Voets |  |  |
 
 ## Organizers:
 
