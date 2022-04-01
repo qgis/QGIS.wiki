@@ -33,6 +33,7 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 | 5 | Dirk Voets |  |  |
 | 6 | Hans van der Kwast | jvdkwast@yahoo.com |  |
 | 7 | Willem Hoffmans | info@ruimtemaatwerk.nl |  |
+| 8 | Jeroen Hovens | jeroen@groenebij.nl |  |
 
 ## Organizers:
 
