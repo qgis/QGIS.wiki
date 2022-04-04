@@ -3,7 +3,39 @@
 ## Period and location
 The QGIS contributors meeting (QCM) will take place **from 18 to 22 August**, right before [FOSS4G Firenze 2022](https://2022.foss4g.org/).
 
-The venue is the **University of Firenze**.
+The venue is the **University of Firenze - Centro Didattico Morgagni** in Viale Morgagni 40-44, near the Careggi Hospital.
+
+https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3292178&class=amenity
+ 
+**How to reach us**
+* **Tramway** - 
+Centro Didattico Morgagni is served by the T1 tram line.
+From Santa Maria Novella train station you can take the **T1** line towards "Careggi-Ospedale" to "Morgagni Università".
+For information on this line and other routes you can directly consult the website [Autolinee Toscane Servizi Urbani Area Metropolitana Fiorentina](https://www.at-bus.it/it/time/servizi-urbani.html).
+ 
+* **Suburban bus** - 
+Centro Didattico Morgagni is served by several suburban lines that connect it with the neighboring municipalities.
+For information on these lines and other routes consult directly at the [Autolinee Toscane Servizi extraurbani Fi](https://www.at-bus.it/it/time/servizi-urbani.html).
+
+* **Taxi** - 
+You can reserve a taxi by calling: **+39 055 4390**; **+39 055 4242**; **+39 055 4798**.
+Otherwise you can send a sms to **+39 334 662 2550** typing in the message the address where you are and you will receive confirmation with a sms.
+ 
+* **Train** - 
+For information on train schedules, please consult the [Ferrovie dello Stato](http://www.trenitalia.com/) or [Italotreno](https://www.italotreno.it/) website.
+The main train station of Florence is Santa Maria Novella but if you come with a regional train you can also get off at Firenze Rifredi station.
+From **Firenze S.M.N.** (Santa Maria Novella) take the T1 tramway towards "Careggi-Ospedale" to "Morgagni Università".
+From **Firenze Rifredi** station you can take the bus [Autolinee Toscane](https://www.at-bus.it/it/time/servizi-urbani.html) 33, 40 or 43 or walk for 1 Km.
+ 
+* **Air** - 
+The ****[Florence-Peretola Amerigo Vespucci Airport](http://www.aeroporto.firenze.it/it/)**** is about 6 km from Centro Didattico Morgagni and is served by taxis, tramways and car rentals.
+If you decide to take the tramway take Line T2 towards "Unità" until "Alamanni-Stazione Santa Maria Novella" and then T1 towards "Careggi-Ospedale" until "Morgagni University".
+The **[airport of Pisa Galileo Galilei](http://www.pisa-airport.com/)** is about 90 km from the Educational Center Morgagni; it is connected to Florence by [train](http://www.ferroviedellostato.it/) and [bus](https://www.pisa-airport.com/it/i-passeggeri/trasporti/bus.html), in case you opt for the car rental is recommended itinerary via SGC FI-PI-LI.
+
+* **Car** - 
+From the **A1 highway**: exit **Firenze Nord**, continue towards Florence until the end of the highway (Peretola) and then follow the road signs for “Ospedale di Careggi”. From the **A11 highway**: drive all the way to the end of the highway (Peretola) and then follow the road signs for “Ospedale di Careggi”. From **highway Firenze - Siena**: take it all to the roundabout of Firenze Certosa and take the A1 highway on the left towards Bologna, then exit at Firenze Nord. From the **S.G.C. FI-PI-LI** (Strada di Grande Comunicazione Firenze Pisa Livorno): after the Scandicci exit, pass the entrance of the A1, exit towards Careggi and take the roundabout towards the Viadotto dell'Indiano and cross it all. At the end, at the traffic lights, go straight ahead and follow the road signs to “Ospedale di Careggi”.
+
+********
 
 ## What is a contributors meeting?
 
@@ -62,6 +94,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **5** | Totò Fiandaca| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | pigrecoinfinito@gmail.com |
 | **6** | Stefano Campus| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | skampus@gmail.com |
 | **7** | Johannes Kröger | TBC | TBC  | TBC | TBC | Airbnb | DE | - | Food: anything | johannes döt kroeger ät wheregroup döt com |
+| **8** | Rossella Di Bari| TBC | TBC  | TBC | TBC | - | IT | - | Food: pizza! | dbrossella@gmail.com |
 
 ## Mentor streams
 
