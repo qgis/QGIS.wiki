@@ -10,7 +10,7 @@ Address:
 Paardskerkhofweg 15
 5223 AJ 's-Hertogenbosch
 
-[Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
+[Location on OSM](https://www.openstreetmap.org/?mlat=51.69535&mlon=5.29248#map=19/51.69535/5.29248)
 
 ## What is a Contributor Meeting?
 
@@ -24,7 +24,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 The venue can facilitate working space for a **maximum of 20 persons**.
 
-| # | name | email | comment |
+| # | name | email | notes |
 | ---| --- | --- | --- |
 | 1 | Raymond Nijssen | r.nijssen@terglobo.nl |  |
 | 2 | Rosa Aguilar |  |  |
@@ -38,7 +38,7 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 
 ## Organizers:
 
-The meeting will be organized and funded by the Netherlands QGIS User Group.
+The meeting will be organized and funded by the Dutch QGIS User Group.
 
 ## Individual Preparation 
 
@@ -46,10 +46,10 @@ The meeting will be organized and funded by the Netherlands QGIS User Group.
 
 ## Schedule
 
-||subject|mentor|subject|mentor
-|---:|---|---|---|---
-|9:00|building open|||
-|12:00|lunch|||
-|17:00|drinks|||
-|19:00|dinner?|||
+||subject|notes|
+|---:|---|---|
+|9:00|building open|
+|12:00|lunch|
+|17:00|drinks|
+|19:00|dinner?|
 
