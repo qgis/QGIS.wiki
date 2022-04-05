@@ -95,6 +95,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **6** | Stefano Campus| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | skampus@gmail.com |
 | **7** | Johannes Kröger | TBC | TBC  | TBC | TBC | Airbnb | DE | - | Food: anything | johannes döt kroeger ät wheregroup döt com |
 | **8** | Rossella Di Bari| TBC | TBC  | TBC | TBC | - | IT | - | Food: pizza! | dbrossella@gmail.com |
+| **9** | Andreas Neumann | TBC | TBC  | TBC | TBC | Room | CH | - | Food: anything! | andreas@qgis.org |
 
 ## Mentor streams
 
