@@ -97,6 +97,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **8** | Rossella Di Bari| TBC | TBC  | TBC | TBC | - | IT | - | Food: pizza! | dbrossella@gmail.com |
 | **9** | Andreas Neumann | TBC | TBC  | TBC | TBC | Room | CH | - | Food: anything! | andreas(ät)qgis(döt)org |
 | **10** | Ariel Anthieni| TBC | TBC  | TBC | TBC | - | AR | - | Food: anything! | aanthieni@kan.com.ar |
+| **11** | Raymond Nijssen| TBC | TBC  | TBC | TBC | - | NL | - | Food: anything! | r.nijssen@terglobo.nl |
 
 
 ## Mentor streams
