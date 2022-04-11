@@ -1,6 +1,6 @@
 # QGIS Open Day (2022-04-29)
 
-Welcome to the April QOD session. 
+Welcome to the April QOD session QGIS For Everyone. 
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
