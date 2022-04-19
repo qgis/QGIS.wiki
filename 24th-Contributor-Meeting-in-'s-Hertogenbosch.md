@@ -53,3 +53,10 @@ The meeting will be organized and funded by the Dutch QGIS User Group.
 |17:00|drinks|
 |19:00|dinner?|
 
+## Things to work on
+
+| idea | interested |
+| --- | --- |
+| Creating QGIS promotion materials | Jeroen |
+| New release for PDOK plugin | Richard, Raymond |
+| Preparing for GeoBuzz | Raymond |
