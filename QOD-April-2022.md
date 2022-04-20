@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | Language
+1 | Geocoding for all : A subtle introduction to GeocodingGeocoding for all : A subtle introduction to Geocoding | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Taras Dubrava | Ukraine/Germany | English
 
 # Organisers
 
@@ -29,16 +29,17 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
-**Time:** 29 April 2022 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=25&hour=08&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+## Geocoding for all: A subtle introduction to Geocoding
+**Time:** 29 April 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=25&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
 **Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
 
-**Presenters:** Name
+**Presenters:** Taras Dubrava
 
 **Description:** 
+This session is intended to build your general idea about geocoding in a practical manner. We will cover five levels of competence: a Novice, an Advanced Beginner, a Competent, a Proficient, and an Expert. QGIS native tools, plugins as well as QGIS Python API classes for geocoding will be considered. Additionally geocoding using Python will also be demonstrated.
 
 # Adding more events
 
