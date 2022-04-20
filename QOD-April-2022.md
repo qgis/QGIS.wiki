@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/lbq7Y2lkVGM), [Jitsi Link](https://meet.jit.si/DesirableOriginalsBarWay)
 
 **Presenters:** Taras Dubrava
 
