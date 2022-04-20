@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Geocoding for all : A subtle introduction to GeocodingGeocoding for all : A subtle introduction to Geocoding | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Taras Dubrava | Ukraine/Germany | English
+1 | Geocoding for all: A subtle introduction to Geocoding | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Taras Dubrava | Ukraine/Germany | English
 
 # Organisers
 
