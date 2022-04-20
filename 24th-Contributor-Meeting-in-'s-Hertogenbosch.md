@@ -61,4 +61,5 @@ The meeting will be organized and funded by the Dutch QGIS User Group.
 | Preparing for GeoBuzz | Raymond |
 | Updating QGIS.nl (such as news, improving 'lid worden') | Jeroen |
 | quick workshop 'Translating QGIS' | Jeroen |
+| QGIS Open Day session | Allemaal? |
 | _add your idea here_ | ? | 
