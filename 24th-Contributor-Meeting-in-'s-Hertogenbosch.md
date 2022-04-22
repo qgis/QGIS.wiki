@@ -34,6 +34,8 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 | 6 | Willem Hoffmans | info@ruimtemaatwerk.nl |  |
 | 7 | Jeroen Hovens | jeroen@groenebij.nl |  |
 | 8 | Erik Meerburg | erikmeerburg@b3partners.nl |  |
+| 9 | Andres Morfin Veytia | a.morfinveytia@tudelft.nl |  |
+
 
 ## Organizers:
 
