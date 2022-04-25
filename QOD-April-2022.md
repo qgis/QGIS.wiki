@@ -39,8 +39,18 @@ No | Name | Role | Contact
 
 **Presenters:** Taras Dubrava
 
+
+## Catch Up with the Netherlands "QGIS Hackday"
+**Time:** 29 April 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 30
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+
+**Presenters:** Raymond and team
+
 **Description:** 
-This session is intended to build your general idea about geocoding in a practical manner. We will cover five levels of competence: a Novice, an Advanced Beginner, a Competent, a Proficient, and an Expert. QGIS native tools, plugins as well as QGIS Python API classes for geocoding will be considered. Additionally geocoding using Python will also be demonstrated.
+
 
 # Adding more events
 
