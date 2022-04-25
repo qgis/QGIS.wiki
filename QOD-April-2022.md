@@ -49,7 +49,9 @@ No | Name | Role | Contact
 
 **Presenters:** Raymond and team
 
-**Description:** 
+**Description:** As a try out for the international Contributor Meeting next year, we will be having a "Hackday" in The Netherlands. To inspire other local useer groups we will be showing what we've been working on.
+
+(Want to join this real life event? Find info [here](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch).)
 
 
 # Adding more events
