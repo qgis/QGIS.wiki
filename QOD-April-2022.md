@@ -45,7 +45,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 30
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/ShortTermLawyersOwnCorrectly)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/PaC1r1Md3KQ), [Jitsi Link](https://meet.jit.si/ShortTermLawyersOwnCorrectly)
 
 **Presenters:** Raymond and team
 
