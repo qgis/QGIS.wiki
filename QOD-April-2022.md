@@ -40,7 +40,7 @@ No | Name | Role | Contact
 **Presenters:** Taras Dubrava
 
 **Description:**  This session is intended to build your general idea about geocoding in a practical manner.
-We will cover five levels of competence : a Novice, an Advanced Beginner, a Competent, a Proficient, and an Expert.
+We will cover five levels of competence: a Novice, an Advanced Beginner, a Competent, a Proficient, and an Expert.
 QGIS native tools, plugins as well as QGIS Python API classes for geocoding will be considered.
 Additionally geocoding using Python will also be demonstrated.
 
@@ -53,9 +53,9 @@ Additionally geocoding using Python will also be demonstrated.
 
 **Presenters:** Raymond and team
 
-**Description:** As a try out for the international Contributor Meeting next year, we will be having a "Hackday" in The Netherlands at April 29. To give you an idea of what is happening and to inspire other local user groups we will show what we've been working on, doing live interviews with the participants.
+**Description:** As a tryout for the international Contributor Meeting next year, we will be having a "Hackday" in The Netherlands at April 29. To give you an idea of what is happening and to inspire other local user groups we will show what we've been working on, doing live interviews with the participants.
 
-(Want to join this real life event in The Netherlands? Find info [here](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch).)
+(Want to join this real-life event in The Netherlands? Find info [here](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch).)
 
 
 # Adding more events
@@ -75,7 +75,8 @@ Dear QGIS Users
 On Friday, 29th April 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Title,link
+* Session 1: Geocoding for all: A subtle introduction to Geocoding,[Youtube Live Stream Link](https://youtu.be/lbq7Y2lkVGM), [Jitsi Link](https://meet.jit.si/DesirableOriginalsBarWay)
+* Session 2: Catch Up with the Netherlands "QGIS Hackday",[Youtube Live Stream Link](https://youtu.be/PaC1r1Md3KQ), [Jitsi Link](https://meet.jit.si/ShortTermLawyersOwnCorrectly)
 
 **Where to watch**
 
