@@ -17,7 +17,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Geocoding for all: A subtle introduction to Geocoding | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Taras Dubrava | Ukraine/Germany | English
-2 | Catch Up with the Netherlands "QGIS Hackday"|[14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Raymond and team | Netherlands | English
+2 | Catch Up with the Netherlands "QGIS Hackday"|[14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Raymond and team | Netherlands | English
+3 | Open Chat |[15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=29&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Comunity | Global | English
 
 # Organisers
 
@@ -56,6 +57,17 @@ Additionally geocoding using Python will also be demonstrated.
 **Description:** As a tryout for the international Contributor Meeting next year, we will be having a "Hackday" in The Netherlands at April 29. To give you an idea of what is happening and to inspire other local user groups we will show what we've been working on, doing live interviews with the participants.
 
 (Want to join this real-life event in The Netherlands? Find info [here](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch).)
+
+## Catch Up with the Netherlands "QGIS Hackday"
+**Time:** 29 April 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/30BQb5cEwgY), [Jitsi Link](https://meet.jit.si/SteepPensionsExertLoyally)
+
+**Presenters:** Tim and Community 
+
+**Description:** join in for this Open Chat with Tim and The QGIS community. Let's answer your questions and have some fun with QGIS. 
 
 
 # Adding more events
