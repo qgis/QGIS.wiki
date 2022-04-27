@@ -58,7 +58,7 @@ Additionally geocoding using Python will also be demonstrated.
 
 (Want to join this real-life event in The Netherlands? Find info [here](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch).)
 
-## Catch Up with the Netherlands "QGIS Hackday"
+## Open Chat
 **Time:** 29 April 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60
