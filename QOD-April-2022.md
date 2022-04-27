@@ -67,7 +67,7 @@ Additionally geocoding using Python will also be demonstrated.
 
 **Presenters:** Tim and Community 
 
-**Description:** join in for this Open Chat with Tim and The QGIS community. Let's answer your questions and have some fun with QGIS. 
+**Description:** Join in for this Open Chat with Tim and the QGIS community. Let's answer your questions and have some fun with QGIS. 
 
 
 # Adding more events
