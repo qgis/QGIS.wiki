@@ -64,4 +64,5 @@ The meeting will be organized and funded by the Dutch QGIS User Group.
 | Updating QGIS.nl (such as news, improving 'lid worden') | Jeroen, Erik |
 | quick workshop 'Translating QGIS' | Jeroen, Willem |
 | QGIS Open Day session | Allemaal? |
+| Poster design presentation | Babette (guest) |
 | _add your idea here_ | ? | 
