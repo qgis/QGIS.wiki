@@ -36,6 +36,7 @@ The venue can facilitate working space for a **maximum of 20 persons**.
 | 8 | Erik Meerburg | erikmeerburg@b3partners.nl |  |
 | 9 | Andres Morfin Veytia | a.morfinveytia@tudelft.nl |  |
 |10 | Petra Schoon | plschoon@gmail.com |  | 
+|11 | Anton Bakker| anton.bakker@kadaster.nl |  | 
 
 ## Organizers:
 
@@ -59,7 +60,7 @@ The meeting will be organized and funded by the Dutch QGIS User Group.
 | idea | interested |
 | --- | --- |
 | Creating QGIS promotion materials | Jeroen, Erik |
-| New release for PDOK plugin | Richard, Raymond, Jeroen |
+| New release for PDOK plugin | Richard, Raymond, Jeroen,Anton |
 | Preparing for GeoBuzz | Raymond, Willem |
 | Updating QGIS.nl (such as news, improving 'lid worden') | Jeroen, Erik |
 | quick workshop 'Translating QGIS' | Jeroen, Willem |
