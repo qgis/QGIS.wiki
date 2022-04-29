@@ -60,10 +60,14 @@ The meeting will be organized and funded by the Dutch QGIS User Group.
 | idea | interested |
 | --- | --- |
 | Creating QGIS promotion materials | Jeroen, Erik |
-| New release for PDOK plugin | Richard, Raymond, Jeroen,Anton |
+| New release for PDOK plugin | Richard, Raymond, Jeroen, Anton |
 | Preparing for GeoBuzz | Raymond, Willem |
 | Updating QGIS.nl (such as news, improving 'lid worden') | Jeroen, Erik |
 | quick workshop 'Translating QGIS' | Jeroen, Willem |
 | QGIS Open Day session | Allemaal? |
 | Poster design presentation | Babette (guest) |
-| _add your idea here_ | ? | 
+| Compile/Debug QGIS with QtCreator | Richard |
+| Update a (GoTo-Locator) PR request | Richard |
+| WMS dialog search-input resize | Richard |
+
+
