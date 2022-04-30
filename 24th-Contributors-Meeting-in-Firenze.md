@@ -100,7 +100,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **11** | Raymond Nijssen| TBC | TBC  | TBC | TBC | - | NL | - | Food: anything! | r.nijssen@terglobo.nl |
 | **12** | Luca Mandolesi| TBC | TBC  | TBC | TBC | - | IT | - | Food: Pida&Parsot! | luca@adarteinfo.it |
 | **13** | Jürgen Fischer | TBC  | TBC | TBC | TBC | Room | DE |- | Food: yes | jef\0100norbit\056de |
-
+| **14** | Tim Sutton | TBC  | TBC | TBC | TBC | Room | PT |- | Food: yes | tim\0100kartoza\056com |
 
 ## Mentor streams
 
