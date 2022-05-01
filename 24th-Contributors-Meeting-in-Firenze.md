@@ -101,6 +101,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **12** | Luca Mandolesi| TBC | TBC  | TBC | TBC | - | IT | - | Food: Pida&Parsot! | luca@adarteinfo.it |
 | **13** | Jürgen Fischer | TBC  | TBC | TBC | TBC | Room | DE |- | Food: yes | jef\0100norbit\056de |
 | **14** | Tim Sutton | TBC  | TBC | TBC | TBC | Room | PT |- | Food: yes | tim\0100kartoza\056com |
+| **15** | Damiano Lombardi | TBC  | TBC | TBC | TBC | Room | CH |- | Food: yes | damiano\0100opengis\056ch |
 
 ## Mentor streams
 
