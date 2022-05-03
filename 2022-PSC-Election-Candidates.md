@@ -25,7 +25,7 @@ My goal is to continue my work on the PSC. At the monthly meetings, I aim to be 
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| PSC   | [Luserna San Giovanni, Italy](https://www.openstreetmap.org/search?query=luserna%20san%20giovanni#map=13/44.8010/7.2429)  |  ![Elpaso Profile Image](http://www.itopen.it/bulk/elpaso-profile-small.jpeg) | 
+| PSC member | [Luserna San Giovanni, Italy](https://www.openstreetmap.org/search?query=luserna%20san%20giovanni#map=13/44.8010/7.2429)  |  ![Elpaso Profile Image](http://www.itopen.it/bulk/elpaso-profile-small.jpeg) | 
 
 
 **Introduction / main QGIS related activities**: I am an open source software developer and I live in Italy. By education I'm an agronomist with some topography and pedology background, but I turned to the dark side early in my career and I started programming any kind of device that has a chip inside as soon as their price dropped low enough. I started using Linux in 1994 and after some real work as an R&D data analyst for a big pharmaceutical company I started my own small business that was making map-based web applications for the touristic market (there was no Google Map and such at that time) and it is for this reason that I discovered GRASS, Mapserver, PostGIS and finally QGIS when I needed a GIS viewer.
@@ -120,7 +120,7 @@ development. For that in 2019 we started our own QGIS sustainability initiative 
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| PSC  | mobile  |  ![Paolo Cavallini](https://www.faunalia.eu/user/pages/05.intro/pc.jpg)  | 
+| PSC member | mobile  |  ![Paolo Cavallini](https://www.faunalia.eu/user/pages/05.intro/pc.jpg)  | 
 
 **Introduction / main QGIS related activities:**
 I got involved in QGIS very long ago, first as an user, then more and more deeply in various activities, initiating and supporting various plugins and core functions (e.g. GDAL Tools, DB Manager), opening and managing bugs, taking care of GRASS modules, handling the trademark registration, etc . I acted as *Finance and Marketing Advisor* for several years. Currently I manage the plugin approval process. The past two years as Chair has been challenging: QGIS is rapidly evolving to a more and more professional project, with lots of positive sides and some drawbacks, increased complexity and potential conflict of interests.
@@ -137,7 +137,7 @@ It's such a pleasure building up, in a truly cooperative and democratic way, tog
 **Candidate name:** Jürgen Fischer (@jef-n / https://wiki.osgeo.org/wiki/User:Jef)
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| PSC  |   |   | 
+| PSC member |   |   | 
 
 **Introduction / main QGIS related activities:** I'm the current release manager of QGIS and have been since I took over from Tim in Sep 2013 as I was already handling the packaging for Debian/Ubuntu and Windows as core committer (which I became in Nov 2007).  The windows packaging relies on OSGeo4W, which I'm also the main maintainer of.  I'm also doing the translation of the QGIS UI to German.  I'm also GDAL/OGR committer and am maintaining the NAS driver (German cadaster format) there.  Last but not least I'm also doing various occasional administrative tasks on the OSGeo infrastructure as member of the OSGeo system administration committee.
 
