@@ -8,7 +8,7 @@ On this page, our PSC and Board candidates briefly introduce themselves and shar
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| PSC,  Vice-Chairperson   | [Vienna, Austria](https://www.openstreetmap.org/node/17328659)  | ![profile_128x128](https://user-images.githubusercontent.com/590385/79105191-6dca3900-7d70-11ea-835c-e61b252eb9f7.png)  | 
+| PSC member<br>Board Vice-Chairperson   | [Vienna, Austria](https://www.openstreetmap.org/node/17328659)  | ![profile_128x128](https://user-images.githubusercontent.com/590385/79105191-6dca3900-7d70-11ea-835c-e61b252eb9f7.png)  | 
 
 
 **Introduction / main QGIS related activities:** 
@@ -42,7 +42,7 @@ Over the years I've made minor contributions to several open source projects and
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| ?   | [Solothurn, Switzerland](https://www.openstreetmap.org/node/4317344722#map=17/47.20522/7.54306)  | <img src="https://avatars3.githubusercontent.com/u/884476?s=400&u=e3ce92adaf46287f25b671d82b1c6a291ca47097&v=4" width="128"> | 
+| PSC member<br>Board Treasurer | [Solothurn, Switzerland](https://www.openstreetmap.org/node/4317344722#map=17/47.20522/7.54306)  | <img src="https://avatars3.githubusercontent.com/u/884476?s=400&u=e3ce92adaf46287f25b671d82b1c6a291ca47097&v=4" width="128"> | 
 
 **Introduction / main QGIS related activities:** I'm a geographer (specialized in cartography and GIS) and long time QGIS user (since about 2005). In my main job I am a GIS project manager at the Canton of Solothurn in Switzerland and partially a developer of smaller Python plugins or Python code useful for our inhouse projects. Prior positions include: project manager in the Canton of Zug, responsible GIS manager at the City of Uster in Switzerland, research assistant and PhD student at the Institute of Cartography at ETH in Zurich.
 
