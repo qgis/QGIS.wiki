@@ -8,7 +8,7 @@ On this page, our PSC and Board candidates briefly introduce themselves and shar
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| PSC   | [Vienna, Austria](https://www.openstreetmap.org/node/17328659)  | ![profile_128x128](https://user-images.githubusercontent.com/590385/79105191-6dca3900-7d70-11ea-835c-e61b252eb9f7.png)  | 
+| PSC,  Vice-Chairperson   | [Vienna, Austria](https://www.openstreetmap.org/node/17328659)  | ![profile_128x128](https://user-images.githubusercontent.com/590385/79105191-6dca3900-7d70-11ea-835c-e61b252eb9f7.png)  | 
 
 
 **Introduction / main QGIS related activities:** 
