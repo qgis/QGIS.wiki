@@ -11,6 +11,7 @@ On the last Friday of every month we hold an informal virtual meeting to hack ar
 
 Event Page |  Date
 ---------- |  ----
+[May-2022](QOD-May-2022)|27.05.2022
 [April-2022](QOD-April-2022)|29.04.2022
 [March-2022](QOD-March-2022)|25.03.2022
 [February-2022](QOD-February-2022)|25.02.2022
