@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/PerfectDvdsProtestCorrectly)
 
 **Presenters:** Penny Clarke
 
