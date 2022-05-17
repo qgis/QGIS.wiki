@@ -62,8 +62,7 @@ Dear QGIS Users
 On Friday, 27th May 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Title,[Youtube Live Stream Link](), [Jitsi Link]()
-* Session 2: Title,[Youtube Live Stream Link](), [Jitsi Link]()
+* Session 1: Open Session: QGIS, remote sensing and studying ocean health and whale strandings,[Youtube Live Stream Link](https://youtu.be/7ZWbGohSyU8), [Jitsi Link](https://meet.jit.si/PerfectDvdsProtestCorrectly)
 
 **Where to watch**
 
