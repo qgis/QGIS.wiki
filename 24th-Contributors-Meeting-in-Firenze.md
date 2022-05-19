@@ -105,6 +105,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **16** | Anita Graser | TBC  | TBC | TBC | TBC | Hotel | AT | - | Food: yes | anitagraser@gmx.at |
 | **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | Hotel | IT | - | Food: yes | elpaso@itopen.it |
 | **18** | Dimas Ciputra | TBC  | TBC | TBC | TBC | Room | ID | - | Food: anything | dimas@kartoza.com |
+| **19** | Martin Dobias | TBC | TBC | TBC | TBC | Airbnb | SK | - | Food: anything | martin.dobias@lutraconsulting.co.uk |
 
 ## Mentor streams
 
