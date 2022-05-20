@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Open Session: QGIS, remote sensing and studying ocean health and whale strandings | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Penny Clarke | UK | English
+2 | New 3D and point cloud features in QGIS 3.26 | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Lutra Team | - | English
 
 
 # Organisers
@@ -44,6 +45,20 @@ A QGIS user needs community advice! Penny Clarke, a PhD student at the British A
 Most efforts to analyze satellite imagery for wildlife have used ArcGIS and in an effort to make this an accessible tool, I hope to move towards using QGIS. The current challenge to using QGIS is the need to PanSharpen satellite imagery before analysis. In ArcGIS, there are the option to pansharpen using Brovey, ESRI, Gram Schmidt etc. As I understand there is a plugin, Orfeo Toolboox, for QGIS. I hoped to discuss with the QGIS community this plugin and understand the comparability to those available in ArcGIS, and to discuss if the community can recommend options/solutions to making this transition possible. 
 
 Monitoring whales and particularly understanding the threats to whales is critical, as they are influential to the structuring of marine ecosystems. Whales highly mobile and inaccessible lifestyle present considerable challenges for monitoring and conservation; however, as sentinel species, whale strandings can act as early warning systems. Rising multifaceted anthropogenic and environmental threats across the globe are likely to coincide with an increase in reported strandings, but monitoring is biased towards populated coastlines. Very High Resolution (VHR) satellite imagery offers the prospect of upscaling monitoring of mass strandings in unpopulated and inaccessible areas, over broader spatial and temporal scales not possible with traditional monitoring methods, and can be used to retrospectively analyse historical stranding events. VHR satellite imagery is an emerging, complementary tool to monitor mass strandings; however, for this to be a viable tool for the long-term monitoring of mass strandings, significant technical, practical, and environmental considerations and challenges must be addressed.  
+
+## New 3D and point cloud features in QGIS 3.26
+
+**Time:** 27 May 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** FIXME
+
+**Presenters:** Lutra Team
+
+**Description:**
+We are going to through the list of brand new features that has been added in QGIS 3.24 and in the upcoming QGIS 3.26 release, mainly thanks to the recent [crowdfunding campaign by Lutra Consulting, North Road and Hobu](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis/). Expect 3D map view improvements, cloud-optimized point clouds (COPC), elevation profiles and more exciting stuff!
+
 
 # Adding more events
 
