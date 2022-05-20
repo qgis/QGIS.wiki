@@ -52,7 +52,7 @@ Monitoring whales and particularly understanding the threats to whales is critic
 
 **Duration:** ~ 60 mins
 
-**Venue:** [YouTube link](https://youtu.be/v-ZMRpk0mv8)[Jitsi](https://meet.jit.si/SpectacularAdultsRockWrong)
+**Venue:** [YouTube link](https://youtu.be/v-ZMRpk0mv8), [Jitsi](https://meet.jit.si/SpectacularAdultsRockWrong)
 
 **Presenters:** Lutra Team
 
