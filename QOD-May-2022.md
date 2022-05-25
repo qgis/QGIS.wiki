@@ -18,6 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Open Session: QGIS, remote sensing and studying ocean health and whale strandings | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Penny Clarke | UK | English
 2 | New 3D and point cloud features in QGIS 3.26 | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Lutra Team | - | English
+3 | Title: Forest Visualisation Plugin: Proof of Concept Demonstration  | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Mark Anothony Simpson | UK | English
 
 
 # Organisers
@@ -59,6 +60,20 @@ Monitoring whales and particularly understanding the threats to whales is critic
 **Description:**
 We are going to through the list of brand new features that has been added in QGIS 3.24 and in the upcoming QGIS 3.26 release, mainly thanks to the recent [crowdfunding campaign by Lutra Consulting, North Road and Hobu](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis/). Expect 3D map view improvements, cloud-optimized point clouds (COPC), elevation profiles and more exciting stuff!
 
+## Forest Visualisation Plugin: Proof of Concept Demonstration
+
+**Time:** 27 May 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=14&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 45 mins
+
+**Venue:** [YouTube link](https://youtu.be/sK4Xk4VJZXY), [Jitsi](https://meet.jit.si/AmazedKicksAbsorbAround)
+
+**Presenters:** Mark Anthony Simpson
+
+**Description:**
+A demonstration of a forest visualisation plugin. The plugin overlays realistic tree images on point, polygon, and line shapefiles to aid in forest design and community engagement. 
+Links: [Linkedin](https://www.linkedin.com/in/silvascienta/)
+[www.silvascienta.com](http://www.silvascienta.com/)
 
 # Adding more events
 
