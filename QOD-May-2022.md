@@ -108,7 +108,7 @@ On Friday, 27th May 2022 we will be holding our monthly QGIS Open Day! What is a
 * Session 1: Open Session: QGIS, remote sensing and studying ocean health and whale strandings,[Youtube Live Stream Link](https://youtu.be/7ZWbGohSyU8), [Jitsi Link](https://meet.jit.si/PerfectDvdsProtestCorrectly)
 * Session 2: New 3D and point cloud features in QGIS 3.26,[YouTube link](https://youtu.be/v-ZMRpk0mv8), [Jitsi](https://meet.jit.si/SpectacularAdultsRockWrong)
 * Session 3: Forest Visualisation Plugin: Proof of Concept Demonstration,[YouTube link](https://youtu.be/sK4Xk4VJZXY), [Jitsi](https://meet.jit.si/AmazedKicksAbsorbAround) 
-*Session 4: Open QGIS Chat, [YouTube link](https://youtu.be/Oww8fi5in6k), [Jitsi](https://meet.jit.si/SympatheticCoordinatorsResolveSlightly)
+* Session 4: Open QGIS Chat, [YouTube link](https://youtu.be/Oww8fi5in6k), [Jitsi](https://meet.jit.si/SympatheticCoordinatorsResolveSlightly)
 
 **Where to watch**
 
