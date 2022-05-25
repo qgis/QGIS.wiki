@@ -19,7 +19,7 @@ No | Name | Time | Speaker | Country | Language
 1 | Open Session: QGIS, remote sensing and studying ocean health and whale strandings | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Penny Clarke | UK | English
 2 | New 3D and point cloud features in QGIS 3.26 | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Lutra Team | - | English
 3 | Title: Forest Visualisation Plugin: Proof of Concept Demonstration  | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Mark Anothony Simpson | UK | English
-
+4 | Open QGIS chat  | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=15&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Amy and Tim | - | English
 
 # Organisers
 
@@ -75,6 +75,19 @@ A demonstration of a forest visualisation plugin. The plugin overlays realistic 
 Links: [Linkedin](https://www.linkedin.com/in/silvascienta/)
 [www.silvascienta.com](http://www.silvascienta.com/)
 
+## Open QGIS Chat
+
+**Time:** 27 May 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=05&day=27&hour=15&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** [YouTube link](https://youtu.be/Oww8fi5in6k), [Jitsi](https://meet.jit.si/SympatheticCoordinatorsResolveSlightly)
+
+**Presenters:** Amy and Tim
+
+**Description:**
+Join us for an open chat and hangout on QGIS.
+
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
@@ -93,6 +106,9 @@ On Friday, 27th May 2022 we will be holding our monthly QGIS Open Day! What is a
 
 **Programme**
 * Session 1: Open Session: QGIS, remote sensing and studying ocean health and whale strandings,[Youtube Live Stream Link](https://youtu.be/7ZWbGohSyU8), [Jitsi Link](https://meet.jit.si/PerfectDvdsProtestCorrectly)
+* Session 2: New 3D and point cloud features in QGIS 3.26,[YouTube link](https://youtu.be/v-ZMRpk0mv8), [Jitsi](https://meet.jit.si/SpectacularAdultsRockWrong)
+* Session 3: Forest Visualisation Plugin: Proof of Concept Demonstration,[YouTube link](https://youtu.be/sK4Xk4VJZXY), [Jitsi](https://meet.jit.si/AmazedKicksAbsorbAround)
+*Session 4: Open QGIS Chat, **Venue:** [YouTube link](https://youtu.be/Oww8fi5in6k), [Jitsi](https://meet.jit.si/SympatheticCoordinatorsResolveSlightly)
 
 **Where to watch**
 
