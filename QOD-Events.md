@@ -36,3 +36,24 @@ Event Page |  Date
 [October-2020](QHF-October-2020) | 30.10.2020
 [September-2020](QHF-September-2020) | 25.09.2020
 [August-2020](QHF-August-2020) | 28.08.2020
+
+# Adding more events
+
+You can contribute too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+
+We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The QGIS Open Day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
+
+# Recordings
+
+All the events are recorded and made available to users who couldn't make the live events. Youtube live streams are automatically available for catch-up viewing. Reviewing video links for individual events should work without a hitch, but you can also catch up on recordings from the QGIS Youtube channel:
+
+* [https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+
+# Code of Conduct
+
+Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
+
+- [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
+- [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
+
+Please contact the Lead QOD Event Organiser, <ins>Amy</ins> by email <amy@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
