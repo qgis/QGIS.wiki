@@ -4,7 +4,7 @@ Please **do not** use this wiki for documentation. The primary intent of this wi
 Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
 
-### [QGIS Open Day](../QOD-Events)
+### [QGIS Open Day](QOD-Events)
 
 On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. The agenda is dependent on the community and encourages a culture of collaboration and self-organisation - you can add topics that interest you on the QOD event page or get in touch with the event organisers if you are interested in facilitating a session.
 
@@ -12,7 +12,7 @@ On the last Friday of every month we hold an informal virtual meeting to hack ar
 
 These sessions are typically Livestreamed and Recorded for Posterity.
 
-You can review the [**Historic QOD Events**](../QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
+You can review the [**Historic QOD Events**](QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
 
 ## Archived wiki
 The old, now read-only, QGIS wiki can be found at 
