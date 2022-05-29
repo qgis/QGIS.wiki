@@ -1,0 +1,83 @@
+# QGIS Open Day (2022-06-24)
+
+Welcome to the May QOD session Open QGIS Open sessions and new workflows. 
+
+Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
+
+To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel").
+
+# Programme overview:
+
+Virtual events will be taking place online (see links below) and in the links shared in the telegram group, all events are live-streamed on YouTube. See the individual event descriptions below for an indication of where to join each event.
+
+<!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
+
+**QGISOpenDay 27 May 2022**
+
+No | Name | Time | Speaker | Country | Language
+---|------|------|-------------|---------|---------
+1 | Place your event here! | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | <speaker_name> | Earth | English
+
+# Organisers
+
+No | Name | Role | Contact
+---|------|------|-------
+1 | Amy | Session planning and speaker coordination | Contact Amy via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins>
+2 | Seabilwe | Social Media | Contact Seabilwe via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Seabilwe</ins>
+3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
+
+# Presentations
+
+## Open Session: Place your topic here!
+**Time:** 24 May 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/<video_id>), [Jitsi Link](https://meet.jit.si/<room_id>)
+
+**Presenters:** Speaker Name
+
+**Description:**
+On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet with the awesome QGIS community. The agenda is dependent on the community and encourages a culture of collaboration and self-organisation - you can add topics that interest you on this QOD event page, or get in touch with the event organisers if you are interested in participating in or facilitating a session.
+
+We are always looking for speakers! The more the merrier - topics can range from showing off an interesting body of work you are doing to scheduling a session with the community and getting expert advice from QGIS Gurus around the world, and anything in between. From finding interesting ways to break software, to hacking weather satellites, to producing hand drawn maps, there's a spot for everyone on QGIS Open Day.
+
+# Adding more events
+
+You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
+
+We would really love to see more events offered from our country user groups and broader user base. The content can be at any skill level and in any language you like, and the times can overlap if needed. So please feel free to organise your activities on this wiki page. The QGIS Open Day is also an ideal time to hold virtual country user group meet-ups - please share your activities on the open day schedule, so that even people from outside of your country user group can benefit from your presentations. Contact me (see below) if you need help adding your events to the wiki page.
+
+# QGIS Open Day Promotion Materials
+
+You can help us by spreading the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
+
+**About QGIS Open Day**
+
+Dear QGIS Users
+
+On Friday, 24th June 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+
+**Programme**
+* Session 1: This event is not scheduled yet [Youtube Live Stream Link](https://youtu.be/<video_id>), [Jitsi Link](https://meet.jit.si/<jitsi_id>)
+**Where to watch**
+
+Please see the event wiki page at [QOD-June-2022 Wiki](https://github.com/qgis/QGIS/wiki/QOD-June-2022) for all the details of times and links for participation.
+
+# Recordings
+
+All the events are recorded and made available to users who couldn't make the live events. Youtube live streams are automatically available for catch-up viewing. Be sure to check back here for updates!
+
+* Event: [Youtube channel Link](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+
+# Code of Conduct
+
+Participants are kindly reminded to please read and observe our QGIS Code of Conduct and Diversity Statement to make these events a great experience for everyone!
+
+- [Code of Conduct](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html "QGIS Code of Conduct")
+- [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
+
+Please contact the Lead QOD Event Organiser, <ins>Amy</ins> by email <amy@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
+
+
+We look forward to seeing you there!
