@@ -1,6 +1,6 @@
 # QGIS Open Day (2022-06-24)
 
-Welcome to the May QOD session Open QGIS Open sessions and new workflows. 
+Welcome to the June QOD session Open QGIS Open sessions and new workflows. 
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
@@ -66,9 +66,9 @@ Please see the event wiki page at [QOD-June-2022 Wiki](https://github.com/qgis/Q
 
 # Recordings
 
-All the events are recorded and made available to users who couldn't make the live events. Youtube live streams are automatically available for catch-up viewing. Be sure to check back here for updates!
+All the events are recorded and made available to users who couldn't make the live events. Youtube live streams are automatically available for catch-up viewing. Reviewing video links for individual events should work without a hitch, but you can also catch up on recordings from the QGIS Youtube channel:
 
-* Event: [Youtube channel Link](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+* [https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
 
 # Code of Conduct
 
