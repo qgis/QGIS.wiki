@@ -45,7 +45,7 @@ We will cover five levels of competence: a Novice, an Advanced Beginner, a Compe
 QGIS native tools, plugins as well as QGIS Python API classes for geocoding will be considered.
 Additionally geocoding using Python will also be demonstrated.
 
-**Resources:** All the used materials, as well as the presentation, are available on [the GitHub](https://github.com/dubravat/GeoCoding)
+**Resources:** All the used materials, as well as the presentation, are available on [the GitHub](https://github.com/dubravat/GeoCoding).
 
 ## Catch Up with the Netherlands "QGIS Hackday"
 **Time:** 29 April 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=04&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
