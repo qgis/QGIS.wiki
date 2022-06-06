@@ -38,8 +38,9 @@ From the **A1 highway**: exit **Firenze Nord**, continue towards Florence until 
 ********
 
 ## Where to sleep
-We have the possibility of accommodation in a hotel very close to Centro Didattico Morgagni (on the opposite side of the avenue). The accommodation can be in single or double rooms (twin, with separate beds) and includes Italian breakfast. 
+We have the possibility of accommodation in a hotel very close to Centro Didattico Morgagni (on the opposite side of the avenue). The accommodation can be in single or double rooms (twin, with separate beds) and includes Italian breakfast. The cost varies from 57€ to 68€ per night (tourist tax and VAT included) depending on the type of room chosen.
 Here the CampusX Firenze website https://www.cx-place.com/it/cx-florence.html
+
 By June 26 we should have the number of rooms we need to inform the hotel, so if you wish to book a room at the CX, please fill the Accomodation field in the registration table with "CX-single" or CX-twin".
 For any additional information you can write to dbrossella@gmail.com
 
