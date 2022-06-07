@@ -112,7 +112,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **14** | Tim Sutton | TBC  | TBC | TBC | TBC | Room | PT |- | Food: yes | tim\0100kartoza\056com |
 | **15** | Damiano Lombardi | TBC  | TBC | TBC | TBC | Room | CH |- | Food: yes | damiano@opengis.ch |
 | **16** | Anita Graser | TBC  | TBC | TBC | TBC | Hotel | AT | - | Food: yes | anitagraser@gmx.at |
-| **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | Hotel | IT | - | Food: yes | elpaso@itopen.it |
+| **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | CX-single | IT | - | Food: yes | elpaso@itopen.it |
 | **18** | Dimas Ciputra | TBC  | TBC | TBC | TBC | Room | ID | - | Food: anything | dimas@kartoza.com |
 | **19** | Martin Dobias | TBC | TBC | TBC | TBC | Airbnb | SK | - | Food: anything | martin.dobias@lutraconsulting.co.uk |
 
