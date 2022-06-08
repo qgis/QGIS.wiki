@@ -115,7 +115,9 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | CX-single | IT | - | Food: yes | elpaso@itopen.it |
 | **18** | Dimas Ciputra | TBC  | TBC | TBC | TBC | Room | ID | - | Food: anything | dimas@kartoza.com |
 | **19** | Martin Dobias | TBC | TBC | TBC | TBC | Airbnb | SK | - | Food: anything | martin.dobias@lutraconsulting.co.uk |
-| **20** | Régis Haubourg | TBC | TBC | TBC | TBC | CX-single or double, happy to share | SK | - | Food: anything | regis.haubourg@gmail.com | **21** | Amy Burness | TBC | TBC | TBC | TBC | Room | ZA | - | Food: yes | amy\0100kartoza\056com |
+| **20** | Régis Haubourg | TBC | TBC | TBC | TBC | CX-single or double, happy to share | SK | - | Food: anything | regis.haubourg@gmail.com | 
+| **21** | Amy Burness | TBC | TBC | TBC | TBC | Room | ZA | - | Food: yes | amy@kartoza.com |
+| **22** | Victoria Neema | TBC | TBC | TBC | TBC | Room | KE | - | Food: yes | victoria@kartoza.com |
 
 ## Mentor streams
 
