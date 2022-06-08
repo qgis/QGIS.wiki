@@ -118,6 +118,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **20** | Régis Haubourg | TBC | TBC | TBC | TBC | CX-single or double, happy to share | SK | - | Food: anything | regis.haubourg@gmail.com | 
 | **21** | Amy Burness | TBC | TBC | TBC | TBC | Room | ZA | - | Food: yes | amy@kartoza.com |
 | **22** | Victoria Neema | TBC | TBC | TBC | TBC | Room | KE | - | Food: yes | victoria@kartoza.com |
+| **23** | Samweli Mwakisambwe | TBC  | TBC | TBC | TBC | Room | TZ | - | Food: anything | samweli@kartoza.com |
 
 ## Mentor streams
 
