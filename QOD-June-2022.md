@@ -28,19 +28,19 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Open Session: Place your topic here!
+## Open Session: LFTools: a plugin for elaboration of cadastral survey plans and land register documents
 **Time:** 24 june 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/<video_id>), [Jitsi Link](https://meet.jit.si/<room_id>)
 
-**Presenters:** Speaker Name
+**Presenters:** Leandro França
 
 **Description:**
-On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet with the awesome QGIS community. The agenda is dependent on the community and encourages a culture of collaboration and self-organisation - you can add topics that interest you on this QOD event page, or get in touch with the event organisers if you are interested in participating in or facilitating a session.
+The deed description and the survey plan properly georeferenced in a geodetic system are essential documents in the process of demarcation of urban or rural properties and land tenure regularization. Although there are several regulatory instructions for carrying out the survey of these properties, several countries have no standardization regarding the storage of the land surveying collected data, as well as in the process of preparing its technical documentations. To meet this need, a data model called TopoGeo was developed, being implemented in Geopackage format from OGC. 
 
-We are always looking for speakers! The more the merrier - topics can range from showing off an interesting body of work you are doing to scheduling a session with the community and getting expert advice from QGIS Gurus around the world, and anything in between. From finding interesting ways to break software, to hacking weather satellites, to producing hand drawn maps, there's a spot for everyone on QGIS Open Day.
+This presentation aims to demonstrate the possibilities of application in QGIS with the “LF Tools” plugin for the preparation the necessary documentation on land regularization process with the TopoGeo data model, describing its main feature classes. Such implementations have ensured a better standardization for sharing the land surveying collected data, greater efficiency, and better quality. The method developed in this work has already been applied in Brazil and can also be applied or adapted to other countries’ specifications.
 
 # Adding more events
 
