@@ -26,3 +26,9 @@ Other options | Leave as default
 
 Take care when creating the entry to use P and STRONG tags. Make sure the content is edited in a plain text editor when preparing it, and do not paste any rich text into the content box.
 ![image](https://user-images.githubusercontent.com/178003/174340381-e13ec1b7-590a-4490-81c0-b66836ff7349.png)
+
+Things to check:
+
+-[] Grammarly  check of all content
+-[] Check dates in text
+-[] Check check the publish start and end dates
