@@ -57,3 +57,7 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 - [Diversity Statement](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html "QGIS Diversity Statement")
 
 Please contact the Lead QOD Event Organiser, <ins>Amy</ins> by email <amy@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
+
+# Organsation
+
+We are assembling notes for the procedures for organising the open days [here](OpenDayPreparationGuide).
