@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | LFTools: a plugin for elaboration of cadastral survey plans and land register documents | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Leandro França | BR | English
+2 | QGIS for Absolute beginners: get data, save things, make a map, useful platforms, and plugins | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy Burness | ZA | English
 
 # Organisers
 
@@ -41,6 +42,19 @@ No | Name | Role | Contact
 The deed description and the survey plan properly georeferenced in a geodetic system are essential documents in the process of demarcation of urban or rural properties and land tenure regularization. Although there are several regulatory instructions for carrying out the survey of these properties, several countries have no standardization regarding the storage of the land surveying collected data, as well as in the process of preparing its technical documentation. To meet this need, a data model called TopoGeo was developed, being implemented in Geopackage format from OGC. 
 
 This presentation aims to demonstrate the possibilities of application in QGIS with the “LF Tools” plugin for the preparation of the necessary documentation on land regularization process with the TopoGeo data model, describing its main feature classes. Such implementations have ensured a better standardization for sharing the land surveying collected data, greater efficiency, and better quality. The method developed in this work has already been applied in Brazil and can also be applied or adapted to other countries’ specifications.
+
+##QGIS for Absolute beginners: get data, save things, make a map, useful platforms, and plugins
+
+**Time:** 24 june 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+
+**Presenters:** Amy Burness
+
+**Description:**
+This is an open session for all the people just starting out with QGIS. We will show you how to get data, style the data, make a map and save all the elements. We will go through some useful plugins and platforms. Come and ask questions and have some fun. 
 
 # Adding more events
 
