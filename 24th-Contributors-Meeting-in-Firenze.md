@@ -120,6 +120,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **22** | Victoria Neema | TBC | TBC | TBC | TBC | Room | KE | - | Food: yes | victoria@kartoza.com |
 | **23** | Samweli Mwakisambwe | TBC  | TBC | TBC | TBC | Room | TZ | - | Food: anything | samweli@kartoza.com |
 | **24** | Seabilwe Tilodi | TBC  | TBC | TBC | TBC | Room | ZA | - | Food: yes | seabilwe@kartoza.com |
+| **25** | Astrid Emde | TBC  | TBC | TBC | TBC | Airbnb | DE | - | Food: vegetarian | astrid dot emde ät wheregroup dot com |
 
 ## Mentor streams
 
