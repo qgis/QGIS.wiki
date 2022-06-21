@@ -50,7 +50,7 @@ This presentation aims to demonstrate the possibilities of application in QGIS w
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/TimelyPatronsAdjustFullTime)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/bHDh-hgFzYA), [Jitsi Link](https://meet.jit.si/TimelyPatronsAdjustFullTime)
 
 **Presenters:** Amy Burness
 
@@ -63,7 +63,7 @@ This is an open session for all the people just starting out with QGIS. We will 
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/RareSeekersSlamForward)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/PmufClDh-M4), [Jitsi Link](https://meet.jit.si/RareSeekersSlamForward)
 
 **Presenters:** Kateryna Konieva & Alan Rynne
 
