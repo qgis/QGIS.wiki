@@ -44,7 +44,7 @@ The deed description and the survey plan properly georeferenced in a geodetic sy
 
 This presentation aims to demonstrate the possibilities of application in QGIS with the “LF Tools” plugin for the preparation of the necessary documentation on land regularization process with the TopoGeo data model, describing its main feature classes. Such implementations have ensured a better standardization for sharing the land surveying collected data, greater efficiency, and better quality. The method developed in this work has already been applied in Brazil and can also be applied or adapted to other countries’ specifications.
 
-##QGIS for Absolute beginners: get data, save things, make a map, useful platforms, and plugins
+## QGIS for Absolute beginners: get data, save things, make a map, useful platforms, and plugins
 
 **Time:** 24 June 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
@@ -57,7 +57,7 @@ This presentation aims to demonstrate the possibilities of application in QGIS w
 **Description:**
 This is an open session for all the people just starting out with QGIS. We will show you how to get data, style the data, make a map and save all the elements. We will go through some useful plugins and platforms. Come and ask questions and have some fun. 
 
-##Connect your designs across GIS, CAD and BIM. Easy interoperability using Speckle plugin for QGIS
+## Connect your designs across GIS, CAD and BIM. Easy interoperability using Speckle plugin for QGIS
 
 **Time:** 24 June 2022 [16h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=16&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
