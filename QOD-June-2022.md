@@ -18,6 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | LFTools: a plugin for elaboration of cadastral survey plans and land register documents | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Leandro França | BR | English
 2 | QGIS for Absolute Beginners: get data, save things, make a map, useful platforms, and plugins | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy Burness | ZA | English
+3 | Connect your designs across GIS, CAD and BIM. Easy interoperability using Speckle plugin for QGIS | [16h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=16&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Kateryna Konieva & Alan Rynne | - | English
 
 # Organisers
 
@@ -55,6 +56,23 @@ This presentation aims to demonstrate the possibilities of application in QGIS w
 
 **Description:**
 This is an open session for all the people just starting out with QGIS. We will show you how to get data, style the data, make a map and save all the elements. We will go through some useful plugins and platforms. Come and ask questions and have some fun. 
+
+##Connect your designs across GIS, CAD and BIM. Easy interoperability using Speckle plugin for QGIS
+
+**Time:** 24 June 2022 [16h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=16&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+
+**Presenters:** Kateryna Konieva & Alan Rynne
+
+**Description:**
+The Speckle QGIS plugin allows you to send and receive data from multiple sources to/from several layers in your project, and store their geometry (as well as their contained metadata), on a Speckle server. Find out more at https://speckle.systems or reach us at https://speckle.community
+If you want to follow along the webinar, these are the requirements:
+- Speckle Manager: You can download the installer here -> https://speckle.guide/user/manager
+- An account on a Speckle server. If you don't have one, feel free to use our public server https://speckle.xyz
+- An account added in the Accounts section of the Speckle Manager
 
 # Adding more events
 
