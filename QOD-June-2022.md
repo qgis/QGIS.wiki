@@ -62,7 +62,7 @@ This is an open session for all the people just starting out with QGIS. We will 
 
 **Time:** 24 June 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=13&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
 
-**Duration:** ~ 60 mins
+**Duration:** ~ 45 mins
 
 **Venue:** [Youtube Live Stream Link](https://youtu.be/u7A5d0mXV_U), [Jitsi Link](https://meet.jit.si/SensitiveValuesMeasureAbove)
 
