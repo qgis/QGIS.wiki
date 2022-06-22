@@ -64,7 +64,7 @@ This is an open session for all the people just starting out with QGIS. We will 
 
 **Duration:** ~ 60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/SensitiveValuesMeasureAbove)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/u7A5d0mXV_U), [Jitsi Link](https://meet.jit.si/SensitiveValuesMeasureAbove)
 
 **Presenters:** Marco Bernasocchi
 
