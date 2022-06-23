@@ -106,9 +106,9 @@ Dear QGIS Users
 On Friday, 24th June 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: LFTools: a plugin for elaboration of cadastral survey plans and land register documents [Youtube Live Stream Link](https://youtu.be/s3mmZnoNIUk), [Jitsi Link](https://meet.jit.si/WiseFoundationsShutSeamlessly)
-* Session 2: QGIS for Absolute beginners: get data, save things, make a map, useful platforms, and plugins [Youtube Live Stream Link](https://youtu.be/bHDh-hgFzYA), [Jitsi Link](https://meet.jit.si/TimelyPatronsAdjustFullTime)
-* Session 3: Ask me Anything, Open Session with Marco Bernasocchi [Youtube Live Stream Link](https://youtu.be/u7A5d0mXV_U), [Jitsi Link](https://meet.jit.si/SensitiveValuesMeasureAbove)
+* Session 1: Ask me Anything, Open Session with Marco Bernasocchi [Youtube Live Stream Link](https://youtu.be/u7A5d0mXV_U), [Jitsi Link](https://meet.jit.si/SensitiveValuesMeasureAbove)
+* Session 2: LFTools: a plugin for elaboration of cadastral survey plans and land register documents [Youtube Live Stream Link](https://youtu.be/s3mmZnoNIUk), [Jitsi Link](https://meet.jit.si/WiseFoundationsShutSeamlessly)
+* Session 3: QGIS for Absolute beginners: get data, save things, make a map, useful platforms, and plugins [Youtube Live Stream Link](https://youtu.be/bHDh-hgFzYA), [Jitsi Link](https://meet.jit.si/TimelyPatronsAdjustFullTime)
 * Session 4: Connect your designs across GIS, CAD and BIM. Easy interoperability using Speckle plugin for QGIS [Youtube Live Stream Link](https://youtu.be/PmufClDh-M4), [Jitsi Link](https://meet.jit.si/RareSeekersSlamForward)
 
 **Where to watch**
