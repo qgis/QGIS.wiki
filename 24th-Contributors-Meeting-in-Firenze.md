@@ -123,6 +123,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **25** | Astrid Emde | TBC  | TBC | TBC | TBC | Airbnb | DE | - | Food: vegetarian | astrid dot emde ät wheregroup dot com |
 | **26** | Hans van der Kwast | TBC | TBC  | TBC | TBC | - | NL | - | Food: anything | hans@qwast-gis.com |
 | **27** | Jeroen Hovens | TBC | TBC  | TBC | TBC | - | NL | - | Food: anything | jeroen@groenebij.nl |
+| **28** | Carmen Díez| 20.08. | 10:00 | 26.08. | 22:00 | - | ES | - | Food: anything! | carmen10maica@gmail.com; info@qgis.es |
 
 ## Mentor streams
 
