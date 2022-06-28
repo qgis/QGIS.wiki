@@ -137,7 +137,7 @@ It's such a pleasure building up, in a truly cooperative and democratic way, tog
 **Candidate name:** Jürgen Fischer (@jef-n / https://wiki.osgeo.org/wiki/User:Jef)
 | Available as  | Location  |  Pic |  
 |---|---|---|
-| PSC member |   |   | 
+| PSC member | [Norden](https://www.openstreetmap.org/relation/931830), [East Frisia](https://www.openstreetmap.org/relation/2136137), [Germany](https://www.openstreetmap.org/relation/62781) |  ![Jürgen Fischer](https://wiki.osgeo.org/w/images/f/f3/Jef.png) | 
 
 **Introduction / main QGIS related activities:** I'm the current release manager of QGIS and have been since I took over from Tim in Sep 2013 as I was already handling the packaging for Debian/Ubuntu and Windows as core committer (which I became in Nov 2007).  The windows packaging relies on OSGeo4W, which I'm also the main maintainer of.  I'm also doing the translation of the QGIS UI to German.  I'm also GDAL/OGR committer and am maintaining the NAS driver (German cadaster format) there.  Last but not least I'm also doing various occasional administrative tasks on the OSGeo infrastructure as member of the OSGeo system administration committee.
 
