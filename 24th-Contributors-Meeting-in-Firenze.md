@@ -127,6 +127,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **29** | Carlos López Quintanilla | 18.08 | 10:00 | 27.08 | 20:00 | - | Spain | - | Food: anything! | carlos.lopez@psig.es |
 | **30** | Admire Nyakudya | 18.08 | 09:00 | 22.08 | 08:00 | room | ZA | - | Food: anything | admire@kartoza.com |
 | **31** | Etienne Trimaille | 18.08 | TBD | 26.08 | TBD | Airbnb | FR | - | Food: anything | etrimaille@3liz.com |
+| **32** | Aron Gergely | TBD | TBD | TBD | TBD | Room | NL | - | Food: anything | aron.gergely@rasterra.nl |
 
 ## Mentor streams
 
