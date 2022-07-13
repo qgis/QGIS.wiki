@@ -6,7 +6,7 @@ The next QGIS Open Day Event will be:
 
 Event Page |  Date
 ---------- |  ----
-[June-2022](QOD-June-2022)|24.06.2022
+[July-2022](QOD-June_2022)|29.07.2022
 
 These sessions are typically Livestreamed and Recorded for Posterity.
 
@@ -14,6 +14,7 @@ You can review the agenda for any Historic QOD Events to catch up on any session
 
 Event Page |  Date
 ---------- |  ----
+[June-2022](QOD-June-2022)|24.06.2022
 [May-2022](QOD-May-2022)|27.05.2022
 [April-2022](QOD-April-2022)|29.04.2022
 [March-2022](QOD-March-2022)|25.03.2022
