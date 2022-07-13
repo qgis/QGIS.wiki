@@ -100,7 +100,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **2** | Marco Bernasocchi| TBC | TBC  | TBC | TBC | Room | CH | - | Food: anything | marco@opengis.ch |
 | **3** | Matteo Ghetta| TBC | TBC  | TBC | TBC | CX-double | IT | - | Food: anything | matteo.ghetta@faunalia.eu |
 | **4** | Tudor Bărăscu| TBC | TBC  | TBC | TBC | Room | RO | - | Food: anything | tudor.barascu@qtibia.ro |
-| **5** | Totò Fiandaca| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | pigrecoinfinito@gmail.com |
+| **5** | Totò Fiandaca| TBC | TBC  | TBC | TBC | Airbnb | IT | - | Food: anything | pigrecoinfinito@gmail.com |
 | **6** | Stefano Campus| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | skampus@gmail.com |
 | **7** | Johannes Kröger | TBC | TBC  | TBC | TBC | Airbnb | DE | - | Food: anything | johannes döt kroeger ät wheregroup döt com |
 | **8** | Rossella Di Bari| TBC | TBC  | TBC | TBC | - | IT | - | Food: pizza! | dbrossella@gmail.com |
