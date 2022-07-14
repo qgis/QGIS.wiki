@@ -130,6 +130,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **32** | Aron Gergely | TBD | TBD | TBD | TBD | Room | NL | - | Food: anything | aron.gergely@rasterra.nl |
 | **33** | Jorge Gustavo Rocha | TBC | TBC  | TBC | TBC | AirBnB | PT | - | Coffee: yes | jgr@geomaster.pt |
 | **34** | Stefanos Natsis | 18.08 | 17:40 | 22.08 | 10:40 | CX-single / CX-double | GR | - | Food: yes | stefanos.natsis@lutraconsulting.co.uk | 
+| **35** | Enrico Ferreguti | TBC | TBC | TBC | TBC | - | IT | - | Food: anything | enricofer@gmail.com |
 
 ## Mentor streams
 
