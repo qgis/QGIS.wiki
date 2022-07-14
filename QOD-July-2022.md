@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | Lanugage
+1 | Let the QGIS Community Revolt! | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Ethan Snyder & Tim Sutton | - | English
+2 | Title | [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | Lanugage
 
 
 # Organisers
@@ -28,6 +29,18 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## Let the QGIS Community Revolt!
+
+**Time:** 29 July 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=13&min=00&sec=0&msg=QGISOpenDay-session1).
+
+**Duration:** 30-60 mins
+
+**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+
+**Presenters:** Ethan Snyder & Tim Sutton
+
+**Description:** Introducing, a new community for QGIS! We will look at the current state of the various QGIS communities, and their pros and cons; and present a couple of solution, then finally show the proposed solution for the ever-growing community of QGIS enthusiasts, *Revolt*.
 
 ## Title
 
