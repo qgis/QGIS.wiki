@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** 30-60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
+**Venue:** [Youtube Live Stream Link](https://youtu.be/nrvTnkGNzSw), [Jitsi Link](https://meet.jit.si/PastMemorialsDiscloseAlong)
 
 **Presenters:** Ethan Snyder & Tim Sutton
 
