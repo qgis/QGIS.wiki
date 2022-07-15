@@ -92,7 +92,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 ## Register
 
 
-!!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also remember to add e-mail.
+!!!IMPORTANT!!!! : Arrival and departure date/time for planning accommodation and food. Also, remember to add e-mail.
 
 | # | Name| Arrival | Time | Depart.| Time | Room/Other|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
@@ -109,7 +109,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **11** | Raymond Nijssen| TBC | TBC  | TBC | TBC | - | NL | - | Food: anything! | r.nijssen@terglobo.nl |
 | **12** | Luca Mandolesi| TBC | TBC  | TBC | TBC | - | IT | - | Food: Pida&Parsot! | luca@adarteinfo.it |
 | **13** | Jürgen Fischer | 18.08 | 09:55 | 26.08 | 17:20  | CX-single | DE |- | Food: yes | jef\0100norbit\056de |
-| **14** | Tim Sutton | TBC  | TBC | TBC | TBC | Room | PT |- | Food: yes | tim\0100kartoza\056com |
+| **14** | Tim Sutton | 18.08 | 18h30 | 27.08 | 11.45 | Room | PT |- | Food: yes | tim\0100kartoza\056com |
 | **15** | Damiano Lombardi | TBC  | TBC | TBC | TBC | Room | CH |- | Food: yes | damiano@opengis.ch |
 | **16** | Anita Graser | 20.08. | 07:00 | 26.08. | 22:00 | CX-single | AT | - | Food: yes | anitagraser@gmx.at |
 | **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | CX-single | IT | - | Food: yes | elpaso@itopen.it |
@@ -135,6 +135,23 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+
+### QGIS.org Website Overhaul
+
+**Stream leader:** Tim Sutton
+
+**Video link:** Topic: https://????
+
+**Time:** Aug 19, 2022 09:00 AM Firenze
+
+**Notes:** During the whole hackfest we will be working on planning the overhaul of our website. If you are interested in helping, please participate in the stream and add your details below.
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 | Tim Sutton | tim\0100kartoza\056com  |
+
 
 ### Sample theme
 
