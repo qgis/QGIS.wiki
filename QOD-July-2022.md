@@ -1,6 +1,6 @@
 # QGIS Open Day (2022-07-29)
 
-Welcome to the July QOD session Open QGIS Open sessions and new workflows. 
+Welcome to the July QOD session. 
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
