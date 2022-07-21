@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Let the QGIS Community Revolt! | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Ethan Snyder & Tim Sutton | - | English
-2 | QGIS for beginners: Coordinate Reference Systems | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Gavin Flemming | South Africa | English
+2 | QGIS for beginners: Coordinate Reference Systems | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Gavin Fleming | South Africa | English
 
 
 # Organisers
@@ -40,7 +40,7 @@ No | Name | Role | Contact
 
 **Presenters:** Ethan Snyder & Tim Sutton
 
-**Description:** Introducing, a new community for QGIS! We will look at the current state of the various QGIS communities, and their pros and cons; and present a couple of solution, then finally show the proposed solution for the ever-growing community of QGIS enthusiasts, *Revolt*.
+**Description:** Introducing a new community for QGIS! We will look at the current state of the various QGIS communities and their pros and cons; and present a couple of solutions, then finally show the proposed solution for the ever-growing community of QGIS enthusiasts, *Revolt*.
 
 ## QGIS for Beginners: Coordinate Reference Systems
 
@@ -50,9 +50,9 @@ No | Name | Role | Contact
 
 **Venue:** [Youtube Live Stream Link](), [Jitsi Link]()
 
-**Presenters:** Gavin Fleming
+**Presenter:** Gavin Fleming
 
-**Description:** Learn all about Coordinate reference systems this is a stumbling block for may starting the journey into the gis world. in this session, you will learn what CRS is, how to correctly apply the CRS to your project, and how to select the correct CRS for your region. 
+**Description:** Learn all about Coordinate Reference Systems! This is a stumbling block for many starting the journey into the GIS world and even for some experienced folk. In this session, you will learn what a CRS and a projection are, how to correctly apply a CRS to your layers and canvas and how to select the correct CRS for your region and application. We'll look at geographic vs projected CRSs and the pros and cons of a few popular CRSs. There'll be a bit ot theory for context but it will mainly be a live practical demo in QGIS. 
 
 ## Title
 
