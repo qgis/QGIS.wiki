@@ -48,7 +48,7 @@ No | Name | Role | Contact
 
 **Duration:** 30-60 mins
 
-**Venue:** [Youtube Live Stream Link](), [Jitsi Link](https://meet.jit.si/AlertToursRainLeft)
+**Venue:** [Youtube Live Stream Link](https://youtu.be/BRe1CpqziZk), [Jitsi Link](https://meet.jit.si/AlertToursRainLeft)
 
 **Presenter:** Gavin Fleming
 
