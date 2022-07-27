@@ -16,8 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Let the QGIS Community Revolt! | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Ethan Snyder & Tim Sutton | - | English
-2 | QGIS for beginners: Coordinate Reference Systems | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Gavin Fleming | South Africa | English
+1 | Exploring the power of advanced data visualisation tools in QGIS  | [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Bernard Kirui  | - | English
+2 | Let the QGIS Community Revolt! | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Ethan Snyder & Tim Sutton | - | English
+3 | QGIS for beginners: Coordinate Reference Systems | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=07&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Gavin Fleming | South Africa | English
 
 
 # Organisers
@@ -29,6 +30,18 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## Exploring the power of advanced data visualisation tools in QGIS 
+
+**Time:** 29 July 2022 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=06&day=24&hour=12&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** 30-60 mins
+
+**Venue:** [Youtube Live Stream Link](https://youtu.be/V4bw53Dhv-E), [Jitsi Link](https://meet.jit.si/SurroundingBoatsTightenNowadays)
+
+**Presenters:** Bernard Kirui
+
+**Description:** I will demonstrate the use of advanced data visualisation tools in cartographic map design using QGIS. 
 
 ## Let the QGIS Community Revolt!
 
@@ -83,8 +96,9 @@ Dear QGIS Users
 On Friday, 29th July 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Let the QGIS Community Revolt! [Youtube Live Stream Link](https://youtu.be/nrvTnkGNzSw), [Jitsi Link](https://meet.jit.si/PastMemorialsDiscloseAlong)
-* Session 2: QGIS for Beginners: Coordinate Reference Systems [Youtube Live Stream Link](https://youtu.be/BRe1CpqziZk), [Jitsi Link](https://meet.jit.si/AlertToursRainLeft)
+* Session 1:Exploring the power of advanced data visualisation tools in QGIS [Youtube Live Stream Link](https://youtu.be/V4bw53Dhv-E), [Jitsi Link](https://meet.jit.si/SurroundingBoatsTightenNowadays)
+* Session 2: Let the QGIS Community Revolt! [Youtube Live Stream Link](https://youtu.be/nrvTnkGNzSw), [Jitsi Link](https://meet.jit.si/PastMemorialsDiscloseAlong)
+* Session 3: QGIS for Beginners: Coordinate Reference Systems [Youtube Live Stream Link](https://youtu.be/BRe1CpqziZk), [Jitsi Link](https://meet.jit.si/AlertToursRainLeft)
 
 **Where to watch**
 
