@@ -96,7 +96,7 @@ Dear QGIS Users
 On Friday, 29th July 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1:Exploring the power of advanced data visualisation tools in QGIS [Youtube Live Stream Link](https://youtu.be/V4bw53Dhv-E), [Jitsi Link](https://meet.jit.si/SurroundingBoatsTightenNowadays)
+* Session 1: Exploring the power of advanced data visualisation tools in QGIS [Youtube Live Stream Link](https://youtu.be/V4bw53Dhv-E), [Jitsi Link](https://meet.jit.si/SurroundingBoatsTightenNowadays)
 * Session 2: Let the QGIS Community Revolt! [Youtube Live Stream Link](https://youtu.be/nrvTnkGNzSw), [Jitsi Link](https://meet.jit.si/PastMemorialsDiscloseAlong)
 * Session 3: QGIS for Beginners: Coordinate Reference Systems [Youtube Live Stream Link](https://youtu.be/BRe1CpqziZk), [Jitsi Link](https://meet.jit.si/AlertToursRainLeft)
 
