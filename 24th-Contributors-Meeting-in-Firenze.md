@@ -97,7 +97,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | # | Name| Arrival | Time | Depart.| Time | Room/Other|Country|Share with|Notes/Food|Email|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
-| **2** | Marco Bernasocchi| TBC | TBC  | TBC | TBC | Room | CH | - | Food: anything | marco@opengis.ch |
+| **2** | Marco Bernasocchi| TBC | TBC  | TBC | TBC | AirBnB | CH | - | Food: anything | marco@opengis.ch |
 | **3** | Matteo Ghetta| TBC | TBC  | TBC | TBC | CX-double | IT | - | Food: anything | matteo.ghetta@faunalia.eu |
 | **4** | Tudor Bărăscu| TBC | TBC  | TBC | TBC | Room | RO | - | Food: anything | tudor.barascu@qtibia.ro |
 | **5** | Totò Fiandaca| TBC | TBC  | TBC | TBC | Airbnb | IT | - | Food: anything | pigrecoinfinito@gmail.com |
@@ -110,7 +110,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **12** | Luca Mandolesi| TBC | TBC  | TBC | TBC | - | IT | - | Food: Pida&Parsot! | luca@adarteinfo.it |
 | **13** | Jürgen Fischer | 18.08 | 09:55 | 26.08 | 17:20  | CX-single | DE |- | Food: yes | jef\0100norbit\056de |
 | **14** | Tim Sutton | 18.08 | 18h30 | 27.08 | 11.45 | Room | PT |- | Food: yes | tim\0100kartoza\056com |
-| **15** | Damiano Lombardi | TBC  | TBC | TBC | TBC | Room | CH |- | Food: yes | damiano@opengis.ch |
+| **15** | Damiano Lombardi | TBC  | TBC | TBC | TBC | AirBnB | CH |- | Food: yes | damiano@opengis.ch |
 | **16** | Anita Graser | 20.08. | 07:00 | 26.08. | 22:00 | CX-single (20.-22.08.) | AT | - | Food: yes | anitagraser@gmx.at |
 | **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | CX-single | IT | - | Food: yes | elpaso@itopen.it |
 | **18** | Dimas Ciputra | TBC  | TBC | TBC | TBC | Room | ID | - | Food: anything | dimas@kartoza.com |
@@ -131,7 +131,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **33** | Jorge Gustavo Rocha | TBC | TBC  | TBC | TBC | AirBnB | PT | - | Coffee: yes | jgr@geomaster.pt |
 | **34** | Stefanos Natsis | 18.08 | 17:40 | 22.08 | 10:40 | CX-single / CX-double | GR | - | Food: yes | stefanos.natsis@lutraconsulting.co.uk | 
 | **35** | Enrico Ferreguti | TBC | TBC | TBC | TBC | - | IT | - | Food: anything | enricofer@gmail.com |
-| **36** | Mario Baranzini | 18.08 | TBC | 22.08 | TBC | - | CH | - | Food: vegetarian | mario@opengis.ch |
+| **36** | Mario Baranzini | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: vegetarian | mario@opengis.ch |
 
 ## Mentor streams
 
