@@ -106,7 +106,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **8** | Rossella Di Bari| TBC | TBC  | TBC | TBC | - | IT | - | Food: pizza! | dbrossella@gmail.com |
 | **9** | Andreas Neumann | 18.08 | TBC  | 22.08 | TBC | CX-single | CH | - | Food: anything! | andreas(ät)qgis(döt)org |
 | **10** | Ariel Anthieni| TBC | TBC  | TBC | TBC | - | AR | - | Food: anything! | aanthieni@kan.com.ar |
-| **11** | Raymond Nijssen| TBC | TBC  | TBC | TBC | - | NL | - | Food: anything! | r.nijssen@terglobo.nl |
+| **11** | Raymond Nijssen| 18.08 | afternoon | 27.08 | TBC | Hotel Lavagnini | NL | - | Food: anything! | r.nijssen@terglobo.nl |
 | **12** | Luca Mandolesi| TBC | TBC  | TBC | TBC | - | IT | - | Food: Pida&Parsot! | luca@adarteinfo.it |
 | **13** | Jürgen Fischer | 18.08 | 09:55 | 26.08 | 17:20  | CX-single | DE |- | Food: yes | jef\0100norbit\056de |
 | **14** | Tim Sutton | 18.08 | 18h30 | 27.08 | 11.45 | Room | PT |- | Food: yes | tim\0100kartoza\056com |
@@ -121,13 +121,13 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **23** | Samweli Mwakisambwe | 18.08 | 09:00 | 22.08 | 08:00 | Room | TZ | - | Food: anything | samweli@kartoza.com |
 | **24** | Seabilwe Tilodi | 18.08 | 09:00 | 22.08 | 08:00 | Room | ZA | - | Food: yes | seabilwe@kartoza.com |
 | **25** | Astrid Emde | TBC  | TBC | TBC | TBC | Airbnb | DE | - | Food: vegetarian | astrid dot emde ät wheregroup dot com |
-| **26** | Hans van der Kwast | TBC | TBC  | TBC | TBC | - | NL | - | Food: anything | hans@qwast-gis.com |
+| **26** | Hans van der Kwast | 18.08 | afternoon | 27.08 | TBC | - | NL | - | Food: anything | hans@qwast-gis.com |
 | **27** | Jeroen Hovens | TBC | TBC  | TBC | TBC | - | NL | - | Food: anything | jeroen@groenebij.nl |
 | **28** | CARMEN DÍEZ | 20.08 | 10:00 | 26.08 | 22:00 | - | Spain | - | Food: anything! | carmen10maica@gmail.com; info@qgis.es |
 | **29** | Carlos López Quintanilla | 18.08 | 10:00 | 27.08 | 20:00 | - | Spain | - | Food: anything! | carlos.lopez@psig.es |
 | **30** | Admire Nyakudya | 18.08 | 09:00 | 22.08 | 08:00 | room | ZA | - | Food: anything | admire@kartoza.com |
 | **31** | Etienne Trimaille | 18.08 | TBD | 26.08 | TBD | Airbnb | FR | - | Food: anything | etrimaille@3liz.com |
-| **32** | Aron Gergely | TBD | TBD | TBD | TBD | Room | NL | - | Food: anything | aron.gergely@rasterra.nl |
+| **32** | Aron Gergely | 18.08 | afternoon | 27.08 | TBD | Room | NL | - | Food: anything | aron.gergely@rasterra.nl |
 | **33** | Jorge Gustavo Rocha | TBC | TBC  | TBC | TBC | AirBnB | PT | - | Coffee: yes | jgr@geomaster.pt |
 | **34** | Stefanos Natsis | 18.08 | 17:40 | 22.08 | 10:40 | CX-single / CX-double | GR | - | Food: yes | stefanos.natsis@lutraconsulting.co.uk | 
 | **35** | Enrico Ferreguti | TBC | TBC | TBC | TBC | - | IT | - | Food: anything | enricofer@gmail.com |
