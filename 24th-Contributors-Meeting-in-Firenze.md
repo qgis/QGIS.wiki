@@ -137,6 +137,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **39** | Walter Shilman| 15.08 | --  | -- | -- | Airbnb | AR | - | Food: anything | wshilman@kan.com.ar |
 | **40** | Mara Rojas| 15.08 | --  | -- | -- | Airbnb | AR | - | Food: anything | mrojas@kan.com.ar |
 | **41** | Julia Martinuzzi| 15.08 | --  | -- | -- | Airbnb | AR | - | Food: anything | jmartinuzzi@kan.com.ar |
+| **42** | Fabian Binder | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: anything | fabian@opengis.ch |
 
 ## Mentor streams
 
