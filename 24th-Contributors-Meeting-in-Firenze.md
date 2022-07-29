@@ -133,6 +133,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **35** | Enrico Ferreguti | TBC | TBC | TBC | TBC | - | IT | - | Food: anything | enricofer@gmail.com |
 | **36** | Mario Baranzini | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: vegetarian | mario@opengis.ch |
 | **37** | Clemens Rudert | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: anything | clemens@opengis.ch |
+| **38** | Ivan Ivanov | TBC | TBC | TBC | TBC | AirBnB | CH | - | Food: anything | ivan@opengis.ch |
 
 ## Mentor streams
 
