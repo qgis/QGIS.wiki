@@ -121,7 +121,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **23** | Samweli Mwakisambwe | 18.08 | 09:00 | 22.08 | 08:00 | Room | TZ | - | Food: anything | samweli@kartoza.com |
 | **24** | Seabilwe Tilodi | 18.08 | 09:00 | 22.08 | 08:00 | Room | ZA | - | Food: yes | seabilwe@kartoza.com |
 | **25** | Astrid Emde | TBC  | TBC | TBC | TBC | Airbnb | DE | - | Food: vegetarian | astrid dot emde ät wheregroup dot com |
-| **26** | Hans van der Kwast | 18.08 | afternoon | 27.08 | TBC | - | NL | - | Food: anything | hans@qwast-gis.com |
+| **26** | Hans van der Kwast | 18.08 | afternoon | 27.08 | TBC | Hotel Lavagnini | NL | - | Food: anything | hans@qwast-gis.com |
 | **27** | Jeroen Hovens | TBC | TBC  | TBC | TBC | - | NL | - | Food: anything | jeroen@groenebij.nl |
 | **28** | CARMEN DÍEZ | 20.08 | 10:00 | 26.08 | 22:00 | - | Spain | - | Food: anything! | carmen10maica@gmail.com; info@qgis.es |
 | **29** | Carlos López Quintanilla | 18.08 | 10:00 | 27.08 | 20:00 | Hotel Nazionale | Spain | - | Food: anything! | carlos.lopez@psig.es |
