@@ -132,6 +132,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **34** | Stefanos Natsis | 18.08 | 17:40 | 22.08 | 10:40 | CX-single / CX-double | GR | - | Food: yes | stefanos.natsis@lutraconsulting.co.uk | 
 | **35** | Enrico Ferreguti | TBC | TBC | TBC | TBC | - | IT | - | Food: anything | enricofer@gmail.com |
 | **36** | Mario Baranzini | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: vegetarian | mario@opengis.ch |
+| **36** | Clemens Rudert | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: anything | clemens@opengis.ch |
 
 ## Mentor streams
 
