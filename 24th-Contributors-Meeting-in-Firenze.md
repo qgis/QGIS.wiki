@@ -68,6 +68,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Sponsors
 
 * QGIS.ORG
+* QGIS Spain Association (QGISes)
 * Sponsors needed!
 
 ## Program
