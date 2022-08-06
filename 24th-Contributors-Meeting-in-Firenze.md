@@ -141,7 +141,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **42** | Fabian Binder | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: anything | fabian@opengis.ch |
 | **43** | Olivier Dalang | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: anything | olivier.dalang@opengis.ch |
 | **44** | Matthias Kuhn | 18.08 | TBC | 22.08 | TBC | AirBnB | CH | - | Food: anything | matthias@opengis.ch |
-| **45** | Tobias Schmetzer| 18.08 | TBC | 21.08 | TBC | CX-single / CX-double | D | - | Food: vegetarian| tobias.schmetzer ät zae-bayern döt de |
+| **45** | Tobias Schmetzer| 17.08 | 18:00 | 21.08 | TBC | CX-single / CX-double | D | - | Food: vegetarian| t.schmetzer ät posteo döt de |
 | **46** | Diego Carvalho | 18.08 | afternoon | TBC | TBC | CX-single / CX-double | BR | - | Food: anything | diego@khartes.com.br |
 
 ## Mentor streams
