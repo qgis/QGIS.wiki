@@ -127,7 +127,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **28** | CARMEN DÍEZ | 20.08 | 10:00 | 26.08 | 22:00 | - | ES | - | Food: anything! | carmen10maica@gmail.com; info@qgis.es |
 | **29** | Carlos López Quintanilla | 18.08 | 10:00 | 27.08 | 20:00 | Hotel Nazionale | ES | - | Food: anything! | carlos.lopez@psig.es |
 | **30** | Admire Nyakudya | 18.08 | 09:00 | 22.08 | 08:00 | room | ZA | - | Food: anything | admire@kartoza.com |
-| **31** | Etienne Trimaille | 18.08 | TBD | 26.08 | TBD | Airbnb | FR | - | Food: anything | etrimaille@3liz.com |
+| **31** | Etienne Trimaille | 18.08 | TBD | 26.08 | TBD | CX | FR | - | Food: anything | etrimaille@3liz.com |
 | **32** | Aron Gergely | 18.08 | afternoon | 27.08 | TBD | Room | NL | - | Food: anything | aron.gergely@rasterra.nl |
 | **33** | Jorge Gustavo Rocha | TBC | TBC  | TBC | TBC | AirBnB | PT | - | Coffee: yes | jgr@geomaster.pt |
 | **34** | Stefanos Natsis | 18.08 | 17:40 | 22.08 | 10:40 | CX-single / CX-double | GR | - | Food: yes | stefanos.natsis@lutraconsulting.co.uk | 
