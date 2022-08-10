@@ -113,7 +113,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **14** | Tim Sutton | 18.08 | 18h30 | 27.08 | 11.45 | Room | PT |- | Food: yes | tim\0100kartoza\056com |
 | **15** | Damiano Lombardi | TBC  | TBC | TBC | TBC | AirBnB | CH |- | Food: yes | damiano@opengis.ch |
 | **16** | Anita Graser | 20.08. | 07:00 | 26.08. | 22:00 | CX-single (20.-22.08.) | AT | - | Food: yes | anitagraser@gmx.at |
-| **17** | Alessandro Pasotti | TBC  | TBC | TBC | TBC | CX-single | IT | - | Food: yes | elpaso@itopen.it |
+| **17** | Alessandro Pasotti | 18.08  | 14:30 | 22.08 | 15:00 | CX-single | IT | - | Food: yes | elpaso@itopen.it |
 | **18** | Dimas Ciputra | TBC  | TBC | TBC | TBC | Room | ID | - | Food: anything | dimas@kartoza.com |
 | ~~**19**~~ | ~~Martin Dobias~~ | ~~TBC~~ | ~~TBC~~ | ~~TBC~~ | ~~TBC~~ | ~~Airbnb~~ | ~~SK~~ | - | ~~Food: anything~~ | ~~martin.dobias@lutraconsulting.co.uk~~ |
 | **20** | Régis Haubourg | 18.08 | TBC | 27.08 | TBC | CX-single or double, happy to share | SK | - | Food: anything | regis.haubourg@gmail.com | 
