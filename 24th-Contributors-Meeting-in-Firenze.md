@@ -144,6 +144,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **45** | Tobias Schmetzer| 17.08 | 18:00 | 21.08 | TBC | CX-single / CX-double | D | - | Food: vegetarian| t.schmetzer ät posteo döt de |
 | **46** | Diego Carvalho | 18.08 | afternoon | TBC | TBC | CX-single / CX-double | BR | - | Food: anything | diego@khartes.com.br |
 | **47** | Enock Seth Nyamador | 17.08 | afternoon | TBC | TBC | - | GH | - | Food: anything | open[at]enockseth[dot]co |
+| **48** | Germán Carrillo | 18.08 | morning | 21.08 | morning | AirBnB | CO | - | Food: anything | gcarrillo[at]linuxmail[dot]org |
 
 ## Mentor streams
 
