@@ -117,10 +117,10 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **18** | Dimas Ciputra | TBC  | TBC | TBC | TBC | Room | ID | - | Food: anything | dimas@kartoza.com |
 | ~~**19**~~ | ~~Martin Dobias~~ | ~~TBC~~ | ~~TBC~~ | ~~TBC~~ | ~~TBC~~ | ~~Airbnb~~ | ~~SK~~ | - | ~~Food: anything~~ | ~~martin.dobias@lutraconsulting.co.uk~~ |
 | **20** | Régis Haubourg | 18.08 | TBC | 27.08 | TBC | CX-single or double, happy to share | SK | - | Food: anything | regis.haubourg@gmail.com | 
-| **21** | Amy Burness | 18.08 | 09:00 | 22.08 | 08:00 | Room | ZA | - | Food: yes | amy@kartoza.com |
-| **22** | Victoria Neema | 18.08 | 09:00 | 22.08 | 08:00 | Room | KE | - | Food: yes | victoria@kartoza.com |
-| **23** | Samweli Mwakisambwe | 18.08 | 09:00 | 22.08 | 08:00 | Room | TZ | - | Food: anything | samweli@kartoza.com |
-| **24** | Seabilwe Tilodi | 18.08 | 09:00 | 22.08 | 08:00 | Room | ZA | - | Food: yes | seabilwe@kartoza.com |
+| **21** | Amy Burness | 17.08 | 09:00 | 22.08 | 08:00 | Room | ZA | - | Food: yes | amy@kartoza.com |
+| **22** | Victoria Neema | 17.08 | 09:00 | 22.08 | 08:00 | Room | KE | - | Food: yes | victoria@kartoza.com |
+| **23** | Samweli Mwakisambwe | 17.08 | 09:00 | 22.08 | 08:00 | Room | TZ | - | Food: anything | samweli@kartoza.com |
+| **24** | Seabilwe Tilodi | 17.08 | 09:00 | 22.08 | 08:00 | Room | ZA | - | Food: yes | seabilwe@kartoza.com |
 | **25** | Astrid Emde | TBC  | TBC | TBC | TBC | Airbnb | DE | - | Food: vegetarian | astrid dot emde ät wheregroup dot com |
 | **26** | Hans van der Kwast | 18.08 | afternoon | 27.08 | TBC | Hotel Lavagnini | NL | - | Food: anything | hans@qwast-gis.com |
 | **27** | Jeroen Hovens | TBC | TBC  | TBC | TBC | - | NL | - | Food: anything | jeroen@groenebij.nl |
