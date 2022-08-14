@@ -146,6 +146,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **47** | Enock Seth Nyamador | 17.08 | afternoon | TBC | TBC | - | GH | - | Food: anything | open[at]enockseth[dot]co |
 | **48** | Germán Carrillo | 18.08 | morning | 21.08 | morning | AirBnB | CO | - | Food: anything | gcarrillo[at]linuxmail[dot]org |
 | **49** | Alexandru Daragiu| 17.08 | 22.08  | TBC | TBC | CX-double | RO | - | Food: anything | alexandru.daragiu@qtibia.ro |
+| **50** | Arnaud Morvan| 18.08 | 22.08  | TBC | TBC | Room | FR | - | Food: anything | arnaud.morvan@camptocamp.com |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
