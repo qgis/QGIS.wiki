@@ -99,7 +99,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |---|
 | **1** | Paolo Cavallini | TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | cavallini@faunalia.it |
 | **2** | Marco Bernasocchi| 18.8.22 | 13.00  | 20.8.22 | 17.00 | AirBnB | CH | - | Food: anything | marco@opengis.ch |
-| **3** | Matteo Ghetta| TBC | TBC  | TBC | TBC | CX-double | IT | - | Food: anything | matteo.ghetta@faunalia.eu |
+| **3** | Matteo Ghetta| 19.08.22 | 18.00  | TBC | TBC | CX-double | IT | - | Food: anything | matteo.ghetta@faunalia.eu |
 | **4** | Tudor Bărăscu| 17.08 | Evening  | 22.08 | Morning | CX-double | RO | - | Food: anything | tudor.barascu@qtibia.ro |
 | **5** | Totò Fiandaca| 18.8.22 | 15:00| 28.8.22| 13:00| Airbnb | IT | - | Food: anything | pigrecoinfinito@gmail.com |
 | **6** | Stefano Campus| TBC | TBC  | TBC | TBC | Room | IT | - | Food: anything | skampus@gmail.com |
@@ -147,6 +147,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 | **48** | Germán Carrillo | 18.08 | morning | 21.08 | morning | AirBnB | CO | - | Food: anything | gcarrillo[at]linuxmail[dot]org |
 | **49** | Alexandru Daragiu| 17.08 | evening | 22.08 | morning | CX-double | RO | - | Food: anything | alexandru.daragiu@qtibia.ro |
 | **50** | Arnaud Morvan| 18.08 | TBC  | 22.08 | TBC | Room | FR | - | Food: anything | arnaud.morvan@camptocamp.com |
+| **51** | Ulisse Cavallini| 19.08.22 | 18.00  | TBC | TBC | CX-double | IT | - | Food: vegan | ulisse.cavallini@faunalia.it |
 ## Mentor streams
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
