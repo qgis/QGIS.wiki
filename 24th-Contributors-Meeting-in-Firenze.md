@@ -6,7 +6,51 @@ The QGIS contributors meeting (QCM) will take place **from 18 to 22 August**, ri
 The venue is the **University of Firenze - Centro Didattico Morgagni** in Viale Morgagni 40-44, near the Careggi Hospital.
 
 https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3292178&class=amenity
- 
+
+***
+
+
+**Rooms and connectivity**
+
+When:             8:00-17:00 Thursday 18 August
+
+                        8:00-21:30 from Friday 19 to Monday 22 August
+
+Where:            Centro Didattico Morgagni UniFi in Viale Morgagni 42 -- 44 Firenze.
+
+                        Rooms nn. 106 -- 107 -- 108  on the first floor
+
+These are classrooms equipped with sockets at the tables and Wi-Fi connection.
+You can use the network "Unifi-WiFi" and you will receive access credentials.
+
+For remote, interactive participation, Ethan Snyder created a hackfest chat in the QGIS Revolt server.
+
+For creating an account: https://revolt.chat/publicbeta
+
+Server Invite Link (Hackfest Chat Link): https://app.revolt.chat/invite/2XEsXYf7
+
+![image](https://user-images.githubusercontent.com/52605016/184954318-9523ae1e-2c77-420c-b3f2-b4311df4660b.png)
+![image](https://user-images.githubusercontent.com/52605016/184955459-0ad5d0c3-4321-4f53-83ab-8afb13edf00d.png)
+![image](https://user-images.githubusercontent.com/52605016/184954424-ba5b81c3-5ed7-414e-933b-14fc83d16069.png)
+![image](https://user-images.githubusercontent.com/52605016/184954456-cf58c65f-8c94-4c2f-9259-9d5d99f95926.png)
+
+***
+
+**Lunch, coffee break e Sunday dinner**
+
+Within the university there are vending machines for snacks and drinks, warm and cold, and natural and sparkling water from dispenser (necessary bottle) too.
+
+Thursday 18 -- Officially on Thursday, University is open only for equipping classrooms.
+
+However, we asked that for Qgis the events start from Thursday 18. This involves a particular management of the day, without catering service that cannot be carried out within the university.
+
+For lunch we organized the delivery of pizza by the meter for all tastes, for coffee breaks we ask you to use the vending machines.
+
+Friday 19 to Monday 22 -- The buffet catering service will be active inside the University, carried out on the ground floor. We will deliver vouchers that will allow access to the catering area for morning coffee break, lunch, afternoon coffee break
+
+Sunday 21 -- Social dinner to restaurant Il Vecciolino.
+
+***
 **How to reach us**
 * **Tramway** - 
 Centro Didattico Morgagni is served by the T1 tram line.
@@ -35,6 +79,14 @@ The **[airport of Pisa Galileo Galilei](http://www.pisa-airport.com/)** is about
 * **Car** - 
 From the **A1 highway**: exit **Firenze Nord**, continue towards Florence until the end of the highway (Peretola) and then follow the road signs for “Ospedale di Careggi”. From the **A11 highway**: drive all the way to the end of the highway (Peretola) and then follow the road signs for “Ospedale di Careggi”. From **highway Firenze - Siena**: take it all to the roundabout of Firenze Certosa and take the A1 highway on the left towards Bologna, then exit at Firenze Nord. From the **S.G.C. FI-PI-LI** (Strada di Grande Comunicazione Firenze Pisa Livorno): after the Scandicci exit, pass the entrance of the A1, exit towards Careggi and take the roundabout towards the Viadotto dell'Indiano and cross it all. At the end, at the traffic lights, go straight ahead and follow the road signs to “Ospedale di Careggi”.
 
+***
+**COVID-19 provisions**
+
+The current anti-contagion provisions provide for the obligation to wear an FFP2 mask on public transport. Inside the university, commercial premises, restaurants... it is not mandatory to wear a mask, not even surgical. The mask, as well as the social distancing, are measures that are nevertheless recommended.
+
+**Weather**
+
+http://www.lamma.rete.toscana.it/meteo/meteo-firenze
 ********
 
 ## Where to sleep
