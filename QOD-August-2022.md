@@ -18,7 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Open Day at FOSS4G Firenze: Virtual Tour | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy and others | Italy | English
 2 | Various interviews with people at the conference | [12h00 - 17h00]([12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone")  | Amy and others | Italy | English
-
+3 | Interview with the Mergin Team | [13h00 UTC]([12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone")  | Amy and others | Italy | English
 
 # Organisers
 
