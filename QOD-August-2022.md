@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Welcome to FOSS4G 2022 Firenze | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy and others | Italy | English
+1 | QGIS Open Day at FOSS4G Firenze: Virtual Tour | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy and others | Italy | English
 2 | Various interviews with people at the conference | [12h00 - 17h00]([12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone")  | Amy and others | Italy | English
 
 
@@ -30,13 +30,13 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Welcome to FOSS4G 2022 Firenze
+## QGIS Open Day at FOSS4G Firenze: Virtual Tour
 
 **Time:** 26 August 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 2-10 mins
 
-**Venue:**  [https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+**Venue:**  [YouTube Link](https://youtu.be/UFLQb9MoNGM)
 
 **Presenters:** Amy Burnesss
 
