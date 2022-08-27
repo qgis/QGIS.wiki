@@ -54,7 +54,7 @@ Welcome to the FOSS4G 2022. Watch a compilation of awesome moments and a short v
 3. [QGIS Open Day is at FOSS4G 2022: Interview with Elastic](https://studio.youtube.com/video/y6ta_jpDd3Y/edit)
 4. [QGIS Open Day is at FOSS4G 2022: Interview with OpenGIS](https://youtu.be/WEk71tCx-Fw)
 5. [QGIS Open Day is at FOSS4G 2022: Interview with Hans van der Kwast](https://youtu.be/G1an2zLhhsk)
-6. [Quick interview with Locana in the Venue. Apologies for the background noise. This is real life.](https://youtu.be/xsJlIkdB-L4)
+6. [QGIS Open Day is at FOSS4G 2022: Interview with Locana](https://youtu.be/xsJlIkdB-L4)
 7. [QGIS Open Day is at FOSS4G 2022: Interview with B'GEO](https://youtu.be/YsX-ENCTbV0)
 8. [QGIS Open Day is at FOSS4G 2022: Interview with Blue Sky Analytics](https://youtu.be/bqh-OXgGXOA)
 9. [QGIS Open Day is at FOSS4G 2022: Interview with Maptiler](https://youtu.be/aGJyN-F69Wg)
