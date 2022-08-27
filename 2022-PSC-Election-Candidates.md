@@ -143,7 +143,7 @@ It's such a pleasure building up, in a truly cooperative and democratic way, tog
 
 **Motivation:** I'd like to continue my work for QGIS.
 
-_---
+---
 
 **Introduction / main QGIS related activities:**
 
