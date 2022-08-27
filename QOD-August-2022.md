@@ -48,7 +48,7 @@ Welcome to the FOSS4G 2022. Watch a compilation of awesome moments and a short v
 
 **Duration:** ~ multiple videos of 2 - 5 minutes
 
-**Venue:** [QGIS Open Day Is at FOSS4G 2022: Interview with MerginMaps](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+**Venue:** FOSS4G 2022
 1. [QGIS Open Day Is at FOSS4G 2022: Interview with Mergin Maps](https://youtu.be/kIOKR_CpDck)
 2. [QGIS Open Day is at FOSS4G 2022: Interview with Meta](https://youtu.be/MBg0QTwK9AY)
 3. [QGIS Open Day is at FOSS4G 2022: Interview with Elastic](https://studio.youtube.com/video/y6ta_jpDd3Y/edit)
