@@ -196,7 +196,7 @@ Having been away from close QGIS contribution for one year, it made me clear tha
 
 **Introduction / main QGIS related activities:**
 
-My first encounter with QGIS was in 2006 when I was trying to process some raster data through GRASS and then easily view the results. After a couple of tinkering with QGIS, I decided with a colleague to start a company and offer training and support around the software as we both saw the potential for making a living and helping support the software.
+My first encounter with QGIS was in 2006 when I was trying to process some raster data through GRASS and then easily view the results. After a couple of years of tinkering with QGIS, I decided with a colleague to start a company and offer training and support around the software as we both saw the potential for making a living and helping support the software. We attended QGIS HFs and managed to organise a QGIS HF (Sept 2013) in Brighton, where developers enjoyed pizzas for dinner!
 
 Over the course of the years, we have created a sustainable business model around QGIS and have been actively contributing directly to the project. The connections and friendships made with users and contributors has been the single most important achievement of my involvement with this amazing project.
 
