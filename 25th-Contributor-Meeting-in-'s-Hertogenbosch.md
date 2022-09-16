@@ -2,7 +2,7 @@
 
 # Spring 2023
 
-[Location on OSM](https://www.openstreetmap.org/?mlat=51.68570&mlon=5.30815#map=19/51.68570/5.30815)
+[Location on OSM](https://www.openstreetmap.org/?mlat=51.68907&mlon=5.30373#map=7/51.68907/5.30373)
 
 ## What is a Contributor Meeting?
 
