@@ -43,7 +43,7 @@ Older event wiki pages have been removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-26 | Switzerland - to be confirmed | Autumn 2023 | 
+26 | Switzerland - to be confirmed | 2024 | 
 25 | 's-Hertogenbosch | Spring 2023 | ['s-Hertogenbosch 2023](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch)
 24 | Firenze | 18. August- 22. August 2022 |[Firenze 2022](https://github.com/qgis/QGIS/wiki/24th-Contributors-Meeting-in-Firenze) 
 ~24~ | ~Nødebo~| ~8. August- 23. August 2020~|~[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)~
