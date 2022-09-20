@@ -39,7 +39,7 @@ No | Name | Role | Contact
 **Presenters:** Amy Burness
 
 **Description:**
-In this session, we will be reviewing and asking questions about two of the books released and around at the FOSS4G 2022 conference. 
+In this session, we will be reviewing and asking questions about two of the books released at and around the FOSS4G 2022 conference. 
 
 # Adding more events
 
