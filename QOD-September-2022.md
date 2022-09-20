@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Book review session | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=08&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy and others | - | English
+1 | Book review session | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy and others | - | English
 
 # Organisers
 
