@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Book review session | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy and others | - | English
+1 | Model Design for Watershed Delineation | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Mobu Jarvis Nalongo Water and Forestry Technician | Cameroon | English
+1 | Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hans and Kurt | - | English
 
 # Organisers
 
@@ -28,7 +29,20 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Book review session
+## Model Design for Watershed Delineation
+
+**Time:** 30 September 2022 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link]()
+
+**Presenters:** Mobu Jarvis Nalongo Water and Forestry Technician
+
+**Description:**
+This Topic will be based on my experience and personal research on how we can use the graphical modeler included in the processing toolbox to Automate the workflow for watershed and delineation.
+
+## Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition
 
 **Time:** 30 September 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
@@ -36,10 +50,10 @@ No | Name | Role | Contact
 
 **Venue:**  [YouTube Link]()
 
-**Presenters:** Amy Burness
+**Presenters:** Hans and Kurt
 
 **Description:**
-In this session, we will be reviewing and asking questions about two of the books released at and around the FOSS4G 2022 conference. 
+In this session, we will be reviewing and asking questions about two of the books released at and around the FOSS4G 2022 conference QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition. 
 
 # Adding more events
 
