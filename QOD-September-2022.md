@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Model Design for Watershed Delineation | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Mobu Jarvis Nalongo Water and Forestry Technician | Cameroon | English
-1 | Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hans van der Kwast and Kurt Menke | - | English
+2 | Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Hans van der Kwast and Kurt Menke | - | English
 
 # Organisers
 
@@ -44,7 +44,7 @@ This Topic will be based on my experience and personal research on how we can us
 
 ## Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition
 
-**Time:** 30 September 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 30 September 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
@@ -72,7 +72,8 @@ Dear QGIS Users
 On Friday, 30th September 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Book Review [link]()
+* Session 1: Model Design for Watershed Delineation [YouTube Link](https://youtu.be/035ZZRlIdqk)
+* Session 2: Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition [YouTube Link](https://youtu.be/YgNVQz4PegQ)
 
 **Where to watch**
 
