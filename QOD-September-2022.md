@@ -56,6 +56,19 @@ This Topic will be based on my experience and personal research on how we can us
 **Description:**
 In this session, we will be reviewing and asking questions about two of the books released at and around the FOSS4G 2022 conference QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition. 
 
+## Set up your own vector tile server to use with QGIS
+
+**Time:** 30 September 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=14&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link]()
+
+**Presenters:** Tim Sutton
+
+**Description:**
+Learn how to make your own vector tile server to use with QGIS.
+
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
