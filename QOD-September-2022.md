@@ -18,6 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Model Design for Watershed Delineation | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Mobu Jarvis Nalongo Water and Forestry Technician | Cameroon | English
 2 | Book review session on QGIS for Hydrological Applications - Second Edition and Discover QGIS 3.x - Second Edition | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=11&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Hans van der Kwast and Kurt Menke | - | English
+3 | Set up your own vector tile server to use with QGIS | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=30&hour=14&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Tim Sutton | - | English
 
 # Organisers
 
