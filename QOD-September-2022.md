@@ -62,7 +62,7 @@ In this session, we will be reviewing and asking questions about two of the book
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link]()
+**Venue:**  [YouTube Link](https://youtu.be/KAJSvKGzAak)
 
 **Presenters:** Tim Sutton
 
