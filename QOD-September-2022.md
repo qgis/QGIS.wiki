@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](https://youtu.be/035ZZRlIdqk)[Jitsi Link](https://meet.jit.si/GraphicDiagnosesOpenSharply)
+**Venue:**  [YouTube Link](https://youtu.be/035ZZRlIdqk),[Jitsi Link](https://meet.jit.si/GraphicDiagnosesOpenSharply)
 
 **Presenters:** Mobu Jarvis Nalongo Water and Forestry Technician
 
@@ -49,7 +49,7 @@ This Topic will be based on my experience and personal research on how we can us
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](https://youtu.be/YgNVQz4PegQ)[Jitsi](https://meet.jit.si/PostWarUmbrellasVoteRelatively)
+**Venue:**  [YouTube Link](https://youtu.be/YgNVQz4PegQ),[Jitsi Link](https://meet.jit.si/PostWarUmbrellasVoteRelatively)
 
 **Presenters:** Hans van der Kwast and Kurt Menke
 
@@ -62,7 +62,7 @@ In this session, we will be reviewing and asking questions about two of the book
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](https://youtu.be/KAJSvKGzAak)[Jitsi Link](https://meet.jit.si/GoldInstructorsLightCynically)
+**Venue:**  [YouTube Link](https://youtu.be/KAJSvKGzAak),[Jitsi Link](https://meet.jit.si/GoldInstructorsLightCynically)
 
 **Presenters:** Tim Sutton
 
