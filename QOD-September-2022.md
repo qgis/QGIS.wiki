@@ -67,7 +67,7 @@ In this session, we will be reviewing and asking questions about two of the book
 **Presenters:** Tim Sutton
 
 **Description:**
-Learn how to make your own vector tile server to use with QGIS.
+Learn how to make your own vector tile server to use with QGIS see more info here:https://github.com/timlinux/kartoza-world-osm-tegola-map
 
 # Adding more events
 
