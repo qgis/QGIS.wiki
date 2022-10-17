@@ -38,7 +38,7 @@ No | Name | Role | Contact
 **Presenters:** Amy and Tim
 
 **Description:**
-We need a beautiful Map to add to the new QGIS website. It would be amazing if the community could make and make and submit QGIS-themed maps. maps that are QGIS colors, 3d maps, amazing point cloud visualizations we want them all. 
+We need a beautiful Map to add to the new QGIS website. It would be amazing if the community could make and make and submit QGIS-themed maps. maps that are QGIS colors, 3d maps, amazing point cloud visualizations we want them all. Get together in this session to show off your map or make maps with us during the session. 
 
 # Adding more events
 
