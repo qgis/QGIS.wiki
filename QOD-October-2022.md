@@ -12,11 +12,11 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 30 September 2022**
+**QGISOpenDay 28 October 2022**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Speaker | Country | Language
+1 | Make a beautiful QGIS-themed map for the new QGIS website| [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy & Tim | Country | English
 
 # Organisers
 
