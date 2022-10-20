@@ -98,7 +98,9 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2021**
 
-* [December 2021](https://docs.google.com/document/d/1jXZQ5oefbj2oSxTJyxfYX2WnpZAiih0p3mm9qsjPlGQ/edit?usp=sharing)
+* [December 2021](https://docs.google.com/document/d/1jXZQ5oefbj2oSxTJyxfYX2WnpZAiih0p3mm9qsjPlGQ/edit?usp=sharing) PDF:
+[December 2021.pdf](https://github.com/qgis/QGIS/files/9832818/December.2021.pdf)
+
 * [November 2021](https://docs.google.com/document/d/1xAiNhexXTdB5VpT1v1ZV1BjO0R2gO_1oZIo4JF54ZFk/edit?usp=sharing) PDF: [November 2021.pdf](https://github.com/qgis/PSC/files/7656684/November.2021.pdf)
 * [October 2021](https://docs.google.com/document/d/1IWzHR9BVdHEo8PkmJcQfcVGZrRjaz_wxkbfWYBqIt2g/edit?usp=sharing) PDF: [October 2021.pdf](https://github.com/qgis/PSC/files/7656683/October.2021.pdf)
 * [September 2021](https://docs.google.com/document/d/1mZITbmZghkbXZXK2I_xPGO_qjKU6Nokny7L0YY8GKDM/edit?usp=sharing) PDF: [September 2021.pdf](https://github.com/qgis/PSC/files/7656682/September.2021.pdf)
