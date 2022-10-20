@@ -89,18 +89,17 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2022**
-* [June 2022](https://docs.google.com/document/d/1uCozNoirtdaly0kEp1YjSP2ziTWfpGvMEO6fM4HffKI/edit?usp=sharing)
-* [May 2022](https://docs.google.com/document/d/1uN-t4hNJ5Zoq00Z7hD1lVVUiTKs3B9fb7BmwNcQdmrw/edit?usp=sharing)
-* [April 2022](https://docs.google.com/document/d/1Y4XaU_viAUwfhmV1Ufm_AAH8R8MrG5piKOZvz3dHlow/edit?usp=sharing)
-* [March 2022](https://docs.google.com/document/d/1ptmk2nk9pDBhgsfcR3QKKKN4ypUUA0GtdUsz6yJCHwE/edit?usp=sharing)
+* [June 2022](https://docs.google.com/document/d/1uCozNoirtdaly0kEp1YjSP2ziTWfpGvMEO6fM4HffKI/edit?usp=sharing) PDF:[June 2022.pdf](https://github.com/qgis/QGIS/files/9832851/June.2022.pdf)
+* [May 2022](https://docs.google.com/document/d/1uN-t4hNJ5Zoq00Z7hD1lVVUiTKs3B9fb7BmwNcQdmrw/edit?usp=sharing) PDF:[May 2022.pdf](https://github.com/qgis/QGIS/files/9832847/May.2022.pdf)
+* [April 2022](https://docs.google.com/document/d/1Y4XaU_viAUwfhmV1Ufm_AAH8R8MrG5piKOZvz3dHlow/edit?usp=sharing) PDF:[April 2022.pdf](https://github.com/qgis/QGIS/files/9832838/April.2022.pdf)
+* [March 2022](https://docs.google.com/document/d/1ptmk2nk9pDBhgsfcR3QKKKN4ypUUA0GtdUsz6yJCHwE/edit?usp=sharing) PDF:[March 2022.pdf](https://github.com/qgis/QGIS/files/9832834/March.2022.pdf)
 * [February 2022](https://docs.google.com/document/d/1lCU8syvCYTYho-C8J1pShs-SAISamx-GDEsyI6-HmO4/edit?usp=sharing) and [Extraordinary PSC meeting](https://docs.google.com/document/d/1498CAvv5JD_tZkWGJyCpNvel12D9XdlvCgTw8nVXuFc/edit?usp=sharing)
-* [January 2022](https://docs.google.com/document/d/1AC26DmJRiuk5WPnVpCif_tbyrZB7drqeMfs1CmcH5VU/edit?usp=sharing)
+* [January 2022](https://docs.google.com/document/d/1AC26DmJRiuk5WPnVpCif_tbyrZB7drqeMfs1CmcH5VU/edit?usp=sharing) PDF:[January 2022.pdf](https://github.com/qgis/QGIS/files/9832830/January.2022.pdf)
+
 
 **2021**
 
-* [December 2021](https://docs.google.com/document/d/1jXZQ5oefbj2oSxTJyxfYX2WnpZAiih0p3mm9qsjPlGQ/edit?usp=sharing) PDF:
-[December 2021.pdf](https://github.com/qgis/QGIS/files/9832818/December.2021.pdf)
-
+* [December 2021](https://docs.google.com/document/d/1jXZQ5oefbj2oSxTJyxfYX2WnpZAiih0p3mm9qsjPlGQ/edit?usp=sharing) PDF: [December 2021.pdf](https://github.com/qgis/QGIS/files/9832818/December.2021.pdf)
 * [November 2021](https://docs.google.com/document/d/1xAiNhexXTdB5VpT1v1ZV1BjO0R2gO_1oZIo4JF54ZFk/edit?usp=sharing) PDF: [November 2021.pdf](https://github.com/qgis/PSC/files/7656684/November.2021.pdf)
 * [October 2021](https://docs.google.com/document/d/1IWzHR9BVdHEo8PkmJcQfcVGZrRjaz_wxkbfWYBqIt2g/edit?usp=sharing) PDF: [October 2021.pdf](https://github.com/qgis/PSC/files/7656683/October.2021.pdf)
 * [September 2021](https://docs.google.com/document/d/1mZITbmZghkbXZXK2I_xPGO_qjKU6Nokny7L0YY8GKDM/edit?usp=sharing) PDF: [September 2021.pdf](https://github.com/qgis/PSC/files/7656682/September.2021.pdf)
