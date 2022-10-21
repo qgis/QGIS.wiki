@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Make a beautiful QGIS-themed map for the new QGIS website | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy & Tim | Country | English
+1 | QGIS New Release Party 3.28 | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy | Country | English
+2 | Make a beautiful QGIS-themed map for the new QGIS website | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Amy | Country | English
 
 # Organisers
 
@@ -28,14 +29,28 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Make a beautiful QGIS-themed map for the new QGIS website
-**Time:** 28 October 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=13&day=28&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+## QGIS New Release Party 3.28
+
+**Time:** 28 October 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=13&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
 **Venue:**  [YouTube Link](),[Jitsi Link]()
 
-**Presenters:** Amy and Tim
+**Presenters:** Amy
+
+**Description:**
+ Join us for a feature review and release Party for QGIS 3.28. 
+
+## Make a beautiful QGIS-themed map for the new QGIS website
+
+**Time:** 28 October 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=13&day=28&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
+**Presenters:** Amy
 
 **Description:**
 We need a beautiful Map to add to the new QGIS website. It would be amazing if the community could make and make and submit QGIS-themed maps. maps that are QGIS colors, 3d maps, amazing point cloud visualizations we want them all. Get together in this session to show off your map or make maps with us during the session. 
