@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/AgedGuidancesNeglectOutside)
+**Venue:**  [YouTube Link](https://youtu.be/Nlra42EKmsk),[Jitsi Link](https://meet.jit.si/AgedGuidancesNeglectOutside)
 
 **Presenters:** Amy
 
@@ -48,7 +48,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/TiredLeadersEnrolEssentially)
+**Venue:**  [YouTube Link](https://youtu.be/5VsweaLNCuA),[Jitsi Link](https://meet.jit.si/TiredLeadersEnrolEssentially)
 
 **Presenters:** Amy
 
