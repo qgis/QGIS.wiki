@@ -72,7 +72,8 @@ Dear QGIS Users
 On Friday, 28th October 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Title [YouTube Link](), [Jitsi Link]()
+* Session 1: QGIS New Release Party 3.28 [YouTube Link](https://youtu.be/Nlra42EKmsk),[Jitsi Link](https://meet.jit.si/AgedGuidancesNeglectOutside)
+* Session 2: Make a beautiful QGIS-themed map for the new QGIS website [YouTube Link](https://youtu.be/5VsweaLNCuA),[Jitsi Link](https://meet.jit.si/TiredLeadersEnrolEssentially)
 
 
 **Where to watch**
