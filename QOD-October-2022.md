@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## QGIS New Release Party 3.28
 
-**Time:** 28 October 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=13&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 October 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
