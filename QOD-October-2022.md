@@ -40,7 +40,7 @@ No | Name | Role | Contact
 **Presenters:** Amy
 
 **Description:**
- Join us for a feature review and release Party for QGIS 3.28. 
+ Join us for a feature review and release Party for QGIS 3.28. See the [Changelog](https://qgis.org/en/site/forusers/visualchangelog328/index.html)
 
 ## Make a beautiful QGIS-themed map for the new QGIS website
 
