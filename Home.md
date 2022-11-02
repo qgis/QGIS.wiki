@@ -89,12 +89,17 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2022**
+
+* [Oktober 2022](https://docs.google.com/document/d/1IXdxipza6154EL-BtD13WciIdtSYQKke-9QCM3Xy1p0/edit?usp=sharing)
+* [September 2022 part 1](https://docs.google.com/document/d/13nUSpK3y_P6uU3NLoFT7zUAWQDVef9ECmA14u0s5h7I/edit?usp=sharing) and [part 2](https://docs.google.com/document/d/17Aff-RN8hVUrsotWcMr8n0whYdfghwrq6UTJHUKz2ok/edit?usp=sharing)
+* [August 2022 part 1](https://docs.google.com/document/d/1WT7LFoyrb5IOuX_gfY4qE16akBwo50qh-mLu8_5dyRo/edit?usp=sharing) and [part 2](https://docs.google.com/document/d/1yy4ZNLuUOKc0Nltbq0-17R1G2hqIoKdqV-345VuB-pg/edit?usp=sharing)
+* [July 2022](https://docs.google.com/document/d/1d-Wlm4WGnZk2djJ24k8VbV63BcyKvb_tI1OF-8to_PI/edit?usp=sharing)
 * [June 2022](https://docs.google.com/document/d/1uCozNoirtdaly0kEp1YjSP2ziTWfpGvMEO6fM4HffKI/edit?usp=sharing) PDF:[June 2022.pdf](https://github.com/qgis/QGIS/files/9832851/June.2022.pdf)
 * [May 2022](https://docs.google.com/document/d/1uN-t4hNJ5Zoq00Z7hD1lVVUiTKs3B9fb7BmwNcQdmrw/edit?usp=sharing) PDF:[May 2022.pdf](https://github.com/qgis/QGIS/files/9832847/May.2022.pdf)
 * [April 2022](https://docs.google.com/document/d/1Y4XaU_viAUwfhmV1Ufm_AAH8R8MrG5piKOZvz3dHlow/edit?usp=sharing) PDF:[April 2022.pdf](https://github.com/qgis/QGIS/files/9832838/April.2022.pdf)
 * [March 2022](https://docs.google.com/document/d/1ptmk2nk9pDBhgsfcR3QKKKN4ypUUA0GtdUsz6yJCHwE/edit?usp=sharing) PDF:[March 2022.pdf](https://github.com/qgis/QGIS/files/9832834/March.2022.pdf)
 * [February 2022](https://docs.google.com/document/d/1lCU8syvCYTYho-C8J1pShs-SAISamx-GDEsyI6-HmO4/edit?usp=sharing) PDF:[February 2022.pdf](https://github.com/qgis/QGIS/files/9832877/February.2022.pdf)
-and [Extraordinary PSC meeting](https://docs.google.com/document/d/1498CAvv5JD_tZkWGJyCpNvel12D9XdlvCgTw8nVXuFc/edit?usp=sharing) PDF:[Extraordinary PSC meeting.pdf](https://github.com/qgis/QGIS/files/9832883/Extraordinary.PSC.meeting.pdf)
+and [Extraordinary PSC meeting](https://docs.google.com/document/d/1498CAvv5JD_tZkWGJyCpNvel12D9XdlvCgTw8nVXuFc/edit?usp=sharing) PDF: [Extraordinary PSC meeting.pdf](https://github.com/qgis/QGIS/files/9832883/Extraordinary.PSC.meeting.pdf)
 * [January 2022](https://docs.google.com/document/d/1AC26DmJRiuk5WPnVpCif_tbyrZB7drqeMfs1CmcH5VU/edit?usp=sharing) PDF:[January 2022.pdf](https://github.com/qgis/QGIS/files/9832830/January.2022.pdf)
 
 
