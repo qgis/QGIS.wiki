@@ -44,7 +44,7 @@ Older event wiki pages have been removed.
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 26 | Switzerland - to be confirmed | 2024 | 
-25 | 's-Hertogenbosch | Spring 2023 | ['s-Hertogenbosch 2023](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch)
+25 | 's-Hertogenbosch | April 2023 | ['s-Hertogenbosch 2023](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch)
 24 | Firenze | 18. August- 22. August 2022 |[Firenze 2022](https://github.com/qgis/QGIS/wiki/24th-Contributors-Meeting-in-Firenze) 
 ~24~ | ~Nødebo~| ~8. August- 23. August 2020~|~[Nødebo 2020](https://github.com/qgis/QGIS/wiki/25th-Developer-Meeting-in-N%C3%B8debo,-Denmark)~
 ~24~ | ~'s-Hertogenbosch~| ~(12)-13-14-15 March 2020~ | ~['s-Hertogenbosch 2020](https://github.com/qgis/QGIS/wiki/24th-Contributor-Meeting-in-'s-Hertogenbosch)~
@@ -90,6 +90,7 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2022**
 
+* [November 2022](https://docs.google.com/document/d/1-QlqlwEJOFW4xEyIWzN7lVoD78ggi4ixvRbJ4Mytkik/edit?usp=sharing)
 * [October 2022](https://docs.google.com/document/d/1IXdxipza6154EL-BtD13WciIdtSYQKke-9QCM3Xy1p0/edit?usp=sharing)
 * [September 2022 part 1](https://docs.google.com/document/d/13nUSpK3y_P6uU3NLoFT7zUAWQDVef9ECmA14u0s5h7I/edit?usp=sharing) and [part 2](https://docs.google.com/document/d/17Aff-RN8hVUrsotWcMr8n0whYdfghwrq6UTJHUKz2ok/edit?usp=sharing)
 * [August 2022 part 1](https://docs.google.com/document/d/1WT7LFoyrb5IOuX_gfY4qE16akBwo50qh-mLu8_5dyRo/edit?usp=sharing) and [part 2](https://docs.google.com/document/d/1yy4ZNLuUOKc0Nltbq0-17R1G2hqIoKdqV-345VuB-pg/edit?usp=sharing)
