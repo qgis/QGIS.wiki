@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](https://youtu.be/Nlra42EKmsk),[Jitsi Link](https://meet.jit.si/AgedGuidancesNeglectOutside)
+**Venue:**  [YouTube Link](),[Jitsi Link]()
 
 **Presenters:** person
 
