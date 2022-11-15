@@ -6,7 +6,7 @@ The next QGIS Open Day Event will be:
 
 Event Page |  Date
 ---------- |  ----
-[November-2022](QOD-November-2022)|24.11.2022
+[November-2022](QOD-November-2022)|25.11.2022
 
 
 These sessions are typically Livestreamed and Recorded for Posterity.
