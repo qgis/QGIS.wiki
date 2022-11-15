@@ -12,11 +12,12 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 25 November 2022**
+**QGISOpenDay 28 October 2022**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | speaker | Country | English
+1 | QGIS New Release Party 3.28 | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy | Country | English
+2 | Make a beautiful QGIS-themed map for the new QGIS website | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=10&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Amy | Country | English
 
 # Organisers
 
@@ -28,18 +29,31 @@ No | Name | Role | Contact
 
 # Presentations
 
-## title
+## QGIS New Release Party 3.28
 
-**Time:** 25 November 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 October 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/Nlra42EKmsk),[Jitsi Link](https://meet.jit.si/AgedGuidancesNeglectOutside)
 
-**Presenters:** person
+**Presenters:** Amy
 
 **Description:**
  Join us for a feature review and release Party for QGIS 3.28. See the [Changelog](https://qgis.org/en/site/forusers/visualchangelog328/index.html)
+
+## Make a beautiful QGIS-themed map for the new QGIS website
+
+**Time:** 28 October 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=28&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link](https://youtu.be/5VsweaLNCuA),[Jitsi Link](https://meet.jit.si/TiredLeadersEnrolEssentially)
+
+**Presenters:** Amy
+
+**Description:**
+We need beautiful Maps to add to the new QGIS website. We would love for the community to make and submit QGIS-themed maps. The Maps would be the QGIS colors and aesthetically pleasing. All map types are encouraged, including 3d maps and amazing point cloud visualizations we want them all. Get together in this session, where we will go through the QGIS aesthetic colors and themes. and To show off your map-making skills while making maps with us during the session. Share your screen and explain your data and map with the team in the meeting. Submit your Maps to this [Dropbox folder](https://www.dropbox.com/scl/fo/ntdpolmd933yempvsup36/h?dl=0&rlkey=0z2hgimsmlkjlige10qchm9dl). For QGIS colours and style see the [Visual Style Guide](https://qgis.org/en/site/getinvolved/styleguide.html).
 
 # Adding more events
 
@@ -55,14 +69,16 @@ You can help us by spreading the word! We have prepared the following materials 
 
 Dear QGIS Users
 
-On Friday, 25th November 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 28th October 2022 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: 
+* Session 1: QGIS New Release Party 3.28 [YouTube Link](https://youtu.be/Nlra42EKmsk),[Jitsi Link](https://meet.jit.si/AgedGuidancesNeglectOutside)
+* Session 2: Make a beautiful QGIS-themed map for the new QGIS website [YouTube Link](https://youtu.be/5VsweaLNCuA),[Jitsi Link](https://meet.jit.si/TiredLeadersEnrolEssentially)
+
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-November-2022 Wiki](https://github.com/qgis/QGIS/wiki/QOD-November-2022) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-October-2022 Wiki](https://github.com/qgis/QGIS/wiki/QOD-October-2022) for all the details of times and links for participation.
 
 # Recordings
 
