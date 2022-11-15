@@ -1,6 +1,6 @@
 # QGIS Open Day (25-11-2022)
 
-Welcome to the October 2022 QOD session.
+Welcome to the November 2022 QOD session.
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
@@ -12,7 +12,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 28 October 2022**
+**QGISOpenDay 25 November 2022**
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
