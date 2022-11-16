@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | speaker | Country | English
+1 | Improving the Relations API in QGIS with plugin capabilities | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dave and Damiano | Country | English
 
 # Organisers
 
@@ -28,19 +28,18 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## Improving the Relations API in QGIS with plugin capabilities
 
-**Time:** 25 November 2022 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 November 2022 [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~ 60 mins
 
 **Venue:**  [YouTube Link](),[Jitsi Link]()
 
-**Presenters:** 
+**Presenters:** David Signer
 
 **Description:**
-
-
+Improving the Relations API in QGIS with plugin capabilities and could also show plugins that enhance relations in QGIS.
 
 # Adding more events
 
