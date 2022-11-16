@@ -1,6 +1,6 @@
 # QGIS Open Day (25-11-2022)
 
-Welcome to the November 2022 QOD session.
+Welcome to the November 2022 QOD sessions on QGIS and how to contribute to the documentation and how to compile QGIS.
 
 Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
