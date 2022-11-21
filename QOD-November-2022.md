@@ -16,9 +16,10 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Improving the Relations API in QGIS with plugin capabilities | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dave and Damiano | Country | English
+1 | Q/A about QGIS Relations and their Widgets and Plugins | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dave and Damiano | Country | English
 2 | Taking QGIS2Web Maps a Step Further | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
-3 | The QGIS Styling Extravaganza! | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Ethan Snyder | USA | English
+3 | View and track changes of vector data in QGIS using Mergin Maps | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=13&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Saber Razmjooei | Israel | English
+4 | The QGIS Styling Extravaganza! | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone") | Ethan Snyder | USA | English
 
 # Organisers
 
@@ -30,18 +31,18 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Improving the Relations API in QGIS with plugin capabilities
+## Q/A about QGIS Relations and their Widgets and Plugins
 
 **Time:** 25 November 2022 [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~ 60 mins
+**Duration:** ~30-45 min
 
 **Venue:**  [YouTube Link](),[Jitsi Link]()
 
 **Presenters:** David Signer
 
 **Description:**
-Improving the Relations API in QGIS with plugin capabilities and could also show plugins that enhance relations in QGIS.
+We will show you some examples of plugins that implement special cases with the Relation Editor Widget. After that you can ask us anything about QGIS Relations and their Widgets.
 
 
 ## Taking QGIS2Web Maps a Step Further
@@ -56,6 +57,7 @@ Improving the Relations API in QGIS with plugin capabilities and could also show
 
 **Description:**
 QGIS2Web is an amazing plugin, allowing users to create interactive maps at the push of a button. It does however has its limits, but you can improve the output maps with a little tinkering creating maps that stay up to date or even display 3D data.
+
 
 ## The QGIS Styling Extravaganza!
 
