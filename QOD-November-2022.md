@@ -59,6 +59,20 @@ We will show you some examples of plugins that implement special cases with the 
 QGIS2Web is an amazing plugin, allowing users to create interactive maps at the push of a button. It does however has its limits, but you can improve the output maps with a little tinkering creating maps that stay up to date or even display 3D data.
 
 
+## View and track changes of vector data in QGIS using Mergin Maps
+
+**Time:** 25 November 2022 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=13&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link](about:blank),[Jitsi Link](about:blank)
+
+**Presenters:** Saber Razmjooei
+
+**Description:**
+Tracking changes to your spatial data can be tricky and time-consuming. With Mergin Maps, you can easily visualize and record changes to your data. It offers you tools also to generate reports of changelogs for auditing and data QA.
+
+
 ## The QGIS Styling Extravaganza!
 
 **Time:** 25 November 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
