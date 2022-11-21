@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Improving the Relations API in QGIS with plugin capabilities | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dave and Damiano | Country | English
+2 | Taking QGIS2Web Maps a Step Further | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
 
 # Organisers
 
@@ -40,6 +41,20 @@ No | Name | Role | Contact
 
 **Description:**
 Improving the Relations API in QGIS with plugin capabilities and could also show plugins that enhance relations in QGIS.
+
+
+## Taking QGIS2Web Maps a Step Further
+
+**Time:** 25 November 2022 [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** 15-30 mins
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
+**Presenters:** Dror Bogin
+
+**Description:**
+QGIS2Web is an amazing plugin, allowing users to create interactive maps at the push of a button. It does however has its limits, but you can improve the output maps with a little tinkering creating maps that stay up to date or even display 3D data.
 
 # Adding more events
 
