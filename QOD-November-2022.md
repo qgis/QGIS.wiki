@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** ~30-45 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/-hunumayu2o),[Jitsi Link]()
 
 **Presenters:** David Signer
 
