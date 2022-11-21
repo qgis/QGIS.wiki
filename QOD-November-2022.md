@@ -33,11 +33,11 @@ No | Name | Role | Contact
 
 ## Q/A about QGIS Relations and their Widgets and Plugins
 
-**Time:** 25 November 2022 [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 November 2022 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~30-45 min
 
-**Venue:**  [YouTube Link](https://youtu.be/-hunumayu2o),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/-hunumayu2o),[Jitsi Link](https://meet.jit.si/InfluentialComputersConsumeCrazily)
 
 **Presenters:** David Signer
 
@@ -65,7 +65,7 @@ QGIS2Web is an amazing plugin, allowing users to create interactive maps at the 
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](about:blank),[Jitsi Link](about:blank)
+**Venue:**  [YouTube Link](https://youtu.be/4bXj9BcnTz8),[Jitsi Link](https://meet.jit.si/ElegantOffencesCurveEuphoricly)
 
 **Presenters:** Saber Razmjooei
 
@@ -79,7 +79,7 @@ Tracking changes to your spatial data can be tricky and time-consuming. With Mer
 
 **Duration:** ~ 60 mins
 
-**Venue:**  [YouTube Link](about:blank),[Jitsi Link](about:blank)
+**Venue:**  [YouTube Link](https://youtu.be/CUjqLY6zcb0),[Jitsi Link](https://meet.jit.si/SuccessfulReputationsBanMagnificently)
 
 **Presenters:** Ethan Snyder
 
