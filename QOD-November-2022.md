@@ -18,6 +18,7 @@ No | Name | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Improving the Relations API in QGIS with plugin capabilities | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dave and Damiano | Country | English
 2 | Taking QGIS2Web Maps a Step Further | [TBD UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
+3 | The QGIS Styling Extravaganza! | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Ethan Snyder | USA | English
 
 # Organisers
 
@@ -55,6 +56,21 @@ Improving the Relations API in QGIS with plugin capabilities and could also show
 
 **Description:**
 QGIS2Web is an amazing plugin, allowing users to create interactive maps at the push of a button. It does however has its limits, but you can improve the output maps with a little tinkering creating maps that stay up to date or even display 3D data.
+
+## The QGIS Styling Extravaganza!
+
+**Time:** 25 November 2022 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=15&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link](about:blank),[Jitsi Link](about:blank)
+
+**Presenters:** Ethan Snyder
+
+**Description:**
+QGIS has a plethora of fun styling features, so why create a boring map! Showcasing some symbology and map styling I made during the 30-Day Map Challenge, we will explore some fun and interesting symbology settings. Layer Blending Modes, Raster Band manipulation, and parameterized SVG files are just some of the fun cool things we will be exploring.
+
+This session will also be user-driven! You're invited to ask questions regarding symbology and styling, or even share some cool maps and symbology from either your personal map collection, or from the 30 day map challenge yourself!
 
 # Adding more events
 
