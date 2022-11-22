@@ -51,7 +51,7 @@ We will show you some examples of plugins that implement special cases with the 
 
 **Duration:** 15-30 mins
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/-_wTqHOmbzo),[Jitsi Link](https://meet.jit.si/GuiltyFishSwimBlindly)
 
 **Presenters:** Dror Bogin
 
