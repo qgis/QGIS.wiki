@@ -19,7 +19,8 @@ No | Name | Time | Speaker | Country | Language
 1 | Q/A about QGIS Relations and their Widgets and Plugins | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | David Signer | Country | English
 2 | Taking QGIS2Web Maps a Step Further | [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
 3 | View and track changes of vector data in QGIS using Mergin Maps | [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=13&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Saber Razmjooei | UK | English
-4 | The QGIS Styling Extravaganza! | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone") | Ethan Snyder | USA | English
+4 | from Qgis to hydrolgic and hydraulic modelling with the plugin generate_swmm_inp | [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=14&min=00&sec=00&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone") | Jannik Schilling | Country | English
+5 | The QGIS Styling Extravaganza! | [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=15&min=00&sec=00&msg=QGISOpenDay-session5 "click this link to find out the time in your local time zone") | Ethan Snyder | USA | English
 
 # Organisers
 
@@ -72,6 +73,18 @@ QGIS2Web is an amazing plugin, allowing users to create interactive maps at the 
 **Description:**
 Tracking changes to your spatial data can be tricky and time-consuming. With Mergin Maps, you can easily visualize and record changes to your data. It offers you tools also to generate reports of changelogs for auditing and data QA.
 
+## from Qgis to hydrolgic and hydraulic modeling with the plugin generate_swmm_inp
+
+**Time:** 25 November 2022 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=11&day=25&hour=14&min=00&sec=0&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone").
+
+**Duration:** ~ 60 mins
+
+**Venue:**  [YouTube Link](https://youtu.be/GLaaH6tzwOU),[Jitsi Link](https://meet.jit.si/VisibleSkinsComfortWrong)
+
+**Presenters:** Jannik Schilling
+
+**Description:**
+Preparing models for rainfall-runoff simulations and drainage network modelling in SWMM  usually starts with spatial data. This introduction will show you how you can prepare your layers within QGIS and use the plugin to import and export model files.
 
 ## The QGIS Styling Extravaganza!
 
