@@ -59,6 +59,8 @@ We will show you some examples of plugins that implement special cases with the 
 **Description:**
 QGIS2Web is an amazing plugin, allowing users to create interactive maps at the push of a button. It does however has its limits, but you can improve the output maps with a little tinkering creating maps that stay up to date or even display 3D data.
 
+**Presentation**: [Google Slides](https://docs.google.com/presentation/d/1YVmt9tBvhjJm02Rj8dkmfInbgdWuTvQ8xFX2MnFLx5o/view)
+
 
 ## View and track changes of vector data in QGIS using Mergin Maps
 
