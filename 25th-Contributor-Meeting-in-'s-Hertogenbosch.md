@@ -32,6 +32,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 |  | [Merkator](https://www.merkator.com/) | [Dirk](https://www.linkedin.com/in/dirk-voets-2117023/) |
 |  | [Geodan](https://www.geodan.com/) | [BGEO Open GIS](http://www.bgeo.es/?lang=en) |
 |  | [Nieuwland](https://www.nieuwlandgeo.nl/) | [Giswater Association](https://www.giswater.org/?lang=en) |
+|  | [Logisch Inzicht](https://logischinzicht.nl/) |  |
 
 If you would like to become a sponsor to support the hackfest, please send us a message.
 
