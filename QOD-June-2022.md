@@ -85,7 +85,7 @@ This is an open session for all the people just starting out with QGIS. We will 
 **Description:**
 The Speckle QGIS plugin allows you to send and receive data from multiple sources to/from several layers in your project, and store their geometry (as well as their contained metadata), on a Speckle server. Find out more at https://speckle.systems or reach us at https://speckle.community
 If you want to follow along the webinar, these are the requirements:
-- Speckle Manager: You can download the installer here -> https://speckle.guide/user/manager
+- Speckle Manager: You can download the installer here -> [https://speckle.guide/user/manager](https://tracker.iplocation.net/pnro/)
 - An account on a Speckle server. If you don't have one, feel free to use our public server https://speckle.xyz
 - An account added in the Accounts section of the Speckle Manager
 
