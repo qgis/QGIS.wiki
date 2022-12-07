@@ -90,6 +90,7 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2022**
 
+* [December 2022](https://docs.google.com/document/d/1WCqVfE8jdz09JFUj4iZisZNR6nReozHFKQvS91f21YE/edit?usp=sharing)
 * [November 2022](https://docs.google.com/document/d/1-QlqlwEJOFW4xEyIWzN7lVoD78ggi4ixvRbJ4Mytkik/edit?usp=sharing) PDF: [November 2022](https://github.com/qgis/QGIS/files/9964685/November.2022.pdf)
 * [October 2022](https://docs.google.com/document/d/1IXdxipza6154EL-BtD13WciIdtSYQKke-9QCM3Xy1p0/edit?usp=sharing) PDF: [October 2022](https://github.com/qgis/QGIS/files/9964678/October.2022.pdf)
 * [September 2022 part 1](https://docs.google.com/document/d/13nUSpK3y_P6uU3NLoFT7zUAWQDVef9ECmA14u0s5h7I/edit?usp=sharing) and [part 2](https://docs.google.com/document/d/17Aff-RN8hVUrsotWcMr8n0whYdfghwrq6UTJHUKz2ok/edit?usp=sharing) PDF: [September 2022 Part 1](https://github.com/qgis/QGIS/files/9964669/September.Part.1.pdf) & [September 2022 Part 2](https://github.com/qgis/QGIS/files/9964676/September.2022.Part.2.pdf)
