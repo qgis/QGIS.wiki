@@ -2,7 +2,7 @@
 
 # 20-23 April 2023
 
-[Location on OSM](https://www.openstreetmap.org/?mlat=51.68907&mlon=5.30373#map=7/51.69613/5.29331)
+[Location on OSM](https://www.openstreetmap.org/?mlat=51.69613&mlon=5.29331#map=7/51.69613/5.29331)
 
 ## What is a Contributor Meeting?
 
