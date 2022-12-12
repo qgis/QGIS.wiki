@@ -76,7 +76,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
 | 1 | Raymond Nijssen | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no | m | r.nijssen@terglobo.nl |
 | 2 | Aron Gergely    | NL | 20/04 | 09:00 | 23/04 | 17:00 | Raymond's | anything | no | m | aron.gergely@rasterra.nl |
-| 3 | Rosa Aguilar    | NL | 20/04 | 09:00 | 23/04 | 17:00 | Raymond's | anything | no | m | r.aguilar@utwente.nl |
+| 3 | Rosa Aguilar    | NL | 20/04 | 09:00 | 23/04 | 17:00 | Raymond's | anything | no | s | r.aguilar@utwente.nl |
 
 ## Individual Preparation 
 
