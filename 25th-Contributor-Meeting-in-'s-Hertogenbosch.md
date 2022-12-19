@@ -1,6 +1,6 @@
 # 25th Contributor Meeting in 's-Hertogenbosch, The Netherlands
 
-# 20-23 April 2023
+# (18-)20-23 April 2023
 
 The 2023 Contributor meeting will take place in the town of 's-Hertogenbosch, located in the south of the Netherlands. Prior to the meeting there is going to be an International QGIS User Conference, on April 18 and 19. And an onboarding day on April 20. Details about the conference will follow soon.
 
