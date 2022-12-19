@@ -81,6 +81,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 3 | Rosa Aguilar    | NL | 20/04 | 09:00 | 23/04 | 17:00 | Raymond's | anything | no | s | r.aguilar@utwente.nl |
 | 4 | Jorge Gustavo Rocha | PT | 20/04 | 09:00 | 23/04 | 17:00 | AirBnB/can share | anything | yes | m | jgr@geomaster.pt |
 | 5 | Björn Hinkeldey | DE | 20/04 | 09:00 | 23/04 | 17:00 | TBC | vegetarian | no | m | pathmapper ät posteo dot de |
+| 6 | Richard Duivenvoorde | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no | m | richard@duif.net |
 
 ## Individual Preparation 
 
