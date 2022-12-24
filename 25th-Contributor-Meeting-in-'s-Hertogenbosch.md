@@ -50,7 +50,7 @@ Good to know, **'s-Hertogenbosch == Den Bosch**. Both place names are used a lot
 
 _**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by [NS](https://www.ns.nl/en), [NS international](https://www.nsinternational.nl/en), [DB](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay), [SBB](https://www.sbb.ch/en/home.html), etc.
 
-Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) and Deventer [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=deventer&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek).
+Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) or Venlo (trainline not visible yet on the map) [schedule](https://www.ns.nl/en/journeyplanner/#/?vertrek=Venlo&vertrektype=treinstation&aankomst='s-Hertogenbosch). When coming from the direction Osnabruck,Germany you can change over at Deventer, Amersfoort or Utrecht. Yes, we have a lot of train connections in the Netherlands.
 
 The website [treinreiziger](http://www.treinreiziger.nl) has information about cheaper train tickets.
 
@@ -65,13 +65,18 @@ Eindhoven Airport is the second airport, hosting cheap airlines with flights to/
 You can take a shuttle bus from Eindhoven airport to Eindhoven station and then take a train to 's-Hertogenbosch.
 [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=51.45721085427508,5.3909589538731755&vertrektype=geo&vertreklabel=Eindhoven,Airport&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek)
 
+_From Rotterdam The Hague airport_:
+Rotterdam The Hague Airport is a third option, hosting cheap airlines with flights to/from several European destinations.
+You can take a shuttle bus from the airport to Rotterdam Central station and then take a train to 's-Hertogenbosch, with a change over in Breda.
+[schedule](https://www.ns.nl/reisplanner/#/?vertrek=Rotterdam%20Centraal&vertrektype=treinstation&aankomst='s-Hertogenbosch)
+
 _**By Bike**_: Most popular Dutch transport is of course the bike! Biking in 's-Hertogenbosch is convenient and fun, and will allow you to reach the cheaper hotels a bit further away from the venue. If you would like to use a bike during your stay, please point it out in the registration table. Mind that the rental costs about 20 euros per bike, so please only book one if you are going to use it.
 
 ## Participation
 You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
 
 ## Register
-
+Add your name by editing this page.
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those at the bottom of this page.
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size | Email |
@@ -99,6 +104,6 @@ You can find practical information about the city, what to see and to do at [www
 
 # Onboarding day
 
-As we are shaping the conference prior to the event, we are planning an "onboarding day" as well. The idea is to prevent new people getting lost in the contributor meeting, not knowing what to work on or how to do so. QGIS is a big project and community and there are many tasks to pick up, also for non programmers.
+As we are shaping the conference prior to the event, we are planning an "onboarding day" as well. The idea is to prevent new people from getting lost in the contributor meeting, not knowing what to work on or how to do so. QGIS is a big project and community and there are many tasks to pick up, also for non programmers.
 
 The onboarding day will contain a number of workshops to get you up and running. The schedule will follow here soon.
