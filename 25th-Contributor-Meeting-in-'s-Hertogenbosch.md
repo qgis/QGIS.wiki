@@ -88,6 +88,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 5 | Björn Hinkeldey | DE | 20/04 | 09:00 | 23/04 | 17:00 | TBC | vegetarian | no | m | pathmapper ät posteo dot de |
 | 6 | Richard Duivenvoorde | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no | m | richard@duif.net |
 | 7 | Jeroen Hovens | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | no shellfish | no | l | jeroen@groenebij.nl |
+| 8 | Giovanni Manghi | PT | TBD | TBD | TBD | TBD | TBD | - | no | xl | giovanni.manghi@naturalgis.pt |
 
 ## Individual Preparation 
 
