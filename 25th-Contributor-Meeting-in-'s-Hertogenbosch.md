@@ -89,7 +89,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 6 | Richard Duivenvoorde | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no | m | richard@duif.net |
 | 7 | Jeroen Hovens | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | no shellfish | no | l | jeroen@groenebij.nl |
 | 8 | Giovanni Manghi | PT | TBD | TBD | TBD | TBD | TBD | - | no | xl | giovanni.manghi@naturalgis.pt |
-
+| 9 | Mariëlle Geers | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | no peppers | no | l | marielle@logischinzicht.nl |
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
