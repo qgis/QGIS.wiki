@@ -1,4 +1,4 @@
-[# QGIS Open Day (27-01-2023)
+# QGIS Open Day (27-01-2023)
 
 Welcome to the January 2023 QOD sessions on QGIS and how to contribute to the documentation and how to compile QGIS.
 
@@ -47,7 +47,7 @@ Dimple Jain, a Geospatial Engineer in Pixxel, India, shares experiences with dev
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://www.youtube.com/@qgishome),[Jitsi Link]()
 
 **Presenters:** Name 
 
@@ -81,7 +81,7 @@ Please see the event wiki page at [QOD-January-2023 Wiki](https://github.com/qgi
 
 All the events are recorded and made available to users who couldn't make the live events. Youtube live streams are automatically available for catch-up viewing. Reviewing video links for individual events should work without a hitch, but you can also catch up on recordings from the QGIS Youtube channel:
 
-* [https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+* [https://www.youtube.com/@qgishome](https://www.youtube.com/@qgishome)
 
 # Code of Conduct
 
