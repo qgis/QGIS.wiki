@@ -94,7 +94,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 10 | Tudor Bărăscu | RO | TBD | 09:00 | TBD | 17:00 | TBC | anything | no | l | tudor.barascu@qtibia.ro |
 | 11 | Hans van der Kwast | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no | m | hans@qwast-gis.com |
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything | no | no | tim@kartoza.com |
-| 13 | Joana Simoes | PT | TBD | TBD | TBD | TBD | TBD | vegetarian | no | xs | jo@doublebyte.net |
+| 13 | Joana Simoes | PT | TBD | TBD | TBD | TBD | TBD | vegetarian | yes | xs | jo@doublebyte.net |
 
 ## Individual Preparation 
 
