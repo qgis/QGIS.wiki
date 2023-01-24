@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | My experiences with development and contribution in QGIS | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dimple Jain | India | English
-
+2 | Start the year with a Mapping Party | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS Community | World | English
 # Organisers
 
 No | Name | Role | Contact
@@ -41,18 +41,18 @@ No | Name | Role | Contact
 **Description:**
 Dimple Jain, a Geospatial Engineer in Pixxel, India, shares experiences with development and contribution in QGIS. 
 
-## Title
+## Start the year with a Mapping Party
 
-**Time:** 27 January 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 27 January 2023 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
 **Venue:**  [YouTube Link](https://www.youtube.com/@qgishome),[Jitsi Link]()
 
-**Presenters:** Name 
+**Presenters:** QGIS Community
 
 **Description:**
-Paragraph
+Join the community for a QGIS Mapping Party to start the year. Share your screen, show us your process and share your cartography tips. Everyone is Welcome. 
 
 # Adding more events
 
