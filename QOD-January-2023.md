@@ -16,8 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dimple Jain | India | English
-2 | Start the year with a Mapping Party | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS Community | World | English
+1 | Start the year with a Mapping Party | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS Community | World | English
+2 | Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses | [13H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=13&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dimple Jain | India | English
+
 # Organisers
 
 No | Name | Role | Contact
@@ -27,19 +28,6 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
-
-## Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses
-
-**Time:** 27 January 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
-
-**Duration:** ~30 min
-
-**Venue:**  [YouTube Link](),[Jitsi Link]()
-
-**Presenters:** Dimple Jain  
-
-**Description:**
-Creating a Multi-Tool QGIS Plugin with Pyqgis which shows how it can be beneficial for researchers and developers by spending less time on coding the process, they can focus on the analysis of data rather than processing it. In this, I am unifying some existing QGIS Tools in a single processing Plugin.
 
 ## Start the year with a Mapping Party
 
@@ -53,6 +41,19 @@ Creating a Multi-Tool QGIS Plugin with Pyqgis which shows how it can be benefici
 
 **Description:**
 Join the community for a QGIS Mapping Party to start the year. Share your screen, show us your process and share your cartography tips. Everyone is Welcome. 
+
+## Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses
+
+**Time:** 27 January 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~30 min
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
+**Presenters:** Dimple Jain  
+
+**Description:**
+Creating a Multi-Tool QGIS Plugin with Pyqgis which shows how it can be beneficial for researchers and developers by spending less time on coding the process, they can focus on the analysis of data rather than processing it. In this, I am unifying some existing QGIS Tools in a single processing Plugin.
 
 # Adding more events
 
