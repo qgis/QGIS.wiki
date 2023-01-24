@@ -44,7 +44,7 @@ Join the community for a QGIS Mapping Party to start the year. Share your screen
 
 ## Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses
 
-**Time:** 27 January 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 27 January 2023 [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=13&min=30&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~30 min
 
