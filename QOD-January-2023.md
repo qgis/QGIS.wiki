@@ -60,21 +60,20 @@ In this QGIS Short Dror Bogin will take us through some cool geometry generator 
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://www.youtube.com/@qgishome),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/mLBHaL75L1o),[Jitsi Link](https://meet.jit.si/GreenAntelopesMergeSleepily)
 
 **Presenters:** QGIS Community
 
 **Description:**
 Join the community for a QGIS Mapping Party to start the year. Share your screen, show us your process and share your cartography tips. Everyone is Welcome. 
 
-
 ## IHE Delft MSc students Map Showcase
 
-**Time:** 27 January 2023 [13h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=13&min=30&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 27 January 2023 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=15&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/UbdxB3mjpZo),[Jitsi Link](https://meet.jit.si/AngryBirdsDevourWisely)
 
 **Presenters:** Hans van der Kwast and students
 
