@@ -47,7 +47,7 @@ Creating a Multi-Tool QGIS Plugin with Pyqgis which shows how it can be benefici
 
 **Duration:** ~40 min
 
-**Venue:**  [YouTube Link](https://www.youtube.com/@qgishome),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/ybx_OKnD_pM),[Jitsi Link](https://meet.jit.si/GenericGraphicsEmergeMiserably)
 
 **Presenters:** Dror Bogin
 
