@@ -16,8 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Start the year with a Mapping Party | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS Community | World | English
-2 | Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses | [13H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=13&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dimple Jain | India | English
+1 | QOD Short: Geometry Generator | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dror Bogin | Country | English
+2 | Start the year with a Mapping Party | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS Community | World | English
+3 | Accelerating QGIS Development with PyQGIS: A use-case for researchers and businesses | [13H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=13&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dimple Jain | India | English
 
 # Organisers
 
@@ -28,6 +29,19 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## QOD Short: Geometry Generator
+
+**Time:** 27 January 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=27&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~20 min
+
+**Venue:**  [YouTube Link](https://www.youtube.com/@qgishome),[Jitsi Link]()
+
+**Presenters:** Dror Bogin
+
+**Description:**
+in their QGIS Short Dror Bogin will take us through some cool geometry generator functionality in QGIS. 
 
 ## Start the year with a Mapping Party
 
