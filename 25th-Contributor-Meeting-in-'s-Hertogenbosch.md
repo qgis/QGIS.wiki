@@ -100,6 +100,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | M | arnaud.morvan@camptocamp.com |
 | 17 | Pierre Laulhe | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | M | pierre.laulhe@camptocamp.com |
 | 18 | JulieN Waddle | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | julien.waddle@camptocamp.com |
+| 19 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | andreas.janz@geo.hu-berlin.de |
 
 ## Individual Preparation 
 
