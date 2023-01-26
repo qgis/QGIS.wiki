@@ -97,9 +97,9 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 13 | Joana Simoes | PT | TBD | TBD | TBD | TBD | TBD | vegetarian | yes | xs | jo@doublebyte.net |
 | 14 | Benjamin Jakimow | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
 | 15 | Ismail Sunni | ID | TBD | TBD | TBD | TBD | TBD | Halal Moslem | maybe | M | ismail.sunni@camptocamp.com |
-| 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | M | arnaud.morvan@camptocamp.com |
-| 17 | Pierre Laulhe | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | M | pierre.laulhe@camptocamp.com |
-| 18 | JulieN Waddle | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | julien.waddle@camptocamp.com |
+| 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | L | arnaud.morvan@camptocamp.com |
+| 17 | Pierre Laulhe | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | L | pierre.laulhe@camptocamp.com |
+| 18 | Julien Waddle | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | julien.waddle@camptocamp.com |
 | 19 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | andreas.janz@geo.hu-berlin.de |
 
 ## Individual Preparation 
