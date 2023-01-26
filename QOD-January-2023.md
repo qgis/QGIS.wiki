@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~30 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtu.be/eqIwEyuqH-Q),[Jitsi Link](https://meet.jit.si/NearbyAdviceCeaseNonetheless)
 
 **Presenters:** Dimple Jain  
 
