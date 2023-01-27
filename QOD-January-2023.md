@@ -54,7 +54,7 @@ Creating a Multi-Tool QGIS Plugin with Pyqgis which shows how it can be benefici
 **Description:**
 In this QGIS Short Dror Bogin will take us through some cool geometry generator functionality in QGIS. We'll see how to use expressions to create a simple flag fill, create regular polygons, use polygons as markers, and maybe some other shenanigans if time permits.
 
-**Links:** [Google Slides](https://docs.google.com/presentation/d/1lOJgXQ7_QTFsDv7RTPUVebJeqR8cLS4N21ZNClUWU6o/view?usp=sharing), [Blog Post: Line Splitting With Expressions](https://bogind.blogspot.com/2021/11/easy-line-splitting-with-qgis.html), [Blog Post: Copy Polygons With Expressions](https://bogind.blogspot.com/2021/07/invasion-or-how-to-copy-polygons-with.html), [Tweet: Creating Regular Hexagon markers](https://twitter.com/bogind2/status/1592038090805489664), [Tweet: Simple "Flag Fill"](https://twitter.com/bogind2/status/1589191325697863683)
+**Links:** [Google Slides](https://docs.google.com/presentation/d/1lOJgXQ7_QTFsDv7RTPUVebJeqR8cLS4N21ZNClUWU6o/view?usp=sharing), [Blog Post: Line Splitting With Expressions](https://bogind.blogspot.com/2021/11/easy-line-splitting-with-qgis.html), [Blog Post: Copy Polygons With Expressions](https://bogind.blogspot.com/2021/07/invasion-or-how-to-copy-polygons-with.html), [Tweet: Creating Regular Hexagon markers](https://twitter.com/bogind2/status/1592038090805489664), [Tweet: Simple "Flag Fill"](https://twitter.com/bogind2/status/1589191325697863683), [Toot by Cartocalypse: animated snow](https://norden.social/@cartocalypse/109559503237779205)
 
 ## Start the year with a Mapping Party
 
