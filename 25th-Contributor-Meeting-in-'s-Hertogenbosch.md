@@ -103,6 +103,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 19 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | andreas.janz@geo.hu-berlin.de |
 | 20 | Julien Cabieces | FR | TBD | TBD | TBD | TBD | TBD | anything | yes | M | julien.cabieces@oslandia.com |
 | 21 | Johannes Kröger | DE | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | johannes.kroeger@wheregroup.com |
+| 22 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything | yes | M | benoit.de.mezzo@oslandia.com |
 
 ## Individual Preparation 
 
