@@ -121,6 +121,116 @@ You can find practical information about the city, what to see and to do at [www
 
 # Onboarding day
 
-As we are shaping the conference prior to the event, we are planning an "onboarding day" as well. The idea is to prevent new people from getting lost in the contributor meeting, not knowing what to work on or how to do so. QGIS is a big project and community and there are many tasks to pick up, also for non programmers.
+If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we will have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below.
 
-The onboarding day will contain a number of workshops to get you up and running. The schedule will follow here soon.
+The onboarding day program (Thursday, April 20) has workshops in 2 parallel tracks. Please register for the workshops you'd like to attend by putting your name and email in the participant list.
+
+We will finish the day with some well-deserved drinks. They taste better!
+
+||subject|mentor|subject|mentor
+|---:|---|---|---|---
+|9:00|building open|||
+|9:30|**Welcome and Intro to QGIS**|||
+|10:00|coffee and meet & greet|||
+|10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|
+|11:00|**Documentation system and process**||**"**|**"**
+|12:00|lunch|||
+|13:00|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro
+|14:30|coffee|||
+|15:00|||**Creating issues and feature requests**|
+|16:00|**Building documentation on your local machine and using git to make a PR**|||
+|16:30|drinks|||
+
+### Translating QGIS (30 minutes)
+
+The goal of this workshop is to get you up and running in QGIS' online translation process.
+
+**Stream leader**: To be confirmed
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
+
+### Documentation system and process (60 minutes)
+
+Introduction to the documentation system and the process of writing or editing documentation.
+
+**Stream leader**: 
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
+
+### Edit the documentation online on GitHub (90 minutes)
+
+Pick an issue and write or edit the documentation online on the GitHub website. 
+
+**Stream leader**:
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
+
+### Building documentation on your local machine and using git to make a PR (90 minutes)
+
+Building documentation on your local machine and using git to make a PR. 
+
+**Stream leader**: 
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
+
+### Compiling QGIS (90 minutes)
+
+Build the QGIS Desktop application on your own machine.
+
+**Stream leader**:
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
+### Making your first Pull Request to QGIS (90 minutes)
+
+This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+**Stream leader**: 
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
+### Create QGIS issues and feature requests (90 minutes)
+
+Reporting issues is a very nice way to start contributing to QGIS. It can be scary at the beginning, but soon as you start receiving feedback and see issues being solved, it is so rewarding!
+
+In this workshop, we will see how to report an issue properly. We will check good and bad examples from the QGIS issue queue. We will try to reproduce existing issues to improve bug triage.
+
+* The excepted duration is: 90'
+* Material: bring your computer with QGIS installed
+* Newcomers: please create a GitHub account before the workshop, if possible. 
+
+**Stream leader**:
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
