@@ -106,6 +106,9 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 22 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything | yes | M | benoit.de.mezzo@oslandia.com |
 | 23 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | TBD | anything | maybe | ladies XL (or unisex M) | anitagraser@gmx.at |
 | 24 | Denis Rouzaud | CH | 18/04 | 23:00 | 22/04 | 19:00 | TBD | anything | maybe | M | denis@opengis.ch |
+| 25 | Damiano Lombardi | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything | ? | ? | damiano@opengis.ch |
+| 26 | Matthias Kuhn | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything | ? | ? | matthias@opengis.ch |
+| 27 | Marco Bernasocchi | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything | ? | ? | marco@opengis.ch |
 
 ## Individual Preparation 
 
