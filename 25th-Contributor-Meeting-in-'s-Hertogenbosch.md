@@ -105,6 +105,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 21 | Johannes Kröger | DE | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | johannes.kroeger@wheregroup.com |
 | 22 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything | yes | M | benoit.de.mezzo@oslandia.com |
 | 23 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | TBD | anything | maybe | ladies XL (or unisex M) | anitagraser@gmx.at |
+| 24 | Denis Rouzaud | CH | 18/04 | 23:00 | 22/04 | 19:00 | TBD | anything | maybe | M | denis@opengis.ch |
 
 ## Individual Preparation 
 
