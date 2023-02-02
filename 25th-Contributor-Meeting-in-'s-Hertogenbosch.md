@@ -135,8 +135,8 @@ We will finish the day with some well-deserved drinks. They taste better!
 |11:00|**Documentation system and process**||** **|** **
 |12:30|Lunch|||
 |13:30|**Edit the documentation online on GitHub**||**Making your first PR**|
-|15:00|**Building documentation on your local machine and using git to make a PR**||**Creating issues and feature requests**|
-|15:30|Coffee|||
+|15:00|Coffee|||
+|15:30|**Building documentation on your local machine and using git to make a PR**||**Creating issues and feature requests**|
 |17:00|Drinks|||
 
 ### Translating QGIS (30 minutes)
