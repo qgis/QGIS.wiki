@@ -121,9 +121,8 @@ You can find practical information about the city, what to see and to do at [www
 
 # Onboarding day
 
-If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below.
-
-The onboarding day program (Thursday, April 20) has workshops in 2 parallel tracks. Please register for the workshops you'd like to attend by putting your name and email in the participant list. Remember to bring your laptop and full energy to make yourself helpful to the vibrant QGIS community.
+If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below. 
+The onboarding day program (Thursday, April 20) has two parallel tracks. Please register for the workshops you would like to attend by putting your name and email in the participant list. Remember to bring your laptop and full energy to make yourself helpful to the vibrant QGIS community.
 
 We will finish the day with some well-deserved drinks. They taste better!
 
@@ -141,7 +140,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 
 ### Translating QGIS (30 minutes)
 
-The goal of this workshop is to get you up and running in QGIS' online translation process.
+The goal of this workshop is to get you up and running in QGIS online translation process.
 
 **Stream leader**:
 
@@ -205,7 +204,7 @@ Build the QGIS Desktop application on your own machine.
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
-This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request (PR) and having it approved by someone in the community.
 
 **Stream leader**: 
 
@@ -221,7 +220,7 @@ Reporting issues is a very nice way to start contributing to QGIS. It can be sca
 
 In this workshop, we will see how to report an issue properly. We will check good and bad examples from the QGIS issue queue. We will try to reproduce existing issues to improve bug triage.
 
-* The excepted duration is: 90'
+* The expected duration is 90 minutes
 * Material: bring your computer with QGIS installed
 * Newcomers: please create a GitHub account before the workshop, if possible. 
 
