@@ -122,7 +122,7 @@ You can find practical information about the city, what to see and to do at [www
 # Onboarding day
 
 If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below. 
-The onboarding day program (*Thursday, April 20*) has two parallel tracks. Please register for the workshops you would like to attend by putting your name and email in the participant list. Remember to bring your laptop and full energy to make yourself helpful to the vibrant QGIS community.
+The onboarding day program (**Thursday, April 20**) has two parallel tracks. Please register for the workshops you would like to attend by putting your name and email in the participant list. Remember to bring your laptop and full energy to make yourself helpful to the vibrant QGIS community.
 
 We will finish the day with some well-deserved drinks. They taste better!
 
