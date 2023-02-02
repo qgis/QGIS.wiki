@@ -131,12 +131,12 @@ We will finish the day with some well-deserved drinks. They taste better!
 |---:|---|---|---|---
 |9:00|coffee and meet & greet|||
 |9:30|**Welcome and Intro to QGIS**|||
-|10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|
+|10:30|**Translating QGIS**||**Compiling QGIS**|
 |11:00|**Documentation system and process**||**"**|**"**
 |12:30|lunch|||
 |13:30|**Edit the documentation online on GitHub**||**Making your first PR**|
-|14:30|coffee|||
 |15:00|||**Creating issues and feature requests**|
+|15:30|coffee|||
 |16:00|**Building documentation on your local machine and using git to make a PR**|||
 |17:00|drinks|||
 
