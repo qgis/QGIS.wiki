@@ -121,24 +121,24 @@ You can find practical information about the city, what to see and to do at [www
 
 # Onboarding day
 
-If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we will have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below.
+If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below.
 
-The onboarding day program (Thursday, April 20) has workshops in 2 parallel tracks. Please register for the workshops you'd like to attend by putting your name and email in the participant list.
+The onboarding day program (Thursday, April 20) has workshops in 2 parallel tracks. Please register for the workshops you'd like to attend by putting your name and email in the participant list. Remember to bring your laptop and full energy to make yourself helpful to the vibrant QGIS community.
 
 We will finish the day with some well-deserved drinks. They taste better!
 
-||subject|mentor|subject|mentor
+||Subject|Mentor|Subject|Mentor
 |---:|---|---|---|---
 |9:00|coffee and meet & greet|||
 |9:30|**Welcome and Intro to QGIS**|||
 |10:30|**Translating QGIS**||**Compiling QGIS**|
-|11:00|**Documentation system and process**||**"**|**"**
-|12:30|lunch|||
+|11:00|**Documentation system and process**||** **|** **
+|12:30|Lunch|||
 |13:30|**Edit the documentation online on GitHub**||**Making your first PR**|
 |15:00|||**Creating issues and feature requests**|
-|15:30|coffee|||
+|15:30|Coffee|||
 |16:00|**Building documentation on your local machine and using git to make a PR**|||
-|17:00|drinks|||
+|17:00|Drinks|||
 
 ### Translating QGIS (30 minutes)
 
