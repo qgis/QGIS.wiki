@@ -2,7 +2,7 @@
 
 # (18-)20-23 April 2023
 
-The 2023 Contributor meeting will take place in the town of 's-Hertogenbosch, located in the south of the Netherlands. Prior to the meeting there is going to be an International QGIS User Conference, on April 18 and 19. And an onboarding day on April 20. Details about the conference will follow soon.
+The 2023 Contributor meeting will take place in the town of 's-Hertogenbosch, located in the south of the Netherlands. Prior to the meeting, there is going to be an International QGIS User Conference, on April 18 and 19. And an onboarding day on April 20. Details about the conference will follow soon.
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.69625&mlon=5.29332#map=7/51.69625/5.29332)
 
@@ -129,23 +129,22 @@ We will finish the day with some well-deserved drinks. They taste better!
 
 ||subject|mentor|subject|mentor
 |---:|---|---|---|---
-|9:00|building open|||
+|9:00|coffee and meet & greet|||
 |9:30|**Welcome and Intro to QGIS**|||
-|10:00|coffee and meet & greet|||
 |10:30|**Translating QGIS**|Rosa|**Compiling QGIS**|
 |11:00|**Documentation system and process**||**"**|**"**
-|12:00|lunch|||
-|13:00|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro
+|12:30|lunch|||
+|13:30|**Edit the documentation online on GitHub**||**Making your first PR**|
 |14:30|coffee|||
 |15:00|||**Creating issues and feature requests**|
 |16:00|**Building documentation on your local machine and using git to make a PR**|||
-|16:30|drinks|||
+|17:00|drinks|||
 
 ### Translating QGIS (30 minutes)
 
 The goal of this workshop is to get you up and running in QGIS' online translation process.
 
-**Stream leader**: To be confirmed
+**Stream leader**:
 
 **Participants:** 
 
