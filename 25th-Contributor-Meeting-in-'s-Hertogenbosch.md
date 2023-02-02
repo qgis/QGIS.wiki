@@ -45,13 +45,13 @@ Attendants need to organize their own accommodation. Hotels are not cheap in The
 
 ## Transportation - How to arrive
 
-Good to know, **'s-Hertogenbosch == Den Bosch**. Both place names are used a lot and refer to the exact same town. 's-Hertogenbosch is the official, snobby ;) name while Den Bosch is short and easier to spell.
+Good to know, **'s-Hertogenbosch == Den Bosch**. Both place names are used a lot and refer to the exact same town. 's-Hertogenbosch is the official name while Den Bosch is short and easier to spell.
 
 ![](http://terglobo.nl/downloads/transport_nl.png)
 
 _**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by [NS](https://www.ns.nl/en), [NS international](https://www.nsinternational.nl/en), [DB](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay), [SBB](https://www.sbb.ch/en/home.html), etc.
 
-Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) or Venlo (trainline not visible yet on the map) [schedule](https://www.ns.nl/en/journeyplanner/#/?vertrek=Venlo&vertrektype=treinstation&aankomst='s-Hertogenbosch). When coming from the direction Osnabruck,Germany you can change over at Deventer, Amersfoort or Utrecht. Yes, we have a lot of train connections in the Netherlands.
+Places to get off the international trains are Breda [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=breda&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek), Arnhem [schedule](https://www.ns.nl/en/journeyplanner#/?vertrek=arnhem&vertrektype=treinstation&aankomst='s-Hertogenbosch&aankomsttype=treinstation&type=vertrek) or Venlo (trainline not visible yet on the map) [schedule](https://www.ns.nl/en/journeyplanner/#/?vertrek=Venlo&vertrektype=treinstation&aankomst='s-Hertogenbosch). When coming from the direction Osnabruck,Germany you can change over at Deventer, Amersfoort or Utrecht.
 
 The website [treinreiziger](http://www.treinreiziger.nl) has information about cheaper train tickets.
 
@@ -119,9 +119,9 @@ for some exercise.
 
 You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm).  
 
-# Onboarding day
+# Onboarding Day
 
-If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running is listed below. 
+If you are coming to a QGIS Contributors event for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" with a variety of workshops to help you get started in the QGIS Community. The tentative workshops to get you up and running are listed below. 
 The onboarding day program (**Thursday, April 20**) has two parallel tracks. Please register for the workshops you would like to attend by putting your name and email in the participant list. Remember to bring your laptop and full energy to make yourself helpful to the vibrant QGIS community.
 
 We will finish the day with some well-deserved drinks. They taste better!
