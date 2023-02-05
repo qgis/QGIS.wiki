@@ -110,6 +110,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 26 | Matthias Kuhn | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything | ? | ? | matthias@opengis.ch |
 | 27 | Marco Bernasocchi | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything | ? | ? | marco@opengis.ch |
 | 28 | Peter Gipper | DE | 20/04 | TBD | TBD | TBD | TBD | anything | maybe | M | peter.gipper@wheregroup.com |
+| 29 | Alessandro Pasotti | IT | 17/04 | 18:00 | 23:04 | 08:00 | Hotel | vegetarian | maybe | M | apasotti@gmail.com |
 
 ## Individual Preparation 
 
