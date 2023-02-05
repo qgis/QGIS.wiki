@@ -82,7 +82,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
-| 1 | Raymond Nijssen | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no | m | r.nijssen@terglobo.nl |
+| 1 | Raymond Nijssen | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | anything | no | m | r.nijssen@terglobo.nl |
 | 2 | Aron Gergely    | NL | 20/04 | 09:00 | 23/04 | 17:00 | Raymond's | anything | no | m | aron.gergely@rasterra.nl |
 | 3 | Rosa Aguilar    | NL | 20/04 | TBD| 23/04 | 17:00 | Raymond's | anything | no | s | r.aguilar@utwente.nl |
 | 4 | Jorge Gustavo Rocha | PT | 20/04 | 09:00 | 23/04 | 17:00 | AirBnB/can share | anything | yes | m | jgr@geomaster.pt |
