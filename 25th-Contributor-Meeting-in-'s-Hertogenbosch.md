@@ -212,7 +212,7 @@ Build the QGIS Desktop application on your own machine.
 
 This is a mentored walkthrough of the entire process of getting your development environment set up, building QGIS and fixing your first small issue, submitting a Pull Request (PR) and having it approved by someone in the community.
 
-**Stream leader**: 
+**Stream leader**: Alessandro Pasotti
 
 **Participants:** 
 
