@@ -139,9 +139,9 @@ We will finish the day with some well-deserved drinks. They taste better!
 |10:00|**Translating QGIS**||**Compiling QGIS**|
 |11:00|**Documentation system and process**|||
 |12:30|Lunch|||
-|13:30|**Edit the documentation online on GitHub**||**Making your first PR**|
+|13:30|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro Pasotti
 |15:00|Coffee|||
-|15:30|**Building documentation on your local machine and using git to make a PR**||**Creating issues and feature requests**|
+|15:30|**Building documentation on your local machine and using git to make a PR**|Tudor Bărăscu|**Creating issues and feature requests**|
 |17:00|Drinks|||
 
 ### Translating QGIS (30 minutes)
@@ -187,7 +187,7 @@ Pick an issue and write or edit the documentation online on the GitHub website.
 
 Building documentation on your local machine and using git to make a PR. 
 
-**Stream leader**: 
+**Stream leader**: Tudor Bărăscu
 
 **Participants:** 
 
