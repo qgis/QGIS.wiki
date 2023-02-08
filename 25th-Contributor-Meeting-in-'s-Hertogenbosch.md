@@ -2,7 +2,8 @@
 
 # (18-)20-23 April 2023
 
-The 2023 Contributor meeting will take place in the town of 's-Hertogenbosch, located in the south of the Netherlands. Prior to the meeting, there is going to be an International QGIS User Conference, on April 18 and 19. And an onboarding day on April 20. Details about the conference are available on https://uc2023.qgis.nl/
+The 2023 Contributor meeting will take place in the town of 's-Hertogenbosch, located in the south of the Netherlands. There is an Onboarding day on April 20. 
+Prior to the meeting, there is going to be an International QGIS User Conference, on April 18 and 19. For the User Conference you need to buy a ticket, details about the User Conference are available on https://uc2023.qgis.nl/
 
 [Location on OSM](https://www.openstreetmap.org/?mlat=51.69625&mlon=5.29332#map=7/51.69625/5.29332)
 
