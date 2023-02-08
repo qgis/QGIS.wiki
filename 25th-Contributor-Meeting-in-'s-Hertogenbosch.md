@@ -138,7 +138,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 |---:|---|---|---|---
 |9:00|coffee and meet & greet|||
 |9:30|**Welcome and Intro to QGIS**|||
-|10:00|**Translating QGIS**||**Compiling QGIS**|
+|10:00|**Translating QGIS**||**Compiling QGIS**|Matthias Kuhn
 |11:00|**Documentation system and process**|||
 |12:30|Lunch|||
 |13:30|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro Pasotti
@@ -202,7 +202,7 @@ Building documentation on your local machine and using git to make a PR.
 
 Build the QGIS Desktop application on your own machine.
 
-**Stream leader**:
+**Stream leader**: Matthias Kuhn
 
 **Participants:** 
 
