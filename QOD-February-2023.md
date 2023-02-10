@@ -28,7 +28,7 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
-## Title
+## QGIS User Conference 2023
 
 **Time:** 24 February 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=02&day=24&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
