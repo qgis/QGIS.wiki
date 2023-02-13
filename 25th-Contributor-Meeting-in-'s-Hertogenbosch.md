@@ -114,6 +114,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 29 | Alessandro Pasotti | IT | 17/04 | 18:00 | 23:04 | 08:00 | Hotel | vegetarian | maybe | M | apasotti@gmail.com |
 | 30 | Tobias Ostendorf | DE | 20/04 | 09:00 | 23/04 | 15:00 | airbnb | vegetarian | no | M | ostendorf@mailbox.org | 
 | 31 | Maud Theunissen | NL | 20/04 | 09:00 | 23/04 | 15:00 | home | anything except onion| no | ladies 3XL (or unisex XL) | mtheunissen@brabant.nl | 
+| 32 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | TBD | TBD | anything | ? | M | martin.dobias@lutraconsulting.co.uk | 
 
 ## Individual Preparation 
 
