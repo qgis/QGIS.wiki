@@ -144,7 +144,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 |12:30|Lunch|||
 |13:30|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro Pasotti
 |15:00|Coffee|||
-|15:30|**Building documentation on your local machine and using git to make a PR**|Tudor Bărăscu|**Creating issues and feature requests**|
+|15:30|**Building documentation on your local machine and using git to make a PR**|Tudor Bărăscu|**Creating issues and feature requests**|Jorge Gustavo
 |17:00|Drinks|||
 
 ### Translating QGIS (30 minutes)
@@ -233,7 +233,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 * Material: bring your computer with QGIS installed
 * Newcomers: please create a GitHub account before the workshop, if possible. 
 
-**Stream leader**:
+**Stream leader**: Jorge Gustavo
 
 **Participants:** 
 
