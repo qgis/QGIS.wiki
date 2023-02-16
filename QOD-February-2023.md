@@ -68,7 +68,8 @@ Dear QGIS Users
 On Friday, 24th February 2023 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1:title, links
+* Session 1: QGIS User Conference 2023, [YouTube Link](https://youtube.com/live/g3ADPpXvGDg?feature=share),[Jitsi Link](https://meet.jit.si/ImaginaryLawnsContendExclusively)
+* Session 2: Is your Directional Linear Network Driving You Crazy? ,[YouTube Link](https://youtube.com/live/7dc5pfMkHSU?feature=share),[Jitsi Link](https://meet.jit.si/WealthyPadsPioneerSideways)
 
 **Where to watch**
 
