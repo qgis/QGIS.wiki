@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~30 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/g3ADPpXvGDg?feature=share),[Jitsi Link](https://meet.jit.si/ImaginaryLawnsContendExclusively)
 
 **Presenters:** Local Organizing Committee (LOC) of the conference: Raymond, Jeroen, ...
 
@@ -44,7 +44,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/7dc5pfMkHSU?feature=share),[Jitsi Link](https://meet.jit.si/WealthyPadsPioneerSideways)
 
 **Presenters:** Nicolas Cadieux
 
