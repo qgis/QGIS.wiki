@@ -102,7 +102,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 17 | Pierre Laulhe | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | L | pierre.laulhe@camptocamp.com |
 | 18 | Julien Waddle | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | julien.waddle@camptocamp.com |
 | 19 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | andreas.janz@geo.hu-berlin.de |
-| 20 | Julien Cabieces | FR | TBD | TBD | TBD | TBD | TBD | anything | yes | M | julien.cabieces@oslandia.com |
+| 20 | Julien Cabieces | FR | 19/04 | TBD | 23/04 | TBD | TBD | anything | yes | M | julien.cabieces@oslandia.com |
 | 21 | Johannes Kröger | DE | TBD | TBD | TBD | TBD | Airbnb | anything | 18.-22. | S | johannes.kroeger@wheregroup.com |
 | 22 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything | yes | M | benoit.de.mezzo@oslandia.com |
 | 23 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | TBD | anything | maybe | ladies XL (or unisex M) | anitagraser@gmx.at |
