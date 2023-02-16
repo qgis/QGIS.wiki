@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS User Conference 2023 | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=02&day=24&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | LOC | Netherlands | English
-
+2 | Is your Directional Linear Network Driving You Crazy? | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=02&day=24&hour=15&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Nicolas Cadieux | Canada | English
 
 # Organisers
 
@@ -38,8 +38,18 @@ No | Name | Role | Contact
 
 **Presenters:** Local Organizing Committee (LOC) of the conference: Raymond, Jeroen, ...
 
+## Is your Directional Linear Network Driving You Crazy?
+
+**Time:** 24 February 2023 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=02&day=24&hour=15&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
+**Presenters:** Nicolas Cadieux
+
 **Description:**
-The International QGIS User Conference will take place 18+19 April 2023 in The Netherlands. We'd like to announce our plans (so far), encourage people to attend and answer your questions.  
+Trouble Shooting your Network with the 3 « Fix Directional Network » Graphical Models.
 
 # Adding more events
 
