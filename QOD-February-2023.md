@@ -44,7 +44,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/7dc5pfMkHSU?feature=share),[Jitsi Link](https://meet.jit.si/WealthyPadsPioneerSideways)
+**Venue:**  [YouTube Link](https://youtube.com/live/xmxPeAXLTx0?feature=share),[Jitsi Link](https://meet.jit.si/WealthyPadsPioneerSideways)
 
 **Presenters:** Nicolas Cadieux
 
