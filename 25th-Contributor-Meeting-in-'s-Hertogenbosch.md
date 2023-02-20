@@ -120,7 +120,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 35 | Diethard Jansen | DN | 20/04 | 09:00 | 23/04 | TBD | TBD | anything | no | S | diethard.jansen@gmail.com | 
 | 36 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything | maybe | M | jean.felder@oslandia.com |
 | 37 | Marc Ducobu | BE| TBD | TBD | TBD | TBD | TBD | vegetarian | maybe | M | marc.ducobu@posteo.be |
-
+| 38 | Riikka Nousiainen | FI | 19/04 | TBD | 23/04| TBD | TBD | anything | no | S | riikka.nousiainen@vektorila.com |
 
 
 ## Individual Preparation 
@@ -217,7 +217,7 @@ Build the QGIS Desktop application on your own machine.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -229,7 +229,7 @@ This is a mentored walkthrough of the entire process of getting your development
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
@@ -247,4 +247,4 @@ In this workshop, we will see how to report an issue properly. We will check goo
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
