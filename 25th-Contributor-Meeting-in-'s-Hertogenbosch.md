@@ -120,7 +120,7 @@ If you'd like to attend workshops at the Onboarding Day, please subscribe for th
 | 36 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything | maybe | M | jean.felder@oslandia.com |
 | 37 | Marc Ducobu | BE| TBD | TBD | TBD | TBD | TBD | vegetarian | maybe | M | marc.ducobu@posteo.be |
 | 38 | Riikka Nousiainen | FI | 19/04 | TBD | 23/04| TBD | TBD | anything | no | S | riikka.nousiainen@vektorila.com |
-
+| 39 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything | ? | M | ivan@opengis.ch |
 
 ## Individual Preparation 
 
