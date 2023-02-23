@@ -79,7 +79,8 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 
 ## Register
 Add your name by editing this page.
-If you'd like to attend workshops at the Onboarding Day, please subscribe for those at the bottom of this page.
+If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
+Going to the User Conference too? Please subscribe at the [UC website](https://uc2023.qgis.nl).  
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
