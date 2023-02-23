@@ -147,7 +147,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 |---:|---|---|---|---
 |9:00|coffee and meet & greet|||
 |9:30|**Welcome and Intro to QGIS**|||
-|10:00|**Translating QGIS**||**Compiling QGIS**|Matthias Kuhn
+|10:00|**Translating QGIS**|Carlos López Quintanilla|**Compiling QGIS**|Matthias Kuhn
 |11:00|**Documentation system and process**|||
 |12:30|Lunch|||
 |13:30|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro Pasotti
@@ -159,7 +159,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 
 The goal of this workshop is to get you up and running in QGIS online translation process.
 
-**Stream leader**:
+**Stream leader**: Carlos López Quintanilla
 
 **Participants:** 
 
