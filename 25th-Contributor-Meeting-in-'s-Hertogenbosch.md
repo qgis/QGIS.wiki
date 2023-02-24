@@ -122,6 +122,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 37 | Marc Ducobu | BE| TBD | TBD | TBD | TBD | TBD | vegetarian | maybe | M | marc.ducobu@posteo.be |
 | 38 | Riikka Nousiainen | FI | 19/04 | TBD | 23/04| TBD | TBD | anything | no | S | riikka.nousiainen@vektorila.com |
 | 39 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything | ? | M | ivan@opengis.ch |
+| 40 | Andreas Neumann | CH | 18/04 | TBD | 23/04 | TBD | Airbnb | anything | maybe | M | andreas_at_qgis_org |
 
 ## Individual Preparation 
 
