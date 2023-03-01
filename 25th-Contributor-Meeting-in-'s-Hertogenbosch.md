@@ -156,6 +156,18 @@ We will finish the day with some well-deserved drinks. They taste better!
 |15:30|**Building documentation on your local machine**|Tudor Bărăscu|**Creating issues and feature requests**|Jorge Gustavo
 |17:00|Drinks|||
 
+### Getting around in the QGIS community (30 minutes)
+
+The goal of this workshop is to get you an impression of the QGIS community and how you can become an active contributor.
+
+**Stream leader**: Marco Bernasocchi
+
+**Participants:** 
+
+| # | Name | Email |
+| - | --- | --- |
+| 1 |  |  |
+
 ### Translating QGIS (30 minutes)
 
 The goal of this workshop is to get you up and running in QGIS online translation process.
