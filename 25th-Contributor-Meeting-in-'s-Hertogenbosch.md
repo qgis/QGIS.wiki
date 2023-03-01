@@ -147,7 +147,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 ||Subject|Mentor|Subject|Mentor
 |---:|---|---|---|---
 |9:00|coffee and meet & greet|||
-|9:30|**Welcome and Intro to QGIS**|||
+|9:30|**Getting around in the QGIS community**|Marco Bernasocchi ||
 |10:00|**Translating QGIS**|Carlos López Quintanilla|**Compiling QGIS**|Matthias Kuhn
 |11:00|**Documentation system and process**|||
 |12:30|Lunch|||
