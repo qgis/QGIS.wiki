@@ -124,6 +124,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 39 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything | ? | M | ivan@opengis.ch |
 | 40 | Andreas Neumann | CH | 18/04 | TBD | 23/04 | TBD | Airbnb | anything | maybe | M | andreas_at_qgis_org |
 | 41 | Roel Vanhout | NL | 18/04 | TBD | 20/04 | TBD | Hotel | anything | no | L | rvanhout@riks.nl |
+| 42 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | TBD | Hotel | Fish/vegetarian | no | L | riku@gispo.fi |
 
 ## Individual Preparation 
 
