@@ -171,6 +171,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
+| 2 | Stefan Uhrig     | stefan.uhrig@sap.com   |
 
 ### Translating QGIS (30 minutes)
 
