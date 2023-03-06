@@ -239,6 +239,7 @@ Build the QGIS Desktop application on your own machine.
 | 2 | Roel Vanhout | rvanhout@riks.nl |
 | 3 | Riku Oja | riku@gispo.fi |
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
+| 5 | Stefan Uhrig | stefan.uhrig@sap.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -254,6 +255,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 2 | Roel Vanhout | rvanhout@riks.nl |
 | 3 | Riku Oja | riku@gispo.fi |
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
+| 5 | Stefan Uhrig | stefan.uhrig@sap.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
