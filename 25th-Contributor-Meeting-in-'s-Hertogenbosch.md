@@ -127,6 +127,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 42 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | TBD | Hotel | Fish/vegetarian | no | L | riku@gispo.fi |
 | 43 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | no | m | stefan.uhrig@sap.com |
 | 44 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian | no | xs | linda@gispo.fi |
+| 45 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything | no | xl | nmarinica@gmail.com |
 
 ## Individual Preparation 
 
