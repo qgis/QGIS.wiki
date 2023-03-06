@@ -275,3 +275,4 @@ In this workshop, we will see how to report an issue properly. We will check goo
 | - | --- | --- |
 | 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 | 2 | Riku Oja | riku@gispo.fi |
+| 3 | Stefan Uhrig | stefan.uhrig@sap.com |
