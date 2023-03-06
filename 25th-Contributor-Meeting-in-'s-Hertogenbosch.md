@@ -126,6 +126,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 41 | Roel Vanhout | NL | 18/04 | TBD | 20/04 | TBD | Hotel | anything | no | L | rvanhout@riks.nl |
 | 42 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | TBD | Hotel | Fish/vegetarian | no | L | riku@gispo.fi |
 | 43 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | no | m | stefan.uhrig@sap.com |
+| 44 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian | no | xs | linda@gispo.fi |
 
 ## Individual Preparation 
 
