@@ -170,7 +170,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 
 ### Translating QGIS (30 minutes)
 
@@ -221,7 +221,7 @@ Building documentation on your local machine and using git to make a PR.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 
 
 ### Compiling QGIS (90 minutes)
@@ -237,6 +237,7 @@ Build the QGIS Desktop application on your own machine.
 | 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 | 2 | Roel Vanhout | rvanhout@riks.nl |
 | 3 | Riku Oja | riku@gispo.fi |
+| 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -251,6 +252,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 | 2 | Roel Vanhout | rvanhout@riks.nl |
 | 3 | Riku Oja | riku@gispo.fi |
+| 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
