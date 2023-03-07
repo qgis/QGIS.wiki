@@ -281,7 +281,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 # Friday Sessions 
 (Feel free to add yours!)
 
-||Subject|Mentor|Subject|Description
+||Subject|Mentor|Description|
 |---:|---|---|---|---
 |10:00|OGC|Joana Simoes|OGC things... :)|
 |17:00|Drinks|||
