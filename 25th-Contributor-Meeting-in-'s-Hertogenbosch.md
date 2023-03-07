@@ -277,3 +277,29 @@ In this workshop, we will see how to report an issue properly. We will check goo
 | 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 | 2 | Riku Oja | riku@gispo.fi |
 | 3 | Stefan Uhrig | stefan.uhrig@sap.com |
+
+# Friday Sessions 
+(Feel free to add yours!)
+
+||Subject|Mentor|Subject|Description
+|---:|---|---|---|---
+|10:00|OGC|Joana Simoes|OGC things... :)|
+|17:00|Drinks|||
+
+# Saturday Sessions
+(Feel free to add yours!)
+
+||Subject|Mentor|Subject|Description
+|---:|---|---|---|---
+|10:00||||
+|17:00|Drinks|||
+
+# Sunday Sessions
+(Feel free to add yours, but keep in mind that many people might be on their way home.)
+
+||Subject|Mentor|Subject|Description
+|---:|---|---|---|---
+|10:00||||
+|15:00|Closing (No drinks!)|||
+
+
