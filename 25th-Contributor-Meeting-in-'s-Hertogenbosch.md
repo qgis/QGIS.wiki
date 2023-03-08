@@ -173,6 +173,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | - | --- | --- |
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 2 | Stefan Uhrig     | stefan.uhrig@sap.com   |
+| 3 | Maud Theunissen | mtheunissen@brabant.nl |
 
 ### Translating QGIS (30 minutes)
 
@@ -184,7 +185,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Maud Theunissen | mtheunissen@brabant.nl |
 
 
 ### Documentation system and process (60 minutes)
@@ -197,7 +198,7 @@ Introduction to the documentation system and the process of writing or editing d
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Maud Theunissen | mtheunissen@brabant.nl |
 
 
 ### Edit the documentation online on GitHub (90 minutes)
