@@ -303,4 +303,4 @@ In this workshop, we will see how to report an issue properly. We will check goo
 ||Subject|Mentor|Description|
 |---:|---|---|---
 |10:00||||
-|15:00|Closing (No drinks!|||
+|15:00|Closing (No drinks!)|||
