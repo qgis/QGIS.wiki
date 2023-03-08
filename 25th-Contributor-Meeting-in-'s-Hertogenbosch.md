@@ -258,6 +258,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 3 | Riku Oja | riku@gispo.fi |
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
+| 6 | Maud Theunissen | mtheunissen@brabant.nl |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
