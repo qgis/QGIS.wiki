@@ -179,6 +179,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 2 | Stefan Uhrig     | stefan.uhrig@sap.com   |
 | 3 | Maud Theunissen | mtheunissen@brabant.nl |
 | 4 | Bich Tran | bichtn94@gmail.com |
+| 5 | Linda Talve | linda@gispo.fi |
 
 ### Translating QGIS (30 minutes)
 
@@ -191,6 +192,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
+| 2 | Linda Talve | linda@gispo.fi |
 
 
 ### Documentation system and process (60 minutes)
@@ -204,6 +206,7 @@ Introduction to the documentation system and the process of writing or editing d
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
+| 2 | Linda Talve | linda@gispo.fi |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -265,6 +268,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
 | 6 | Maud Theunissen | mtheunissen@brabant.nl |
 | 7 | Bich Tran | bichtn94@gmail.com |
+| 8 | Linda Talve | linda@gispo.fi |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
@@ -286,6 +290,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 | 2 | Riku Oja | riku@gispo.fi |
 | 3 | Stefan Uhrig | stefan.uhrig@sap.com |
 | 4 | Bich Tran | bichtn94@gmail.com |
+| 5 | Linda Talve | linda@gispo.fi |
 
 # Friday Sessions 
 (Feel free to add yours!)
