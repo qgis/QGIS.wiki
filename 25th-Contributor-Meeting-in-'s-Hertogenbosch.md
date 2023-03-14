@@ -130,6 +130,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 45 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything | no | xl | nmarinica@gmail.com |
 | 46 | Seabilwe Tilodi | RSA | 17/04 | 13:15 | 24/04 | 22:00 | AirBNB | Anything  | no | M |seabilwe@kartoza.com  |
 | 47 | Thiasha Vythilingam | RSA | 17/04 | 13:15 | 24/04 | 22:00 | AirBNB | Anything | no | L | thiasha@kartoza.com |
+| 48 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | no | s | dehati.suzan@gmail.com |
 
 ## Individual Preparation 
 
