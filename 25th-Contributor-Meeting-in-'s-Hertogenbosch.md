@@ -131,6 +131,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 46 | Seabilwe Tilodi | RSA | 17/04 | 13:15 | 24/04 | 22:00 | AirBNB | Anything  | no | M |seabilwe@kartoza.com  |
 | 47 | Thiasha Vythilingam | RSA | 17/04 | 13:15 | 24/04 | 22:00 | AirBNB | Anything | no | L | thiasha@kartoza.com |
 | 48 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | no | s | dehati.suzan@gmail.com |
+| 49 | Bich Tran | VN | 20/04 | 09:00 | 23/04 | 17:00 | home | vegetarian| no | s | bichtn94@gmail.com |
 
 ## Individual Preparation 
 
@@ -177,6 +178,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 2 | Stefan Uhrig     | stefan.uhrig@sap.com   |
 | 3 | Maud Theunissen | mtheunissen@brabant.nl |
+| 4 | Bich Tran | bichtn94@gmail.com |
 
 ### Translating QGIS (30 minutes)
 
@@ -202,7 +204,6 @@ Introduction to the documentation system and the process of writing or editing d
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
-
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -245,6 +246,7 @@ Build the QGIS Desktop application on your own machine.
 | 3 | Riku Oja | riku@gispo.fi |
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
+| 6 | Bich Tran | bichtn94@gmail.com |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
@@ -262,6 +264,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
 | 6 | Maud Theunissen | mtheunissen@brabant.nl |
+| 7 | Bich Tran | bichtn94@gmail.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
@@ -282,6 +285,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 | 1 | Riikka Nousiainen | riikka.nousiainen@vektorila.com |
 | 2 | Riku Oja | riku@gispo.fi |
 | 3 | Stefan Uhrig | stefan.uhrig@sap.com |
+| 4 | Bich Tran | bichtn94@gmail.com |
 
 # Friday Sessions 
 (Feel free to add yours!)
