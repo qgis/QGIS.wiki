@@ -182,6 +182,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 3 | Maud Theunissen | mtheunissen@brabant.nl |
 | 4 | Bich Tran | bichtn94@gmail.com |
 | 5 | Linda Talve | linda@gispo.fi |
+| 6 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 
 ### Translating QGIS (30 minutes)
 
@@ -195,6 +196,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | - | --- | --- |
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
 | 2 | Linda Talve | linda@gispo.fi |
+| 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 
 
 ### Documentation system and process (60 minutes)
@@ -209,6 +211,7 @@ Introduction to the documentation system and the process of writing or editing d
 | - | --- | --- |
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
 | 2 | Linda Talve | linda@gispo.fi |
+| 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -252,6 +255,7 @@ Build the QGIS Desktop application on your own machine.
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
 | 6 | Bich Tran | bichtn94@gmail.com |
+| 7 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
