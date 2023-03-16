@@ -134,6 +134,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 49 | Bich Tran | VN | 20/04 | 09:00 | 23/04 | 17:00 | home | vegetarian| no | s | bichtn94@gmail.com |
 | 50 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything | TBD | xl | carlos.lopez@psig.es |
 | 51 | Manuel Benitez Moncivaez | MX | 17/04 | 12:00 | 23/04 | 17:00 | TBD | anything | s | l | manuel.benitez@inegi.org.mx |
+| 52 | Andres Morfin Veytia | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no| l | a.morfinveytia@tudelft.nl |
+
 
 ## Individual Preparation 
 
