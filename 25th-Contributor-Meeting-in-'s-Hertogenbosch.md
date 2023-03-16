@@ -185,6 +185,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 4 | Bich Tran | bichtn94@gmail.com |
 | 5 | Linda Talve | linda@gispo.fi |
 | 6 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 7 | Björn Hinkeldey | pathmapper@posteo.de |
 
 ### Translating QGIS (30 minutes)
 
