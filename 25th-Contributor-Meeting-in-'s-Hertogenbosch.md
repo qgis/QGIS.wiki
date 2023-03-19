@@ -117,7 +117,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 32 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | TBD | TBD | anything | ? | M | martin.dobias@lutraconsulting.co.uk | 
 | 33 | Stefanos Natsis | GR | TBD | TBD | TBD | TBD | TBD | anything | TBD | L | stefanos.natsis@lutraconsulting.co.uk | 
 | 34 | Kurt Menke | DK | 18/04| TBD | 20/04| TBD | AirBnb| anything | TBD | XL | kurt@septima.dk | 
-| 35 | Diethard Jansen | NL | 20/04 | 09:00 | 23/04 | TBD | TBD | anything | no | S | diethard.jansen@gmail.com | 
+| 35 | Diethard Jansen | NL | 20/04 | 09:00 | 23/04 | Tent | TBD | anything | no | S | diethard.jansen@gmail.com | 
 | 36 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything | maybe | M | jean.felder@oslandia.com |
 | 37 | Marc Ducobu | BE| TBD | TBD | TBD | TBD | TBD | vegetarian | maybe | M | marc.ducobu@posteo.be |
 | 38 | Riikka Nousiainen | FI | 19/04 | TBD | 23/04| TBD | TBD | anything | no | S | riikka.nousiainen@vektorila.com |
@@ -186,6 +186,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 5 | Linda Talve | linda@gispo.fi |
 | 6 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 7 | Björn Hinkeldey | pathmapper@posteo.de |
+| 8 | Diethard Jansen | diethard.jansen@gmail.com |
 
 ### Translating QGIS (30 minutes)
 
@@ -215,6 +216,7 @@ Introduction to the documentation system and the process of writing or editing d
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
 | 2 | Linda Talve | linda@gispo.fi |
 | 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 4 | Diethard Jansen | diethard.jansen@gmail.com |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -226,7 +228,7 @@ Pick an issue and write or edit the documentation online on the GitHub website.
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 |  |  |
+| 1 | Diethard Jansen | diethard.jansen@gmail.com |
 
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
@@ -240,6 +242,7 @@ Building documentation on your local machine and using git to make a PR.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
+| 2 | Diethard Jansen | diethard.jansen@gmail.com |
 
 
 ### Compiling QGIS (90 minutes)
