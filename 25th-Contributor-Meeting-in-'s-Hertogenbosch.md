@@ -248,6 +248,7 @@ Building documentation on your local machine and using git to make a PR.
 | - | --- | --- |
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 2 | Diethard Jansen | diethard.jansen@gmail.com |
+| 3 | Janneke van Dijk | jvandijk@chanzo.nl |
 
 
 ### Compiling QGIS (90 minutes)
