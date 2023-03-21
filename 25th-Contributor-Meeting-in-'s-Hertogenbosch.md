@@ -188,6 +188,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 6 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 7 | Björn Hinkeldey | pathmapper@posteo.de |
 | 8 | Diethard Jansen | diethard.jansen@gmail.com |
+| 9 | Janneke van Dijk | jvandijk@chanzo.nl |
 
 ### Translating QGIS (30 minutes)
 
@@ -202,6 +203,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | 1 | Maud Theunissen | mtheunissen@brabant.nl |
 | 2 | Linda Talve | linda@gispo.fi |
 | 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 4 | Janneke van Dijk | jvandijk@chanzo.nl |
 
 
 ### Documentation system and process (60 minutes)
@@ -218,6 +220,7 @@ Introduction to the documentation system and the process of writing or editing d
 | 2 | Linda Talve | linda@gispo.fi |
 | 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 4 | Diethard Jansen | diethard.jansen@gmail.com |
+| 5 | Janneke van Dijk | jvandijk@chanzo.nl |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -230,6 +233,7 @@ Pick an issue and write or edit the documentation online on the GitHub website.
 | # | Name | Email |
 | - | --- | --- |
 | 1 | Diethard Jansen | diethard.jansen@gmail.com |
+| 2 | Janneke van Dijk | jvandijk@chanzo.nl |
 
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
