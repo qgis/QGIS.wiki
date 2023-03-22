@@ -98,9 +98,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything | no | no | tim@kartoza.com |
 | 13 | Joana Simoes | PT | 19/04 | TBD | 24/04 | TBD | TBD | vegetarian | yes | xs | jo@doublebyte.net |
 | 14 | Benjamin Jakimow | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
-| 15 | Ismail Sunni | ID | TBD | TBD | TBD | TBD | TBD | Halal Moslem | maybe | M | ismail.sunni@camptocamp.com |
-| 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | L | arnaud.morvan@camptocamp.com |
-| 18 | Julien Waddle | FR | TBD | TBD | TBD | TBD | TBD | anything | maybe | S | julien.waddle@camptocamp.com |
+| 15 | Ismail Sunni | ID | 18/04 | TBD | 24/04 | TBD | AirBnB | Halal Moslem | yes | M | ismail.sunni@camptocamp.com |
+| 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | AirBnB | anything | maybe | L | arnaud.morvan@camptocamp.com |
 | 19 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything | yes | xl | andreas.janz@geo.hu-berlin.de |
 | 20 | Julien Cabieces | FR | 19/04 | TBD | 23/04 | TBD | TBD | anything | maybe | M | julien.cabieces@oslandia.com |
 | 21 | Johannes Kröger | DE | TBD | TBD | TBD | TBD | Airbnb | anything | 18.-22. | S | johannes.kroeger@wheregroup.com |
