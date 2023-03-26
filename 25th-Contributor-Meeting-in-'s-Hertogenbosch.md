@@ -220,6 +220,7 @@ Introduction to the documentation system and the process of writing or editing d
 | 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 4 | Diethard Jansen | diethard.jansen@gmail.com |
 | 5 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 6 | Roel Vanhout | rvanhout@riks.nl |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -248,6 +249,7 @@ Building documentation on your local machine and using git to make a PR.
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 2 | Diethard Jansen | diethard.jansen@gmail.com |
 | 3 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 4 | Roel Vanhout | rvanhout@riks.nl |
 
 
 ### Compiling QGIS (90 minutes)
