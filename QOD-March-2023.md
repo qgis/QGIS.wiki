@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=03day=31&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | language
+1 | Link to and autoupdate QGIS maps in a Word document | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=03day=31&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Josef Rundstrom | Sweden | English
 
 # Organisers
 
@@ -27,18 +27,18 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
-## Title
+## Link to and auto-update QGIS maps in a Word document 
 
-**Time:** 31 March 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=03&day=31&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 31 March 2023 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=03&day=31&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~30 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/C8UoyT15xY8?feature=share),[Jitsi Link](https://meet.jit.si/WarmChildrenSpellSadly)
 
-**Presenters:** Name
+**Presenters:** Josef Rundstrom
 
 **Description:**
-Text
+Learn an awesome workflow to make different thematical maps in QGIS And then add the maps as links in word – an they’ll auto-update. 
 
 # Adding more events
 
