@@ -136,7 +136,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 52 | Andres Morfin Veytia | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no| l | a.morfinveytia@tudelft.nl |
 | 53 | Janneke van Dijk | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no| s | jvandijk@chanzo.nl |
 | 54 | Jürgen Fischer | DE | 20/04 | | 23/04 | | Golden Tulip | anything | yes | XXL | jef%40norbit.de |
-| 55 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | TBD | anything | TBD | xl | carmen10maica@gmail.com |
+| 55 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | no | M | carmen10maica@gmail.com |
 
 ## Individual Preparation 
 
