@@ -137,7 +137,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 53 | Janneke van Dijk | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything | no| s | jvandijk@chanzo.nl |
 | 54 | Jürgen Fischer | DE | 20/04 | | 23/04 | | Golden Tulip | anything | yes | XXL | jef%40norbit.de |
 | 55 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | no | M | carmen10maica@gmail.com |
-| 56 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | no | s | znamer516@gmail.com
+| 56 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | no | s | znamer516@gmail.com |
 
 ## Individual Preparation 
 
@@ -190,6 +190,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 7 | Björn Hinkeldey | pathmapper@posteo.de |
 | 8 | Diethard Jansen | diethard.jansen@gmail.com |
 | 9 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 10 | Zoubida Nemer | znamer516@gmail.com |
 
 ### Translating QGIS (30 minutes)
 
@@ -205,6 +206,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | 2 | Linda Talve | linda@gispo.fi |
 | 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 4 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 5 | Zoubida Nemer | znamer516@gmail.com |
 
 
 ### Documentation system and process (60 minutes)
@@ -223,6 +225,7 @@ Introduction to the documentation system and the process of writing or editing d
 | 4 | Diethard Jansen | diethard.jansen@gmail.com |
 | 5 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 6 | Roel Vanhout | rvanhout@riks.nl |
+| 7 | Zoubida Nemer | znamer516@gmail.com |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -236,6 +239,7 @@ Pick an issue and write or edit the documentation online on the GitHub website.
 | - | --- | --- |
 | 1 | Diethard Jansen | diethard.jansen@gmail.com |
 | 2 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 3 | Zoubida Nemer | znamer516@gmail.com |
 
 
 ### Building documentation on your local machine and using git to make a PR (90 minutes)
@@ -312,6 +316,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 | 3 | Stefan Uhrig | stefan.uhrig@sap.com |
 | 4 | Bich Tran | bichtn94@gmail.com |
 | 5 | Linda Talve | linda@gispo.fi |
+| 6 | Zoubida Nemer | znamer516@gmail.com
 
 # Friday Sessions 
 (Feel free to add yours!)
