@@ -138,6 +138,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 54 | Jürgen Fischer | DE | 20/04 | | 23/04 | | Golden Tulip | anything | yes | XXL | jef%40norbit.de |
 | 55 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | no | M | carmen10maica@gmail.com |
 | 56 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | no | s | znamer516@gmail.com |
+| 57 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg | no | m | t.j.dijkema@gmail.com |
 
 ## Individual Preparation 
 
@@ -294,6 +295,7 @@ This is a mentored walkthrough of the entire process of getting your development
 | 6 | Maud Theunissen | mtheunissen@brabant.nl |
 | 7 | Bich Tran | bichtn94@gmail.com |
 | 8 | Linda Talve | linda@gispo.fi |
+| 9 | Tammo Jan Dijkema | t.j.dijkema@gmail.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
