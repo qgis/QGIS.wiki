@@ -127,8 +127,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 43 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | no | m | stefan.uhrig@sap.com |
 | 44 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian | no | xs | linda@gispo.fi |
 | 45 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything | no | xl | nmarinica@gmail.com |
-| 46 | Seabilwe Tilodi | RSA | 17/04 | 13:15 | 24/04 | 22:00 | AirBNB | Anything  | no | M |seabilwe@kartoza.com  |
-| 47 | Thiasha Vythilingam | RSA | 17/04 | 13:15 | 24/04 | 22:00 | AirBNB | Anything | no | L | thiasha@kartoza.com |
+| 46 | Seabilwe Tilodi | RSA | 17/04 | 13:15 | 23/04 | 22:00 | AirBNB | Anything  | no | M |seabilwe@kartoza.com  |
+| 47 | Thiasha Vythilingam | RSA | 17/04 | 13:15 | 23/04 | 22:00 | AirBNB | Anything | no | L | thiasha@kartoza.com |
 | 48 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | no | s | dehati.suzan@gmail.com |
 | 49 | Bich Tran | VN | 20/04 | 09:00 | 21/04 | 17:00 | home | vegetarian| no | s | bichtn94@gmail.com |
 | 50 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything | TBD | xl | carlos.lopez@psig.es |
@@ -334,7 +334,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 
 ||Subject|Mentor|Description|
 |---:|---|---|---
-|10:00||||
+|10:00|A new QGIS website: Let the community choose the best design.|Seabilwe Tilodi, Tim Sutton and  Thiasha Vythilingam|Since the last contributors meeting, a subset of the QGIS community has been working on creating a new, professional and exciting official QGIS website. The new website aims to present QGIS as a mature, professional and reliable project for everyone. Further, the website should be more user-friendly, attractive and easy to navigate. There are three top designs to review the best option available want to showcase these options and get community feedback to use the best option available.|
 |17:00|Drinks|||
 
 # Sunday Sessions
