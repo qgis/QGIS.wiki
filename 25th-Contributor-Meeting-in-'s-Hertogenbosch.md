@@ -139,6 +139,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 55 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | no | M | carmen10maica@gmail.com |
 | 56 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | no | s | znamer516@gmail.com |
 | 57 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg | no | m | t.j.dijkema@gmail.com |
+| 58 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything | no | m | michael@schmuki.io |
 
 ## Individual Preparation 
 
@@ -276,6 +277,7 @@ Build the QGIS Desktop application on your own machine.
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
 | 6 | Bich Tran | bichtn94@gmail.com |
 | 7 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 8 | Michael Schmuki | michael@schmuki.io |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
