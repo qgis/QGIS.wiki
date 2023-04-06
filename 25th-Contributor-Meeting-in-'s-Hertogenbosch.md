@@ -165,10 +165,10 @@ We will finish the day with some well-deserved drinks. They taste better!
 |---:|---|---|---|---
 |9:00|coffee and meet & greet|||
 |9:30|**Getting around in the QGIS community**|Marco Bernasocchi ||
-|10:00|**Translating QGIS**|Carlos López Quintanilla|**Compiling QGIS**|Matthias Kuhn
-|11:00|**Documentation system and process**|||
+|10:00|**Documentation system and process**||**Compiling QGIS**|Matthias Kuhn
+|11:00|**Edit the documentation online on GitHub**|||
 |12:30|Lunch|||
-|13:30|**Edit the documentation online on GitHub**||**Making your first PR**|Alessandro Pasotti
+|13:30|**Translating QGIS**|Carlos López Quintanilla|**Making your first PR**|Alessandro Pasotti
 |15:00|Coffee|||
 |15:30|**Building documentation on your local machine**|Tudor Bărăscu|**Creating issues and feature requests**|Jorge Gustavo
 |17:00|Drinks|||
