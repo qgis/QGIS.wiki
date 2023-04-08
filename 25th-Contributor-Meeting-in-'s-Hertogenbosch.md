@@ -119,7 +119,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | AirBnB | anything |  | maybe | L | arnaud.morvan@camptocamp.com |
 | 17 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything |  | yes | xl | andreas.janz@geo.hu-berlin.de |
 | 18 | Julien Cabieces | FR | 19/04 | TBD | 23/04 | TBD | TBD | anything |  | maybe | M | julien.cabieces@oslandia.com |
-| 19 | Johannes Kröger | DE | TBD | TBD | TBD | TBD | Airbnb | anything |  | 18.-22. | S | johannes.kroeger@wheregroup.com |
+| 19 | Johannes Kröger | DE | 17/04 | TBD | 22/04 | TBD | Airbnb | anything | BS- | yes | S | johannes.kroeger@wheregroup.com |
 | 20 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything |  | yes | M | benoit.de.mezzo@oslandia.com |
 | 21 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | TBD | anything |  | maybe | ladies XL (or unisex M) | anitagraser@gmx.at |
 | 22 | Denis Rouzaud | CH | 18/04 | 23:00 | 22/04 | 19:00 | TBD | anything |  | maybe | M | denis@opengis.ch |
