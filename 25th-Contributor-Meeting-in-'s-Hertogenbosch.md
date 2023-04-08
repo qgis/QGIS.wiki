@@ -36,7 +36,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 |  | [Geodan](https://www.geodan.com/) | [BGEO Open GIS](http://www.bgeo.es/?lang=en) |
 |  | [Nieuwland](https://www.nieuwlandgeo.nl/) | [Giswater Association](https://www.giswater.org/?lang=en) |
 |  | [Logisch Inzicht](https://logischinzicht.nl/) | [QGIS.ES](https://www.qgis.es/) |
-|  | [ITC](https://www.itc.nl/about-itc/) | [Humboldt-Innovation](https://humboldt-innovation.de/en) |
+|  | [ITC](https://www.itc.nl/about-itc/) | [Humboldt-Innovation GmbH](https://humboldt-innovation.de/en) |
 
 If you would like to become a sponsor to support the hackfest, please send us a message.
 
@@ -114,7 +114,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 11 | Hans van der Kwast | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no | m | hans@qwast-gis.com |
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything |  | no | no | tim@kartoza.com |
 | 13 | Joana Simoes | PT | 19/04 | TBD | 24/04 | TBD | TBD | vegetarian |  | yes | xs | jo@doublebyte.net |
-| 14 | Benjamin Jakimow | DE | TBD | TBD | TBD | TBD | TBD | anything |  | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
+| 14 | Benjamin Jakimow | DE | 17/04| 17:06 | 22/04 | 12:24 | Hotel| anything | CSY | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
 | 15 | Ismail Sunni | ID | 18/04 | TBD | 24/04 | TBD | AirBnB | Halal Moslem |  | yes | M | ismail.sunni@camptocamp.com |
 | 16 | Arnaud Morvan | FR | TBD | TBD | TBD | TBD | AirBnB | anything |  | maybe | L | arnaud.morvan@camptocamp.com |
 | 17 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything |  | yes | xl | andreas.janz@geo.hu-berlin.de |
@@ -210,6 +210,7 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | 8 | Diethard Jansen | diethard.jansen@gmail.com |
 | 9 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 10 | Zoubida Nemer | znamer516@gmail.com |
+| 11 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
 
 ### Translating QGIS (30 minutes)
 
@@ -226,6 +227,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 4 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 5 | Zoubida Nemer | znamer516@gmail.com |
+| 6 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
 
 
 ### Documentation system and process (60 minutes)
@@ -275,6 +277,7 @@ Building documentation on your local machine and using git to make a PR.
 | 2 | Diethard Jansen | diethard.jansen@gmail.com |
 | 3 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 4 | Roel Vanhout | rvanhout@riks.nl |
+| 5 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
 
 
 ### Compiling QGIS (90 minutes)
@@ -295,6 +298,7 @@ Build the QGIS Desktop application on your own machine.
 | 6 | Bich Tran | bichtn94@gmail.com |
 | 7 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
 | 8 | Michael Schmuki | michael@schmuki.io |
+| 9 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
 
 ### Making your first Pull Request to QGIS (90 minutes)
 
