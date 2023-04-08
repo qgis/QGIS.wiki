@@ -107,7 +107,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 3 | Rosa Aguilar    | NL | 18/04 | TBD| 23/04 | 17:00 | Raymond's | anything |  | no | s | r.aguilar@utwente.nl |
 | 4 | Jorge Gustavo Rocha | PT | 18/04 | 13:00 | 23/04 | 10:00 | Hotel Guldenberg, Helvoirt | anything |  | yes | m | jgr@geomaster.pt |
 | 5 | Björn Hinkeldey | DE | 19/04| TBD | 23/04 | 17:00 | camper | vegetarian |  | no | m | pathmapper@posteo.de |
-| 6 | Richard Duivenvoorde | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no | m | richard@duif.net |
+| 6 | Richard Duivenvoorde | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | BSZ | no | - | richard@duif.net |
 | 7 | Jeroen Hovens | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | no shellfish |  | no | xl | jeroen@groenebij.nl |
 | 8 | Giovanni Manghi | PT | TBD | TBD | TBD | TBD | TBD | - | |  no | xl | giovanni.manghi@naturalgis.pt |
 | 10 | Tudor Bărăscu | RO | TBD | 09:00 | TBD | 17:00 | TBC | anything |  | no | l | tudor.barascu@qtibia.ro |
