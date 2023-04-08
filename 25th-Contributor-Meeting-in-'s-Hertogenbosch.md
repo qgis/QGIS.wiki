@@ -80,7 +80,25 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 ## Register
 Add your name by editing this page.
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
-Going to the User Conference too? Please subscribe at the [UC website](https://uc2023.qgis.nl).  
+Going to the User Conference too? Please subscribe at the [UC website](https://uc2023.qgis.nl).
+
+### Friday evening (19h30) dinner menu
+
+
+|  |  |  |
+| --- | --- | --- |
+| A | Salad Carpaccio | Thinly sliced beef tenderloin/Parmesan cheese/seed mix/bacon/arugula dressing |
+| B | Salad Goat cheese from the oven | Beer syrup/young lettuce |
+| C | Home smoked Tiger | Tigerwolf (white fish)/Saffron mayo/young lettuce |
+|  |  |  |
+| P | Baked Codfish | Lobster sauce/seasonal vegetables |
+| Q | Steak | Hereford steak/pepper sauce |
+| R | Mixed Grill | Pork tenderloin/beef tenderloin/chicken thighs/BBQ sauce |
+| S | Pasta with forest mushrooms | Basil/cream sauce/truffle/arugula |
+|  |  |  |
+| X | Cheese platter | Beer syrup/nuts/crostini |
+| Y | Special beer ice cream | Sorbet ice cream home made from different special beers/beer syrup |
+| Z | Bastogne Weckpot | Mascarpone/forest fruit confiture/whipped cream |
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Wants bike | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
