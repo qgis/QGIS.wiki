@@ -115,7 +115,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything |  | no | no | tim@kartoza.com |
 | 13 | Joana Simoes | PT | 20/04 | Afternoon | 24/04 | morning | Valk Hotel 's-Hertogenbosch – Vught | vegetarian | BPX | yes | xs | jo@doublebyte.net |
 | 14 | Benjamin Jakimow | DE | 17/04| 17:06 | 22/04 | 12:24 | Hotel| anything | CSY | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
-| 15 | Ismail Sunni | ID | 18/04 | TBD | 24/04 | TBD | AirBnB | Halal Moslem |  | yes | M | ismail.sunni@camptocamp.com |
+| 15 | Ismail Sunni | ID | 18/04 | 15:00 | 24/04 | morning | AirBnB | Halal Moslem | CPZ | yes | M | ismail.sunni@camptocamp.com |
 | 16 | Arnaud Morvan | FR | 20/04 | 9:00 | 23/04 | 17h | Hotel | anything | CSZ | yes | L | arnaud.morvan@camptocamp.com |
 | 17 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything |  | yes | xl | andreas.janz@geo.hu-berlin.de |
 | 18 | Julien Cabieces | FR | 19/04 | TBD | 23/04 | TBD | TBD | anything |  | maybe | M | julien.cabieces@oslandia.com |
