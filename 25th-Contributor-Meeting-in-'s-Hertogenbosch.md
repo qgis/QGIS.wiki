@@ -113,7 +113,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 10 | Tudor Bărăscu | RO | TBD | 09:00 | TBD | 17:00 | TBC | anything |  | no | l | tudor.barascu@qtibia.ro |
 | 11 | Hans van der Kwast | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no | m | hans@qwast-gis.com |
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything |  | no | no | tim@kartoza.com |
-| 13 | Joana Simoes | PT | 20/04 | Afternoon | 24/04 | morning | Valk Hotel 's-Hertogenbosch – Vught | vegetarian |  | yes | xs | jo@doublebyte.net |
+| 13 | Joana Simoes | PT | 20/04 | Afternoon | 24/04 | morning | Valk Hotel 's-Hertogenbosch – Vught | vegetarian | BPX | yes | xs | jo@doublebyte.net |
 | 14 | Benjamin Jakimow | DE | 17/04| 17:06 | 22/04 | 12:24 | Hotel| anything | CSY | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
 | 15 | Ismail Sunni | ID | 18/04 | TBD | 24/04 | TBD | AirBnB | Halal Moslem |  | yes | M | ismail.sunni@camptocamp.com |
 | 16 | Arnaud Morvan | FR | 20/04 | 9:00 | 23/04 | 17h | Hotel | anything | CSZ | yes | L | arnaud.morvan@camptocamp.com |
