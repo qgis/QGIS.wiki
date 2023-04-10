@@ -228,7 +228,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | 4 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 5 | Zoubida Nemer | znamer516@gmail.com |
 | 6 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
-| 7 | Carmen Díez | carmen10maica@gmail.com |
+| 7 | Carmen Díez SanMartín | carmen10maica@gmail.com |
 
 
 ### Documentation system and process (60 minutes)
