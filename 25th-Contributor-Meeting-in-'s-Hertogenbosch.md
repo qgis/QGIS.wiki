@@ -135,7 +135,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 32 | Kurt Menke | DK | 18/04| 15:00 | 20/04| 15:00 | AirBnb| anything | a | no | XL | kurt@septima.dk | 
 | 33 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything |  | no | S | diethard.jansen@gmail.com | 
 | 34 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything |  | maybe | M | jean.felder@oslandia.com |
-| 35 | Marc Ducobu | BE| TBD | TBD | TBD | TBD | TBD | vegetarian |  | maybe | M | marc.ducobu@posteo.be |
+| 35 | Marc Ducobu | BE| 20/04 | 10h00 | 22/04 | 20h00 | Hotel | vegetarian | BRY | no | M | marc.ducobu@posteo.be |
 | 36 | Riikka Nousiainen | FI | 19/04 | TBD | 23/04| TBD | TBD | anything |  | no | S | riikka.nousiainen@vektorila.com |
 | 37 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything |  | ? | M | ivan@opengis.ch |
 | 38 | Andreas Neumann | CH | 18/04 | TBD | 23/04 | TBD | Airbnb | anything |  | maybe | M | andreas_at_qgis_org |
