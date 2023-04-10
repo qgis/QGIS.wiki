@@ -352,7 +352,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 |10:00||||
 |11:00|OGC API in QGIS: current support and future developments|Joana Simoes|QGIS offers support for accessing services published using some of the latest [OGC Standards](https://developer.ogc.org/) (OGC APIs). In this session we will discuss what could be the roadmap to support more standards, including some low-hanging fruit. We will also discuss the new [OSGeo-OGC MoU](https://www.osgeo.org/resources/ogc-memorandum-understanding/) and how the QGIS project could benefit from this agreement, including access to certification and compliance and to [OGC Code Sprints](https://developer.ogc.org/sprints/20/).|
 |17:00|Drinks|||
-|19:30|Dinner||Contributor Meeting Dinner in restaurant Het Groote Genoegen, Achter het Stadhuis 10, https://grootegenoegen.nl . Please pick your courses from the menu and put them in the subscription form!|
+|19:30|Dinner||Contributor Meeting Dinner in restaurant Het Groote Genoegen, Achter het Stadhuis 10, https://grootegenoegen.nl . Please pick your menu items and put them in the subscription form!|
 
 # Saturday Sessions
 (Feel free to add yours!)
