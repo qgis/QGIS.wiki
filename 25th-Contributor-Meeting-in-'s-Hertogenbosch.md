@@ -82,7 +82,7 @@ Add your name by editing this page.
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
 Going to the User Conference too? Please subscribe at the [UC website](https://uc2023.qgis.nl).
 
-### Saturday evening (19h30) dinner menu
+### Friday evening (19h30) dinner menu
 
 
 |  |  |  |
