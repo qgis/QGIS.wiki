@@ -343,6 +343,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 | 4 | Bich Tran | bichtn94@gmail.com |
 | 5 | Linda Talve | linda@gispo.fi |
 | 6 | Zoubida Nemer | znamer516@gmail.com
+| 7 | Carmen Díez SanMartín | carmen10maica@gmail.com |
 
 # Friday Sessions 
 (Feel free to add yours!)
