@@ -82,7 +82,7 @@ Add your name by editing this page.
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
 Going to the User Conference too? Please subscribe at the [UC website](https://uc2023.qgis.nl).
 
-### Friday evening (19h30) dinner menu
+### Saturday evening (19h30) dinner menu
 
 
 |  |  |  |
@@ -228,6 +228,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | 4 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 5 | Zoubida Nemer | znamer516@gmail.com |
 | 6 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
+| 7 | Carmen Díez | carmen10maica@gmail.com |
 
 
 ### Documentation system and process (60 minutes)
