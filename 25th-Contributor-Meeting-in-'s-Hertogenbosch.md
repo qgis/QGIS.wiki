@@ -352,6 +352,7 @@ In this workshop, we will see how to report an issue properly. We will check goo
 |10:00||||
 |11:00|OGC API in QGIS: current support and future developments|Joana Simoes|QGIS offers support for accessing services published using some of the latest [OGC Standards](https://developer.ogc.org/) (OGC APIs). In this session we will discuss what could be the roadmap to support more standards, including some low-hanging fruit. We will also discuss the new [OSGeo-OGC MoU](https://www.osgeo.org/resources/ogc-memorandum-understanding/) and how the QGIS project could benefit from this agreement, including access to certification and compliance and to [OGC Code Sprints](https://developer.ogc.org/sprints/20/).|
 |17:00|Drinks|||
+|19:30|Dinner||Contributor Meeting Dinner in restaurant Het Groote Genoegen, Achter het Stadhuis 10, https://grootegenoegen.nl . Please pick your courses from the menu and put them in the subscription form!|
 
 # Saturday Sessions
 (Feel free to add yours!)
@@ -360,7 +361,6 @@ In this workshop, we will see how to report an issue properly. We will check goo
 |---:|---|---|---
 |10:00|A new QGIS website: Let the community choose the best design.|Seabilwe Tilodi, Tim Sutton and  Thiasha Vythilingam|Since the last contributors meeting, a subset of the QGIS community has been working on creating a new, professional and exciting official QGIS website. The new website aims to present QGIS as a mature, professional and reliable project for everyone. Further, the website should be more user-friendly, attractive and easy to navigate. There are three top designs to review the best option available want to showcase these options and get community feedback to use the best option available.|
 |17:00|Drinks|||
-|19:30|Dinner||Contributor Meeting Dinner in restaurant Het Groote Genoegen, Achter het Stadhuis 10, https://grootegenoegen.nl . Please pick your courses from the menu and put them in the subscription form!|
 
 # Sunday Sessions
 (Feel free to add yours, but keep in mind that many people might be on their way home.)
