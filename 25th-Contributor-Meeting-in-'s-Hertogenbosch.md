@@ -130,8 +130,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 27 | Alessandro Pasotti | IT | 17/04 | 18:00 | 23:04 | 08:00 | Hotel | vegetarian | BSY | yes | M | apasotti@gmail.com |
 | 28 | Tobias Ostendorf | DE | 20/04 | 09:00 | 23/04 | 15:00 | airbnb | vegetarian |  | no | M | ostendorf@mailbox.org | 
 | 29 | Maud Theunissen | NL | 20/04 | 09:00 | 23/04 | 15:00 | home | anything except onion |  | no | ladies 3XL (or unisex XL) | mtheunissen@brabant.nl | 
-| 30 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | TBD | TBD | anything |  | ? | M | martin.dobias@lutraconsulting.co.uk | 
-| 31 | Stefanos Natsis | GR | 18/04 | 09:00 | 22/04 | 14:00 | TBD | anything | BSX | no | L | stefanos.natsis@lutraconsulting.co.uk | 
+| 30 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | 12:00 | Airbnb | anything | nothing | no | M | martin.dobias@lutraconsulting.co.uk | 
+| 31 | Stefanos Natsis | GR | 18/04 | 09:00 | 22/04 | 14:00 | Airbnb | anything | BSX | no | L | stefanos.natsis@lutraconsulting.co.uk | 
 | 32 | Kurt Menke | DK | 18/04| 15:00 | 20/04| 15:00 | AirBnb| anything | a | no | XL | kurt@septima.dk | 
 | 33 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything |  | no | S | diethard.jansen@gmail.com | 
 | 34 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything |  | maybe | M | jean.felder@oslandia.com |
