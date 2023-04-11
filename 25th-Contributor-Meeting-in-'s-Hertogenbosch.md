@@ -146,7 +146,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 43 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything |  | no | xl | nmarinica@gmail.com |
 | 44 | Seabilwe Tilodi | RSA | 17/04 | 13:15 | 23/04 | 22:00 | AirBNB | Anything |   | no | M |seabilwe@kartoza.com  |
 | 45 | Thiasha Vythilingam | RSA | 17/04 | 13:15 | 23/04 | 22:00 | AirBNB | Anything |  | no | L | thiasha@kartoza.com |
-| 46 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal |  | no | s | dehati.suzan@gmail.com |
+| 46 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | CPZ | no | s | dehati.suzan@gmail.com |
 | 47 | Bich Tran | VN | 20/04 | 09:00 | 21/04 | 17:00 | home | vegetarian |  | no | s | bichtn94@gmail.com |
 | 48 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything |  | TBD | xl | carlos.lopez@psig.es |
 | 49 | Manuel Benitez Moncivaez | MX | 17/04 | 12:00 | 23/04 | 17:00 | TBD | anything |  | s | l | manuel.benitez@inegi.org.mx |
