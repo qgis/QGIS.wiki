@@ -111,7 +111,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 7 | Jeroen Hovens | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | no shellfish |  | no | xl | jeroen@groenebij.nl |
 | 8 | Giovanni Manghi | PT | TBD | TBD | TBD | TBD | TBD | - | |  no | xl | giovanni.manghi@naturalgis.pt |
 | 10 | Tudor Bărăscu | RO | TBD | 09:00 | TBD | 17:00 | TBC | anything |  | no | l | tudor.barascu@qtibia.ro |
-| 11 | Hans van der Kwast | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no | m | hans@qwast-gis.com |
+| 11 | Hans van der Kwast | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | CPZ | no | m | hans@qwast-gis.com |
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything |  | no | no | tim@kartoza.com |
 | 13 | Joana Simoes | PT | 20/04 | Afternoon | 24/04 | morning | Valk Hotel 's-Hertogenbosch – Vught | vegetarian | BPX | yes | xs | jo@doublebyte.net |
 | 14 | Benjamin Jakimow | DE | 17/04| 17:06 | 22/04 | 12:24 | Hotel| anything | CSY | yes | xl | benjamin.jakimow@geo.hu-berlin.de |
@@ -154,7 +154,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 51 | Janneke van Dijk | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| s | jvandijk@chanzo.nl |
 | 52 | Jürgen Fischer | DE | 20/04 | | 23/04 | | Golden Tulip | anything |  | yes | XXL | jef%40norbit.de |
 | 53 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | BPY | no | M | carmen10maica@gmail.com |
-| 54 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal |  | no | s | znamer516@gmail.com |
+| 54 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | - | no | s | znamer516@gmail.com |
 | 55 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg |  | no | m | t.j.dijkema@gmail.com |
 | 56 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything |  | no | m | michael@schmuki.io |
 
