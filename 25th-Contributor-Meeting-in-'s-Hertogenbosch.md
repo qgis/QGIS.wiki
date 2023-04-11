@@ -128,7 +128,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 25 | Marco Bernasocchi | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything |  | ? | ? | marco@opengis.ch |
 | 26 | Peter Gipper | DE | 20/04 | TBD | TBD | TBD | TBD | anything |  | maybe | M | peter.gipper@wheregroup.com |
 | 27 | Alessandro Pasotti | IT | 17/04 | 18:00 | 23:04 | 08:00 | Hotel | vegetarian |  | yes | M | apasotti@gmail.com |
-| 28 | Tobias Ostendorf | DE | 20/04 | 09:00 | 23/04 | 15:00 | airbnb | vegetarian |  | no | M | ostendorf@mailbox.org | 
+| 28 | Tobias Ostendorf | DE | 20/04 | 09:00 | 23/04 | 15:00 | airbnb | vegetarian | BSY | no | M | ostendorf@mailbox.org | 
 | 29 | Maud Theunissen | NL | 20/04 | 09:00 | 23/04 | 15:00 | home | anything except onion |  | no | ladies 3XL (or unisex XL) | mtheunissen@brabant.nl | 
 | 30 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | TBD | TBD | anything |  | ? | M | martin.dobias@lutraconsulting.co.uk | 
 | 31 | Stefanos Natsis | GR | TBD | TBD | TBD | TBD | TBD | anything |  | TBD | L | stefanos.natsis@lutraconsulting.co.uk | 
