@@ -118,7 +118,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 15 | Ismail Sunni | ID | 18/04 | 15:00 | 24/04 | morning | Hotel | Halal Moslem | CPZ | yes | M | ismail.sunni@camptocamp.com |
 | 16 | Arnaud Morvan | FR | 20/04 | 9:00 | 23/04 | 17h | Hotel | anything | CSZ | yes | L | arnaud.morvan@camptocamp.com |
 | 17 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything |  | yes | xl | andreas.janz@geo.hu-berlin.de |
-| 18 | Julien Cabieces | FR | 19/04 | TBD | 23/04 | TBD | TBD | anything |  | maybe | M | julien.cabieces@oslandia.com |
+| 18 | Julien Cabieces | FR | 19/04 | 17:00 | 22/04 | 19h | TBD | anything |  | maybe | M | julien.cabieces@oslandia.com |
 | 19 | Johannes Kröger | DE | 17/04 | TBD | 22/04 | TBD | Airbnb | anything | BS- | yes | S | johannes.kroeger@wheregroup.com |
 | 20 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything |  | yes | M | benoit.de.mezzo@oslandia.com |
 | 21 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | Hotel | anything | CPZ | yes | ladies XL (or unisex M) | anitagraser@gmx.at |
