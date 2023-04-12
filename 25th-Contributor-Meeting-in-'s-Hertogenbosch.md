@@ -140,7 +140,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 37 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything |  | ? | M | ivan@opengis.ch |
 | 38 | Andreas Neumann | CH | 17/04 | 20:00 | 23/04 | 12:00 | Airbnb | anything | BQY | no | M | andreas_at_qgis_org |
 | 39 | Roel Vanhout | NL | 18/04 | 9:00 | 20/04 | 18:00 | Hotel | anything | - | no | L | rvanhout@riks.nl |
-| 40 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | TBD | Hotel | Fish/vegetarian |  | no | L | riku@gispo.fi |
+| 40 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | 17:00 | Hotel | Fish/vegetarian | - | no | L | riku@gispo.fi |
 | 41 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | BQZ | no | M | stefan.uhrig@sap.com |
 | 42 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian |  | no | xs | linda@gispo.fi |
 | 43 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything |  | no | xl | nmarinica@gmail.com |
