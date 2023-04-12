@@ -136,7 +136,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 33 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything |  | no | S | diethard.jansen@gmail.com | 
 | 34 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything |  | maybe | M | jean.felder@oslandia.com |
 | 35 | Marc Ducobu | BE| 20/04 | 10h00 | 22/04 | 20h00 | Hotel | vegetarian | BRY | no | M | marc.ducobu@posteo.be |
-| 36 | Riikka Nousiainen | FI | 19/04 | TBD | 23/04| TBD | TBD | anything |  | no | S | riikka.nousiainen@vektorila.com |
+| 36 | Riikka Nousiainen | FI | 19/04 | 20:00 | 24/04| 08:00 | Hotel | anything | APX | no | S | riikka.nousiainen@vektorila.com |
 | 37 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything |  | ? | M | ivan@opengis.ch |
 | 38 | Andreas Neumann | CH | 17/04 | 20:00 | 23/04 | 12:00 | Airbnb | anything | BQY | no | M | andreas_at_qgis_org |
 | 39 | Roel Vanhout | NL | 18/04 | 9:00 | 20/04 | 18:00 | Hotel | anything | - | no | L | rvanhout@riks.nl |
