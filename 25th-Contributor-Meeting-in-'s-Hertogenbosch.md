@@ -118,9 +118,9 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 15 | Ismail Sunni | ID | 18/04 | 15:00 | 24/04 | morning | Hotel | Halal Moslem | CPZ | yes | M | ismail.sunni@camptocamp.com |
 | 16 | Arnaud Morvan | FR | 20/04 | 9:00 | 23/04 | 17h | Hotel | anything | CSZ | yes | L | arnaud.morvan@camptocamp.com |
 | 17 | Andreas Janz | DE | TBD | TBD | TBD | TBD | TBD | anything |  | yes | xl | andreas.janz@geo.hu-berlin.de |
-| 18 | Julien Cabieces | FR | 19/04 | 17:00 | 22/04 | 19h | TBD | anything |  | maybe | M | julien.cabieces@oslandia.com |
+| 18 | Julien Cabieces | FR | 19/04 | 17:00 | 22/04 | 19h | Airbnb |  | anything | maybe | M | julien.cabieces@oslandia.com |
 | 19 | Johannes Kröger | DE | 17/04 | TBD | 22/04 | TBD | Airbnb | anything | BS- | yes | S | johannes.kroeger@wheregroup.com |
-| 20 | Benoit De Mezzo | FR | TBD | TBD | TBD | TBD | TBD | anything |  | yes | M | benoit.de.mezzo@oslandia.com |
+| 20 | Benoit De Mezzo | FR | 19/09 | 17:00 | 23/04 | 07:30 | Airbnb |  | anything | maybe | M | benoit.de.mezzo@oslandia.com |
 | 21 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | Hotel | anything | CPZ | yes | ladies XL (or unisex M) | anitagraser@gmx.at |
 | 22 | Denis Rouzaud | CH | 18/04 | 23:00 | 22/04 | 19:00 | TBD | anything |  | maybe | M | denis@opengis.ch |
 | 23 | Damiano Lombardi | CH | ?/04 | 23:00 | ?/04 | 19:00 | TBD | anything |  | ? | ? | damiano@opengis.ch |
@@ -134,7 +134,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 31 | Stefanos Natsis | GR | 18/04 | 09:00 | 22/04 | 14:00 | Airbnb | anything | BSX | no | L | stefanos.natsis@lutraconsulting.co.uk | 
 | 32 | Kurt Menke | DK | 18/04| 15:00 | 20/04| 15:00 | AirBnb| anything | a | no | XL | kurt@septima.dk | 
 | 33 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything | AQX | no | S | diethard.jansen@gmail.com | 
-| 34 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | TBD | anything |  | maybe | M | jean.felder@oslandia.com |
+| 34 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | Airbnb |  | anything | maybe | M | jean.felder@oslandia.com |
 | 35 | Marc Ducobu | BE| 20/04 | 10h00 | 22/04 | 20h00 | Hotel | vegetarian | BRY | no | M | marc.ducobu@posteo.be |
 | 36 | Riikka Nousiainen | FI | 19/04 | 20:00 | 24/04| 08:00 | Hotel | anything | APX | no | S | riikka.nousiainen@vektorila.com |
 | 37 | Ivan Ivanov | BG | ?/04 | TBD | ?/04 | TBD | TBD | anything |  | ? | M | ivan@opengis.ch |
