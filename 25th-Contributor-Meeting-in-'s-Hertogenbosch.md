@@ -185,7 +185,7 @@ We will finish the day with some well-deserved drinks. They taste better!
 |9:00|coffee and meet & greet|||
 |9:30|**Getting around in the QGIS community**|Marco Bernasocchi ||
 |10:00|**Documentation system and process**||**Compiling QGIS**|Matthias Kuhn
-|11:00|**Edit the documentation online on GitHub**|||
+|11:00|**Edit the documentation online on GitHub**|Ivan Ivanov||
 |12:30|Lunch|||
 |13:30|**Translating QGIS**|Carlos López Quintanilla|**Making your first PR**|Alessandro Pasotti
 |15:00|Coffee|||
@@ -255,7 +255,7 @@ Introduction to the documentation system and the process of writing or editing d
 
 Pick an issue and write or edit the documentation online on the GitHub website. 
 
-**Stream leader**:
+**Stream leader**: Ivan Ivanov
 
 **Participants:** 
 
