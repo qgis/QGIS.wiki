@@ -159,6 +159,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 56 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything |  | no | m | michael@schmuki.io |
 | 57 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything |  | no | m | saber.razmjooei@lutraconsulting.co.uk |
 | 58 | Walter Molina | NL | 18/04 | 08:00 | 21/04 | 21:00 | Home | anything |  | no | xxl | lebuu_eu@icloud.com |
+| 59 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
 
 ## Individual Preparation 
 
