@@ -238,7 +238,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 
 Introduction to the documentation system and the process of writing or editing documentation.
 
-**Stream leader**: Rosa Aguilar
+**Stream leader**: 
 
 **Participants:** 
 
