@@ -231,6 +231,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 | 5 | Zoubida Nemer | znamer516@gmail.com |
 | 6 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
 | 7 | Carmen Díez SanMartín | carmen10maica@gmail.com |
+| 8 | Johannes Kröger | johannes.kroeger@wheregroup.com |
 
 
 ### Documentation system and process (60 minutes)
@@ -250,6 +251,7 @@ Introduction to the documentation system and the process of writing or editing d
 | 5 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 6 | Roel Vanhout | rvanhout@riks.nl |
 | 7 | Zoubida Nemer | znamer516@gmail.com |
+| 8 | Johannes Kröger | johannes.kroeger@wheregroup.com |
 
 ### Edit the documentation online on GitHub (90 minutes)
 
@@ -281,7 +283,7 @@ Building documentation on your local machine and using git to make a PR.
 | 3 | Janneke van Dijk | jvandijk@chanzo.nl |
 | 4 | Roel Vanhout | rvanhout@riks.nl |
 | 5 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
-
+| 6 | Johannes Kröger | johannes.kroeger@wheregroup.com |
 
 ### Compiling QGIS (90 minutes)
 
