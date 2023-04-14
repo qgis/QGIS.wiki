@@ -123,7 +123,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 20 | Benoit De Mezzo | FR | 19/09 | 17:00 | 23/04 | 07:30 | Airbnb |  | ASY | no | M | benoit.de.mezzo@oslandia.com |
 | 21 | Anita Graser | AT | 20/04 | 10:00 | 22/04 | 19:00 | Hotel | anything | CPZ | yes | ladies XL (or unisex M) | anitagraser@gmx.at |
 | 22 | Denis Rouzaud | CH | 18/04 | 9:30 | 22/04 | 19:00 | AirBnB | anything | CRX | maybe | M | denis@opengis.ch |
-| 23 | Damiano Lombardi | CH | 18/04 | 9:30 | 22/04 | 19:00 | AirBnB | anything |  | ? | ? | damiano@opengis.ch |
+| 23 | Damiano Lombardi | CH | 18/04 | 9:30 | 22/04 | 19:00 | AirBnB | anything | AQY | maybe | M | damiano@opengis.ch |
 | 24 | Matthias Kuhn | CH | 18/04 | 9:30 | 22/04 | 19:00 | AirBnB | anything | CRY | yes | m | matthias@opengis.ch |
 | 25 | Marco Bernasocchi | CH | 18/04 | ~08:00 | 21/04 | 16:00 | AirBnB | anything | CRY | no | m | marco@opengis.ch |
 | 26 | Peter Gipper | DE | 20/04 | TBD | TBD | TBD | TBD | anything |  | maybe | M | peter.gipper@wheregroup.com |
