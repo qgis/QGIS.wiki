@@ -171,7 +171,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 Always bring your favourite sports gear to contributor meetings and find out who will join you
 for some exercise.
 
-You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm).  
+You can find practical information about the city, what to see and to do at [www.holland.com](https://www.holland.com/global/tourism/destinations/more-destinations/den-bosch.htm) and [visitdenbosch](https://www.visitdenbosch.nl/en).
 
 # Onboarding Day
 
@@ -238,7 +238,7 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 
 Introduction to the documentation system and the process of writing or editing documentation.
 
-**Stream leader**: 
+**Stream leader**: Rosa Aguilar
 
 **Participants:** 
 
