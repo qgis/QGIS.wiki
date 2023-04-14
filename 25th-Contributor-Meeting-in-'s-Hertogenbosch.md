@@ -224,14 +224,13 @@ The goal of this workshop is to get you up and running in QGIS online translatio
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Maud Theunissen | mtheunissen@brabant.nl |
-| 2 | Linda Talve | linda@gispo.fi |
-| 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
-| 4 | Janneke van Dijk | jvandijk@chanzo.nl |
-| 5 | Zoubida Nemer | znamer516@gmail.com |
-| 6 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
-| 7 | Carmen Díez SanMartín | carmen10maica@gmail.com |
-| 8 | Johannes Kröger | johannes.kroeger@wheregroup.com |
+| 1 | Linda Talve | linda@gispo.fi |
+| 2 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 3 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 4 | Zoubida Nemer | znamer516@gmail.com |
+| 5 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
+| 6 | Carmen Díez SanMartín | carmen10maica@gmail.com |
+| 7 | Johannes Kröger | johannes.kroeger@wheregroup.com |
 
 
 ### Documentation system and process (60 minutes)
@@ -320,10 +319,9 @@ This is a mentored walkthrough of the entire process of getting your development
 | 3 | Riku Oja | riku@gispo.fi |
 | 4 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 5 | Stefan Uhrig | stefan.uhrig@sap.com |
-| 6 | Maud Theunissen | mtheunissen@brabant.nl |
-| 7 | Bich Tran | bichtn94@gmail.com |
-| 8 | Linda Talve | linda@gispo.fi |
-| 9 | Tammo Jan Dijkema | t.j.dijkema@gmail.com |
+| 6 | Bich Tran | bichtn94@gmail.com |
+| 7 | Linda Talve | linda@gispo.fi |
+| 8 | Tammo Jan Dijkema | t.j.dijkema@gmail.com |
 
 ### Create QGIS issues and feature requests (90 minutes)
 
