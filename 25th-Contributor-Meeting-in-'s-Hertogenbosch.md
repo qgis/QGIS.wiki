@@ -147,7 +147,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 44 | Bich Tran | VN | 20/04 | 09:00 | 21/04 | 17:00 | home | vegetarian | BSY | no | s | bichtn94@gmail.com |
 | 45 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything | CSY | no | xl | carlos.lopez@psig.es |
 | 46 | Manuel Benitez Moncivaez | MX | 17/04 | 12:00 | 23/04 | 17:00 | TBD | anything |  | s | l | manuel.benitez@inegi.org.mx |
-| 47 | Andres Morfin Veytia | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| l | a.morfinveytia@tudelft.nl |
+| 47 | Andres Morfin Veytia | NL | 21/04 | 09:00 | 23/04 | 17:00 | home | anything | AQZ  | no| l | a.morfinveytia@tudelft.nl |
 | 48 | Janneke van Dijk | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| s | jvandijk@chanzo.nl |
 | 49 | Jürgen Fischer | DE | 20/04 | 13:00 | 23/04 | 12:30 | Golden Tulip | anything | ARY | yes | XXL | jef%40norbit.de |
 | 50 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | BPY | no | M | carmen10maica@gmail.com |
