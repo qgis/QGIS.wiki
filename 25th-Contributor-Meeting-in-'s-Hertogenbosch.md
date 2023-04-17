@@ -129,37 +129,36 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 26 | Peter Gipper | DE | 20/04 | TBD | TBD | TBD | TBD | anything |  | maybe | M | peter.gipper@wheregroup.com |
 | 27 | Alessandro Pasotti | IT | 17/04 | 18:00 | 23:04 | 08:00 | Hotel | vegetarian | BSY | yes | M | apasotti@gmail.com |
 | 28 | Tobias Ostendorf | DE | 20/04 | 09:00 | 23/04 | 15:00 | airbnb | vegetarian |  | no | M | ostendorf@mailbox.org | 
-| 29 | Maud Theunissen | NL | 18/04 | 09:00 | 20/04 | 13:00 | home | anything except onion |  | no | XL | mtheunissen@brabant.nl | 
-| 30 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | 12:00 | Airbnb | anything | nothing | no | M | martin.dobias@lutraconsulting.co.uk | 
-| 31 | Stefanos Natsis | GR | 18/04 | 09:00 | 22/04 | 14:00 | Airbnb | anything | BSX | no | L | stefanos.natsis@lutraconsulting.co.uk | 
-| 32 | Kurt Menke | DK | 18/04| 15:00 | 20/04| 15:00 | AirBnb| anything | a | no | XL | kurt@septima.dk | 
-| 33 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything | AQX | no | S | diethard.jansen@gmail.com | 
-| 34 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | Airbnb | anything |  | no | M | jean.felder@oslandia.com |
-| 35 | Marc Ducobu | BE| 20/04 | 10h00 | 22/04 | 20h00 | Hotel | vegetarian | BRY | no | M | marc.ducobu@posteo.be |
-| 36 | Riikka Nousiainen | FI | 19/04 | 20:00 | 24/04| 08:00 | Hotel | anything | APX | no | S | riikka.nousiainen@vektorila.com |
-| 37 | Ivan Ivanov | BG | 16/04 | 15:00 | 22/04 | 11:00 | AirBnB | anything | CRZ | no | M | ivan@opengis.ch |
-| 38 | Andreas Neumann | CH | 17/04 | 20:00 | 23/04 | 12:00 | Airbnb | anything | BQY | no | M | andreas_at_qgis_org |
-| 39 | Roel Vanhout | NL | 18/04 | 9:00 | 20/04 | 18:00 | Hotel | anything | - | no | L | rvanhout@riks.nl |
-| 40 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | 17:00 | Hotel | Fish/vegetarian | - | no | L | riku@gispo.fi |
-| 41 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | BQZ | no | M | stefan.uhrig@sap.com |
-| 42 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian |  | no | xs | linda@gispo.fi |
-| 43 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything |  | no | xl | nmarinica@gmail.com |
-| 44 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | CPZ | no | s | dehati.suzan@gmail.com |
-| 45 | Bich Tran | VN | 20/04 | 09:00 | 21/04 | 17:00 | home | vegetarian | BSY | no | s | bichtn94@gmail.com |
-| 46 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything | CSY | no | xl | carlos.lopez@psig.es |
-| 47 | Manuel Benitez Moncivaez | MX | 17/04 | 12:00 | 23/04 | 17:00 | TBD | anything |  | s | l | manuel.benitez@inegi.org.mx |
-| 48 | Andres Morfin Veytia | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| l | a.morfinveytia@tudelft.nl |
-| 49 | Janneke van Dijk | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| s | jvandijk@chanzo.nl |
-| 50 | Jürgen Fischer | DE | 20/04 | 13:00 | 23/04 | 12:30 | Golden Tulip | anything | ARY | yes | XXL | jef%40norbit.de |
-| 51 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | BPY | no | M | carmen10maica@gmail.com |
-| 52 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | - | no | s | znamer516@gmail.com |
-| 53 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg |  | no | m | t.j.dijkema@gmail.com |
-| 54 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything |  | no | m | michael@schmuki.io |
-| 55 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything |  | no | m | saber.razmjooei@lutraconsulting.co.uk |
-| 56 | Walter Molina | NL | 18/04 | 08:00 | 21/04 | 21:00 | Home | anything |  | no | xxl | lebuu_eu@icloud.com |
-| 57 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
-| 58 | Derrick Mirindi | CD | 18/04 | 09:00 | 23/04 | 17:00 | Mina Delft | anything | BRY | no | xl | dmi003@un-ihe.org |
-| 59 | Borys Jurgiel | PL | 21/04 | 16:00 | 22/04 | 23:59 | Hotel | anything | CSY | no | m | info@borysjurgiel.pl |
+| 29 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | 12:00 | Airbnb | anything | nothing | no | M | martin.dobias@lutraconsulting.co.uk | 
+| 30 | Stefanos Natsis | GR | 18/04 | 09:00 | 22/04 | 14:00 | Airbnb | anything | BSX | no | L | stefanos.natsis@lutraconsulting.co.uk | 
+| 31 | Kurt Menke | DK | 18/04| 15:00 | 20/04| 15:00 | AirBnb| anything | a | no | XL | kurt@septima.dk | 
+| 32 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything | AQX | no | S | diethard.jansen@gmail.com | 
+| 33 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | Airbnb | anything |  | no | M | jean.felder@oslandia.com |
+| 34 | Marc Ducobu | BE| 20/04 | 10h00 | 22/04 | 20h00 | Hotel | vegetarian | BRY | no | M | marc.ducobu@posteo.be |
+| 35 | Riikka Nousiainen | FI | 19/04 | 20:00 | 24/04| 08:00 | Hotel | anything | APX | no | S | riikka.nousiainen@vektorila.com |
+| 36 | Ivan Ivanov | BG | 16/04 | 15:00 | 22/04 | 11:00 | AirBnB | anything | CRZ | no | M | ivan@opengis.ch |
+| 37 | Andreas Neumann | CH | 17/04 | 20:00 | 23/04 | 12:00 | Airbnb | anything | BQY | no | M | andreas_at_qgis_org |
+| 38 | Roel Vanhout | NL | 18/04 | 9:00 | 20/04 | 18:00 | Hotel | anything | - | no | L | rvanhout@riks.nl |
+| 39 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | 17:00 | Hotel | Fish/vegetarian | - | no | L | riku@gispo.fi |
+| 40 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | BQZ | no | M | stefan.uhrig@sap.com |
+| 41 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian |  | no | xs | linda@gispo.fi |
+| 42 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything |  | no | xl | nmarinica@gmail.com |
+| 43 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | CPZ | no | s | dehati.suzan@gmail.com |
+| 44 | Bich Tran | VN | 20/04 | 09:00 | 21/04 | 17:00 | home | vegetarian | BSY | no | s | bichtn94@gmail.com |
+| 45 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything | CSY | no | xl | carlos.lopez@psig.es |
+| 46 | Manuel Benitez Moncivaez | MX | 17/04 | 12:00 | 23/04 | 17:00 | TBD | anything |  | s | l | manuel.benitez@inegi.org.mx |
+| 47 | Andres Morfin Veytia | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| l | a.morfinveytia@tudelft.nl |
+| 48 | Janneke van Dijk | NL | 20/04 | 09:00 | 23/04 | 17:00 | home | anything |  | no| s | jvandijk@chanzo.nl |
+| 49 | Jürgen Fischer | DE | 20/04 | 13:00 | 23/04 | 12:30 | Golden Tulip | anything | ARY | yes | XXL | jef%40norbit.de |
+| 50 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | BPY | no | M | carmen10maica@gmail.com |
+| 51 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | - | no | s | znamer516@gmail.com |
+| 52 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg |  | no | m | t.j.dijkema@gmail.com |
+| 53 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything |  | no | m | michael@schmuki.io |
+| 54 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything |  | no | m | saber.razmjooei@lutraconsulting.co.uk |
+| 55 | Walter Molina | NL | 18/04 | 08:00 | 21/04 | 21:00 | Home | anything |  | no | xxl | lebuu_eu@icloud.com |
+| 56 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
+| 57 | Derrick Mirindi | CD | 18/04 | 09:00 | 23/04 | 17:00 | Mina Delft | anything | BRY | no | xl | dmi003@un-ihe.org |
+| 58 | Borys Jurgiel | PL | 21/04 | 16:00 | 22/04 | 23:59 | Hotel | anything | CSY | no | m | info@borysjurgiel.pl |
 
 ## Individual Preparation 
 
@@ -205,16 +204,15 @@ The goal of this workshop is to get you an impression of the QGIS community and 
 | - | --- | --- |
 | 1 | Tobias Ostendorf | ostendorf@mailbox.org  |
 | 2 | Stefan Uhrig     | stefan.uhrig@sap.com   |
-| 3 | Maud Theunissen | mtheunissen@brabant.nl |
-| 4 | Bich Tran | bichtn94@gmail.com |
-| 5 | Linda Talve | linda@gispo.fi |
-| 6 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
-| 7 | Björn Hinkeldey | pathmapper@posteo.de |
-| 8 | Diethard Jansen | diethard.jansen@gmail.com |
-| 9 | Janneke van Dijk | jvandijk@chanzo.nl |
-| 10 | Zoubida Nemer | znamer516@gmail.com |
-| 11 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
-| 12 | Derrick Mirindi | dmi003@un-ihe.org |
+| 3 | Bich Tran | bichtn94@gmail.com |
+| 4 | Linda Talve | linda@gispo.fi |
+| 5 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 6 | Björn Hinkeldey | pathmapper@posteo.de |
+| 7 | Diethard Jansen | diethard.jansen@gmail.com |
+| 8 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 9 | Zoubida Nemer | znamer516@gmail.com |
+| 10 | Benjamin Jakimow | benjamin.jakimow@geo.hu-berlin.de |
+| 11 | Derrick Mirindi | dmi003@un-ihe.org |
 ### Translating QGIS (30 minutes)
 
 The goal of this workshop is to get you up and running in QGIS online translation process.
@@ -244,15 +242,14 @@ Introduction to the documentation system and the process of writing or editing d
 
 | # | Name | Email |
 | - | --- | --- |
-| 1 | Maud Theunissen | mtheunissen@brabant.nl |
-| 2 | Linda Talve | linda@gispo.fi |
-| 3 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
-| 4 | Diethard Jansen | diethard.jansen@gmail.com |
-| 5 | Janneke van Dijk | jvandijk@chanzo.nl |
-| 6 | Roel Vanhout | rvanhout@riks.nl |
-| 7 | Zoubida Nemer | znamer516@gmail.com |
-| 8 | Johannes Kröger | johannes.kroeger@wheregroup.com |
-| 9 | Derrick Mirindi | dmi003@un-ihe.org |
+| 1 | Linda Talve | linda@gispo.fi |
+| 2 | Manuel Benitez Moncivaez | manuel.benitez@inegi.org.mx |
+| 3 | Diethard Jansen | diethard.jansen@gmail.com |
+| 4 | Janneke van Dijk | jvandijk@chanzo.nl |
+| 5 | Roel Vanhout | rvanhout@riks.nl |
+| 6 | Zoubida Nemer | znamer516@gmail.com |
+| 7 | Johannes Kröger | johannes.kroeger@wheregroup.com |
+| 8 | Derrick Mirindi | dmi003@un-ihe.org |
 ### Edit the documentation online on GitHub (90 minutes)
 
 Pick an issue and write or edit the documentation online on the GitHub website. 
