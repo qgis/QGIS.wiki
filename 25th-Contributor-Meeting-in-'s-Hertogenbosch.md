@@ -133,7 +133,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 30 | Stefanos Natsis | GR | 18/04 | 09:00 | 22/04 | 14:00 | Airbnb | anything | BSX | no | L | stefanos.natsis@lutraconsulting.co.uk | 
 | 31 | Kurt Menke | DK | 18/04| 15:00 | 20/04| 15:00 | AirBnb| anything | a | no | XL | kurt@septima.dk | 
 | 32 | Diethard Jansen | NL | 18/04 | 09:00 | 23/04 | TBD | Tent | anything | AQX | no | S | diethard.jansen@gmail.com | 
-| 33 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | Airbnb | anything |  | no | M | jean.felder@oslandia.com |
+| 33 | Jean Felder | FR | 19/04 | 16h55 | 23/04 | 7h42 | Airbnb | anything | APZ | no | M | jean.felder@oslandia.com |
 | 34 | Marc Ducobu | BE| 20/04 | 10h00 | 22/04 | 20h00 | Hotel | vegetarian | BRY | no | M | marc.ducobu@posteo.be |
 | 35 | Riikka Nousiainen | FI | 19/04 | 20:00 | 24/04| 08:00 | Hotel | anything | APX | no | S | riikka.nousiainen@vektorila.com |
 | 36 | Ivan Ivanov | BG | 16/04 | 15:00 | 22/04 | 11:00 | AirBnB | anything | CRZ | no | M | ivan@opengis.ch |
