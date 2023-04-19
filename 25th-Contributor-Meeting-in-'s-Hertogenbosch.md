@@ -104,7 +104,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
 | 1 | Raymond Nijssen | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | anything | CSY | no | no | r.nijssen@terglobo.nl |
 | 2 | Aron Gergely    | NL | 20/04 | 09:00 | 23/04 | 17:00 | Raymond's | anything | CSY | no | no | aron.gergely@rasterra.nl |
-| 3 | Rosa Aguilar    | NL | 18/04 | TBD| 23/04 | 17:00 | Raymond's | anything | BRZ | no | no | r.aguilar@utwente.nl |
+| 3 | Rosa Aguilar    | NL | 18/04 | TBD| 22/04 | 17:00 | Raymond's | anything | BRZ | no | no | r.aguilar@utwente.nl |
 | 4 | Jorge Gustavo Rocha | PT | 18/04 | 13:00 | 23/04 | 10:00 | Hotel Guldenberg, Helvoirt | anything | CQY | yes | m | jgr@geomaster.pt |
 | 5 | Björn Hinkeldey | DE | 19/04| 20:00 | 23/04 | 17:00 | camper | vegetarian | BPZ | no | m | pathmapper@posteo.de |
 | 6 | Richard Duivenvoorde | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | BSZ | no | no | richard@duif.net |
