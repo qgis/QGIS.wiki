@@ -126,7 +126,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 23 | Damiano Lombardi | CH | 18/04 | 9:30 | 22/04 | 19:00 | AirBnB | anything | AQY | maybe | M | damiano@opengis.ch |
 | 24 | Matthias Kuhn | CH | 18/04 | 9:30 | 22/04 | 19:00 | AirBnB | anything | CRY | yes | m | matthias@opengis.ch |
 | 25 | Marco Bernasocchi | CH | 18/04 | ~08:00 | 21/04 | 16:00 | AirBnB | anything | CRY | no | m | marco@opengis.ch |
-| 26 | Peter Gipper | DE | 20/04 | TBD | TBD | TBD | TBD | anything |  | maybe | M | peter.gipper@wheregroup.com |
+| ~~26~~ | ~~Peter Gipper~~ | ~~DE~~ | ~~20/04~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~anything~~ |  | ~~maybe~~ | ~~M~~ | ~~peter.gipper@wheregroup.com~~ |
 | 27 | Alessandro Pasotti | IT | 17/04 | 18:00 | 23:04 | 08:00 | Hotel | vegetarian | BSY | yes | M | apasotti@gmail.com |
 | ~~28~~ | ~~Tobias Ostendorf~~ | ~~DE~~ | ~~20/04~~ | ~~09:00~~ | ~~23/04~~ | ~~15:00~~ | ~~airbnb~~ | ~~vegetarian~~ |  | ~~no~~ | ~~M~~ | ~~ostendorf@mailbox.org~~ | 
 | 29 | Martin Dobias | SK | 18/04 | 09:00 | 21/04 | 12:00 | Airbnb | anything | nothing | no | M | martin.dobias@lutraconsulting.co.uk | 
