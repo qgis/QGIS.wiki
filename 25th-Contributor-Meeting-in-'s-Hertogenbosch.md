@@ -109,7 +109,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 5 | Björn Hinkeldey | DE | 20/04| 09:00 | 23/04 | 17:00 | camper | vegetarian | BPZ | no | m | pathmapper@posteo.de |
 | 6 | Richard Duivenvoorde | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | BSZ | no | no | richard@duif.net |
 | 7 | Jeroen Hovens | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | no shellfish | CSZ | no | xl | jeroen@groenebij.nl |
-| 8 | Giovanni Manghi | PT | TBD | TBD | TBD | TBD | TBD | - | |  no | xl | giovanni.manghi@naturalgis.pt |
+| ~~8~~ | ~~Giovanni Manghi~~ | ~~PT~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ |~~ -~~ |~~ ~~ |~~ no~~ | ~~xl~~ |~~ giovanni.manghi@naturalgis.pt~~ |
 | 10 | Tudor Bărăscu | RO | 17/04 | 09:00 | 23/04 | 17:00 | TBC | anything |CSY| yes | l | tudor.barascu@qtibia.ro |
 | 11 | Hans van der Kwast | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | CPZ | no | no | hans@qwast-gis.com |
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything | QY- | no | no | tim@kartoza.com |
@@ -153,7 +153,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 50 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | BPY | no | M | carmen10maica@gmail.com |
 | 51 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | - | no | s | znamer516@gmail.com |
 | 52 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg | - | no | m | t.j.dijkema@gmail.com |
-| 53 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything |  | no | m | michael@schmuki.io |
+| 53 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything | - | no | m | michael@schmuki.io |
 | 54 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything | - | no | m | saber.razmjooei@lutraconsulting.co.uk |
 | 55 | Walter Molina | NL | 18/04 | 08:00 | 21/04 | 21:00 | Home | anything | BQY | no | xxl | lebuu_eu@icloud.com |
 | 56 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
