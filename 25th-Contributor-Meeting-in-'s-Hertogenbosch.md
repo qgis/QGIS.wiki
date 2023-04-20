@@ -152,9 +152,9 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 49 | Jürgen Fischer | DE | 20/04 | 13:00 | 23/04 | 12:30 | Golden Tulip | anything | ARY | yes | XXL | jef%40norbit.de |
 | 50 | Carmen Díez SanMartín | ES | 20/04 | 13:00 | 23/04 | 17:00 | AirBNB | anything | BPY | no | M | carmen10maica@gmail.com |
 | 51 | Zoubida Nemer | DZ | 18/04 | 09:00 | 22/04 | 17:00 | TSH Delft | halal | - | no | s | znamer516@gmail.com |
-| 52 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg |  | no | m | t.j.dijkema@gmail.com |
+| 52 | Tammo Jan Dijkema | NL | 19/04 | 11:00 | 20/04 | 17:00 | tbd | veg | - | no | m | t.j.dijkema@gmail.com |
 | 53 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything |  | no | m | michael@schmuki.io |
-| 54 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything |  | no | m | saber.razmjooei@lutraconsulting.co.uk |
+| 54 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything | - | no | m | saber.razmjooei@lutraconsulting.co.uk |
 | 55 | Walter Molina | NL | 18/04 | 08:00 | 21/04 | 21:00 | Home | anything |  | no | xxl | lebuu_eu@icloud.com |
 | 56 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
 | 57 | Derrick Mirindi | CD | 18/04 | 09:00 | 23/04 | 17:00 | Mina Delft | anything | BRY | no | xl | dmi003@un-ihe.org |
