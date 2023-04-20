@@ -159,7 +159,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 56 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
 | 57 | Derrick Mirindi | CD | 18/04 | 09:00 | 23/04 | 17:00 | Mina Delft | anything | BRY | no | xl | dmi003@un-ihe.org |
 | 58 | Borys Jurgiel | PL | 21/04 | 16:00 | 22/04 | 23:59 | Hotel | anything | CSY | no | m | info@borysjurgiel.pl |
-0| 59 | Linda ANGULO LOPEZ | FR | 18/04 | 16:00 | 21/04 | 23:59 | Chalet | anything | BPY | no | xl | angulo.linda@gmail.com |
+| 59 | Linda ANGULO LOPEZ | FR | 18/04 | 16:00 | 21/04 | 23:59 | Chalet | anything | BPY | no | xl | angulo.linda@gmail.com |
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
