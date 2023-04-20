@@ -156,7 +156,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 53 | Michael Schmuki | CH | 18/04 | 09:00 | 21/04 | 17:00 | tbd | anything | - | no | m | michael@schmuki.io |
 | 54 | Saber Razmjooei | UK | 17/04 | 21:00 | 20/04 | 15:00 | Hotel | anything | - | no | m | saber.razmjooei@lutraconsulting.co.uk |
 | 55 | Walter Molina | NL | 18/04 | 08:00 | 21/04 | 21:00 | Home | anything | BQY | no | xxl | lebuu_eu@icloud.com |
-| 56 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal |  | no | m | mogurlu@gmail.com |
+| 56 | Mustafa Oğurlu | TR | 17/04 | 21:00 | 21/04 | 15:00 | Hotel | halal | - | no | m | mogurlu@gmail.com |
 | 57 | Derrick Mirindi | CD | 18/04 | 09:00 | 23/04 | 17:00 | Mina Delft | anything | BRY | no | xl | dmi003@un-ihe.org |
 | 58 | Borys Jurgiel | PL | 21/04 | 16:00 | 22/04 | 23:59 | Hotel | anything | CSY | no | m | info@borysjurgiel.pl |
 | 59 | Linda ANGULO LOPEZ | FR | 18/04 | 16:00 | 21/04 | 23:59 | Chalet | anything | BPY | no | xl | angulo.linda@gmail.com |
