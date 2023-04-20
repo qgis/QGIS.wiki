@@ -109,7 +109,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 5 | Björn Hinkeldey | DE | 20/04| 09:00 | 23/04 | 17:00 | camper | vegetarian | BPZ | no | m | pathmapper@posteo.de |
 | 6 | Richard Duivenvoorde | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | BSZ | no | no | richard@duif.net |
 | 7 | Jeroen Hovens | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | no shellfish | CSZ | no | xl | jeroen@groenebij.nl |
-| ~~8~~ | ~~Giovanni Manghi~~ | ~~PT~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ |~~ -~~ |~~ ~~ |~~ no~~ | ~~xl~~ |~~ giovanni.manghi@naturalgis.pt~~ |
+| ~~8~~ | ~~Giovanni Manghi~~ | ~~PT~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | ~~TBD~~ | - | |~~no~~ | ~~xl~~ |~~giovanni.manghi@naturalgis.pt~~ |
 | 10 | Tudor Bărăscu | RO | 17/04 | 09:00 | 23/04 | 17:00 | TBC | anything |CSY| yes | l | tudor.barascu@qtibia.ro |
 | 11 | Hans van der Kwast | NL | 18/04 | 09:00 | 23/04 | 17:00 | home | anything | CPZ | no | no | hans@qwast-gis.com |
 | 12 | Tim Sutton | PT | TBD | TBD | TBD | TBD | AIR BNB | anything | QY- | no | no | tim@kartoza.com |
