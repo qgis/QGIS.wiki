@@ -142,7 +142,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 39 | Riku Oja | FI | 18/04 | 08.00 | 21/04 | 17:00 | Hotel | Fish/vegetarian | - | no | L | riku@gispo.fi |
 | 40 | Stefan Uhrig | DE | 19/04 | 20:00 | 23/04 | 15:00 | hotel | anything | BQZ | no | M | stefan.uhrig@sap.com |
 | 41 | Linda Talve | FI | 17/04 | 19:00 | 21/04 | 06:00 | hotel | vegetarian |  | no | xs | linda@gispo.fi |
-| 42 | Nicolae Marinică | RO | TBD | 09:00 | TBD | 16:00 | TBC | anything |  | no | xl | nmarinica@gmail.com |
+| ~~42~~ | ~~Nicolae Marinică~~ | ~~RO~~ | ~~TBD~~ | ~~09:00~~ | ~~TBD~~ | ~~16:00~~ | ~~TBC~~ | ~~anything~~ |  | ~~no~~ | ~~xl~~ | ~~nmarinica@gmail.com~~ |
 | 43 | Suzan Dehati | AFG | 20/04 | 09:00 | 23/04 | 17:00 | home | halal | CPZ | no | s | dehati.suzan@gmail.com |
 | 44 | Bich Tran | VN | 20/04 | 09:00 | 21/04 | 17:00 | home | vegetarian | BSY | no | s | bichtn94@gmail.com |
 | 45 | Carlos Lopez Quintanilla | ES | 20/04 | 12:00 | 23/04 | 17:00 | TBD | anything | CSY | no | xl | carlos.lopez@psig.es |
