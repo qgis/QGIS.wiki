@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Imaging spectroscopy data in QGIS: Challenges and Opportunities | [08H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=05day=26&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Benjamin Jakimow | Germany | EN
+1 | Imaging spectroscopy data in QGIS: Challenges and Opportunities | [08H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=05day=26&hour=08&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Benjamin Jakimow | Germany | EN
 
 
 # Organisers
