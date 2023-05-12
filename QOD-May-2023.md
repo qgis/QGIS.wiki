@@ -30,7 +30,7 @@ No | Name | Role | Contact
 # Presentations
 ##  Imaging spectroscopy data in QGIS: Challenges and Opportunities
 
-**Time:** 26 May 2023 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=05&day=26&hour=08&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 26 May 2023 [08h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=05&day=26&hour=08&min=30&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
