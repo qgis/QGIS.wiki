@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/QuietFungiShareWearily)
 
 **Presenters:** Benjamin Jakimow
 
