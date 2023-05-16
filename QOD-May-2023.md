@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Imaging spectroscopy data in QGIS: Challenges and Opportunities | [08H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=05day=26&hour=08&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Benjamin Jakimow | Germany | EN
+2 | Publishing difficult? Not with the GeoCat Bridge plugin! | [09H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGISOpenDay-session2&iso=20230526T0930&p1=1440 "click this link to find out the time in your local time zone") | Jonna Bosch, Sander Schaminee| The Netherlands | EN
 
 
 # Organisers
@@ -40,6 +41,25 @@ No | Name | Role | Contact
 
 **Description:**
 Text here
+
+
+##  Publishing difficult? Not with the GeoCat Bridge plugin!
+
+**Time:** 26 May 2023 [09h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGISOpenDay-session2&iso=20230526T0930&p1=1440 "click this link to find out the time in your local time zone").
+
+**Duration:** ~30 min
+
+**Venue:**  [YouTube Link](https://youtube.com/live/aQyhIpKu1pg?feature=share),[Jitsi Link](https://meet.jit.si/QuietFungiShareWearily)
+
+**Presenters:** Jonna Bosch, Sander Schaminee
+
+**Description:**
+Publishing your map to web services such as GeoServer or MapServer takes quite a bit of effort. At least, without the plug-in GeoCat Bridge for QGIS.
+
+With Bridge, you no longer have to upload each layer and style separately; instead, you can publish the data, style and metadata all at once. In addition, the StyleViewer translates the style to SLD, MapServer, MapBox or GeoStyler format.
+
+We will show you the difference between publishing with or without Bridge and how to publish multiple styled map layers at once to GeoServer or MapServer, while at the same time the metadata will be published to a GeoNetwork portal.
+[QGIS UC 2023](https://uc2023.qgis.nl/schedule/#session-138), [Presentation](https://zenodo.org/record/7912654)
 
 # Adding more events
 
