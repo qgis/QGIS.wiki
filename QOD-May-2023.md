@@ -49,7 +49,7 @@ Text here
 
 **Duration:** ~30 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/Dt8egbi1ZFY?feature=share),[Jitsi Link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/Dt8egbi1ZFY?feature=share),[Jitsi Link](https://meet.jit.si/VitalSketchesLeaveCrazily)
 
 **Presenters:** Jonna Bosch, Sander Schaminee
 
