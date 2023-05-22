@@ -49,7 +49,7 @@ Text here
 
 **Duration:** ~30 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/aQyhIpKu1pg?feature=share),[Jitsi Link](https://meet.jit.si/QuietFungiShareWearily)
+**Venue:**  [YouTube Link](https://youtube.com/live/Dt8egbi1ZFY?feature=share),[Jitsi Link]()
 
 **Presenters:** Jonna Bosch, Sander Schaminee
 
