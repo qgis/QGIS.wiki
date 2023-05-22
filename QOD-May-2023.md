@@ -78,7 +78,8 @@ Dear QGIS Users
 On Friday, 26th May 2023 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: 
+* Session 1: Imaging spectroscopy data in QGIS: Challenges and Opportunities,[YouTube Link](https://youtube.com/live/aQyhIpKu1pg?feature=share),[Jitsi Link](https://meet.jit.si/QuietFungiShareWearily)
+* Session 2: Publishing difficult? Not with the GeoCat Bridge plugin! [YouTube Link](https://youtube.com/live/Dt8egbi1ZFY?feature=share),[Jitsi Link](https://meet.jit.si/VitalSketchesLeaveCrazily)
 
 **Where to watch**
 
