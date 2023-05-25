@@ -66,6 +66,19 @@ With Bridge, you no longer have to upload each layer and style separately; inste
 We will show you the difference between publishing with or without Bridge and how to publish multiple styled map layers at once to GeoServer or MapServer, while at the same time the metadata will be published to a GeoNetwork portal.
 [QGIS UC 2023](https://uc2023.qgis.nl/schedule/#session-138), [Presentation](https://zenodo.org/record/7912654)
 
+##  QGIS website feedback session 
+
+**Time:** 26 May 2023 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=05day=26&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 mins
+
+**Venue:**  [YouTube Link](https://youtube.com/live/jpNPkILPhwY?feature=share),[Jitsi Link](https://meet.jit.si/IdenticalGiftsTransmitFar)
+
+**Presenters:** Amz and Team
+
+**Description:**
+Join in for a community feedback and discussion session with the team designing the New QGIS site.
+
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
@@ -75,7 +88,6 @@ We would really love to see more events offered from our country user groups an
 # QGIS Open Day Promotion Materials
 
 You can help us by spreading the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
-
 **About QGIS Open Day**
 
 Dear QGIS Users
