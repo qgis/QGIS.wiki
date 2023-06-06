@@ -43,7 +43,6 @@ Older event wiki pages have been removed.
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-
 26 | Switzerland - to be confirmed | 2025? | 
 27 |  Slovakia ? | Sept. 2024 | 
 25 | ~'s-Hertogenbosch~ | ~20-23 April 2023~ | ['s-Hertogenbosch 2023](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch)
