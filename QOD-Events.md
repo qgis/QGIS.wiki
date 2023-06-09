@@ -6,7 +6,7 @@ The next QGIS Open Day Event will be:
 
 Event Page |  Date
 ---------- |  ----
-[May-2023](QOD-May-2023)|26.05.2023
+[June-2023](QOD-June-2023)|30.06.2023
 
 
 These sessions are typically Livestreamed and Recorded for Posterity.
@@ -15,6 +15,7 @@ You can review the agenda for any Historic QOD Events to catch up on any session
 
 Event Page |  Date
 ---------- |  ----
+[May-2023](QOD-May-2023)|26.05.2023
 [March-2023](QOD-March-2023)|31.03.2023
 [February-2023](QOD-February-2023)|24.02.2023
 [January-2023](QOD-January-2023)|27.01.2023
