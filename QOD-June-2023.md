@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Check in - FOSS4G Prizren | [07H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=08&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hans van der Kwast  | Kosovo | English
+1 | Check-ins from FOSS4G Prizren | [07H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=08&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hans van der Kwast  | Kosovo | English
 2 | The use of 3D data in QGIS | [08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Zoltan Siki  | Hungary | English
 3 | Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPOR data and QGIS | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Zoubida  | Algeria | English
 
