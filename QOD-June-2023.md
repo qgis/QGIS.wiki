@@ -37,6 +37,20 @@ No | Name | Role | Contact
 
 **Venue:**  [YouTube Link](),[Jitsi Link]()
 
+**Presenters:** 
+Hans van der Kwast
+
+**Description:**
+Hans van der Kwast and his team are attending the FOSS4G Conference in Prizren and will be giving us a glimpse of the conference, and interviewing community members attending the conference. Short check-in videos will be posted throughout the open day. 
+
+##  The use of 3D data in QGIS
+
+**Time:** 30 June 2023 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=08&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~45 min
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
 **Presenters:** Zoltan Siki
 **Description:**
 Types of 3D data available in QGIS. Next some 3D-like solution in the 2D views (e.g. 2.5D thematic maps, DTM hillshade blended with pseudo color single band). Next, I would speak about 3D views width 3D symbols, DTM/DSM, and point clouds. Finally,some useful plugins to handle 3D data e.g., Qgis2threejs, DEMto3D, etc.
