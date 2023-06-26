@@ -52,7 +52,7 @@ Hans van der Kwast and his team are attending the FOSS4G Conference in Prizren a
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/CivilHeightsFileSignificantly)
+**Venue:**  [YouTube Link](https://youtube.com/live/-kgNFSFY_lk?feature=share),[Jitsi Link](https://meet.jit.si/CivilHeightsFileSignificantly)
 
 **Presenters:** Zoltan Siki
 **Description:**
@@ -64,7 +64,7 @@ Types of 3D data available in QGIS. Next some 3D-like solutions in the 2D views 
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/HelpfulGenresEntitleSubstantially)
+**Venue:**  [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/HelpfulGenresEntitleSubstantially)
 
 **Presenters:** Zoubida
 
@@ -77,7 +77,7 @@ Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPO
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/InadequateReasoningsKnockUnder)
+**Venue:**  [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/InadequateReasoningsKnockUnder)
 
 **Presenters:** Mike Migurski
 
@@ -90,9 +90,9 @@ Using QGIS and Felt for Sharing and Collaboration
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/CompellingBottlesTransmitPolitely)
+**Venue:**  [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/CompellingBottlesTransmitPolitely)
 
-**Presenters:** Amy Ternent
+**Presenters:** Amy Ternent and Team
 
 **Description:** 
 Join us for the QGIS 3.32 release party, where we will check out some of the new features available in the new release. 
