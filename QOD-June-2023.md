@@ -34,11 +34,11 @@ No | Name | Role | Contact
 # Presentations
 ##  Check-ins from FOSS4G Prizren 
 
-**Time:** 30 June 2023 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=08&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 30 June 2023 [07h00 - 17h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=08&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link]()
 
 **Presenters:** 
 Hans van der Kwast
@@ -52,7 +52,7 @@ Hans van der Kwast and his team are attending the FOSS4G Conference in Prizren a
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/CivilHeightsFileSignificantly)
 
 **Presenters:** Zoltan Siki
 **Description:**
