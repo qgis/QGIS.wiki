@@ -82,8 +82,15 @@ Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPO
 **Presenters:** Mike Migurski
 
 **Description:**
-Using QGIS and Felt for Sharing and Collaboration
+Introducing Felt, a new map sharing and collaboration product.
 
+We connect closely with the current ecosystem of open source mapping tools and make it easier to work together with colleagues inside and outside mapping. In this talk, we will show:
+
+How current users of programs like QGIS bring Felt into their workflows:
+* Where Felt lets them expand into new areas like community feedback
+* How we’ve used and expanded core OSS libraries like MapLibre, GDAL, Pelias, and Tippecanoe
+* Why we’re pushing forward emerging formats and standards like PMTiles
+Session attendees will gain an important new tool for their stack, a product made for extending the reach of existing open source mapping tools and improving collaborative map-making beyond analysis.
 ## QGIS 3.32 Release Party
 
 **Time:** 30 June 2023 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
