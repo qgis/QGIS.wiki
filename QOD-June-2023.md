@@ -77,7 +77,7 @@ Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPO
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/InadequateReasoningsKnockUnder)
 
 **Presenters:** Mike Migurski
 
@@ -90,7 +90,7 @@ Using QGIS and Felt for Sharing and Collaboration
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](),[Jitsi Link]()
+**Venue:**  [YouTube Link](),[Jitsi Link](https://meet.jit.si/CompellingBottlesTransmitPolitely)
 
 **Presenters:** Amy Ternent
 
