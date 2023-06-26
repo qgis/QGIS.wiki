@@ -113,7 +113,10 @@ Dear QGIS Users
 On Friday, 30th June 2023 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Title,[YouTube Link](),[Jitsi Link]()
+* Session 1: The use of 3D data in QGIS,[YouTube Link](https://youtube.com/live/-kgNFSFY_lk?feature=share),[Jitsi Link](https://meet.jit.si/CivilHeightsFileSignificantly)
+* Session 2: Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPOR data and QGIS,[YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/HelpfulGenresEntitleSubstantially)
+* Session 3: Using QGIS and Felt for Sharing and Collaboration, [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/InadequateReasoningsKnockUnder)
+* Session 4: QGIS 3.32 Release Party,[YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/CompellingBottlesTransmitPolitely)
 
 **Where to watch**
 
