@@ -19,8 +19,9 @@ No | Title | Time | Speaker | Country | Language
 1 | Check-ins from FOSS4G Prizren | [07H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=08&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hans van der Kwast  | Kosovo | English
 2 | The use of 3D data in QGIS | [08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Zoltan Siki  | Hungary | English
 3 | Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPOR data and QGIS | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Zoubida  | Algeria | English
-4 | QGIS 3.32 Release Party | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy  | Global | English
-5 | Using QGIS and Felt for Sharing and Collaboration | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Mike Migurski  | Global | English
+4 | Using QGIS and Felt for Sharing and Collaboration | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Mike Migurski  | Global | English
+5 | QGIS 3.32 Release Party | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06day=30&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy  | Global | English
+
 
 # Organisers
 
@@ -31,7 +32,7 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
-##  The use of 3D data in QGIS
+##  Check-ins from FOSS4G Prizren 
 
 **Time:** 30 June 2023 [08h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=08&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
@@ -55,9 +56,33 @@ Hans van der Kwast and his team are attending the FOSS4G Conference in Prizren a
 
 **Presenters:** Zoltan Siki
 **Description:**
-Types of 3D data available in QGIS. Next some 3D-like solution in the 2D views (e.g. 2.5D thematic maps, DTM hillshade blended with pseudo color single band). Next, I would speak about 3D views width 3D symbols, DTM/DSM, and point clouds. Finally,some useful plugins to handle 3D data e.g., Qgis2threejs, DEMto3D, etc.
+Types of 3D data available in QGIS. Next some 3D-like solutions in the 2D views (e.g. 2.5D thematic maps, DTM hillshade blended with pseudo color single band). Next, I would speak about 3D views width 3D symbols, DTM/DSM, and point clouds. Finally,some useful plugins to handle 3D data e.g., Qgis2threejs, DEMto3D, etc.
 
+## Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPOR data and QGIS
 
+**Time:** 30 June 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
+**Presenters:** Zoubida
+
+**Description:**
+Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPOR data and QGIS
+
+## Using QGIS and Felt for Sharing and Collaboration
+
+**Time:** 30 June 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=06&day=30&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](),[Jitsi Link]()
+
+**Presenters:** Mike Migurski
+
+**Description:**
+Using QGIS and Felt for Sharing and Collaboration
 
 # Adding more events
 
