@@ -97,7 +97,7 @@ Session attendees will gain an important new tool for their stack, a product mad
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/CompellingBottlesTransmitPolitely)
+**Venue:**  [YouTube Link](https://youtube.com/live/JemL1Ey_apI),[Jitsi Link](https://meet.jit.si/CompellingBottlesTransmitPolitely)
 
 **Presenters:** Amy Ternent and Team
 
