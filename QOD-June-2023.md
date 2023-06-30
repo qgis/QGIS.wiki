@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link]()
+**Venue:**  [YouTube Link](https://youtu.be/fGgGZQi0poM)
 
 **Presenters:** 
 Hans van der Kwast
