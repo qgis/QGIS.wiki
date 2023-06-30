@@ -77,7 +77,7 @@ Monitoring crop water productivity in the Mitidja plain, Algeria using FAIO WaPO
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/InadequateReasoningsKnockUnder)
+**Venue:**  [YouTube Link](https://youtube.com/live/wd6LCNcOMz4),[Jitsi Link](https://meet.jit.si/InadequateReasoningsKnockUnder)
 
 **Presenters:** Mike Migurski
 
