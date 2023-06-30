@@ -64,7 +64,7 @@ Types of 3D data available in QGIS. Next some 3D-like solutions in the 2D views 
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/gsmx-YjmPLQ?feature=share),[Jitsi Link](https://meet.jit.si/HelpfulGenresEntitleSubstantially)
+**Venue:**  [YouTube Link](https://youtu.be/DhrHU9NGFE4),[Jitsi Link](https://meet.jit.si/HelpfulGenresEntitleSubstantially)
 
 **Presenters:** Zoubida
 
