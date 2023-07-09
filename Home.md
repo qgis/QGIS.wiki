@@ -90,6 +90,10 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2023**
+* [July 2023](https://docs.google.com/document/d/1DGWWndY2KJTdQH4xisFz16HhKzYKSorALmrJny6R-Rc/edit?usp=sharing)
+* [June 2023](https://docs.google.com/document/d/1uTMYpJM_R6lFFUUaP-MXmlMp29kMZiyFJxlftuNHz4A/edit?usp=sharing)
+* [May 2023](https://docs.google.com/document/d/1A9R1_EXsUUn3G2o-XAaOZfEbbzT8ZmFc1iO4semnKXg/edit?usp=sharing)
+* [April 2023](https://docs.google.com/document/d/1MoYxxJ-RK8yjgwhE353hfQF0VKap9PYyZVORp2gnFXQ/edit?usp=sharing)
 * [March 2023](https://docs.google.com/document/d/1q7hq6juvsPAxx_eVS0fAk3UiAQvQBQJH1h36V4zXHuI/edit?usp=sharing)
 * [February 2023](https://docs.google.com/document/d/1MFGp9j6io659a36jZ7I8NzzGaKZiqCyArZVOJLZBC88/edit?usp=sharing)
 * [January 2023](https://docs.google.com/document/d/1SRMyVsamGpVRCfmRlVpZrJ7Y3PnThztQzW8sS7JovSE/edit?usp=sharing)
