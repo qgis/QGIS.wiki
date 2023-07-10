@@ -90,13 +90,13 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2023**
-* [July 2023](https://docs.google.com/document/d/1DGWWndY2KJTdQH4xisFz16HhKzYKSorALmrJny6R-Rc/edit?usp=sharing) PDF:[July 2023](https://github.com/qgis/QGIS/files/12002561/July.2023.pdf)
-* [June 2023](https://docs.google.com/document/d/1uTMYpJM_R6lFFUUaP-MXmlMp29kMZiyFJxlftuNHz4A/edit?usp=sharing) PDF:[June 2023](https://github.com/qgis/QGIS/files/12002554/June.2023.pdf)
-* [May 2023](https://docs.google.com/document/d/1A9R1_EXsUUn3G2o-XAaOZfEbbzT8ZmFc1iO4semnKXg/edit?usp=sharing) PDF:[May 2023](https://github.com/qgis/QGIS/files/12002545/May.2023.pdf)
+* [July 2023](https://docs.google.com/document/d/1DGWWndY2KJTdQH4xisFz16HhKzYKSorALmrJny6R-Rc/edit?usp=sharing) PDF: [July 2023](https://github.com/qgis/QGIS/files/12002561/July.2023.pdf)
+* [June 2023](https://docs.google.com/document/d/1uTMYpJM_R6lFFUUaP-MXmlMp29kMZiyFJxlftuNHz4A/edit?usp=sharing) PDF: [June 2023](https://github.com/qgis/QGIS/files/12002554/June.2023.pdf)
+* [May 2023](https://docs.google.com/document/d/1A9R1_EXsUUn3G2o-XAaOZfEbbzT8ZmFc1iO4semnKXg/edit?usp=sharing) PDF: [May 2023](https://github.com/qgis/QGIS/files/12002545/May.2023.pdf)
 * [April 2023](https://docs.google.com/document/d/1MoYxxJ-RK8yjgwhE353hfQF0VKap9PYyZVORp2gnFXQ/edit?usp=sharing) PDF: [April 2023](https://github.com/qgis/QGIS/files/12002536/April.2023.pdf)
-* [March 2023](https://docs.google.com/document/d/1q7hq6juvsPAxx_eVS0fAk3UiAQvQBQJH1h36V4zXHuI/edit?usp=sharing) PDF:[March 2023](https://github.com/qgis/QGIS/files/12002533/March.2023.pdf)
-* [February 2023](https://docs.google.com/document/d/1MFGp9j6io659a36jZ7I8NzzGaKZiqCyArZVOJLZBC88/edit?usp=sharing) PDF:[February 2023](https://github.com/qgis/QGIS/files/12002531/February.2023.pdf) 
-* [January 2023](https://docs.google.com/document/d/1SRMyVsamGpVRCfmRlVpZrJ7Y3PnThztQzW8sS7JovSE/edit?usp=sharing) PDF:[January 2023](https://github.com/qgis/QGIS/files/12002530/January.2023.pdf)
+* [March 2023](https://docs.google.com/document/d/1q7hq6juvsPAxx_eVS0fAk3UiAQvQBQJH1h36V4zXHuI/edit?usp=sharing) PDF: [March 2023](https://github.com/qgis/QGIS/files/12002533/March.2023.pdf)
+* [February 2023](https://docs.google.com/document/d/1MFGp9j6io659a36jZ7I8NzzGaKZiqCyArZVOJLZBC88/edit?usp=sharing) PDF: [February 2023](https://github.com/qgis/QGIS/files/12002531/February.2023.pdf) 
+* [January 2023](https://docs.google.com/document/d/1SRMyVsamGpVRCfmRlVpZrJ7Y3PnThztQzW8sS7JovSE/edit?usp=sharing) PDF: [January 2023](https://github.com/qgis/QGIS/files/12002530/January.2023.pdf)
 
 **2022**
 
