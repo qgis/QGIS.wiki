@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Water quality mapping in qgis | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=07day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Chimango Chisuwo | Malawi | English
+1 | How to work with QGIS and Blender to make amazing 3D maps | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=07day=28&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hemed Lungo | Tanzania | English
+2 | Water quality mapping in qgis | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=07day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Chimango Chisuwo | Malawi | English
 
 # Organisers
 
