@@ -46,7 +46,7 @@ The use QGIS for Data Preparation and Final Map creation and Blender for 3-D vis
 
 **Time:** 28 July 2023 [14h00](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=07&day=28&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~45 min
+**Duration:** ~60 min
 
 **Venue:**  [YouTube Link](https://youtube.com/live/dkMbjYawjjk?feature=share) [Jitsi link](https://meet.jit.si/WorthBenefitsCommandThus)
 
