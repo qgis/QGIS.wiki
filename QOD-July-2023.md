@@ -35,6 +35,7 @@ No | Name | Role | Contact
 **Duration:** ~60 min
 
 **Venue:**  [YouTube Link](https://www.youtube.com/watch?v=3OpgK-4_Zx4) [Jitsi link](https://meet.jit.si/ShockingBallsExtractLast)
+
 **Presenters:** 
 Hemed Lungo
 
