@@ -34,8 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://www.youtube.com/watch?v=3OpgK-4_Zx4)[Jitsi link]([https://meet.jit.si/ShockingBallsExtractLast](https://www.google.com/url?q=https://meet.jit.si/ShockingBallsExtractLast&sa=D&source=calendar&ust=1690724089768814&usg=AOvVaw02z2Q_YtKu9sYXU9uZN4rH))
-
+**Venue:**  [YouTube Link](https://www.youtube.com/watch?v=3OpgK-4_Zx4) [Jitsi link](https://meet.jit.si/ShockingBallsExtractLast)
 **Presenters:** 
 Hemed Lungo
 
@@ -48,7 +47,7 @@ The use QGIS for Data Preparation and Final Map creation and Blender for 3-D vis
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/dkMbjYawjjk?feature=share)[Jitsi link]([https://meet.jit.si/WorthBenefitsCommandThus)
+**Venue:**  [YouTube Link](https://youtube.com/live/dkMbjYawjjk?feature=share) [Jitsi link](https://meet.jit.si/WorthBenefitsCommandThus)
 
 **Presenters:** 
 Chimango Chisuwo
