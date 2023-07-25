@@ -28,13 +28,27 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+##How to work with QGIS and Blender to make amazing 3D maps
+
+**Time:** 28 July 2023 [09h00](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=07&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](https://www.youtube.com/watch?v=3OpgK-4_Zx4)[Jitsi link]([https://meet.jit.si/ShockingBallsExtractLast](https://www.google.com/url?q=https://meet.jit.si/ShockingBallsExtractLast&sa=D&source=calendar&ust=1690724089768814&usg=AOvVaw02z2Q_YtKu9sYXU9uZN4rH))
+
+**Presenters:** 
+Hemed Lungo
+
+**Description:**
+The use QGIS for Data Preparation and Final Map creation and Blender for 3-D visualization.
+
 ##  Water quality mapping in qgis
 
 **Time:** 28 July 2023 [14h00](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=07&day=28&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/dkMbjYawjjk?feature=share)[Jitsi link]([https://meet.jit.si/WorthBenefitsCommandThus)
 
 **Presenters:** 
 Chimango Chisuwo
