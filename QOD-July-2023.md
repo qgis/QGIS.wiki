@@ -72,7 +72,8 @@ Dear QGIS Users
 On Friday, 28th July 2023 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: 
+* Session 1: How to work with QGIS and Blender to make amazing 3D maps, [YouTube Link](https://www.youtube.com/watch?v=3OpgK-4_Zx4) [Jitsi link](https://meet.jit.si/ShockingBallsExtractLast)
+* Session 2: Water quality mapping in qgis, [YouTube Link](https://youtube.com/live/dkMbjYawjjk?feature=share) [Jitsi link](https://meet.jit.si/WorthBenefitsCommandThus)
 
 **Where to watch**
 
