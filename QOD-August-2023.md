@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | #SpatialAnalysisChallenge - Solving complex spatial analysis problems with QGIS | [09H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone") | Ujaval Gandhi | India | English
+1 | Solving complex spatial analysis problems with QGIS | [09H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone") | Ujaval Gandhi | India | English
 
 
 # Organisers
