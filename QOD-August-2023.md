@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/OkVillagesRecordHappily)
+**Venue:**  [YouTube Link](https://youtube.com/live/Nm1TeYG4euk?feature=share), [Jitsi link](https://meet.jit.si/OkVillagesRecordHappily)
 
 **Presenters:** 
 Ujaval Gandhi, Spatial Thoughts
