@@ -50,7 +50,7 @@ Over the past year, I have been creating and sharing fun spatial analysis proble
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/Nm1TeYG4euk?feature=share), [Jitsi link](https://meet.jit.si/OkVillagesRecordHappily)
+**Venue:**  [YouTube Link](https://youtube.com/live/eUyfxd0RuLE?feature=share), [Jitsi link](https://meet.jit.si/DepressingNegotiationsChairUp)
 
 **Presenters:** 
 Ujaval Gandhi, Spatial Thoughts
@@ -73,6 +73,7 @@ On Friday, 25th August 2023 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 * Session 1: SpatialAnalysisChallenge - Solving complex spatial analysis problems with QGIS, [YouTube Link](https://youtube.com/live/Nm1TeYG4euk?feature=share), [Jitsi link](https://meet.jit.si/OkVillagesRecordHappily)
+* Session 2: Soar Plugin for QGIS [YouTube Link](https://youtube.com/live/eUyfxd0RuLE?feature=share), [Jitsi link](https://meet.jit.si/DepressingNegotiationsChairUp)
 
 
 **Where to watch**
