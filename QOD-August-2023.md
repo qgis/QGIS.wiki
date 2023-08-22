@@ -48,12 +48,14 @@ Over the past year, I have been creating and sharing fun spatial analysis proble
 
 **Time:** 25 August 2023 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T1300&p1=1440&ah=1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 min
+**Duration:** ~60 min 
 
 **Venue:**  [YouTube Link](https://youtube.com/live/eUyfxd0RuLE?feature=share), [Jitsi link](https://meet.jit.si/DepressingNegotiationsChairUp)
 
 **Presenters:** 
-Ujaval Gandhi, Spatial Thoughts
+Sérgio Volkmer, Amir Farhand, Harry Stranger, Emma Hain
+
+**Description:** 
 
 
 # Adding more events
@@ -73,7 +75,7 @@ On Friday, 25th August 2023 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 * Session 1: SpatialAnalysisChallenge - Solving complex spatial analysis problems with QGIS, [YouTube Link](https://youtube.com/live/Nm1TeYG4euk?feature=share), [Jitsi link](https://meet.jit.si/OkVillagesRecordHappily)
-* Session 2: Soar Plugin for QGIS [YouTube Link](https://youtube.com/live/eUyfxd0RuLE?feature=share), [Jitsi link](https://meet.jit.si/DepressingNegotiationsChairUp)
+* Session 2: Soar Plugin for QGIS, [YouTube Link](https://youtube.com/live/eUyfxd0RuLE?feature=share), [Jitsi link](https://meet.jit.si/DepressingNegotiationsChairUp)
 
 
 **Where to watch**
