@@ -61,7 +61,7 @@ On Friday, 25th August 2023 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 * Session 1: SpatialAnalysisChallenge - Solving complex spatial analysis problems with QGIS, [YouTube Link](https://youtube.com/live/Nm1TeYG4euk?feature=share), [Jitsi link](https://meet.jit.si/OkVillagesRecordHappily)
-* Session 2: 
+
 
 **Where to watch**
 
