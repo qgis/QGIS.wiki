@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Solving complex spatial analysis problems with QGIS | [09H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone") | Ujaval Gandhi | India | English
-2 | Testing | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone") | Amy | South Africa | English
+2 | Testing | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=08day=25&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Amy | South Africa | English
 
 
 # Organisers
