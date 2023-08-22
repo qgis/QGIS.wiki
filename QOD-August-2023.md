@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Solving complex spatial analysis problems with QGIS | [09H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone") | Ujaval Gandhi | India | English
+2 | Testing | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone") | Amy | South Africa | English
 
 
 # Organisers
@@ -44,6 +45,19 @@ Ujaval Gandhi, Spatial Thoughts
 **Description:**
 Over the past year, I have been creating and sharing fun spatial analysis problems using the hashtag #SpatialAnalysisChallenge on Twitter and LinkedIn. These challenges draw inspiration from real-world issues and serve as a means for the geospatial community to enhance their skills collaboratively. In this presentation, I will showcase some of the previous challenges and dive into the solutions that participants contributed using QGIS. Throughout the presentation, we will explore the diverse functionalities of QGIS - including Expressions, Geometry Generators, Processing Algorithms, PyQGIS, and more - showing how capable and versatile QGIS really is. Furthermore, I am excited to unveil a brand new #SpatialAnalysisChallenge tailored for the QGIS community during the talk!
 
+## #Testing
+
+**Time:** 25 August 2023 [12h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Open+Day+-+Session+1&iso=20230825T0930&p1=1440&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Ujaval Gandhi, Spatial Thoughts
+
+**Description:**
+Over the past year, I have been creating and sharing fun spatial analysis problems using the hashtag #SpatialAnalysisChallenge on Twitter and LinkedIn. These challenges draw inspiration from real-world issues and serve as a means for the geospatial community to enhance their skills collaboratively. In this presentation, I will showcase some of the previous challenges and dive into the solutions that participants contributed using QGIS. Throughout the presentation, we will explore the diverse functionalities of QGIS - including Expressions, Geometry Generators, Processing Algorithms, PyQGIS, and more - showing how capable and versatile QGIS really is. Furthermore, I am excited to unveil a brand new #SpatialAnalysisChallenge tailored for the QGIS community during the talk!
 
 # Adding more events
 
