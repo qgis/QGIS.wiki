@@ -53,7 +53,7 @@ Over the past year, I have been creating and sharing fun spatial analysis proble
 **Venue:**  [YouTube Link](https://youtube.com/live/eUyfxd0RuLE?feature=share), [Jitsi link](https://meet.jit.si/DepressingNegotiationsChairUp)
 
 **Presenters:** 
-Sérgio Volkmer, Amir Farhand, Harry Stranger, Emma Hain
+Sérgio Volkmer, Amir Farhand, Harry Stranger
 
 **Description:** 
 
