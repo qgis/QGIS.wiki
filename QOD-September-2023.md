@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Publish a QGIS project on the web (Lizmap) | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09day=29&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Etienne | France | English
+1 | Publish a QGIS project on the web (Lizmap, with a preview of new features coming) | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09day=29&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Etienne | France | English
 
 
 # Organisers
