@@ -29,6 +29,22 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 4 | Luna | Session planning and speaker coordination | Contact Luna via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Luna Asefaw</ins>
 # Presentations
+
+
+## Publish a QGIS project on the web (Lizmap, with a preview of new features coming)
+
+**Time:** 29 September 2023 [9h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=9&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](https://youtube.com/live/_TMR5Ts4KLk?feature=share), [Jitsi link](https://meet.jit.si/FurtherFociAnalyseSleepily)
+
+**Presenters:** 
+Etienne
+
+**Description:**
+
+
 ## Explore the newly developed Cesium 3D Tiles for QGIS (Cesium Ecosystem Grant)
 
 **Time:** 29 September 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
@@ -46,7 +62,7 @@ Presenters [Nyall Dawson](https://www.linkedin.com/in/nyall-dawson-18b6016a/) an
 
 > Check North Road's [blog](https://north-road.com/2023/06/01/cesium-ecosystem-grant-win-for-qgis-3d-tiles/) for background information.
 
-## Title
+## Enhancing Health services in Underserved Area of Afghanistan Using QGIS/ArcGIS Softwares
 
 **Time:** 29 September 2023 [12h30](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
