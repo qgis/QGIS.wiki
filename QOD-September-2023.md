@@ -31,11 +31,11 @@ No | Name | Role | Contact
 # Presentations
 ## Explore the newly developed Cesium 3D Tiles for QGIS (Cesium Ecosystem Grant)
 
-**Time:** 29 September 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=08&day=25&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 29 September 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/vazJlXTcLsw?feature=share), [Jitsi link](https://meet.jit.si/ElementaryCommentsOccurSometimes)
 
 **Presenters:** 
 Nyall Dawson, Martin Dobias
@@ -48,17 +48,22 @@ Presenters [Nyall Dawson](https://www.linkedin.com/in/nyall-dawson-18b6016a/) an
 
 ## Title
 
-**Time:** 25 August 2023 [09h00](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=08&day=25&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 29 September 2023 [12h30](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 min
+**Duration:** ~30 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/b3LemHM7_H8?feature=share), [Jitsi link](https://meet.jit.si/AwfulApartmentsUtilizeRandomly)
 
 **Presenters:** 
-
+Abdul Malik Yousafzai
 
 **Description:**
-Text
+Identify the white area eligible for establishing new Health Facilities and rationalize the current functional Health Facilities, Which will help future planning using QGIS and ArcGIS tools.
+Note : Currently we are implementing a project on identify the white area means:
+
+* Underserved/white area: Locations that are beyond one-hour walking distance or more than 5 KM from the nearest public health facility and are currently not served by any public health facility.
+
+* Underserved hard to reach area: It refers to the areas/settlements located beyond two hours walking distance or 10 KM from the nearest static public health facility with asphalted roads.
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
