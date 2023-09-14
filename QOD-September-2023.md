@@ -69,7 +69,7 @@ Presenters [Nyall Dawson](https://www.linkedin.com/in/nyall-dawson-18b6016a/) an
 
 **Duration:** ~30 min
 
-**Venue:**  YouTube Link, Jitsi link
+**Venue:**  [YouTube Link](https://youtube.com/live/yZZ2cLMChZE?feature=share), [Jitsi link](https://meet.jit.si/InsufficientEndingsPossessElsewhere) 
 
 **Presenters:** 
 Dror Bogin
