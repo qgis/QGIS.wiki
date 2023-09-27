@@ -16,10 +16,12 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Publish a QGIS project on the web (Lizmap, with a preview of new features coming) | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Etienne Trimaille (3Liz) | France | English
+1 | _Slot available_ | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  |  | 
 2 | Explore the newly developed Cesium 3D Tiles for QGIS - Cesium Ecosystem Grant | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Nyall Dawson & Martin Dobias | Australia/Slovakia | English
 3 | The Proxy Handler plugin | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=11&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
 4 | Enhancing Health services in Underserved Area of Afghanistan Using QGIS/ArcGIS Softwares | [12H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=12&min=30&sec=00&msg=QGISOpenDay-session4 "click this link to find out the time in your local time zone") | Abdul Malik Yousafzai | Afghanistan | English
+
+The presentation "Publish a QGIS project on the web (Lizmap, with a preview of new features coming)" has been postponed. Sorry for the inconvenience.
 
 # Organisers
 
@@ -32,16 +34,15 @@ No | Name | Role | Contact
 # Presentations
 
 
-## Publish a QGIS project on the web (Lizmap, with a preview of new features coming)
+## _Slot available_
 
 **Time:** 29 September 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=9&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/_TMR5Ts4KLk?feature=share), [Jitsi link](https://meet.jit.si/FurtherFociAnalyseSleepily)
+**Venue:**  <!--[YouTube Link](https://youtube.com/live/_TMR5Ts4KLk?feature=share), [Jitsi link](https://meet.jit.si/FurtherFociAnalyseSleepily)-->
 
 **Presenters:** 
-Etienne Trimaille (3Liz)
 
 **Description:**
 
