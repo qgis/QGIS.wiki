@@ -50,7 +50,7 @@ Etienne Trimaille (3Liz)
 
 **Time:** 29 September 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 min
+**Duration:** ~40 min
 
 **Venue:**  [YouTube Link](https://youtube.com/live/vazJlXTcLsw?feature=share), [Jitsi link](https://meet.jit.si/ElementaryCommentsOccurSometimes)
 
