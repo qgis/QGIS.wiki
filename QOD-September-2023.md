@@ -96,6 +96,7 @@ We would really love to see more events offered from our country user groups an
 # QGIS Open Day Promotion Materials
 
 You can help us by spreading the word! We have prepared the following materials so that you may easily copy and paste the relevant contents to publish on your media platform of choice to let others know about these awesome events.
+
 **About QGIS Open Day**
 
 Dear QGIS Users
