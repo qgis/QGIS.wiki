@@ -103,8 +103,8 @@ Dear QGIS Users
 On Friday, 25th August 2023 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Publish a QGIS project on the web (Lizmap, with a preview of new features coming),  [YouTube Link](https://youtube.com/live/_TMR5Ts4KLk?feature=share), [Jitsi link](https://meet.jit.si/FurtherFociAnalyseSleepily)
-* Session 2: Explore the newly developed Cesium 3D Tiles for QGIS (Cesium Ecosystem Grant),  [YouTube Link](https://youtube.com/live/vazJlXTcLsw?feature=share), [Jitsi link](https://meet.jit.si/ElementaryCommentsOccurSometimes)
+* Session 1: Explore the newly developed Cesium 3D Tiles for QGIS (Cesium Ecosystem Grant),  [YouTube Link](https://youtube.com/live/vazJlXTcLsw?feature=share), [Jitsi link](https://meet.jit.si/ElementaryCommentsOccurSometimes)
+* Session 2: The Proxy Handler plugin,[YouTube Link](https://youtube.com/live/yZZ2cLMChZE?feature=share), [Jitsi link](https://meet.jit.si/InsufficientEndingsPossessElsewhere) 
 * Session 3: Enhancing Health services in Underserved Area of Afghanistan Using QGIS/ArcGIS Softwares, [YouTube Link](https://youtube.com/live/b3LemHM7_H8?feature=share), [Jitsi link](https://meet.jit.si/AwfulApartmentsUtilizeRandomly)
 
 **Where to watch**
