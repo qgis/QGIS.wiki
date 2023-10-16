@@ -14,7 +14,6 @@ You can review the agenda for any Historic QOD Events to catch up on any session
 
 Event Page |  Date
 ---------- |  ----
-
 [September-2023](QOD-September-2023)|29.09.2023
 [August-2023](QOD-August-2023)|25.08.2023
 [July-2023](QOD-July-2023)|28.07.2023
