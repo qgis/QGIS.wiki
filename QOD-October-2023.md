@@ -1,4 +1,4 @@
-# QGIS Open Day (27-09-2023)
+# QGIS Open Day (27-10-2023)
 
 Welcome to the October 2023 QOD sessions.
 
@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 ## Title
 
-**Time:** 27 October 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=09&day=29&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+**Time:** 27 October 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=10&day=27&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
