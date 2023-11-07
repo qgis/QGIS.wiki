@@ -18,27 +18,12 @@ These sessions are typically Livestreamed and Recorded for Posterity.
 
 You can review the [**Historic QOD Events**](QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
 
-## QGIS Grant Programme Calls
-
-Call # | Value | Date | Application Form | Call for proposals | Results
-------- | ----- | ---- | --------------- | ------------------ | ------------------
-6 | 25,000 EUR | April 2021 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLScU2vCTBaRXoA3UxnGXaVTz8stGbkNOspITIfMMijZJ3tP0VA) | [Blog post](https://blog.qgis.org/2021/02/21/qgis-grants-6-call-for-grant-proposals-2021/) | [Blog post](https://blog.qgis.org/2021/05/04/qgis-grant-programme-2021-results/)
-5 | 40,000 EUR | April 2020 | [Form closed](https://forms.gle/SpyyEStwqtorzB4D9) | [Blog post](http://blog.qgis.org/2020/04/26/qgis-grants-5-call-for-grant-proposals-2020/) | [Results](http://blog.qgis.org/2020/07/10/qgis-grant-programme-2020-results/)
-4 | 20,000 EUR | May 2019 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSfXlSTr8l-ndUyLLv6BMqJYq7Ev7bJPipQw2o2UUZuqm9S3bg/closedform) | [Blog post](http://blog.qgis.org/2019/05/06/qgis-grants-4-call-for-grant-proposals-2019/) | [Results](http://blog.qgis.org/2019/06/30/qgis-grant-programme-2019-results/)
-3 | 25,000 EUR | April 2018 | [Form closed](https://docs.google.com/forms/d/e/1FAIpQLSf99fT42MVWiNYyZGT2YWWY2DEJ8lk08ACBK1CSd_HxwSQ3Ww/closedform) | [Blog post](http://blog.qgis.org/2018/04/15/qgis-grants-3-call-for-grant-proposals-2018/) | [Results](http://blog.qgis.org/2018/06/22/qgis-grant-programme-2018-results/)
-2 | 20,000 EUR | Feb 2017 | [Form closed](https://goo.gl/forms/Qj1jiC5RdUQez2CO2) | [Blog post](http://blog.qgis.org/2017/02/19/qgis-grants-2-call-for-grant-proposals-2017/) | [Results](http://blog.qgis.org/2017/04/30/qgis-grant-programme-2-results/)
-1 | 20,000 EUR | Aug 2016 | [Form closed](https://goo.gl/forms/ADDuYhlgWS9UlKe82) | [Blog post](http://blog.qgis.org/2016/08/04/qgis-grants-call-for-applications/) | [Results](http://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/)
-
-
 ### QGIS Contributor Meetings (aka Hackfests)
 
 Older event wiki pages have been removed.
 
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) if you wish to host a contributor meeting or user conference.
 * Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) if you wish to apply for travel assistance to a contributor meeting.
-
-
-
 
 
 Hackfest # | Venue | Date | Page
