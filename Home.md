@@ -1,9 +1,5 @@
 Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular contributor meetings and other regular community events. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. 
 
-## Archived wiki
-The old, now read-only, QGIS wiki can be found at 
-https://issues.qgis.org/projects/qgis/wiki/index
-
 # Events
 Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
@@ -75,3 +71,7 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
 
 Minutes of past meetings can be found in the [meetings archive](PSC-Meetings-archive)
+
+# Archived wiki
+The old, now read-only, QGIS wiki can be found at 
+https://issues.qgis.org/projects/qgis/wiki/index
