@@ -14,7 +14,7 @@ These sessions are typically Livestreamed and Recorded for Posterity.
 
 You can review the [**Historic QOD Events**](QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
 
-## QGIS Contributor Meetings (aka Hackfests)
+## QGIS Conference and Contributor Meetings (aka Hackfests)
 
 Older event wiki pages have been removed.
 
