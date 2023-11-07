@@ -1,5 +1,9 @@
 Please **do not** use this wiki for documentation. The primary intent of this wiki is to organise our regular contributor meetings and other regular community events. If in doubt as to whether something is appropriate for the wiki, please contact someone from the QGIS Community group. 
 
+## Archived wiki
+The old, now read-only, QGIS wiki can be found at 
+https://issues.qgis.org/projects/qgis/wiki/index
+
 ## Events
 Regular events throughout the year can be found on the QGIS.org calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com), 
 [subscribe .ics](https://calendar.google.com/calendar/ical/qgis.org_1vgiosr4qevmb05nc0c0us8o1o%40group.calendar.google.com/public/basic.ics))
@@ -13,10 +17,6 @@ On the last Friday of every month we hold an informal virtual meeting to hack ar
 These sessions are typically Livestreamed and Recorded for Posterity.
 
 You can review the [**Historic QOD Events**](QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
-
-## Archived wiki
-The old, now read-only, QGIS wiki can be found at 
-https://issues.qgis.org/projects/qgis/wiki/index
 
 ## QGIS Grant Programme Calls
 
