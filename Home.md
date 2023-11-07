@@ -14,9 +14,8 @@ These sessions are typically Livestreamed and Recorded for Posterity.
 
 You can review the [**Historic QOD Events**](QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
 
-## QGIS Conference and Contributor Meetings (aka Hackfests)
-
-Older event wiki pages have been removed.
+## QGIS Conference and Contributor Meetings
+The QGIS conference gathers professionals, enthusiasts, and users of QGIS. This event serves as a platform for individuals to share their experiences, learn new techniques, discuss developments in the software, and network with other QGIS users and contributors. The conference is held yearly in spring and includes workshops, presentations, and discussions. It's an excellent opportunity for anyone interested in or using QGIS to expand their knowledge and skills.
 
 * Fill out [this form](https://goo.gl/forms/hIqXbq0cLdYfiC832) to host a contributor meeting or user conference.
 * Fill out [this form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for travel assistance to a contributor meeting.
