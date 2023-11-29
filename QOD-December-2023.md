@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | QGIS Plugin AIAMAS - AI-Assisted Map Styler (Work-in-Process) | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Stefan Keller, FH OST | Switzerland | english 
+1 | QGIS Plugin AIAMAS | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Stefan Keller, FH OST | Switzerland | english 
 2 | Title | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Speaker| country | language 
 
 # Organisers
@@ -30,16 +30,29 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## QGIS Plugin AIAMAS - AI-Assisted Map Styler (work-in-process)
 
 **Time:** 08 December 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~45 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** Stefan Keller
+
+**Description:**
+This presentation is about a work-in-process of a QGIS plugin which uses AI to suggest map symbols (icons), including their color, for newly loaded datasets based on the dataset names. This talk aims to collect examples of layer names and feedback from the community in the early implementation phase. This plugin uses dataset names semantic search and to find matching icons. Layers are optionally reordered based on their geometric type (raster, polygon, linestring, point). Suggested colors can be adapted to a color palette for web-optimization or color-blindness. Behind the scenes, machine learning algorithms such as pre-trained large language models and clustering (sentence transformers open source from Hugging Face) are used to match layer names to colors and map icons. This is like asking ChatGPT "What is the typical color of playgrounds? Please output as RGB code in one sentence. This allows the user to quickly create visually appealing maps for web and print without tedious manual work.
+
+## Title
+
+**Time:** 08 December 2023 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
 **Venue:**  [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-speaker name
+Firstname Lastname 
 
 **Description:**
 text
