@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Plugin AIAMAS | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Stefan Keller, FH OST | Switzerland | english 
-2 | Title | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Speaker| country | language 
+2 | Festive freestyle session | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Amy and QGIS Community| Global | English 
 
 # Organisers
 
