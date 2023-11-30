@@ -44,19 +44,19 @@ No | Name | Role | Contact
 This talk is about a work-in-progress QGIS plugin that uses AI to suggest map symbols (icons), including their color, for newly loaded datasets. The goal of the talk is to gather examples of layer names and feedback from the community in the early stages of implementation. 
 The plugin uses semantic search to match layer names with colors and map symbols/icons. Suggested colors can be adapted to a color palette for web optimization or color-blindness. Behind the scenes, machine learning algorithms are used such as pre-trained large language models and clustering (open source sentence transformers from Hugging Face). This is like asking ChatGPT "What is the color of playgrounds on a map? Please output as RGB code in a sentence". This allows the user to quickly create visually appealing maps without tedious manual work.
 
-## Title
+## Festive freestyle session
 
-**Time:** 08 December 2023 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+**Time:** 08 December 2023 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=14&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
 **Venue:**  [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-Firstname Lastname 
+Amy and the QGIS Community
 
 **Description:**
-text
+This is an open year-end freestyle mapping session. We will have several mappers working on different projects to show off cool QGIS tips and tricks from making point markers that look like festive ornaments to plotting and animating the course of Santa we will see it all. please join in on the day and show off your creativity. 
 
 # Adding more events
 
@@ -72,7 +72,7 @@ You can help us by spreading the word! We have prepared the following materials 
 
 Dear QGIS Users
 
-On Friday, 08 December 2023 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 08 December 2023 we will be holding our year-eand festive QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
 * Session 1: Title,  [YouTube Link](), [Jitsi link]()
@@ -97,4 +97,4 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 Please contact the Lead QOD Event Organiser, <ins>Amy</ins> by email <amy@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
 
 
-[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-September-2023)
+[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-December-2023)
