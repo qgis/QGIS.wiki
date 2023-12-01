@@ -50,13 +50,13 @@ The plugin uses semantic search to match layer names with colors and map symbols
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/AwfulBrandsFrameBeautifully)
 
 **Presenters:** 
 Amy and the QGIS Community
 
 **Description:**
-This is an open year-end freestyle mapping session. We will have several mappers working on different projects to show off cool QGIS tips and tricks from making point markers that look like festive ornaments to plotting and animating the course of Santa we will see it all. please join in on the day and show off your creativity. 
+This is an open year-end freestyle mapping session. We will have several mappers working on different projects to show off cool QGIS tips and tricks from making a set of festive point markers that look like ornaments to plotting and animating the route of Santa across the globe we will see it all. Please join in on the day and show off your creativity. 
 
 # Adding more events
 
