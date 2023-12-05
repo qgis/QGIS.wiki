@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** ~40 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
 
 **Presenters:** Hemed Lungo
 
@@ -51,7 +51,8 @@ This exciting talk would involve executing different geospatial skills to achiev
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ShockedSeasSeparateForward
+)
 
 **Presenters:** Stefan Keller
 
@@ -65,7 +66,7 @@ The plugin uses semantic search to match layer names with colors and map symbols
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/AwfulBrandsFrameBeautifully)
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ColourfulInabilitiesSettleBackwards)
 
 **Presenters:** 
 Amy and the QGIS Community
@@ -79,7 +80,7 @@ This is an open year-end freestyle mapping session. We will have several mappers
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/IncredibleCasinosFarmAfterwards)
 
 **Presenters:** 
 Heidrun
