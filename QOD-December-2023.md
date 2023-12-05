@@ -66,7 +66,7 @@ The plugin uses semantic search to match layer names with colors and map symbols
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ColourfulInabilitiesSettleBackwards)
+**Venue:**  [YouTube Link](https://youtube.com/live/E0mniKo7TOQ?feature=share), [Jitsi link](https://meet.jit.si/ColourfulInabilitiesSettleBackwards)
 
 **Presenters:** 
 Amy and the QGIS Community
@@ -80,7 +80,7 @@ This is an open year-end freestyle mapping session. We will have several mappers
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/IncredibleCasinosFarmAfterwards)
+**Venue:**  [YouTube Link](https://youtube.com/live/QXllaudzu_U?feature=share), [Jitsi link](https://meet.jit.si/IncredibleCasinosFarmAfterwards)
 
 **Presenters:** 
 Heidrun
