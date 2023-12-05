@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** ~40 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
+**Venue:**  [YouTube Link](https://youtube.com/live/R1g2pKIAXTs?feature=share), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
 
 **Presenters:** Hemed Lungo
 
@@ -51,7 +51,7 @@ This exciting talk would involve executing different geospatial skills to achiev
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ShockedSeasSeparateForward
+**Venue:**  [YouTube Link](https://youtube.com/live/GsnwlWwBBKY?feature=share), [Jitsi link](https://meet.jit.si/ShockedSeasSeparateForward
 )
 
 **Presenters:** Stefan Keller
