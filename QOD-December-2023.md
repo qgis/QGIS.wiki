@@ -45,7 +45,7 @@ No | Name | Role | Contact
 **Description:**
 This exciting talk would involve executing different geospatial skills to achieve the goal which is making a Beautiful 3-D Georeferenced Map. This involves data gathering (finding ready-made map), Using georeferenced skills which results in bringing the analog map to real-world coordinates, Preparing data required in blender(Black and Color map), and Applying 3-D visualization skills in blender.In this way, it gives new life to old cartographic maps. This talk is also inspired by 3-D topo sheet map creators on different platforms who use different ways to achieve the same goal which is making 3-D Georeferenced Map.
 
-## QGIS Plugin AIAMAS - AI-Assisted Map Styler (work-in-process)
+## QGIS Plugin AIAMAS - AI-Assisted Map Styler (work-in-progress)
 
 **Time:** 08 December 2023 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
