@@ -19,7 +19,7 @@ No | Title | Time | Speaker | Country | Language
 1 | How to Make Beautiful 3-D Georefernced Map using QGIS and Blender | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=19&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Hemed Lungo | Tanzania | English 
 2 | QGIS Plugin AIAMAS | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=10&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Stefan Keller, FH OST | Switzerland | english 
 3 | Festive freestyle session | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Amy and QGIS Community| Global | English 
-4 | Expressions and atlas symbology | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=15&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Heidrun | Global | English 
+4 | An Insight into flexible Design of Symbology and Atlas | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=15&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Heidrun | Global | English 
 
 # Organisers
 
@@ -31,6 +31,19 @@ No | Name | Role | Contact
 4 | Luna | Session planning and speaker coordination | Contact Luna via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Luna Asefaw</ins>
 
 # Presentations
+
+## How to Make Beautiful 3-D Georefernced Map using QGIS and Blender
+
+**Time:** 08 December 2023 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=09&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~40 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** Hemed Lungo
+
+**Description:**
+This exciting talk would involve executing different geospatial skills to achieve the goal which is making a Beautiful 3-D Georeferenced Map. This involves data gathering (finding ready-made map), Using georeferenced skills which results in bringing the analog map to real-world coordinates, Preparing data required in blender(Black and Color map), and Applying 3-D visualization skills in blender.In this way, it gives new life to old cartographic maps. This talk is also inspired by 3-D topo sheet map creators on different platforms who use different ways to achieve the same goal which is making 3-D Georeferenced Map.
 
 ## QGIS Plugin AIAMAS - AI-Assisted Map Styler (work-in-process)
 
@@ -59,6 +72,20 @@ Amy and the QGIS Community
 
 **Description:**
 This is an open year-end freestyle mapping session. We will have several mappers working on different projects to show off cool QGIS tips and tricks from making a set of festive point markers that look like ornaments to plotting and animating the route of Santa across the globe we will see it all. Please join in on the day and show off your creativity. 
+
+## An Insight into flexible Design of Symbology and Atlas
+
+**Time:** 08 December 2023 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=15&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Heidrun
+
+**Description:**
+An insight into the possibilities of expressions in vector layers and atlas to have more flexibility. Update your information your atlas and change from landscape to portrait within one layout.
 
 # Adding more events
 
