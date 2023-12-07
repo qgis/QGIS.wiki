@@ -106,6 +106,8 @@ On Friday, 08 December 2023 we will be holding our year-eand festive QGIS Open D
 
 **Programme**
 * Session 1: Title,  [YouTube Link](), [Jitsi link]()
+* Session 1: Title,  [YouTube Link](), [Jitsi link]()
+* Session 1: Title,  [YouTube Link](), [Jitsi link]()
 
 **Where to watch**
 
