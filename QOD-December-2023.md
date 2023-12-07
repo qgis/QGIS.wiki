@@ -105,9 +105,10 @@ Dear QGIS Users
 On Friday, 08 December 2023 we will be holding our year-eand festive QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Title,  [YouTube Link](), [Jitsi link]()
-* Session 1: Title,  [YouTube Link](), [Jitsi link]()
-* Session 1: Title,  [YouTube Link](), [Jitsi link]()
+* Session 1: Title,  [YouTube Link](https://youtube.com/live/R1g2pKIAXTs?feature=share), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
+* Session 2: Title,  [YouTube Link](https://youtube.com/live/GsnwlWwBBKY?feature=share), [Jitsi link](https://meet.jit.si/ShockedSeasSeparateForward)
+* Session 3: Title,  [YouTube Link](https://youtube.com/live/E0mniKo7TOQ?feature=share), [Jitsi link](https://meet.jit.si/ColourfulInabilitiesSettleBackwards)
+* Session 4: Title,  [YouTube Link](https://youtube.com/live/QXllaudzu_U?feature=share), [Jitsi link](https://meet.jit.si/IncredibleCasinosFarmAfterwards)
 
 **Where to watch**
 
