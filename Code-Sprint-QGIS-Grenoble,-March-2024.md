@@ -1,0 +1,1 @@
+26th March 2024 before [les rencontres utilisateurs](https://conf.qgis.osgeo.fr/)
