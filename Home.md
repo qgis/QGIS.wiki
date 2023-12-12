@@ -59,6 +59,7 @@ Hackfest # | Venue | Date | Page
 ## Auxillary QGIS Hackfests
 Auxillary Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
+3 | Grenoble | 26 March 2024 | [Grenoble 2024](https://github.com/qgis/QGIS/wiki/Code-Sprint-QGIS-Grenoble,-March-2024)
 2 | Noosa (AU) | ~11 May 2017 | [Noosa 2017](https://nyalldawson.net/2017/05/the-inaugural-qgis-australia-hackfest-noosa-2017/)
 1 | Lyon | 12-13 December 2016 | [Lyon 2016](Code-Sprint-QGIS-3-Lyon,-end-2016)
 
