@@ -50,18 +50,15 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 
 ## Register
 
-Add your name by editing this page.
-If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
-Going to the User Conference too? Please subscribe at the [UC website](https://uc2023.qgis.nl).
 
-
-| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Menu | Wants bike | Shirt size | Email |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---| ---|
-| 1 | Raymond Nijssen | NL | 18/04 | 08:00 | 23/04 | 17:00 | home | anything | CSY | no | no | r.nijssen@terglobo.nl |
+| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Email |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| 1   |     |     |     |     |     |     |     |     |
 
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
+
 
 
 ## Ski in Grenoble
