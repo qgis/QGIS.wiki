@@ -1,6 +1,7 @@
 # QGIS local code sprint in Grenoble 26 march 2024 
 
-This opportunistic event will happen the day before QGIS FR user days 
+This opportunistic event will happen the day before QGIS FR user days. Why not join all the contributors that planned to come to the user conference :) 
+It will probably mainly be a French speaking event, but still open to anyone interested 
 
 See https://conf.qgis.osgeo.fr if your are interested in going to the conference or helping with the workshop day. 
 
@@ -18,17 +19,16 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-* Loïc Bartoletti
+* Loïc Bartoletti loic.bartoletti@qgis.org
+* Régis Haubourg regis@qgis.org
 
 
 ## Support
 
-* OSGEO.fr
-* IUGA
+* OSGEO.fr French local chapter hosting the QGIS-FR user group
+* IUGA - Institut d'urbanisme et de géographie alpine https://iuga.univ-grenoble-alpes.fr/
 
 ## Sponsors
-
-see 
 
 If you would like to become a sponsor to support the hackfest, please send us a message.
 
@@ -36,10 +36,15 @@ If you would like to become a sponsor to support the hackfest, please send us a 
 
 Attendants need to organize their own accommodation. 
 
+- a nice place right in city center with a view over the city : https://www.thebabelcommunity.com/grenoble/?doing_wp_cron=1705521952.6222550868988037109375 
+
+
+
 ## Transportation - How to arrive
 
+_**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT DE CLAIX".  Stop at "La Bruyère-parc Jean Verlhac"
 
-_**By Train**_: 's-Hertogenbosch can be easily reached by train. Check itineraries and options offered by [NS](https://www.ns.nl/en), [NS international](https://www.nsinternational.nl/en), [DB](https://ps.bahn.de/preissuche/preissuche/psc_angebotssuche.post?lang=en&country=GBR#stay), [SBB](https://www.sbb.ch/en/home.html), etc.
+  
 
 ## Participation
 
