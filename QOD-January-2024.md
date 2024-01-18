@@ -60,10 +60,7 @@ On Friday, 26 January 2024 we will be holding our year-eand festive QGIS Open Da
 
 **Programme**
 
-* Session 1: Title,  [YouTube Link](https://youtube.com/live/R1g2pKIAXTs?feature=share), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
-* Session 2: Title,  [YouTube Link](https://youtube.com/live/GsnwlWwBBKY?feature=share), [Jitsi link](https://meet.jit.si/ShockedSeasSeparateForward)
-* Session 3: Title,  [YouTube Link](https://youtube.com/live/E0mniKo7TOQ?feature=share), [Jitsi link](https://meet.jit.si/ColourfulInabilitiesSettleBackwards)
-* Session 4: Title,  [YouTube Link](https://youtube.com/live/QXllaudzu_U?feature=share), [Jitsi link](https://meet.jit.si/IncredibleCasinosFarmAfterwards)
+* Session 1: Title,  [YouTube Link](), [Jitsi link]()
 
 **Where to watch**
 
