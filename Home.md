@@ -25,7 +25,7 @@ Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 29 | Switzerland | June 2026 | 
 28 | Sweden | May - June 2025 | 
-27 | Slovakia  | First half of Sept. 2024 | 
+27 | Slovakia  | 11-13 September 2024 | [Bratislava 2024](https://github.com/qgis/QGIS/wiki/27th‐Contributor‐Meeting‐in‐Bratislava)
 26 | Vienna | 6-11 November 2023 | [Joint sprint with OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2023#Participants)
 25 | 's-Hertogenbosch | 20-23 April 2023 | ['s-Hertogenbosch 2023](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch)
 24 | Firenze | 18. August- 22. August 2022 |[Firenze 2022](https://github.com/qgis/QGIS/wiki/24th-Contributors-Meeting-in-Firenze) 
