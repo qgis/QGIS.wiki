@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | title | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=09&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Speaker | Country | Language
+1 | Publish a QGIS project on the web : News about Lizmap | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=01&day=26&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Etienne Trimaille (3Liz) | France | English
 
 # Organisers
 
@@ -31,16 +31,19 @@ No | Name | Role | Contact
 
 ## Title
 
-**Time:** 24 January 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=12&day=08&hour=09&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+**Time:** 26 January 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=01&day=26&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
 **Venue:**  [YouTube Link](https://youtube.com/live/R1g2pKIAXTs?feature=share), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
 
-**Presenters:** name
+**Presenters:** Etienne Trimaille (3Liz)
 
 **Description:**
-Text
+
+Lizmap Web Client **3.7** and Lizmap QGIS plugin **4.0** have been released, we will make a tour of new features.
+
+It will be at the same time a demonstration about to publish a QGIS project on the web, for beginners.
 
 # Adding more events
 
