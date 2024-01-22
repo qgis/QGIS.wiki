@@ -54,6 +54,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | 1   | Loïc Bartoletti    | France     | 25/03    | 08:00    | 28/03    | ?    | ?    | loic dot bartoletti dot oslandia dot com    |
+| 2   | Jacky Volpes    | France     | 25/03    | 08:00    | 28/03    | ?    | ?    | jacky dot volpes dot oslandia dot com    |
 
 ## Individual Preparation 
 
