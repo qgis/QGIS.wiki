@@ -61,6 +61,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 6   | Jean Felder  | France     | 25/03    | ?    | 28/03    | ?    | ?    | jean dot felder at oslandia dot com   |
 | 7   | Arnaud Morvan | France     | 26/03    | 09:00   | ?  | ?  | ?    | arnaud.morvan@camptocamp.com  |
 | 8   | Moritz Kirmse | France     | 26/03    | 09:00   | ?  | ?  | Chambery  | moritz.kirmse@camptocamp.com  |
+| 09  | Julien Moura | France     | 26/03    | ? | 28/03  | ?  | ? | julien point m chez oslandia point com  |
 
 ## Individual Preparation 
 
