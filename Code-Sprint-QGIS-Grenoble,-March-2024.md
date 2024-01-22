@@ -58,6 +58,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 3   | Denis Rouzaud    | Switzerland     | 26/03    | 08:00    | 28/03    | ?    | ?    | denis@opengis.ch    |
 | 4   | Matthias Kuhn    | Switzerland     | 26/03    | 08:00    | 28/03    | ?    | ?    | matthias@opengis.ch   |
 | 5   | Julien Cabieces  | France     | 25/03    | ?    | 28/03    | ?    | ?    | julien dot cabieces at oslandia dot com   |
+| 6   | Jean Felder  | France     | 25/03    | ?    | 28/03    | ?    | ?    | jean dot felder at oslandia dot com   |
 
 ## Individual Preparation 
 
