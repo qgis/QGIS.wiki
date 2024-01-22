@@ -19,7 +19,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-* Loïc Bartoletti loic.bartoletti@qgis.org
+* Loïc Bartoletti loic.bartoletti@oslandia.com
 * Régis Haubourg regis@qgis.org
 
 
