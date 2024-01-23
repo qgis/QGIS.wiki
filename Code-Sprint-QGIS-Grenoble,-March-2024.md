@@ -63,6 +63,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 8   | Moritz Kirmse | France     | 26/03    | 09:00   | ?  | ?  | Chambery  | moritz.kirmse@camptocamp.com  |
 | 09  | Julien Moura | France     | 26/03    | ? | 28/03  | ?  | ? | julien point m chez oslandia point com  |
 | 10  | Benoit De Mezzo  | France     | 25/03    | ?    | 28/03    | ?    | ?    | benoit dot de dot mezzo at oslandia dot com   |
+| 11  | Germán Carrillo  | Colombie     | 25/03    | ?    | 28/03    | ?    | ?    | gcarrillo at linuxmail dot org   |
 
 ## Individual Preparation 
 
