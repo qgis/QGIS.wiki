@@ -41,9 +41,9 @@ No | Name | Role | Contact
 
 **Description:**
 
-Lizmap Web Client **3.7** and Lizmap QGIS plugin **4.0** have been released, we will make a tour of new features.
+Lizmap Web Client **3.7** and Lizmap QGIS plugin **4.0** have been released recently, we will make a tour of new features in both versions.
 
-It will be at the same time a demonstration about to publish a QGIS project on the web, for beginners.
+Even if you don't know what is [Lizmap](https://docs.lizmap.com/current/en/introduction.html), or you are wondering how to publish your QGIS project on the web, we will start from scratch.
 
 # Adding more events
 
