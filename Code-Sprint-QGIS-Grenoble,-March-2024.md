@@ -67,8 +67,15 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 
 ## Individual Preparation 
 
-* Bring your own laptop (and power supply and adapter!). Dutch sockets (230V/50Hz) look like this:
+* Bring your own laptop (and power supply and adapter!). French sockets (Type E) (230V/50Hz) look like this:
 
+<img src="https://www.netio-products.com/files/styles/glossary_552x414/public/Glossary_type-E-French-electrical-socket-plug-type.png" width="250" height="250">
+
+The Type E plug has two round pins (diameter 4.8mm, centers spaced 19mm apart) and a hole for the earth pin. The Type E plug is round, and the Type E socket has a round recess.
+
+Note: The CEE 7/7 plug can be used with both Type E and Type F sockets. It has a hole (for the earth pin of Type E sockets) as well as earth clips on the sides (to work with Type F sockets).
+ 
+The Type E plug is used for currents up to 16 A.
 
 ## Workshops
 
