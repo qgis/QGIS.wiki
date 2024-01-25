@@ -29,7 +29,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## Publish a QGIS project on the web : News about Lizmap Web Client and the plugin
 
 **Time:** 26 January 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=01&day=26&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
