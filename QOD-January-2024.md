@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/R1g2pKIAXTs?feature=share), [Jitsi link](https://meet.jit.si/InnerFencesSupposeCrazily)
+**Venue:**  [YouTube Link](https://youtube.com/live/RYLLexGMVcQ?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
 
 **Presenters:** Etienne Trimaille (3Liz)
 
