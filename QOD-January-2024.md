@@ -63,7 +63,7 @@ On Friday, 26 January 2024 we will be holding our year-eand festive QGIS Open Da
 
 **Programme**
 
-* Session 1: Title,  [YouTube Link](), [Jitsi link]()
+* Session 1: Publish a QGIS project on the web : News about Lizmap Web Client and the plugin,[YouTube Link](https://youtube.com/live/RYLLexGMVcQ?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
 
 **Where to watch**
 
