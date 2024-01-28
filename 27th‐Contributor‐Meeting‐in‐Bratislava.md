@@ -1,9 +1,11 @@
 
 # (9-)11-13 September 2024
 
-The 2024 Contributor meeting will take place in Bratislava, Slovakia. We will be hosted by Faculty of Civil Engineering STU - see [Location on OSM](https://www.openstreetmap.org/?mlat=48.152044&mlon=17.115374#map=16/48.152044/17.115374)
+The 2024 Contributor meeting will take place in Bratislava, Slovakia. We will be hosted by Faculty of Civil Engineering STU - see [location on OSM](https://www.openstreetmap.org/?mlat=48.152044&mlon=17.115374#map=16/48.152044/17.115374).
 
-Prior to the meeting, there is going to be QGIS User Conference, on 9-10 September. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://uc2024.qgis.sk/
+The main days of the contributor meeting will be 11-13 September - three full days.
+
+Prior to the meeting, there is going to be QGIS User Conference, on 9-10 September. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://uc2024.qgis.sk/. During the conference, there will be room available for contributor meeting participants.
 
 ## What is a Contributor Meeting?
 
