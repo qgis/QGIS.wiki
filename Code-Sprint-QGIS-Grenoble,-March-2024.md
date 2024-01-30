@@ -65,6 +65,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 10  | Benoit De Mezzo  | France     | 25/03    | ?    | 28/03    | ?    | ?    | benoit dot de dot mezzo at oslandia dot com   |
 | 11  | Germán Carrillo  | Colombie     | 25/03    | ?    | 28/03    | ?    | ?    | gcarrillo at linuxmail dot org   |
 | 12   | Alexian Masson | France     | 26/03    | 09:00   | ?  | ?  | ?    | alexian.masson@camptocamp.com  |
+| 13   | Régis Haubourg | France     | 25/03    | 09:00   | ?  | ?  | ?    | regis@qgis.org |
 
 ## Individual Preparation 
 
