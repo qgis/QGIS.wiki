@@ -37,6 +37,8 @@ If you would like to become a sponsor to support the hackfest, please send us a 
 Attendants need to organize their own accommodation. 
 
 - a nice place right in city center with a view over the city : https://www.thebabelcommunity.com/grenoble/?doing_wp_cron=1705521952.6222550868988037109375 
+They advertise only monthly reservations, but it is worth calling them for 2-3 nights
+
 
 
 
