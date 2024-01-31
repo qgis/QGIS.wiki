@@ -50,7 +50,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Martin Dobias | SK | 09/09 | 08:00 | 13/09 | 18:00 | home | anything | M | martin.dobias@lutraconsulting.co.uk |
-
+| 2 | Giovanni Manghi | PT | 09/09 | 08:00 | 13/09 | 18:00 | TBD | anything | L | giovanni.manghi@naturalgis.pt |
 
 ## Individual Preparation 
 
