@@ -7,10 +7,10 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2023**
 
-* [December 2023](https://docs.google.com/document/d/1eRPFRLGFcOtJzpxJz8Jk2UTPXJIrCRz2GCiJ0LfiBYY/edit?usp=sharing)
-* [November 2023](https://docs.google.com/document/d/1Atg93ErNX1oBbre9EyfW2MOFQe4WSNTzkd0HZyQyXVA/edit?usp=sharing)
-* [October 2023](https://docs.google.com/document/d/1poQf7qvv-PW2uEWyGRCLh_u93MhZBfM6mjosbYwPe3c/edit?usp=sharing)
-* [September 2023](https://docs.google.com/document/d/1w4L9yeOWQWY1n9DNrPrC0ViJMKMD4CSCcuMBSfNimLY/edit?usp=sharing)
+* [December 2023](https://docs.google.com/document/d/1eRPFRLGFcOtJzpxJz8Jk2UTPXJIrCRz2GCiJ0LfiBYY/edit?usp=sharing) PDF:[December 2023.pdf](https://github.com/qgis/QGIS/files/14194311/December.2023.pdf)
+* [November 2023](https://docs.google.com/document/d/1Atg93ErNX1oBbre9EyfW2MOFQe4WSNTzkd0HZyQyXVA/edit?usp=sharing) PDF:[November 2023.pdf](https://github.com/qgis/QGIS/files/14194307/November.2023.pdf)
+* [October 2023](https://docs.google.com/document/d/1poQf7qvv-PW2uEWyGRCLh_u93MhZBfM6mjosbYwPe3c/edit?usp=sharing) PDF: [October 2023.pdf](https://github.com/qgis/QGIS/files/14194301/October.2023.pdf)
+* [September 2023](https://docs.google.com/document/d/1w4L9yeOWQWY1n9DNrPrC0ViJMKMD4CSCcuMBSfNimLY/edit?usp=sharing) PDF: [September 2023.pdf](https://github.com/qgis/QGIS/files/14194297/September.2023.pdf)
 * August 2023 -- summer break
 * [July 2023](https://docs.google.com/document/d/1DGWWndY2KJTdQH4xisFz16HhKzYKSorALmrJny6R-Rc/edit?usp=sharing) PDF: [July 2023](https://github.com/qgis/QGIS/files/12002561/July.2023.pdf)
 * [June 2023](https://docs.google.com/document/d/1uTMYpJM_R6lFFUUaP-MXmlMp29kMZiyFJxlftuNHz4A/edit?usp=sharing) PDF: [June 2023](https://github.com/qgis/QGIS/files/12002554/June.2023.pdf)
