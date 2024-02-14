@@ -68,7 +68,8 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 11  | Germán Carrillo  | Colombie     | 25/03    | ?    | 28/03    | ?    | ?    | gcarrillo at linuxmail dot org   |
 | 12   | Alexian Masson | France     | 26/03    | 09:00   | ?  | ?  | ?    | alexian.masson@camptocamp.com  |
 | 13   | Régis Haubourg | France     | 25/03    | 09:00   | ?  | ?  | ?    | regis@qgis.org |
-| 13   | Valentin Buira | France     | 26/03    | 09:00   | ?  | ?  | ?    | valentin.buira at gmail dot com|
+| 14   | Valentin Buira | France     | 26/03    | 09:00   | ?  | ?  | ?    | valentin.buira at gmail dot com|
+| 15   | Etienne Trimaille | France     | 26/03    | 09:00   | ?  | ?  | ?    | etrimaille chez 3liz point com|
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). French sockets (Type E) (230V/50Hz) look like this:
