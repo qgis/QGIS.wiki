@@ -70,7 +70,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 13   | Régis Haubourg | France     | 25/03    | 09:00   | ?  | ?  | ?    | regis@qgis.org |
 | 14   | Valentin Buira | France     | 26/03    | 09:00   | ?  | ?  | ?    | valentin.buira at gmail dot com|
 | 15   | Etienne Trimaille | France     | 26/03    | 09:00   | ?  | ?  | ?    | etrimaille chez 3liz point com|
-| 15   | Paul Blottiere | Bretagne     | 26/03    | 09:00   | ?  | ?  | ?    | blottiere.paul@gmail.com |
+| 16   | Paul Blottiere | Bretagne     | 26/03    | 09:00   | ?  | ?  | ?    | blottiere.paul@gmail.com |
 
 ## Individual Preparation 
 
