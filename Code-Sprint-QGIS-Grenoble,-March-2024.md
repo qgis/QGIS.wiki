@@ -71,6 +71,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 14   | Valentin Buira | France     | 26/03    | 09:00   | ?  | ?  | ?    | valentin.buira at gmail dot com|
 | 15   | Etienne Trimaille | France     | 26/03    | 09:00   | ?  | ?  | ?    | etrimaille chez 3liz point com|
 | 16   | Paul Blottiere | Bretagne     | 26/03    | 09:00   | ?  | ?  | ?    | blottiere.paul@gmail.com |
+| 17   | Sébastien Peillet | France     | 26/03    | 09:00   | ?  | ?  | ?    | peillet.seb@protonmail.com |
 
 ## Individual Preparation 
 
