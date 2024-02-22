@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/LogicalCourtesiesReviewLikewise)
+**Venue:**  [YouTube Link](https://youtube.com/live/MdEWncHW4z0?feature=share), [Jitsi link](https://meet.jit.si/LogicalCourtesiesReviewLikewise)
 
 **Presenters:** 
 
