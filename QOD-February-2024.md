@@ -81,7 +81,8 @@ On Friday, 23 February 2024 we will be holding our monthly QGIS Open Day! What i
 **Programme**
 
 * Session 1: The New QGIS Website ,[YouTube Link](https://youtube.com/live/MdEWncHW4z0?feature=share), [Jitsi link](https://meet.jit.si/LogicalCourtesiesReviewLikewise)
-*Session 2: QGIS 3.36 Release Party,[YouTube Link](https://youtube.com/live/o2ppcRCsjoE?feature=share), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
+
+* Session 2: QGIS 3.36 Release Party,[YouTube Link](https://youtube.com/live/o2ppcRCsjoE?feature=share), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
 
 **Where to watch**
 
