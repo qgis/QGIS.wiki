@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
+**Venue:**  [YouTube Link](https://youtube.com/live/o2ppcRCsjoE?feature=share), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
 
 **Presenters:** Tim and Amy
 
