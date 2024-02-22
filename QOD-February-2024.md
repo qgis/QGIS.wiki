@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | New QGIS Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=15&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim & Amy | global | english
+1 | QGIS 3.36 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=15&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim & Amy | global | english
 
 # Organisers
 
@@ -29,7 +29,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## New QGIS Release Party
+## QGIS 3.36 Release Party 
 
 **Time:** 23 February 2024 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=15&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
