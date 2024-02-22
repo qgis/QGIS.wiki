@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | The New QGIS Website| [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  Aliaksandra | global | english
-1 | QGIS 3.36 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=15&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim & Amy | global | english
+2 | QGIS 3.36 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=15&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim & Amy | global | english
 
 # Organisers
 
@@ -29,6 +29,24 @@ No | Name | Role | Contact
 4 | Luna | Session planning and speaker coordination | Contact Luna via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Luna Asefaw</ins>
 
 # Presentations
+
+
+## The New QGIS Website
+
+**Time:** 23 February 2024 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/LogicalCourtesiesReviewLikewise)
+
+**Presenters:** 
+
+Aliaksandra
+
+**Description:**
+
+A walk-through of the new QGIS Website. 
+
 
 ## QGIS 3.36 Release Party 
 
@@ -62,8 +80,8 @@ On Friday, 23 February 2024 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 
-* Session 1: QGIS 3.36 Release Party,[YouTube Link](https://youtube.com/live/o2ppcRCsjoE?feature=share), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
-
+* Session 1: The New QGIS Website ,[YouTube Link](), [Jitsi link](https://meet.jit.si/LogicalCourtesiesReviewLikewise)
+*Session 2: QGIS 3.36 Release Party,[YouTube Link](https://youtube.com/live/o2ppcRCsjoE?feature=share), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
 **Where to watch**
 
 Please see the event wiki page at [QOD-February-2024 Wiki](https://github.com/qgis/QGIS/wiki/QOD-February-2024) for all the details of times and links for participation.
