@@ -29,19 +29,19 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## New QGIS Release Party
 
-**Time:** 23 February 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 23 February 2024 [15h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=02&day=23&hour=15&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ArtificialTransportsQuestionRelatively)
 
-**Presenters:** Name
+**Presenters:** Tim and Amy
 
 **Description:**
 
-text
+There is a new QGIS 3.36 release and we will be looking at the new functionality in this open session. 
 
 # Adding more events
 
