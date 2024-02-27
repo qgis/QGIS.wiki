@@ -94,8 +94,15 @@ Please submit workshops you would like to lead
 timing : 1h30
 Lead:  Régis Haubourg 
 
+- Discuss activation of github's security options (code scanner, secret scanner, dependabot)
+- redirect trafic to private issues
+- new website security page 
+- CRA, what can we really expect ? 
 
 
+### QGIS as an ETL 
+
+ETL landscape changes a lot. QGIS processing is half way of being a good ETL. Nyall already collected some ideas. Valentin arrives with a very nice GSoC project to revamp processing modeler UI. A workshop of 1h30 could help coordinating this potential effort
 
 
 ## Ski in Grenoble
