@@ -72,6 +72,7 @@ _**By Train**_: Grenoble railway + Tramway A direction  "FONTAINE La Poya / PONT
 | 15   | Etienne Trimaille | France     | 26/03    | 09:00   | ?  | ?  | ?    | etrimaille chez 3liz point com|
 | 16   | Paul Blottiere | Bretagne     | 26/03    | 09:00   | ?  | ?  | ?    | blottiere.paul@gmail.com |
 | 17   | Sébastien Peillet | France     | 26/03    | 09:00   | ?  | ?  | ?    | peillet.seb@protonmail.com |
+| 18   | Florent Fougères | France     | 25/03    | ?   | ?  | ?  | ?    | florent dot fougeres at oslandia dot com |
 
 ## Individual Preparation 
 
