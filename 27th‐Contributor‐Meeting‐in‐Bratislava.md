@@ -52,6 +52,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 1 | Martin Dobias | SK | 09/09 | 08:00 | 13/09 | 18:00 | home | anything | M | martin.dobias@lutraconsulting.co.uk |
 | 2 | Giovanni Manghi | PT | 09/09 | 08:00 | 13/09 | 18:00 | TBD | anything | L | giovanni.manghi@naturalgis.pt |
 | 3 | Kurt Menke | DK | 09/09 | TBD | 13/09 | TBD | TBD | anything | XL | kurt@septima.dk |
+| 4 | Vedran Stojnović | HR | 09/09 | 08:00 | 13/09 | 18:00 | AirBNB/Petržalka | anything | XL | phidrho@gmail.com |
 
 ## Individual Preparation 
 
