@@ -115,7 +115,7 @@ Lead:  Régis Haubourg
 - new website security page 
 - CRA, what can we really expect ? 
 
-### QGIS packaging
+#### QGIS packaging
 
 timing : 1 h 30 
 
