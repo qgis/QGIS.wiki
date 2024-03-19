@@ -97,7 +97,7 @@ Please submit workshops you would like to lead
 
 Lead: Jacky Volpes
 
-ETL landscape changes a lot. QGIS processing is half way of being a good ETL.
+The landscape of ETL is changing a lot these days with the end of Talend open source and the cost explosion of FME. It is favorable to the emergence of an open source ETL, and QGIS Processing is clearly a good candidate.
 
 - Florent Fougères will introduce Oslandia's work in progress about listing QGIS modeler features VS FME and some key features missing in QGIS 
 - Valentin Buira will present a very nice GSoC project to revamp QGIS modeler UI, heavily inspired by node-based applications outside the GIS world, especially the open source software Blender.
