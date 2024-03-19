@@ -97,6 +97,8 @@ Please submit workshops you would like to lead
 
 Lead: Jacky Volpes
 
+timing : 1h30
+
 The landscape of ETL is changing a lot these days with the end of Talend open source and the cost explosion of FME. It is favorable to the emergence of an open source ETL, and QGIS Processing is clearly a good candidate.
 
 - Florent Fougères will introduce Oslandia's work in progress about listing QGIS modeler features VS FME and some key features missing in QGIS 
