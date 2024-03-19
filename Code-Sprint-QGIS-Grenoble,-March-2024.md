@@ -91,7 +91,16 @@ The Type E plug is used for currents up to 16 A.
 
 Please submit workshops you would like to lead
 
-### QGIS security process, how to prepare to CRA obligations ? 
+### Morning
+
+#### QGIS as an ETL 
+
+Lead: Jacky Volpes
+ETL landscape changes a lot. QGIS processing is half way of being a good ETL. Nyall already collected some ideas. Valentin arrives with a very nice GSoC project to revamp processing modeler UI. A workshop of 1h30 could help coordinating this potential effort
+
+### Afternoon
+
+#### QGIS security process, how to prepare to CRA obligations ? 
 
 timing : 1h30
 Lead:  Régis Haubourg 
@@ -101,12 +110,6 @@ Lead:  Régis Haubourg
 - new website security page 
 - CRA, what can we really expect ? 
 
-
-
-### QGIS as an ETL 
-
-Lead: Jacky Volpes
-ETL landscape changes a lot. QGIS processing is half way of being a good ETL. Nyall already collected some ideas. Valentin arrives with a very nice GSoC project to revamp processing modeler UI. A workshop of 1h30 could help coordinating this potential effort
 
 
 ## Ski in Grenoble
