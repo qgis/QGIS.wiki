@@ -96,7 +96,11 @@ Please submit workshops you would like to lead
 #### QGIS as an ETL 
 
 Lead: Jacky Volpes
-ETL landscape changes a lot. QGIS processing is half way of being a good ETL. Nyall already collected some ideas. Valentin arrives with a very nice GSoC project to revamp processing modeler UI. A workshop of 1h30 could help coordinating this potential effort
+
+ETL landscape changes a lot. QGIS processing is half way of being a good ETL.
+
+- Florent Fougères will introduce Oslandia's work in progress about listing QGIS modeler features VS FME and some key features missing in QGIS 
+- Valentin Buira will present a very nice GSoC project to revamp QGIS modeler UI, heavily inspired by node-based applications outside the GIS world, especially the open source software Blender.
 
 ### Afternoon
 
