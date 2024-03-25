@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## WAPlugin: Optimizing FAO WaPOR Data for Land and Water Productivity Monitoring in QGIS
 
 **Time:** 28 March 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
@@ -39,11 +39,25 @@ No | Name | Role | Contact
 
 **Venue:**  [YouTube Link](https://youtube.com/live/RYLLexGMVcQ?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
 
-**Presenters:** Name
+**Presenters:** WAPlugin Team
 
 **Description:**
 
 text
+
+## Building QGIS Plugins
+
+**Time:** 28 March 2024 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** 40~60 min
+
+**Venue:**  [YouTube Link](https://youtube.com/live/RYLLexGMVcQ?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
+
+**Presenters:** Dror Bogin
+
+**Description:**
+
+We'll talk about how to build a new QGIS plugin, what setup are you going to need before starting, how the process will look like, what to do with those annoying errors, how to navigate the documentation sites and know what you are looking for and last but not least, we'll build a small plugin that doesn't really do anything special but helps us understand how plugins work.
 
 # Adding more events
 
