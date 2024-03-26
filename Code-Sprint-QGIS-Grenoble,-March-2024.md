@@ -104,6 +104,8 @@ The landscape of ETL is changing a lot these days with the end of Talend open so
 - Florent Fougères will introduce Oslandia's work in progress about listing QGIS modeler features VS FME and some key features missing in QGIS 
 - Valentin Buira will present a very nice GSoC project to revamp QGIS modeler UI, heavily inspired by node-based applications outside the GIS world, especially the open source software Blender.
 
+Notes : https://demo.hedgedoc.org/bjzF7i1VRUGEOwabr9Dm1Q?view
+
 #### Integrate a 3d computational library in QGIS
 
 Lead: Loïc Bartoletti and Jean Felder
