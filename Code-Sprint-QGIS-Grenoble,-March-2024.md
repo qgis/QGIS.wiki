@@ -124,6 +124,10 @@ Notes : https://demo.hedgedoc.org/PYCg4wHmS0uMyQHBvUyzaA#
 
 #### QGIS security process, how to prepare to CRA obligations ? 
 
+https://demo.hedgedoc.org/L1oKpYlqQj2LfLS5AwU5YQ#
+
+
+
 timing : 1h30
 
 Lead:  Régis Haubourg 
