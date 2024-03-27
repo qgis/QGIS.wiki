@@ -17,7 +17,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | WAPlugin: Optimizing FAO WaPOR Data for Land and Water Productivity Monitoring in QGIS | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | WAPlugin Team | Algeria-Colombia-India | English
-2 | Building QGIS Plugins | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
+2 | How to visualize Digital Surface Model using QGIS and Blender | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hemed Lungo | Global | English
+3 | Building QGIS Plugins | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
 
 
 # Organisers
