@@ -94,6 +94,7 @@ On Friday, 28 March 2024 we will be holding our year-eand festive QGIS Open Day!
 **Programme**
 
 * Session 1: Title ,[YouTube Link](link), [Jitsi link](link)
+* Session 1: Title ,[YouTube Link](link), [Jitsi link](link)
 
 **Where to watch**
 
