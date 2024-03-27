@@ -60,7 +60,6 @@ Meet the WAPlugin team and learn how to optimize data for Land and Water Product
 
 Learn to visualize Digital Surface Model using QGIS and Blender
 
-
 ## Building QGIS Plugins
 
 **Time:** 28 March 2024 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=13&min=00&sec=0&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
@@ -93,8 +92,9 @@ On Friday, 28 March 2024 we will be holding our year-eand festive QGIS Open Day!
 
 **Programme**
 
-* Session 1: Title ,[YouTube Link](link), [Jitsi link](link)
-* Session 1: Title ,[YouTube Link](link), [Jitsi link](link)
+* Session 1: WAPlugin: Optimizing FAO WaPOR Data for Land and Water Productivity Monitoring in QGIS, [YouTube Link](https://youtube.com/live/QIU-OFIXGlY?feature=share), [Jitsi link](https://meet.jit.si/PlainRequestsSingOutside)
+* Session 2: How to visualize Digital Surface Model using QGIS and Blender,[YouTube Link](https://youtube.com/live/S0Of3CdUF2Q?feature=share), [Jitsi link](https://meet.jit.si/HarshMatchesPossessWholly)
+* Session 3: Building QGIS Plugins,[YouTube Link](https://youtube.com/live/Uw1tokdVB9c?feature=share), [Jitsi link](https://meet.jit.si/SteepFormsResumeDesperately)
 
 **Where to watch**
 
