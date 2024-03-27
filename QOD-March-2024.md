@@ -38,13 +38,28 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/RYLLexGMVcQ?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
+**Venue:**  [YouTube Link](https://youtube.com/live/QIU-OFIXGlY?feature=share), [Jitsi link]()
 
 **Presenters:** WAPlugin Team
 
 **Description:**
 
-text
+Meet the WAPlugin team and learn how to optimize data for Land and Water Productivity Monitoring in QGIS
+
+## How to visualize Digital Surface Model using QGIS and Blender
+
+**Time:** 28 March 2024 [11h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=03&day=28&hour=11&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~60 min
+
+**Venue:**  [YouTube Link](https://youtube.com/live/S0Of3CdUF2Q?feature=share), [Jitsi link]()
+
+**Presenters:** Hemed Lungo
+
+**Description:**
+
+Learn to visualize Digital Surface Model using QGIS and Blender
+
 
 ## Building QGIS Plugins
 
@@ -52,7 +67,7 @@ text
 
 **Duration:** 40~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/RYLLexGMVcQ?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
+**Venue:**  [YouTube Link](https://youtube.com/live/Uw1tokdVB9c?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
 
 **Presenters:** Dror Bogin
 
