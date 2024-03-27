@@ -58,7 +58,7 @@ Meet the WAPlugin team and learn how to optimize data for Land and Water Product
 
 **Description:**
 
-Learn to visualize Digital Surface Model using QGIS and Blender
+This Talk would involve executing different Geospatial skills to achieve the goal which is to make 3-D Digital Surface Model Map,This would involve Data Gathering,Map Preparation,Applying 3-D visualization skills in Blender and also finalizing map in QGIS by adding annotation/Labels
 
 ## Building QGIS Plugins
 
