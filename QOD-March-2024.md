@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/QIU-OFIXGlY?feature=share), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/QIU-OFIXGlY?feature=share), [Jitsi link](https://meet.jit.si/PlainRequestsSingOutside)
 
 **Presenters:** WAPlugin Team
 
@@ -52,7 +52,7 @@ Meet the WAPlugin team and learn how to optimize data for Land and Water Product
 
 **Duration:** ~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/S0Of3CdUF2Q?feature=share), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/S0Of3CdUF2Q?feature=share), [Jitsi link](https://meet.jit.si/HarshMatchesPossessWholly)
 
 **Presenters:** Hemed Lungo
 
@@ -67,7 +67,7 @@ Learn to visualize Digital Surface Model using QGIS and Blender
 
 **Duration:** 40~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/Uw1tokdVB9c?feature=share), [Jitsi link](https://meet.jit.si/TypicalAccountantsDecreaseInstead)
+**Venue:**  [YouTube Link](https://youtube.com/live/Uw1tokdVB9c?feature=share), [Jitsi link](https://meet.jit.si/SteepFormsResumeDesperately)
 
 **Presenters:** Dror Bogin
 
