@@ -66,7 +66,7 @@ This Talk would involve executing different Geospatial skills to achieve the goa
 
 **Duration:** 40~60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/Uw1tokdVB9c?feature=share), [Jitsi link](https://meet.jit.si/SteepFormsResumeDesperately)
+**Venue:**  [YouTube Link](https://youtube.com/live/Uw1tokdVB9c?feature=share), [Jitsi link](https://meet.jit.si/SteepFormsResumeDesperately), [Slides](https://docs.google.com/presentation/d/1lHtKI480tWdR0fX_-m2p0iU8RyPSh1e5EkyXZEuV3bI/edit?usp=sharing)
 
 **Presenters:** Dror Bogin
 
