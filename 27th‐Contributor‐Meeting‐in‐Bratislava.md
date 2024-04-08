@@ -54,8 +54,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 3 | Kurt Menke | DK | 09/09 | TBD | 13/09 | TBD | TBD | anything | XL | kurt@septima.dk |
 | 4 | Vedran Stojnović | HR | 09/09 | 08:00 | 13/09 | 18:00 | AirBNB/Petržalka | anything | XL | phidrho@gmail.com |
 | 5 | Jeroen Hovens| NL | 09/09 | 08:00 | 13/09 | 18:00 | TBD | no shellfish | XL | mail@groenebij.nl |
-| 6 | Lene Fischer | DK | TBD | --- | --- | --- | --- | --- | XXL | lfi@ign.ku.dk|
-| 7 | Bo Victor Thomsen | DK | TBD| --- | --- | --- | --- | --- | XXL | bvt@aestas.dk |
+| 6 | Lene Fischer | DK | 09/09 | --- | 13/09 | --- | --- | --- | XXL | lfi@ign.ku.dk|
+| 7 | Bo Victor Thomsen | DK | 09/09| --- | 13/09 | --- | --- | --- | XXL | bvt@aestas.dk |
 
 ## Individual Preparation 
 
