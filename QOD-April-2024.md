@@ -50,7 +50,7 @@ Useing geoparquet / Overture data in QGIS a Quick Q&A
 
 **Duration:** ~45 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/ToySpiritsInduceLightly)
+**Venue:**  [YouTube Link](https://youtube.com/live/LP3mDi8jkM4?feature=share), [Jitsi link](https://meet.jit.si/ToySpiritsInduceLightly)
 
 **Presenters:** Duch QGIS User Group
 
