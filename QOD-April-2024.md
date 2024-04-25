@@ -52,7 +52,7 @@ On Friday, 26 April 2024 we will be holding QGIS Open Day! What is a QGIS Open D
 
 **Programme**
 
-* Session 1: Title, [YouTube Link](), [Jitsi link]()
+* Session 1: QGIS with geoparquet / Overture data, [YouTube Link](https://youtube.com/live/OJkoXgWvcNY?feature=share), [Jitsi link](https://meet.jit.si/StrictEarningsSignalOvernight)
 
 
 **Where to watch**
