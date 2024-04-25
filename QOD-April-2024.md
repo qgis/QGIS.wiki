@@ -46,7 +46,7 @@ Useing geoparquet / Overture data in QGIS a Quick Q&A
 
 ## Live catch-up with the Dutch QGIS User Group (Python in QGIS)
 
-**Time:** 26 April 2024 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=26&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 26 April 2024 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=26&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~45 min
 
