@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS with geoparquet / Overture data | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Matt Travis | UK | English
-2 | Live catchup with the Dutch QGIS User Group (Python in QGIS) | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dutch QGIS User Group | Netherlands | English
+2 | Live catch-up with the Dutch QGIS User Group (Python in QGIS) | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dutch QGIS User Group | Netherlands | English
 
 # Organisers
 
@@ -32,7 +32,7 @@ No | Name | Role | Contact
 
 ## QGIS with geoparquet / Overture data
 
-**Time:** 26 April 2024 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=10&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 26 April 2024 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=26&hour=10&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~30 min
 
@@ -43,6 +43,20 @@ No | Name | Role | Contact
 **Description:**
 
 Useing geoparquet / Overture data in QGIS a Quick Q&A
+
+## Live catch-up with the Dutch QGIS User Group (Python in QGIS)
+
+**Time:** 26 April 2024 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=26&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** ~45 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** Duch QGIS User Group
+
+**Description:**
+
+Let's catch up with the Dutch QGIS User group. we will be joining in catching up with members and learning about Python in QGIS.
 
 
 **About QGIS Open Day**
