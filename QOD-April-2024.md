@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=28&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Speaker | Country | Language
+1 | QGIS with geoparquet / Overture data | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Matt Travis | UK | English
 
 # Organisers
 
@@ -29,19 +29,19 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## QGIS with geoparquet / Overture data
 
-**Time:** 26 April 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=28&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 26 April 2024 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=10&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
 **Venue:**  [YouTube Link](), [Jitsi link]()
 
-**Presenters:** Name
+**Presenters:** Matt Travis
 
 **Description:**
 
-Test QGIS
+Useing geoparquet / Overture data in QGIS a Quick Q&A
 
 
 **About QGIS Open Day**
