@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Time:** 26 April 2024 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=10&hour=09&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~60 min
+**Duration:** ~30 min
 
 **Venue:**  [YouTube Link](), [Jitsi link]()
 
