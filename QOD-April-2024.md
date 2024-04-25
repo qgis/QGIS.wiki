@@ -48,15 +48,15 @@ Useing geoparquet / Overture data in QGIS a Quick Q&A
 
 **Time:** 26 April 2024 [13h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=04&day=26&hour=13&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~45 min
+**Duration:** ~30 min
 
 **Venue:**  [YouTube Link](https://youtube.com/live/LP3mDi8jkM4?feature=share), [Jitsi link](https://meet.jit.si/ToySpiritsInduceLightly)
 
-**Presenters:** Duch QGIS User Group
+**Presenters:** Dutch QGIS User Group
 
 **Description:**
 
-Let's catch up with the Dutch QGIS User group. we will be joining in catching up with members and learning about Python in QGIS.
+Let's catch up with the [Dutch QGIS User group](https://qgis.nl). The user group has a day on Python and plugins, hosted by [ITC Faculty of University of Twente](https://www.itc.nl/) in Enschede. During the day the Dutch community members will exchange experiences on processing scripts, best practices, available resources, the PyQGIS API and building plugins. We will be joining in catching up with members and learning about their experiences with Python in QGIS.
 
 
 **About QGIS Open Day**
