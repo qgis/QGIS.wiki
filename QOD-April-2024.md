@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** ~30 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/OJkoXgWvcNY?feature=share), [Jitsi link](https://meet.jit.si/StrictEarningsSignalOvernight)
 
 **Presenters:** Matt Travis
 
