@@ -57,6 +57,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 6 | Lene Fischer | DK | 09/09 | --- | 13/09 | --- | --- | --- | XXL | lfi@ign.ku.dk|
 | 7 | Bo Victor Thomsen | DK | 09/09| --- | 13/09 | --- | --- | --- | XXL | bvt@aestas.dk |
 | 8 | Raymond Nijssen | NL | 09/09| 08:00 | TBD | --- | TBD | anything | M | r.nijssen@terglobo.nl |
+| 9 | Johannes Kröger | DE | 09/09 | TBD | 13/09 | TDB | Airbnb | --- | S | johannes.kroeger@wheregroup.com |
 
 ## Individual Preparation 
 
