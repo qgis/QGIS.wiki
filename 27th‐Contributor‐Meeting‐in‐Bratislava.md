@@ -60,6 +60,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 9 | Johannes Kröger | DE | 09/09 | TBD | 13/09 | TDB | Airbnb | --- | S | johannes.kroeger@wheregroup.com |
 | 10 | Rosa Aguilar | NL | 09/09 | TBD | 12/09 | TDB | TBD| --- | S | r.aguilar@utwente.nl |
 | 11 | Björn Hinkeldey | DE | 09/09 | 08:00 | 13/09 | TDB | TBD| vegetarian | L | pathmapper@posteo.de |
+| 12 | Erik Meerburg| NL | 09/09 | 08:00 | 12/09 | 15:00 | TBD | pescetarian | L | erik@geo-academie.nl |
 
 ## Individual Preparation 
 
