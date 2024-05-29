@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Title| [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  Name | Country | Language
+2 | The new "Add To Felt" plugin | [16H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=New+%22Add+To+Felt%22+QGIS+plugin&iso=20240531T1430&am=15 "click this link to find out the time in your local time zone") | Chris Loer | USA | English
 
 # Organisers
 
@@ -32,7 +33,7 @@ No | Name | Role | Contact
 
 ## The New QGIS Website
 
-**Time:** 31 MAy 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 31 May 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~60 min
 
@@ -45,6 +46,24 @@ Name
 **Description:**
 
 Text
+
+## The New "Add To Felt" Plugin
+
+**Time:** 31 May 2024 [16h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=New+%22Add+To+Felt%22+QGIS+plugin&iso=20240531T1430&am=15 "click this link to find out the time in your local time zone").
+
+**Duration:** ~15 min
+
+**Venue:**  [YouTube Link], [Jitsi link]
+
+**Presenters:** 
+
+Chris Loer
+
+**Description:**
+
+[Felt](https://felt.com) is a browser-based GIS that specializes in sharing and collaboration, and provides an ideal extra layer on top of QGIS for users that need to share their maps with a broader audience. The ["Add To Felt" QGIS Plugin](https://plugins.qgis.org/plugins/felt/), developed by [North Road](https://north-road.com/) is one of the main ways in which users upload layers to Felt.
+
+Chris Loer, software engineer at Felt, will be talking about the intricacies of the new plugin version, which adds support for local and XYZ raster layers and also a much improved translation of QGIS styles to Felt styles via an automatic conversion of QML (QGIS Style File Format) to FSL (Felt Style Language).
  
 
 # Adding more events
