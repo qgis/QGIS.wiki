@@ -8,8 +8,6 @@ Regular events throughout the year can be found on the QGIS.org calendar ([view]
 
 On the last Friday of every month we hold an informal virtual meeting to hack around, document, discuss and in general meet the awesome QGIS community. The agenda is dependent on the community and encourages a culture of collaboration and self-organisation - you can add topics that interest you on the QOD event page or get in touch with the event organisers if you are interested in facilitating a session.
 
-[Click Here to check the agenda for the next QGIS Open Day Event to be held on 25/08/2023!](https://github.com/qgis/QGIS/wiki/QOD-August-2023)
-
 These sessions are typically Livestreamed and Recorded for Posterity.
 
 You can review the [**Historic QOD Events**](QOD-Events) pages to catch up on any sessions you have missed or review any topics that have been covered in previous events.
