@@ -84,7 +84,7 @@ On Friday, 31 May 2024 we will be holding our monthly QGIS Open Day! What is a Q
 
 **Programme**
 
-* Session 1: The New "Add To Felt" Plugin ,[YouTube Link](), [Jitsi link]()
+* Session 1: The New "Add To Felt" Plugin ,[YouTube Link](https://youtube.com/live/qiW0EsKQVN0?feature=share), [Jitsi link](https://meet.jit.si/PreciseRevenuesApproachSoon)
 
 **Where to watch**
 
