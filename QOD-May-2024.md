@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Title| [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  Name | Country | Language
-2 | The new "Add To Felt" plugin | [16H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=New+%22Add+To+Felt%22+QGIS+plugin&iso=20240531T1430&am=15 "click this link to find out the time in your local time zone") | Chris Loer | USA | English
+2 | The new "Add To Felt" plugin | [16H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=16&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Chris Loer | USA | English
 
 # Organisers
 
