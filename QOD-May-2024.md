@@ -49,11 +49,11 @@ Text
 
 ## The New "Add To Felt" Plugin
 
-**Time:** 31 May 2024 [16h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=New+%22Add+To+Felt%22+QGIS+plugin&iso=20240531T1430&am=15 "click this link to find out the time in your local time zone").
+**Time:** 31 May 2024 [16h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=16&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** ~15 min
 
-**Venue:**  [YouTube Link], [Jitsi link]
+**Venue:**  [YouTube Link](https://youtube.com/live/qiW0EsKQVN0?feature=share), [Jitsi link](https://meet.jit.si/PreciseRevenuesApproachSoon)
 
 **Presenters:** 
 
@@ -84,7 +84,7 @@ On Friday, 31 May 2024 we will be holding our monthly QGIS Open Day! What is a Q
 
 **Programme**
 
-* Session 1: Title ,[YouTube Link](), [Jitsi link]()
+* Session 1: The New "Add To Felt" Plugin ,[YouTube Link](), [Jitsi link]()
 
 **Where to watch**
 
