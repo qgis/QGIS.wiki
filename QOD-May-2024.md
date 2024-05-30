@@ -88,7 +88,7 @@ On Friday, 31 May 2024 we will be holding our monthly QGIS Open Day! What is a Q
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-March-2024 Wiki](https://github.com/qgis/QGIS/wiki/QOD-March-2024) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-May-2024 Wiki](https://github.com/qgis/QGIS/wiki/QOD-May-2024) for all the details of times and links for participation.
 
 # Recordings
 
@@ -105,4 +105,4 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 
 Please contact the Lead QOD Event Organiser, <ins>Amy</ins> by email <amy@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
 
-[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-March-2024)
+[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-May-2024)
