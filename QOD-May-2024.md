@@ -16,8 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title| [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  Name | Country | Language
-2 | The new "Add To Felt" plugin | [16H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=16&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Chris Loer | USA | English
+1 | The new "Add To Felt" plugin | [16H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=16&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Chris Loer | USA | English
 
 # Organisers
 
@@ -29,23 +28,6 @@ No | Name | Role | Contact
 4 | Luna | Session planning and speaker coordination | Contact Luna via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Luna Asefaw</ins>
 
 # Presentations
-
-
-## The New QGIS Website
-
-**Time:** 31 May 2024 [09h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=05&day=31&hour=14&min=00&sec=0&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
-
-**Duration:** ~60 min
-
-**Venue:**  [YouTube Link](), [Jitsi link]()
-
-**Presenters:** 
-
-Name
-
-**Description:**
-
-Text
 
 ## The New "Add To Felt" Plugin
 
