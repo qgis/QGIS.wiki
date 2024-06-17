@@ -64,7 +64,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 13 | Klaus Agerskov | DK | 09/09 | 08:00 | 13/09 | TBD | Saffron hotel | anything | XL | klaua@nst.dk |
 | 14 | Ujaval Gandhi | IN | 07/09 | 15:00 | 12/09 | 12:00 | Saffron hotel | vegetarian | XL | ujaval@spatialthoughts.com |
 | 15 | Stefanos Natsis | GR | 09/09 | 08:00 | 13/09 | 18:00 | TBD | anything | L | stefanos.natsis@lutraconsulting.co.uk |
-
+| 16 | Benjamin Jakimow | DE | 08/09 | 20:00 | 11/09 | 20:00 | TBD | anything | XL | benjamin.jakimow@geo.hu-berlin.de |
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). Slovak sockets (230V/50Hz) look like this:
