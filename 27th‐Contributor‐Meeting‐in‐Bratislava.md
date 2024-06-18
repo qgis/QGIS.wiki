@@ -66,7 +66,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 15 | Stefanos Natsis | GR | 09/09 | 08:00 | 13/09 | 18:00 | TBD | anything | L | stefanos.natsis@lutraconsulting.co.uk |
 | 16 | Benjamin Jakimow | DE | 08/09 | 20:00 | 11/09 | 20:00 | TBD | anything | XL | benjamin.jakimow@geo.hu-berlin.de |
 | 17 | Jürgen Fischer | DE | 11/09 | tbd | 13/09 | tbd | tbd | anything | 2XL | jef@norbit.de |
-| 18 | Aki Tuomaala | FI | 09/09 | TBD | 13/09 | TBD | TBD | anything | M | akituo@hotmail.com |
+| 18 | Aki Tuomaala | FI | 09/09 | --- | 13/09 | --- | --- | anything | M | akituo@hotmail.com |
 
 ## Individual Preparation 
 
