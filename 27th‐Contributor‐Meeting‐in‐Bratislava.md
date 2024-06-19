@@ -67,6 +67,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 16 | Benjamin Jakimow | DE | 08/09 | 20:00 | 11/09 | 20:00 | TBD | anything | XL | benjamin.jakimow@geo.hu-berlin.de |
 | 17 | Jürgen Fischer | DE | 11/09 | tbd | 13/09 | tbd | tbd | anything | 2XL | jef@norbit.de |
 | 18 | Aki Tuomaala | FI | 09/09 | --- | 13/09 | --- | --- | anything | M | akituo@hotmail.com |
+| 19 | Etienne Trimaille | FR | 09/09 | --- | 12/09 | --- | --- | anything | XL | etrimaille@3liz.com |
 
 ## Individual Preparation 
 
