@@ -70,6 +70,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 19 | Etienne Trimaille | FR | 09/09 | --- | 12/09 | --- | --- | anything | XL | etrimaille@3liz.com |
 | 20 | Borys Jurgiel | PL | 09/09 | --- | 13/09 | --- | TBD | anything | M | info@borysjurgiel.pl |
 | 21 | Ismail Sunni | ID | 09/09 | --- | 13/09 | --- | TBD | halal food | M | ismailsunni@camptocamp.com |
+| 22 | Andreas Neumann | CH | 11/09 | afternoon | 13 or 14/09 | --- | TBD | anything  | M | andreas@qgis.org |
 
 ## Individual Preparation 
 
