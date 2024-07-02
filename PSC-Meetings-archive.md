@@ -7,6 +7,11 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2024**
 
+* [July 2024](https://docs.google.com/document/d/1Ind56xU9CqXtp7ANPzkLLtsTpAJCozEUTFpSFA57Wsk/edit?usp=sharing)
+* [June 2024](https://docs.google.com/document/d/1E77eDchlaTC18tumzA_ABPNxvryok0HW5neuU1ZZDdI/edit?usp=sharing)
+* [May 2024](https://docs.google.com/document/d/17GJ6-9EbDKKcZ6-H7JYdP9eYnOLRF_ICy2IK5jIw0Ek/edit?usp=sharing)
+* [April 2024](https://docs.google.com/document/d/1yaw6ZM3H2IAsAtYRAva_yE9QDHDbe7132KddUPJGaXA/edit?usp=sharing)
+* [March 2024](https://docs.google.com/document/d/1aby7deUwmzNBMzWEUm9hAGjPOgIYi8NKdUNZTvjAeYc/edit?usp=sharing)
 * [February 2024](https://docs.google.com/document/d/1xpMCWVI56di8g-LLExhI3tfLdp4ypYigiai52WZiHi8/edit?usp=sharing) PDF: [February 2024.pdf](https://github.com/user-attachments/files/15969972/February.2024.pdf)
 * [January 2024](https://docs.google.com/document/d/1mOnLjPqETi3FcH2AQblVO8ZOe2waW6BPG8nLdMwuutw/edit?usp=sharing) PDF: [January 20
 24.pdf](https://github.com/user-attachments/files/15969968/January.2024.pdf)
