@@ -62,7 +62,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 11 | Björn Hinkeldey | DE | 09/09 | 08:00 | 13/09 | TDB | TBD| vegetarian | L | pathmapper@posteo.de |
 | 12 | Erik Meerburg| NL | 09/09 | 08:00 | 12/09 | 15:00 | TBD | pescetarian | L | erik@geo-academie.nl |
 | 13 | Klaus Agerskov | DK | 09/09 | 08:00 | 13/09 | TBD | Saffron hotel | anything | XL | klaua@nst.dk |
-| 14 | Ujaval Gandhi | IN | 07/09 | 15:00 | 12/09 | 12:00 | Saffron hotel | vegetarian | XL | ujaval@spatialthoughts.com |
+| 14 | Ujaval Gandhi | IN | 07/09 | 15:00 | 13/09 | 12:00 | Saffron hotel | vegetarian | XL | ujaval@spatialthoughts.com |
 | 15 | Stefanos Natsis | GR | 09/09 | 08:00 | 13/09 | 18:00 | TBD | anything | L | stefanos.natsis@lutraconsulting.co.uk |
 | 16 | Benjamin Jakimow | DE | 08/09 | 20:00 | 11/09 | 20:00 | TBD | anything | XL | benjamin.jakimow@geo.hu-berlin.de |
 | 17 | Jürgen Fischer | DE | 11/09 | tbd | 13/09 | tbd | tbd | anything | 2XL | jef@norbit.de |
