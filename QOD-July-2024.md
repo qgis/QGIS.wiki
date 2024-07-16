@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [16H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=16&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | Language
+1 | The QGIS Sound Effects Plugin | [07H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=07&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
 
 # Organisers
 
@@ -29,21 +29,24 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## The QGIS Sound Effects Plugin
 
-**Time:** 26 Jly 24 [16h30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=16&min=30&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 26 July 24 [07h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=07&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** ~15 min
+**Duration:** 15~30 min
 
 **Venue:**  [YouTube Link](), [Jitsi link]()
 
-**Presenters:** 
-
-Name
+**Presenters:** Dror Bogin
 
 **Description:**
 
-Text
+Ever wanted a sad trombone to play when your processing algorithms fail?  
+Ever wanted a harp to play when your model is done running?  
+What about a pop sound whenever you zoom in and a beep when you zoom out?  
+**Well now you can!**  
+How? Install the brand new [QGIS Sound Effects](https://plugins.qgis.org/plugins/qgs_sound_effects) plugin (ranked #1 QGIS plugin (in the #silly tag)) through the plugin manager closest to your location.  
+Why? Find out by tuning in in the time and links listed above.
 
 
 # Adding more events
