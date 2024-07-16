@@ -74,6 +74,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 23 | Anita Graser | AT | 13/09 | --- | 13/09  | --- | Vienna | anything | M | anita@qgis.org |
 | 24 | Jorge Gustavo Rocha | PT | 11/09 | afternoon | 13/09  | 18:00 | AirBnB/Krížna St. | anything | M | jgr@geomaster.pt |
 | 25 | Dietrich Göttlicher | DE | 11/09 | 08:00 | 13/09  | 12:00 | Film Hotel, Vysoká 27 | anything | L | dietrich.goettlicher@geo.uni-marburg.de |
+| 26 | Matteo Ghetta | IT | 11/09 | --- | 13/09  | --- | TBD | anything | M | matteo.ghetta@faunalia.it |
+| 27 | Riccardo Beltrami | IT | 11/09 | --- | 13/09  | --- | TBD | no fish | L | riccardo.beltrami@faunalia.it |
 
 ## Individual Preparation 
 
