@@ -67,7 +67,7 @@ On Friday, 26 July 2024 we will be holding our monthly QGIS Open Day! What is a 
 
 **Programme**
 
-* Session 1: 
+* Session 1: The QGIS Sound Effects Plugin  [YouTube Link](https://youtube.com/live/Z_H1oG6lfEg?feature=share), [Jitsi link](https://meet.jit.si/DangerousOctopodesObjectObnoxiously)
 
 **Where to watch**
 
