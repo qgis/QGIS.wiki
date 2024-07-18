@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** 15~30 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/Z_H1oG6lfEg?feature=share), [Jitsi link](https://meet.jit.si/DangerousOctopodesObjectObnoxiously)
 
 **Presenters:** Dror Bogin
 
