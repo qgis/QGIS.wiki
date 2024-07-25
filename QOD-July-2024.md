@@ -64,6 +64,22 @@ Seán
 
  OpenLitterMap how to use Q in R+D and hopefully inspire some new OpenLitterMap supporters.
 
+## [Open Session
+
+**Time:** 26 July 24 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** 60 min
+
+**Venue:**  [YouTube Link](https://youtube.com/live/QVsWQpoFZiQ?feature=share), [Jitsi link](https://meet.jit.si/DifficultMonkeysObserveMalevolently)
+
+**Presenters:** 
+Tim
+
+**Description:**
+
+Join us for a QGIS open session where we will look at the new QGIS website and discuss all things QGIS, everyone is welcome. 
+
+
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
