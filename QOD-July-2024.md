@@ -64,7 +64,7 @@ Seán
 
  OpenLitterMap how to use Q in R+D and hopefully inspire some new OpenLitterMap supporters.
 
-## [Open Session
+## Open Session
 
 **Time:** 26 July 24 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
@@ -99,6 +99,8 @@ On Friday, 26 July 2024 we will be holding our monthly QGIS Open Day! What is a 
 **Programme**
 
 * Session 1: The QGIS Sound Effects Plugin  [YouTube Link](https://youtube.com/live/Z_H1oG6lfEg?feature=share), [Jitsi link](https://meet.jit.si/DangerousOctopodesObjectObnoxiously)
+* Session 2: [OpenLitterMap](https://openlittermap.com/)  [YouTube Link](https://youtube.com/live/7-v3yelHESw?feature=share), [Jitsi link](https://meet.jit.si/HairyChildrenDevourBeautifully)
+* Session 3: Open Session  [YouTube Link](https://youtube.com/live/QVsWQpoFZiQ?feature=share), [Jitsi link](https://meet.jit.si/DifficultMonkeysObserveMalevolently)
 
 **Where to watch**
 
