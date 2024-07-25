@@ -18,7 +18,7 @@ No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | The QGIS Sound Effects Plugin | [07H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=07&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Dror Bogin | Israel | English
 2 | [OpenLitterMap](https://openlittermap.com/) | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Seán | Country | English
-3 | Open Session | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | tim | Country | English
+3 | Open Session | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=14&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim | Portugal | English
 # Organisers
 
 No | Name | Role | Contact 
