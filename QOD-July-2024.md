@@ -49,6 +49,20 @@ What about a pop sound whenever you zoom in and a beep when you zoom out?
 How? Install the brand new [QGIS Sound Effects](https://plugins.qgis.org/plugins/qgs_sound_effects) plugin (ranked #1 QGIS plugin (in the #silly tag)) through the plugin manager closest to your location.  
 Why? Find out by tuning in in the time and links listed above.
 
+## [OpenLitterMap](https://openlittermap.com/) 
+
+**Time:** 26 July 24 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=07&day=26&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** 15~30 min
+
+**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/HairyChildrenDevourBeautifully)
+
+**Presenters:** 
+Seán
+
+**Description:**
+
+ OpenLitterMap how to use Q in R+D and hopefully inspire some new OpenLitterMap supporters.
 
 # Adding more events
 
