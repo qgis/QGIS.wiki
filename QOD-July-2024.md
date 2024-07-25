@@ -55,7 +55,7 @@ Why? Find out by tuning in in the time and links listed above.
 
 **Duration:** 15~30 min
 
-**Venue:**  [YouTube Link](), [Jitsi link](https://meet.jit.si/HairyChildrenDevourBeautifully)
+**Venue:**  [YouTube Link](https://youtube.com/live/7-v3yelHESw?feature=share), [Jitsi link](https://meet.jit.si/HairyChildrenDevourBeautifully)
 
 **Presenters:** 
 Seán
