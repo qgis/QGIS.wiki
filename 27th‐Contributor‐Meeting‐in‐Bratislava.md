@@ -77,6 +77,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 26 | Matteo Ghetta | IT | 11/09 | --- | 13/09  | --- | TBD | anything | M | matteo.ghetta@faunalia.it |
 | 27 | Riccardo Beltrami | IT | 11/09 | --- | 13/09  | --- | TBD | no fish | XL | riccardo.beltrami@faunalia.it |
 | 28 | Willem Hoffmans | NL | 09/09 | 08:00 | 12/09 | --- | TBD | anything | S | info@ruimtemaatwerk.nl |
+| 29 | Marc Folini | CH | 11/09 | TBD | 13/09 | TBD | TBD | no fish | M | mfolini@ethz.ch |
 
 ## Individual Preparation 
 
