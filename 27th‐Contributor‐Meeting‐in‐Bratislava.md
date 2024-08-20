@@ -79,6 +79,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 28 | Willem Hoffmans | NL | 09/09 | 08:00 | 12/09 | --- | TBD | anything | S | info@ruimtemaatwerk.nl |
 | 29 | Marc Folini | CH | 11/09 | TBD | 13/09 | TBD | TBD | no fish | M | mfolini@ethz.ch |
 | 30 | Aron Gergely | NL | 09/09 | 08:00 | 14/09 | morning | --- | anything | M | aron.gergely@rasterra.nl |
+| 31 | Lova Andriarmalala | MG | 09/09 | 08:00 | 13/09 | 15:00 | --- | anything | M | lova@kartoza.com |
 
 ## Individual Preparation 
 
