@@ -6,7 +6,7 @@ The next QGIS Open Day Event will be:
 
 Event Page |  Date
 ---------- |  ----
-[July-2024](QOD-July-2024)|26.06.2024
+[August-2024](QOD-August-2024)|30.08.2024
 
 These sessions are typically Livestreamed and Recorded for Posterity.
 
@@ -14,6 +14,7 @@ You can review the agenda for any Historic QOD Events to catch up on any session
 
 Event Page |  Date
 ---------- |  ----
+[July-2024](QOD-July-2024)|26.07.2024
 [May-2024](QOD-May-2024)|31.05.2024
 [April-2024](QOD-April-2024)|26.04.2024
 [March-2024](QOD-March-2024)|28.03.2024
