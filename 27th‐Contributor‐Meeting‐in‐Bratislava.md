@@ -80,7 +80,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 29 | Marc Folini | CH | 11/09 | TBD | 13/09 | TBD | TBD | no fish | M | mfolini@ethz.ch |
 | 30 | Aron Gergely | NL | 09/09 | 08:00 | 14/09 | morning | --- | anything | M | aron.gergely@rasterra.nl |
 | 31 | Lova Andriarmalala | MG | 09/09 | 08:00 | 13/09 | 15:00 | --- | anything | M | lova@kartoza.com |
-| 31 | Selma Vidimlic Husic | BA | 09/09 | 08:00 | 13/09 | 15:00 | --- | pescetarian | S | selma@kartoza.com |
+| 32 | Selma Vidimlic Husic | BA | 09/09 | 08:00 | 13/09 | 15:00 | --- | pescetarian | S | selma@kartoza.com |
 
 ## Individual Preparation 
 
