@@ -86,6 +86,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 35 | Michael Schmuki | CH | 9/09 | 8:00 | 11/09 | late | AirBnB | anything | L | michael@opengis.ch |
 | 36 | Karl-Magnus Jönsson | SE | 8/09 | 18:00 | 12/09 | 09:00 | Saffron hotel| anything | M | karl-magnus.jonsson@kristianstad.se |
 | 37 | Benoit De Mezzo | FR | 11/09 | 12:00 | 13/09 | 17:00 | AirBnB | anything | M | benoit.de.mezzo@oslandia.com |
+| 38 | Jean Felder | FR | 11/09 | 12:00 | 13/09 | 17:00 | AirBnB | anything | M | jean.felder@oslandia.com |
 
 ## Individual Preparation 
 
