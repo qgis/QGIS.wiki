@@ -81,7 +81,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 30 | Aron Gergely | NL | 09/09 | 08:00 | 14/09 | morning | --- | anything | M | aron.gergely@rasterra.nl |
 | 31 | Lova Andriarmalala | MG | 09/09 | 08:00 | 13/09 | 15:00 | --- | anything | M | lova@kartoza.com |
 | 32 | Selma Vidimlic Husic | BA | 09/09 | 08:00 | 13/09 | 15:00 | --- | pescetarian | S | selma@kartoza.com |
-| 33 | Werner MAcho | AT | 11/09 | TBD | 13/09 | TBD | Vienna | anything | XL | werner.macho@gmail.com |
+| 33 | Werner Macho | AT | 11/09 | TBD | 13/09 | TBD | Vienna | anything | XL | werner.macho@gmail.com |
 
 ## Individual Preparation 
 
