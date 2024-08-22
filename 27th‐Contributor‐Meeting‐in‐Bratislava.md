@@ -87,6 +87,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 36 | Karl-Magnus Jönsson | SE | 8/09 | 18:00 | 12/09 | 09:00 | Saffron hotel| anything | M | karl-magnus.jonsson@kristianstad.se |
 | 37 | Benoit De Mezzo | FR | 11/09 | 12:00 | 13/09 | 17:00 | AirBnB | anything | M | benoit.de.mezzo@oslandia.com |
 | 38 | Jean Felder | FR | 11/09 | 12:00 | 13/09 | 17:00 | AirBnB | anything | M | jean.felder@oslandia.com |
+| 39 | Tudor Barascu | RO | 09/09 | 12:00 | 11/09 | 17:00 | AirBnB | anything | M | tudor.barascu@qtibia.ro |
 
 ## Individual Preparation 
 
