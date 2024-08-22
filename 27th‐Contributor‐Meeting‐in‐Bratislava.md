@@ -88,6 +88,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 37 | Benoit De Mezzo | FR | 11/09 | 12:00 | 13/09 | 17:00 | AirBnB | anything | M | benoit.de.mezzo@oslandia.com |
 | 38 | Jean Felder | FR | 11/09 | 12:00 | 13/09 | 17:00 | AirBnB | anything | M | jean.felder@oslandia.com |
 | 39 | Tudor Barascu | RO | 09/09 | 12:00 | 11/09 | 17:00 | AirBnB | anything | M | tudor.barascu@qtibia.ro |
+| 40 | John Bryant | AU | 09/09 | 12:00 | 11/09 | 17:00 | --- | anything | M | john@mammothgeospatial.com |
 
 ## Individual Preparation 
 
