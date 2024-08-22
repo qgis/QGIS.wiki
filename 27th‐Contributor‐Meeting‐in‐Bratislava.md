@@ -83,6 +83,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 32 | Selma Vidimlic Husic | BA | 09/09 | 08:00 | 13/09 | 15:00 | --- | pescetarian | S | selma@kartoza.com |
 | 33 | Werner Macho | AT | 11/09 | TBD | 13/09 | TBD | Vienna | anything | XL | werner.macho@gmail.com |
 | 34 | Dave Signer | CH | 9/09 | 9:00 | 13/09 | early | AirBnB | vegetarian | L | david@opengis.ch |
+| 35 | Michael Schmuki | CH | 9/09 | 8:00 | 11/09 | late | AirBnB | anything | L | michael@opengis.ch |
 
 ## Individual Preparation 
 
