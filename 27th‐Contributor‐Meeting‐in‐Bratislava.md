@@ -65,7 +65,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 14 | Ujaval Gandhi | IN | 07/09 | 15:00 | 13/09 | 12:00 | Saffron hotel | vegetarian | XL | ujaval@spatialthoughts.com |
 | 15 | Stefanos Natsis | GR | 09/09 | 08:00 | 13/09 | 18:00 | TBD | anything | L | stefanos.natsis@lutraconsulting.co.uk |
 | 16 | Benjamin Jakimow | DE | 08/09 | 20:00 | 11/09 | 20:00 | TBD | anything | XL | benjamin.jakimow@geo.hu-berlin.de |
-| 17 | Jürgen Fischer | DE | 11/09 | tbd | 13/09 | tbd | tbd | anything | 2XL | jef@norbit.de |
+| 17 | Jürgen Fischer | DE | 11/09 | 10:00 | 13/09 | 16:00 | Saffron hotel | anything | 2XL | jef@norbit.de |
 | 18 | Aki Tuomaala | FI | 09/09 | --- | 13/09 | --- | --- | anything | M | akituo@hotmail.com |
 | 19 | Etienne Trimaille | FR | 09/09 | 09:00 | 11/09 | evening | --- | anything | XL | etrimaille@3liz.com |
 | 20 | Borys Jurgiel | PL | 08/09 | evening | 13/09 | TBD | TBD | anything | M | info@borysjurgiel.pl |
