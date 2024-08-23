@@ -56,7 +56,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 5 | Jeroen Hovens| NL | 09/09 | 08:00 | 13/09 | 18:00 | TBD | no shellfish | XL | mail@groenebij.nl |
 | 6 | Lene Fischer | DK | 09/09 | --- | 12/09 | 15:00| AirBnB Old town | --- | XXL | lfi@ign.ku.dk|
 | 7 | Bo Victor Thomsen | DK | 09/09| --- | 12/09 | 15:00| --- | --- | XXL | bvt@aestas.dk |
-| 8 | Raymond Nijssen | NL | 09/09| 08:00 | TBD | --- | TBD | anything | M | r.nijssen@terglobo.nl |
+| 8 | Raymond Nijssen | NL | 08/09| 18:00 | 14/09 | 10:00 | Hyde Park Hostel | anything | M | r.nijssen@terglobo.nl |
 | 9 | Johannes Kröger | DE | 08/09 | TBD | 13/09 | TDB | Airbnb | --- | S | johannes.kroeger@wheregroup.com |
 | 10 | Rosa Aguilar | NL | 09/09 | TBD | 12/09 | TDB | TBD| --- | S | r.aguilar@utwente.nl |
 | 11 | Björn Hinkeldey | DE | 09/09 | 08:00 | 13/09 | TDB | TBD| vegetarian | L | pathmapper@posteo.de |
