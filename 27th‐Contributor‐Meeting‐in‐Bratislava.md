@@ -93,6 +93,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 42 | Hans van der Kwast | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | hans@qwast-gis.com |
 | 43 | Razan Elnour | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | halal | S | rel003@un-ihe.org |
 | 44 | Fabian Fonseca | DE | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | fhfonsecaa@gmail.com |
+| 45 | Patrik Mizera | SK | null | null | null | null | null | anything | XXL | patrik.mizera@yahoo.com |
+
 
 
 ## Individual Preparation 
