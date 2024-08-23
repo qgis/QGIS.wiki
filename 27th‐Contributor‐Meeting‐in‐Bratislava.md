@@ -94,6 +94,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 43 | Razan Elnour | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | halal | S | rel003@un-ihe.org |
 | 44 | Fabian Fonseca | DE | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | fhfonsecaa@gmail.com |
 | 45 | Patrik Mizera | SK | null | null | null | null | null | anything | XXL | patrik.mizera@yahoo.com |
+| 46 | Milica Aleksić | SRB | 08/09 | 16:00 | 13/09 | 22:00 | Everywhere and anywhere :) | anything | M | m.m.aleksic@gmail.com |
 
 
 
