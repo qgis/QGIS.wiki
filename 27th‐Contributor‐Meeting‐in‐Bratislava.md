@@ -91,7 +91,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 40 | John Bryant | AU | 09/09 | 12:00 | 11/09 | 17:00 | --- | anything | M | john@mammothgeospatial.com |
 | 41 | Rasmus Ewehag | SE | 8/09 | 18:00 | 12/09 | 09:00 | Saffron hotel| anything | M | rasmus.ewehag@smhi.se |
 | 42 | Hans van der Kwast | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | hans@qwast-gis.com |
-| 43 | Razan Elnour | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | halal | S | rel003@un-ihe.org |
+| 43 | Razan Elnour | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | halal | M | rel003@un-ihe.org |
 | 44 | Fabian Fonseca | DE | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | fhfonsecaa@gmail.com |
 | 45 | Patrik Mizera | SK | null | null | null | null | null | anything | XXL | patrik.mizera@yahoo.com |
 | 46 | Milica Aleksić | SRB | 08/09 | 16:00 | 13/09 | 22:00 | Everywhere and anywhere :) | anything | M | m.m.aleksic@gmail.com |
