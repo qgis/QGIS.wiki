@@ -90,6 +90,10 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 39 | Tudor Barascu | RO | 09/09 | 12:00 | 11/09 | 17:00 | AirBnB | anything | M | tudor.barascu@qtibia.ro |
 | 40 | John Bryant | AU | 09/09 | 12:00 | 11/09 | 17:00 | --- | anything | M | john@mammothgeospatial.com |
 | 41 | Rasmus Ewehag | SE | 8/09 | 18:00 | 12/09 | 09:00 | Saffron hotel| anything | M | rasmus.ewehag@smhi.se |
+| 42 | Hans van der Kwast | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | hans@qwast-gis.com |
+| 43 | Razan Elnour | NL | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | halal | S | rel003@un-ihe.org |
+| 44 | Fabian Fonseca | DE | 08/09 | 21:26 | 14/09 | 06:32 | Elisabeth Old Town | anything | M | fhfonsecaa@gmail.com |
+
 
 ## Individual Preparation 
 
