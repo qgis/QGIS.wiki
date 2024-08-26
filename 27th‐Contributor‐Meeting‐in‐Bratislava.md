@@ -96,6 +96,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 45 | Patrik Mizera | SK | null | null | null | null | null | anything | XXL | patrik.mizera@yahoo.com |
 | 46 | Milica Aleksić | SRB | 08/09 | 16:00 | 13/09 | 22:00 | Everywhere and anywhere :) | anything | M | m.m.aleksic@gmail.com |
 | 47 | Jan Dalheimer | SE | 8/9 | 19:00 | 12/9 | 17:00 | Saffron Hotel | anything | L | jan.dalheimer@sweco.se |
+| 48 | Mike Krus | FR | 11/9 | null | 13/9 | null | null | anything | XL | mike.krus@kdab.com |
 
 
 ## Individual Preparation 
