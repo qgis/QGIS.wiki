@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [07H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=07&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | country | language
+1 | MOLUSCE 4: land cover change simulations in QGIS 3.* | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Eduard Kazakov  | Serbia | English
 
 
 No | Name | Role | Contact 
@@ -28,23 +28,21 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Title
+## MOLUSCE 4: land cover change simulations in QGIS 3.*
 
 **Time:** 30 August 24 [07h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=07&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
-**Duration:** 15~30 min
+**Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/nFaXCLhQ7qQ?feature=share), [Jitsi link](https://meet.jit.si/GoldenWormsParticipateBeautifully)
 
-**Presenters:** Name
-
-**Description:**
-Text
-
+**Presenters:** Eduard Kazakov 
 
 **Description:**
 
-Join us for a QGIS open session where we will look at the new QGIS website and discuss all things QGIS, everyone is welcome. 
+MOLUSCE is a land cover change analysis module for QGIS that NextGIS developed more than 10 years ago with support from Asia Air Survey. This module allows predicting the future land cover of an area based on historical data. MOLUSCE has received its first update in a long time, making it fully functional in the latest versions of QGIS, along with some improvements.
+
+In this talk, we will discuss the update and show full MOLUSCE workflow: data preparation, simulation process and validation.
 
 
 # Adding more events
@@ -65,7 +63,7 @@ On Friday, 30 August 2024 we will be holding our monthly QGIS Open Day! What is 
 
 **Programme**
 
-* Session 1:
+* Session 1: MOLUSCE 4: land cover change simulations in QGIS 3.*, [YouTube Link](https://youtube.com/live/nFaXCLhQ7qQ?feature=share), [Jitsi link](https://meet.jit.si/GoldenWormsParticipateBeautifully)
 
 **Where to watch**
 
