@@ -101,6 +101,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 50 | Marco Bernasocchi | CH | TBD | TBD | 13/09 | late | AirBnB | anything | M | marco@opengis.ch |
 | 51 | Denis Rouzaud | CH | 9/09 | 9:00 | 13/09 | early | AirBnB | anything | M | denis@opengis.ch |
 | 52 | Mustafa Ogurlu | TR | 7/09 | evening | 15/09 | early | Saffron hotel | --- | M | mogurlu@gmail.com |
+| 53 | Uroš Preložnik | SI | 08/09 | evening | 12/09 | morning | Apart-Hostel ZERO | - | L | uros00@gmail.com |
 
 ## Individual Preparation 
 
