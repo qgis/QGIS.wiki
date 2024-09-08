@@ -98,7 +98,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://u
 | 47 | Jan Dalheimer | SE | 8/9 | 19:00 | 12/9 | 17:00 | Saffron Hotel | anything | L | jan.dalheimer@sweco.se |
 | 48 | Mike Krus | FR | 11/9 | null | 13/9 | null | null | anything | XL | mike.krus@kdab.com |
 | 49 | Jakub Kaczorowski | PL | 11/9 | evening | 13/9 | TBD | Petržalka | null | S | j.k.kaczorowski [you know what comes here] gmail.com |
-| 50 | Marco Bernasocchi | CH | TBD | TBD | 13/09 | late | AirBnB | anything | M | marco@opengis.ch |
+| 50 | ~~Marco Bernasocchi~~ | CH | not coming due to incident | - | - | late | AirBnB | anything | M | marco@opengis.ch |
 | 51 | Denis Rouzaud | CH | 9/09 | 9:00 | 13/09 | early | AirBnB | anything | M | denis@opengis.ch |
 | 52 | Mustafa Ogurlu | TR | 7/09 | evening | 15/09 | early | Saffron hotel | --- | M | mogurlu@gmail.com |
 | 53 | Uroš Preložnik | SI | 08/09 | evening | 12/09 | morning | Apart-Hostel ZERO | - | L | uros00@gmail.com |
