@@ -91,7 +91,7 @@ I believe that, now more than ever, it essential to provide users worldwide with
 
 ---
 
-**Candidate name:** Andreas Neumann (https://geo.so.ch/ & https://wiki.osgeo.org/wiki/User:neumann)
+**Candidate name:** Andreas Neumann (https://atlasofswitzerland.ch/ & https://wiki.osgeo.org/wiki/User:neumann)
 
 | Available as  | Location  |  Pic |  
 |---|---|---|
