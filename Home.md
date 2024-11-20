@@ -22,7 +22,7 @@ The QGIS conference gathers professionals, enthusiasts, and users of QGIS. This 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
 29 | Switzerland | June 2026 | 
-28 | Sweden | first week in June 2025 (TBD) | 
+28 | Sweden | 4-6 June 2025 | 
 27 | Slovakia  | 11-13 September 2024 | [Bratislava 2024](https://github.com/qgis/QGIS/wiki/27th‐Contributor‐Meeting‐in‐Bratislava)
 26 | Vienna | 6-11 November 2023 | [Joint sprint with OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2023#Participants)
 25 | 's-Hertogenbosch | 20-23 April 2023 | ['s-Hertogenbosch 2023](https://github.com/qgis/QGIS/wiki/25th-Contributor-Meeting-in-'s-Hertogenbosch)
