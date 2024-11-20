@@ -174,6 +174,8 @@ Having been away from close QGIS contribution for one year, it made me clear tha
 - And obviously have QGIS conquer the universe 
 **Introduction / main QGIS related activities:**
 
+---
+
 **Candidate name:** Saber Razmjooei
 
 | Available as  | Location  |  Pic |  
