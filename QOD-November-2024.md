@@ -2,7 +2,7 @@
 
 Welcome to the November 2024 QOD sessions.
 
-Simply watch the Youtube Livestream and comment on the day, or catch the recording if you can't make the live session. 
+Simply watch the YouTube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
 To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") or our [Revolt channel](https://app.revolt.chat/server/01G4DQT5CDR876JG4A1M0PSXB3/channel/01G4DS31YJ53DC2ACDTGEQ75H0). 
 
@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | QGIS Release: 3.40 | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=11&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS community | Global | English
+1 | QGIS Release: 3.40 review | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=11&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS community | Global | English
 
 
 No | Name | Role | Contact 
