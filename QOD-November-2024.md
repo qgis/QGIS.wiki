@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/81OTda7ajo4?feature=share), [Jitsi link]()
 
 **Presenters:** 
 
@@ -49,7 +49,7 @@ Join for an open session where we review the new features available in QGIS 3.40
 
 **Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/7YaMJyqkXYQ?feature=share), [Jitsi link]()
 
 **Presenters:** 
 
