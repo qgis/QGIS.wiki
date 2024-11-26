@@ -41,8 +41,23 @@ Amy and QGIS community members
 
 **Description:**
 
+Join for an open session where we review the new features available in QGIS 3.40.
 
-Test
+## GPS Data Analysis: A matter of space and time
+
+**Time:** 29 November 24 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+
+Adelcides Varela
+
+**Description:**
+
+Showcase a workflow to pre-process and apply multiple geoprocessing tools (native tools, plugin, [spatial] SQL) in a real-life problem, going from simply "GIS tools" to their applications. Chat about the workflow on a conceptual level. 
 
 # Adding more events
 
