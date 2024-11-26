@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Release: 3.40 review | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=11&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | QGIS community | Global | English
-
+2 | GPS Data Analysis: A matter of space and time | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=11&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Adelcides Varela | Global | English
 
 No | Name | Role | Contact 
 ---|------|------|-------
