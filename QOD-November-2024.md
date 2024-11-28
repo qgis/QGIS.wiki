@@ -49,7 +49,7 @@ Join for an open session where we review the new features available in QGIS 3.40
 
 **Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/7YaMJyqkXYQ?feature=share), [Jitsi link](https://meet.jit.si/ElectricChildrenFragmentAppallingly)
+**Venue:**  [YouTube Link](https://youtube.com/live/7YaMJyqkXYQ?feature=share), [Jitsi link](https://meet.jit.si/CleverPenguinsConfiscateAccurately)
 
 **Presenters:** 
 
