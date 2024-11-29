@@ -77,7 +77,8 @@ On Friday, 29 November 2024 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 
-* Session 1:
+* Session 1:QGIS Release: 3.40 , [YouTube Link](https://youtube.com/live/81OTda7ajo4?feature=share), [Jitsi link](https://meet.jit.si/AnxiousBaboonsSearchAnxiously)
+* Session 2: GPS Data Analysis: A matter of space and time,[YouTube Link](https://youtube.com/live/7YaMJyqkXYQ?feature=share), [Jitsi link](https://meet.jit.si/CleverPenguinsConfiscateAccurately)
 
 **Where to watch**
 
