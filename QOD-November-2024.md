@@ -57,7 +57,7 @@ Adelcides Varela
 
 **Description:**
 
-Showcase a workflow to pre-process and apply multiple geoprocessing tools (native tools, plugin, [spatial] SQL) in a real-life problem, going from simply "GIS tools" to their applications. Chat about the workflow on a conceptual level. 
+Showcase a workflow to pre-process and apply multiple (geo)processing tools (native tools, plugins, SQL) in a real-life problem. Discuss on a conceptual level the application of "simply" GIS tools to solve issues that matter.
 
 # Adding more events
 
