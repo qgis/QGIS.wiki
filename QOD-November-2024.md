@@ -29,7 +29,7 @@ No | Name | Role | Contact
 
 ## QGIS Release: 3.40 
 
-**Time:** 29 November 24 [07h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=07&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 29 November 24 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
