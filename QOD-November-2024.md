@@ -29,7 +29,7 @@ No | Name | Role | Contact
 
 ## QGIS Release: 3.40 
 
-**Time:** 29 November 24 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 29 November 24 [10h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=11&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
@@ -45,7 +45,7 @@ Join for an open session where we review the new features available in QGIS 3.40
 
 ## GPS Data Analysis: A matter of space and time
 
-**Time:** 29 November 24 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=08&day=30&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+**Time:** 29 November 24 [14h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2024&month=11&day=29&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
