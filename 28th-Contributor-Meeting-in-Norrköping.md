@@ -48,7 +48,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
+|1|Karl-Magnus Jönsson|SE|1/06|15:00|5/06|18:00|TBD|anything|M|karl-magnus.jonsson@kristianstad.se|
 
 ## Individual Preparation 
 
