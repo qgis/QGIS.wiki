@@ -37,6 +37,12 @@ Here are some recommendations:
 
 [Scandic Strömmen](https://www.scandichotels.com/hotelreservation/select-rate?hotel=827)
 
+Cheaper alternative:
+[Pronova Hostel](https://www.booking.com/Share-Uvn9Yq7)
+
+Smaller and more personal:
+[Borgs Villahotell och B&B](https://www.borgshotell.se/onlinebokning.html)
+
 ## Transportation - How to arrive
 
 _**By Train/Bus**_: Norrköping is well connected to other cities by trains and bus. The main railroad between Copenhagen and Stockholm goes via Norrköping. There are direct connections from Berlin and Hamburg by night train.
