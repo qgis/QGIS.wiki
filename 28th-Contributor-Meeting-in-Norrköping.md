@@ -30,6 +30,7 @@ Attendants need to organize their own accommodation. Norrköping offers a wide v
 Here are some recommendations:
 
 **Grand Hotel** - https://www.elite.se/hotell/norrkoping/elite-grand-hotel-norrkoping/
+
 **Comfort Hotel** - https://www.strawberry.se/hotell/sverige/norrkoping/comfort-hotel-norrkoping/
 
 ## Transportation - How to arrive
