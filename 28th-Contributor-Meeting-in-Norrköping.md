@@ -35,13 +35,13 @@ _**By Train/Bus**_: Norrköping is well connected to other cities by trains and 
 
 _**By Plane**_: 
 
-* Stockholm Arlanda Airport (150 km), Transfer: Train to Norrköping (ca 2 h) (https://www.sj.se) or Bus (https://www.flygbussarna.se/)
+* Stockholm Arlanda Airport (150 km), Transfer: [Train](https://www.sj.se) to Norrköping (ca 2 h)  or [Bus](https://www.flygbussarna.se/)
 
-* Stockholm Skavsta [Only Norwegian, Wizz Air] (65 km), Transfer: Bus to Norrköping (55 min) (https://www.flygbussarna.se/)
+* Stockholm Skavsta [Only Norwegian, Wizz Air] (65 km), Transfer: [Bus](https://www.flygbussarna.se/) to Norrköping (55 min) 
 
 * Linköping City Airport [Only KLM] (45 km), Transfer: Only Taxi to Norrköping (ca 30 min / ca 1100 SEK) (Book a taxi +46 13 10 10 00)
 
-* Copenhagen Airport (460 km), Transfer: Train to Norrköping (ca 4 h 30 min) (https://www.sj.se)
+* Copenhagen Airport (460 km), Transfer: [Train](https://www.sj.se) to Norrköping (ca 4 h 30 min) 
 
 _**By Car**_: Possible. Norrköping is located on the highway E4. Highway E22 running on the east coast also ends up in Norrköping.
 
