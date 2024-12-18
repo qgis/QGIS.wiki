@@ -27,21 +27,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Accommodation
 
 Attendants need to organize their own accommodation. Norrköping offers a wide variety of hotels at different price points.
-Here are some recommendations:
-
-[Grand Hotel](https://www.elite.se/hotell/norrkoping/elite-grand-hotel-norrkoping/)
-
-[Comfort Hotel](https://www.strawberry.se/hotell/sverige/norrkoping/comfort-hotel-norrkoping/)
-
-[First Hotel Central](https://www.firsthotels.se/hotell/sverige/norrkoping/first-hotel-central/)
-
-[Scandic Strömmen](https://www.scandichotels.com/hotelreservation/select-rate?hotel=827)
-
-Cheaper alternative:
-[Pronova Hostel](https://www.booking.com/Share-Uvn9Yq7)
-
-Smaller and more personal:
-[Borgs Villahotell och B&B](https://www.borgshotell.se/onlinebokning.html)
+More information soon.
 
 ## Transportation - How to arrive
 
