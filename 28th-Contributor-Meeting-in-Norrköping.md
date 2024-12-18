@@ -36,7 +36,7 @@ _**By Plane**_:
 
 Linköping City Airport (45 km), Transfer: Taxi/bus to Norrköping
 
-Stockholm Skavsta (65 km), Transfer: Bus to Norrköping. (https://www.flygbussarna.se/)
+Stockholm Skavsta (65 km), Transfer: Bus to Norrköping (55 min) (https://www.flygbussarna.se/)
 
 Stockholm Arlanda Airport (150 km), Transfer: Train to Norrköping (https://www.sj.se) or Bus (https://www.flygbussarna.se/)
 
