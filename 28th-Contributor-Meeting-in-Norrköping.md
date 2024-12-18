@@ -32,9 +32,9 @@ Attendants need to organize their own accommodation. Norrköping offers a wide v
 
 _**By Train/Bus**_: Norrköping is well connected to other cities by trains and bus. The main railroad between Copenhagen and Stockholm goes via Norrköping. There are direct connections from Berlin and Hamburg by night train.
 
-_**By Plane**_: Stockholm Skavsta, Stockholm Arlanda and Copenhagen.
+_**By Plane**_: Linköping City Airport (45 km) Transfer: Taxi/bus to Norrköping, Stockholm Skavsta (65 km), Stockholm Arlanda Airport (150 km), Copenhagen Airport (460 km)
 
-_**By Car**_: Possible. More info to come.
+_**By Car**_: Possible. Norrköping is located on the highway E4. Highway E22 running on the east coast also ends up in Norrköping.
 
 ## Participation
 You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
