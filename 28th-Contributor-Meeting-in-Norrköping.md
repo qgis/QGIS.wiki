@@ -27,6 +27,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Accommodation
 
 Attendants need to organize their own accommodation. Norrköping offers a wide variety of hotels at different price points.
+Here are some recommendations:
+Grand Hotel - https://www.elite.se/hotell/norrkoping/elite-grand-hotel-norrkoping/
 
 ## Transportation - How to arrive
 
