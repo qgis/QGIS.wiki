@@ -34,13 +34,13 @@ _**By Train/Bus**_: Norrköping is well connected to other cities by trains and 
 
 _**By Plane**_: 
 
-Linköping City Airport (45 km), Transfer: Taxi/bus to Norrköping (https://www.flygbussarna.se/)
+Linköping City Airport (45 km), Transfer: Taxi/bus to Norrköping
 
 Stockholm Skavsta (65 km), Transfer: Bus to Norrköping. (https://www.flygbussarna.se/)
 
-Stockholm Arlanda Airport (150 km), Transfer: Train to Norrköping (www.sj.se)
+Stockholm Arlanda Airport (150 km), Transfer: Train to Norrköping (https://www.sj.se) or Bus (https://www.flygbussarna.se/)
 
-Copenhagen Airport (460 km), Transfer: Train to Norrköping (www.sj.se)
+Copenhagen Airport (460 km), Transfer: Train to Norrköping (https://www.sj.se)
 
 _**By Car**_: Possible. Norrköping is located on the highway E4. Highway E22 running on the east coast also ends up in Norrköping.
 
