@@ -33,6 +33,8 @@ Here are some recommendations:
 
 **Comfort Hotel** - https://www.strawberry.se/hotell/sverige/norrkoping/comfort-hotel-norrkoping/
 
+**First Hotel Central Stadsvakten** - https://www.firsthotels.se/hotell/sverige/norrkoping/first-hotel-central/
+
 ## Transportation - How to arrive
 
 _**By Train/Bus**_: Norrköping is well connected to other cities by trains and bus. The main railroad between Copenhagen and Stockholm goes via Norrköping. There are direct connections from Berlin and Hamburg by night train.
