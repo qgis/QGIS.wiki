@@ -33,9 +33,10 @@ Attendants need to organize their own accommodation. Norrköping offers a wide v
 _**By Train/Bus**_: Norrköping is well connected to other cities by trains and bus. The main railroad between Copenhagen and Stockholm goes via Norrköping. There are direct connections from Berlin and Hamburg by night train.
 
 _**By Plane**_: 
-Linköping City Airport (45 km), Transfer: Taxi/bus to Norrköping
 
-Stockholm Skavsta (65 km), Transfer: Bus to Norrköping.
+Linköping City Airport (45 km), Transfer: Taxi/bus to Norrköping (https://www.flygbussarna.se/)
+
+Stockholm Skavsta (65 km), Transfer: Bus to Norrköping. (https://www.flygbussarna.se/)
 
 Stockholm Arlanda Airport (150 km), Transfer: Train to Norrköping (www.sj.se)
 
