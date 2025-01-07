@@ -30,4 +30,5 @@ For instance :
 PyQt5 | PyQt6
 :---: | :---:
 Qt.UserRole | Qt.ItemDataRole.UserRole
+Qt.WaitCursor | Qt.CursorShape.WaitCursor
 Qt.blue     | Qt.GlobalColor.blue
