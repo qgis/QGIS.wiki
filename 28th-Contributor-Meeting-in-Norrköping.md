@@ -4,7 +4,7 @@ The 2025 Contributor meeting will take place in Norrköping, Sweden. We will be 
 
 The main days of the contributor meeting will be 4-6 June - three full days.
 
-Prior to the meeting, there is going to be QGIS User Conference, on 2-3 June. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://qgis.org/uc2025. During the conference, there will be room available for contributor meeting participants.
+Prior to the meeting, there is going to be QGIS User Conference, on 2-3 June. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://www.qgis.org/community/organisation/meetings/uc-2025/. During the conference, there will be room available for contributor meeting participants.
 
 ## What is a Contributor Meeting?
 
