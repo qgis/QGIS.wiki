@@ -31,3 +31,4 @@ Working only in PyQt5 | Working for both PyQt5 and PyQt6
 Qt.UserRole | Qt.ItemDataRole.UserRole
 Qt.WaitCursor | Qt.CursorShape.WaitCursor
 Qt.blue     | Qt.GlobalColor.blue
+_etc._ | _etc._
