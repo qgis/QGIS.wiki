@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](https://youtube.com/live/3-UyEuvTfcY?feature=share), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/3-UyEuvTfcY?feature=share), [Jitsi link](https://meet.jit.si/StrongApplesMergeFerociously)
 
 **Presenters:** 
 
