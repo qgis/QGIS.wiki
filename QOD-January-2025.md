@@ -61,8 +61,7 @@ On Friday, 31 January 2025 we will be holding our monthly QGIS Open Day! What is
 
 **Programme**
 
-* Session 1: , [YouTube Link](), [Jitsi link]()
-
+* Session 1: , Attribute based clustering plugin [YouTube Link](https://youtube.com/live/3-UyEuvTfcY?feature=share), [Jitsi link](https://meet.jit.si/StrongApplesMergeFerociously)
 **Where to watch**
 
 Please see the event wiki page at [QOD-January-2025 Wiki](https://github.com/qgis/QGIS/wiki/QOD-January-2025) for all the details of times and links for participation.
