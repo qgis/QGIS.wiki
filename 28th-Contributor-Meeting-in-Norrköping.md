@@ -1,6 +1,7 @@
 # (2-)4-6 June 2025
 
-The 2025 Contributor meeting will take place in Norrköping, Sweden. We will be hosted by Linköpings Universitet, Campus Norrköping - see [location on OSM](https://www.openstreetmap.org/#map=18/58.589730/16.176215&layers=N).
+The 2025 Contributor meeting will take place in Norrköping, Sweden. 
+The meeting will be held in the student pub "Färgeriet" at Linköpings Universitet, Campus Norrköping - see [location on OSM](https://www.openstreetmap.org/#map=18/58.589730/16.176215&layers=N).
 
 The main days of the contributor meeting will be 4-6 June - three full days.
 
@@ -60,6 +61,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |1|Karl-Magnus Jönsson|SE|1/06|15:00|5/06|18:00|TBD|anything|M|karl-magnus.jonsson@kristianstad.se|
 |2|Kurt Menke|DK|2/06|TBD|5/06|TBD|TBD|anything|XL|kurt@septima.dk|
 |3|Rasmus Ewehag|SE|1/06|TBD|6/06|TBD|TBD|anything|M|rasmus.ewehag@smhi.se|
+
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). 
