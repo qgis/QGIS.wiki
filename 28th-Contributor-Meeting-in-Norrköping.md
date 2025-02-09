@@ -27,7 +27,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 ## Accommodation
 
 Attendants need to organize their own accommodation. Norrköping offers a wide variety of hotels at different price points.
-More information soon.
+More information here: https://uc2025.qgis.org/attending/#accommodation
 
 ## Transportation - How to arrive
 
