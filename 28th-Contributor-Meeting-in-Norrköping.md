@@ -32,19 +32,7 @@ More information here: https://uc2025.qgis.org/attending/#accommodation
 
 ## Transportation - How to arrive
 
-_**By Train/Bus**_: Norrköping is well connected to other cities by trains and bus. The main railroad between Copenhagen and Stockholm goes via Norrköping. There are direct connections from Berlin and Hamburg by night train.
-
-_**By Plane**_: 
-
-* Stockholm Arlanda Airport (150 km), Transfer: [Train](https://www.sj.se) to Norrköping (ca 2 h)  or [Bus](https://www.flygbussarna.se/)
-
-* Stockholm Skavsta [Only Norwegian, Wizz Air] (65 km), Transfer: [Bus](https://www.flygbussarna.se/) to Norrköping (55 min) 
-
-* Linköping City Airport [Only KLM] (45 km), Transfer: Only Taxi to Norrköping (ca 30 min / ca 1100 SEK) (Book a taxi +46 13 10 10 00)
-
-* Copenhagen Airport (460 km), Transfer: [Train](https://www.sj.se) to Norrköping (ca 4 h 30 min) 
-
-_**By Car**_: Possible. Norrköping is located on the highway E4. Highway E22 running on the east coast also ends up in Norrköping.
+You find all the transportation information on the conference page: https://uc2025.qgis.org/attending/#getting-there
 
 ## Participation
 You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
