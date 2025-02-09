@@ -73,9 +73,11 @@ for some exercise.
 ## Onboarding Day
 
 * Introduction for new contributors
+
  (feel free to make additions)
 
 ## Contributor Meeting
 
 * Tips, handover and good-to-knows from current organizers to next years'.
+
  (feel free to make additions)
