@@ -70,10 +70,12 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 Always bring your favorite sports gear to contributor meetings and find out who will join you
 for some exercise.
 
-## Onboarding Day (feel free to make additions)
+## Onboarding Day
 
-Introduction for new contributors
+* Introduction for new contributors
+ (feel free to make additions)
 
-## Contributor Meeting (feel free to make additions)
+## Contributor Meeting
 
-Tips, handover and good-to-knows from current organizers to next years'.
+* Tips, handover and good-to-knows from current organizers to next years'.
+ (feel free to make additions)
