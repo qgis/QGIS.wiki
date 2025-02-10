@@ -49,6 +49,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |1|Karl-Magnus Jönsson|SE|1/06|15:00|5/06|18:00|TBD|anything|M|karl-magnus.jonsson@kristianstad.se|
 |2|Kurt Menke|DK|2/06|TBD|5/06|TBD|TBD|anything|XL|kurt@septima.dk|
 |3|Rasmus Ewehag|SE|1/06|TBD|6/06|TBD|TBD|anything|M|rasmus.ewehag@smhi.se|
+|4|Jan Dalheimer|SE|1/06|TBD|6/06|TBD|TBD|anything|L|jan.dalheimer@sweco.se|
 
 ## Individual Preparation 
 
