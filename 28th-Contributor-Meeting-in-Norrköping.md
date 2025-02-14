@@ -54,6 +54,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |6|Peter Gipper|DE|1/06|17:00|6/06|12:00|TBD|anything|L|peter.gipper@wheregroup.com|
 |7|Michael Schmuki|CH|2/06|08:30|6/06|12:00|TBD|anything|L|michael@opengis.ch|
 |8|Marco Bernasocchi|CH|TBD|TBD|6/06|TBD|TBD|anything|L|marco@opengis.ch|
+|9|Björn Hinkeldey|DE|1/06|TBD|6/06|TBD|TBD|pescetarian|L|pathmapper@posteo.de|
 
 ## Individual Preparation 
 
