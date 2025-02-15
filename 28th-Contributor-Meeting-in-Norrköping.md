@@ -56,6 +56,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |8|Marco Bernasocchi|CH|TBD|TBD|6/06|TBD|TBD|anything|L|marco@opengis.ch|
 |9|Björn Hinkeldey|DE|1/06|TBD|6/06|TBD|TBD|pescetarian|L|pathmapper@posteo.de|
 |10|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|TBD|anything|M|r.nijssen@terglobo.nl|
+|11|Hans van der Kwast|NL|TBD|TBD|TBD|TBD|TBD|anything|M|hans@qwast-gis.com|
 
 ## Individual Preparation 
 
