@@ -58,6 +58,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |10|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|TBD|anything|M|r.nijssen@terglobo.nl|
 |11|Hans van der Kwast|NL|TBD|TBD|TBD|TBD|TBD|anything|M|hans@qwast-gis.com|
 |12|Dave Signer|CH|2/06|08:30|6/06|9:00|TBD|vegetarian|L|david@opengis.ch|
+|13|Jorge Gustavo|PT|1/06|14:50 at Arlanda Airport|6/06|TBD|TBD|anything|M|jgr@geomaster.pt|
 
 ## Individual Preparation 
 
