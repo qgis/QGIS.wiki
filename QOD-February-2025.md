@@ -16,7 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 |  | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=01&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  |  | English
+1 | An end to end workflow with QGIS, Mergin Maps and GeoNode | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+2 | QGIS 3.42 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=15&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+# |  | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=01&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  |  | English
 
 
 No | Name | Role | Contact 
@@ -26,6 +28,18 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## Topic 
+
+**Time:** 28 February 2025 [00h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:**  [YouTube Link](), [Jitsi link]()
+
+**Presenters:** Tim Sutton
+
+**Description:** I want to show you something really cool! What if we combine QGIS, Mergin Maps and GeoNode to create an end to end workflow where data you capture on your mobile seamlessly gets published into your GeoNode maps, dashboards and stories? Come and join me in this session and I will show you how we did just that!
 
 ## Topic 
 
@@ -41,7 +55,6 @@ No | Name | Role | Contact
 
 **Description:**
 
-Attribute based clustering is a popular QGIS plugin dedicated to cluster vector layer features based on their attribute values using different algorithms and techniques. It was first released in 2016, and now it has got a big update, featuring processing tools and a lot of enhancements. In this talk, we will discuss the problem of clustering and full plugin workflow. 
 
 # Adding more events
 
