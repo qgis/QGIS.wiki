@@ -7,20 +7,21 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2025**
 
-* [January 2025](https://docs.google.com/document/d/132aUHSUU0iVC8amzmmPNa-cIPqbtbi7T8jUDTe_3TEs/edit?usp=sharing)
+* [January 2025](https://docs.google.com/document/d/132aUHSUU0iVC8amzmmPNa-cIPqbtbi7T8jUDTe_3TEs/edit?usp=sharing) PDF:[January 2025.pdf](https://github.com/user-attachments/files/18945350/January.2025.pdf)
+
 
 **2024**
 
-* [December 2024](https://docs.google.com/document/d/12IMT2MSyuIc9T-Bgr2Y4KtJ2EWX6O1cR8F0BBfSKZXY/edit?usp=sharing)
-* [November 2024](https://docs.google.com/document/d/1zeMuQ6lcLoIjV-6UiZgMeyIQSCoqZOS4-jYZGUShnZk/edit?usp=sharing)
-* [October 2024](https://docs.google.com/document/d/124v9USejcg_iBEIsCgUnKpObZk6buwDSqRyHfREyhJg/edit?usp=sharing)
-* [September 2024](https://docs.google.com/document/d/1wJ4g1Itc0H9v2_fsPLRrTP6ZmXv7mPcuDqk08nZYTO0/edit?usp=sharing)
-* [August 2024](https://docs.google.com/document/d/1tjDNX3wlfx-Wcl4bRGPkkOD1A3vW4LmAHJcWOWCTc18/edit?usp=sharing)
-* [July 2024](https://docs.google.com/document/d/1Ind56xU9CqXtp7ANPzkLLtsTpAJCozEUTFpSFA57Wsk/edit?usp=sharing)
-* [June 2024](https://docs.google.com/document/d/1E77eDchlaTC18tumzA_ABPNxvryok0HW5neuU1ZZDdI/edit?usp=sharing)
-* [May 2024](https://docs.google.com/document/d/17GJ6-9EbDKKcZ6-H7JYdP9eYnOLRF_ICy2IK5jIw0Ek/edit?usp=sharing)
-* [April 2024](https://docs.google.com/document/d/1yaw6ZM3H2IAsAtYRAva_yE9QDHDbe7132KddUPJGaXA/edit?usp=sharing)
-* [March 2024](https://docs.google.com/document/d/1aby7deUwmzNBMzWEUm9hAGjPOgIYi8NKdUNZTvjAeYc/edit?usp=sharing)
+* [December 2024](https://docs.google.com/document/d/12IMT2MSyuIc9T-Bgr2Y4KtJ2EWX6O1cR8F0BBfSKZXY/edit?usp=sharing) PDF: [December 2024.pdf](https://github.com/user-attachments/files/18945356/December.2024.pdf)
+* [November 2024](https://docs.google.com/document/d/1zeMuQ6lcLoIjV-6UiZgMeyIQSCoqZOS4-jYZGUShnZk/edit?usp=sharing) PDF:[November 2024.pdf](https://github.com/user-attachments/files/18945323/November.2024.pdf)
+* [October 20 24](https://docs.google.com/document/d/124v9USejcg_iBEIsCgUnKpObZk6buwDSqRyHfREyhJg/edit?usp=sharing) PDF:[October 2024.pdf](https://github.com/user-attachments/files/18945269/October.2024.pdf)
+* [September 2024](https://docs.google.com/document/d/1wJ4g1Itc0H9v2_fsPLRrTP6ZmXv7mPcuDqk08nZYTO0/edit?usp=sharing) PDF:[September 2024.pdf](https://github.com/user-attachments/files/18945262/September.2024.pdf)
+* [August 2024](https://docs.google.com/document/d/1tjDNX3wlfx-Wcl4bRGPkkOD1A3vW4LmAHJcWOWCTc18/edit?usp=sharing) PDF: [August 2024.pdf](https://github.com/user-attachments/files/18945254/August.2024.pdf)
+* [July 2024](https://docs.google.com/document/d/1Ind56xU9CqXtp7ANPzkLLtsTpAJCozEUTFpSFA57Wsk/edit?usp=sharing) PDF: [July 2024.pdf](https://github.com/user-attachments/files/18945244/July.2024.pdf)
+* [June 2024](https://docs.google.com/document/d/1E77eDchlaTC18tumzA_ABPNxvryok0HW5neuU1ZZDdI/edit?usp=sharing) PDF: [June 2024.pdf](https://github.com/user-attachments/files/18945224/June.2024.pdf)
+* [May 2024](https://docs.google.com/document/d/17GJ6-9EbDKKcZ6-H7JYdP9eYnOLRF_ICy2IK5jIw0Ek/edit?usp=sharing) PDF: [May 2024.pdf](https://github.com/user-attachments/files/18945159/May.2024.pdf)
+* [April 2024](https://docs.google.com/document/d/1yaw6ZM3H2IAsAtYRAva_yE9QDHDbe7132KddUPJGaXA/edit?usp=sharing) PDF:[April 2024.pdf](https://github.com/user-attachments/files/18945149/April.2024.pdf)
+* [March 2024](https://docs.google.com/document/d/1aby7deUwmzNBMzWEUm9hAGjPOgIYi8NKdUNZTvjAeYc/edit?usp=sharing) PDF:[March 2024.pdf](https://github.com/user-attachments/files/18945133/March.2024.pdf)
 * [February 2024](https://docs.google.com/document/d/1xpMCWVI56di8g-LLExhI3tfLdp4ypYigiai52WZiHi8/edit?usp=sharing) PDF: [February 2024.pdf](https://github.com/user-attachments/files/15969972/February.2024.pdf)
 * [January 2024](https://docs.google.com/document/d/1mOnLjPqETi3FcH2AQblVO8ZOe2waW6BPG8nLdMwuutw/edit?usp=sharing) PDF: [January 20
 24.pdf](https://github.com/user-attachments/files/15969968/January.2024.pdf)
