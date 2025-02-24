@@ -15,6 +15,7 @@ You can review the agenda for any Historic QOD Events to catch up on any session
 
 Event Page |  Date
 ---------- |  ----
+[January-2025](QOD-January-2025)|31.01.2025
 [November-2024](QOD-November-2024)|29.11.2024
 [August-2024](QOD-August-2024)|30.08.2024
 [July-2024](QOD-July-2024)|26.07.2024
