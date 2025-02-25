@@ -17,8 +17,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | An end to end workflow with QGIS, Mergin Maps and GeoNode | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
-2 | QGIS 3.42 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=15&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
-3 |  | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=01&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  |  | English
+2 | Exploring the possibilities of QField plugin framework | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Mathieu Pellerin | Cambodia | English
+3 | QGIS 3.42 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
+4 |  | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=01&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  |  | English
 
 
 No | Name | Role | Contact 
