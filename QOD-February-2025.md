@@ -20,7 +20,6 @@ No | Title | Time | Speaker | Country | Language
 2 | An end to end workflow with QGIS, Mergin Maps and GeoNode | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 3 | Exploring the possibilities of QField plugin framework | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Mathieu Pellerin | Cambodia | English
 4 | QGIS 3.42 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
-5 |  | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=01&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") |  |  | English
 
 
 No | Name | Role | Contact 
@@ -31,17 +30,42 @@ No | Name | Role | Contact
 
 # Presentations
 
+## Topic: Downloading Climate R - Terraclimate datasets within QGIS
+
+**Time:** 28 February 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/W42B8q1W_kQ?feature=share), [Jitsi link](https://meet.jit.si/AlonePublicitiesFrameFirstly)
+
+**Presenters:** Hemed Lungo
+
+**Description:** The ClimateR Installation Guide for QGIS outlines a streamlined process for integrating R-based climate analysis with QGIS spatial capabilities. Users must first install R 4.x+, RStudio, and QGIS 3.x, then add essential R packages (climateR, terra, sf) via RStudio. Next, the "Processing R Provider" plugin must be installed and enabled in QGIS, followed by proper configuration of R paths in QGIS settings. To verify installation, users should run a test R script from the Processing Toolbox. Common troubleshooting steps include checking path configurations, library installations, version compatibility, and plugin activation. Comprehensive documentation for ClimateR, the QGIS R Processing Plugin, and R Spatial resources provide additional support for users implementing this powerful integration. credit goes to Mike Johnson (ClimateR Package creator)
+
+
 ## Topic : An end to end workflow with QGIS, Mergin Maps and GeoNode
 
 **Time:** 28 February 2025 [00h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/wgfmGVdn2ZQ?feature=share), [Jitsi link](https://meet.jit.si/WoodenAspirationsPleadWest)
 
 **Presenters:** Tim Sutton
 
 **Description:** I want to show you something really cool! What if we combine QGIS, Mergin Maps and GeoNode to create an end to end workflow where data you capture on your mobile seamlessly gets published into your GeoNode maps, dashboards and stories? Come and join me in this session and I will show you how we did just that!
+
+## Topic: Exploring the possibilities of QField plugin framework
+
+**Time:** 28 February 2025 [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/_X3cht6AYBk?feature=share), [Jitsi link](https://meet.jit.si/LowIntensitiesInsistSeverely)
+
+**Presenters:** Mathieu Pellerin
+
+**Description:**
 
 ## Topic : QGIS 3.42 Release Party
 
@@ -49,7 +73,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:**  [YouTube Link](), [Jitsi link]()
+**Venue:**  [YouTube Link](https://youtube.com/live/WQw0i7qSKn8?feature=share), [Jitsi link](https://meet.jit.si/AgedManagementsPersistOverall)
 
 **Presenters:** Tim Sutton
 
@@ -64,8 +88,6 @@ No | Name | Role | Contact
 **Venue:**  [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-
-
 
 **Description:**
 
@@ -87,6 +109,11 @@ Dear QGIS Users
 On Friday, 28 February 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
+
+* Session 1: Downloading Climate R - Terraclimate datasets within QGIS, [YouTube Link](https://youtube.com/live/W42B8q1W_kQ?feature=share), [Jitsi link](https://meet.jit.si/AlonePublicitiesFrameFirstly)
+* Session 2: An end to end workflow with QGIS, Mergin Maps and GeoNode, [YouTube Link](https://youtube.com/live/wgfmGVdn2ZQ?feature=share), [Jitsi link](https://meet.jit.si/WoodenAspirationsPleadWest)
+* Session 3: Exploring the possibilities of QField plugin framework, [YouTube Link](https://youtube.com/live/_X3cht6AYBk?feature=share), [Jitsi link](https://meet.jit.si/LowIntensitiesInsistSeverely)
+* Session 4: QGIS 3.42 Release Party, [YouTube Link](https://youtube.com/live/WQw0i7qSKn8?feature=share), [Jitsi link](https://meet.jit.si/AgedManagementsPersistOverall)
 
 **Where to watch**
 
