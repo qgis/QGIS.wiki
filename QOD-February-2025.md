@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Downloading Climate R - Terraclimate datasets within Qgis | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hemed Lungo | Tanzania | English
+1 | Downloading Climate R - Terraclimate datasets within QGIS | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Hemed Lungo | Tanzania | English
 2 | An end to end workflow with QGIS, Mergin Maps and GeoNode | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=13&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
 3 | Exploring the possibilities of QField plugin framework | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-session2 "click this link to find out the time in your local time zone") | Mathieu Pellerin | Cambodia | English
 4 | QGIS 3.42 Release Party | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=02&day=28&hour=15&min=00&sec=00&msg=QGISOpenDay-session3 "click this link to find out the time in your local time zone") | Tim Sutton | Portugal | English
