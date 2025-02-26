@@ -79,18 +79,6 @@ No | Name | Role | Contact
 
 **Description:** Celebrate the release of QGIS 3.42 with us in this open agenda session where we look through the changelog and chat to participants about the new features in QGIS 3.42!
 
-## Topic 
-
-**Time:** 28 February 2025 [00h00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=01&day=31&hour=09&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
-
-**Duration:** +/- 60 min
-
-**Venue:**  [YouTube Link](), [Jitsi link]()
-
-**Presenters:** 
-
-**Description:**
-
 
 # Adding more events
 
