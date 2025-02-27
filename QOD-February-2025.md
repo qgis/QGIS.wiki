@@ -65,7 +65,7 @@ No | Name | Role | Contact
 
 **Presenters:** Mathieu Pellerin
 
-**Description:**
+**Description:** An introduction into QField’s brand new plugin framework, which allows developers to add extra functionalities to QField using QML/javascript language. Developers can distribute plugins as app-wide plugins (installable by providing users with a zipped plugin URL) or as a project sidecar file when packaging their projects for the field.
 
 ## Topic : QGIS 3.42 Release Party
 
