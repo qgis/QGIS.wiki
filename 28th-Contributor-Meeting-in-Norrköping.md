@@ -59,8 +59,9 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |11|Hans van der Kwast|NL|TBD|TBD|TBD|TBD|TBD|anything|M|hans@qwast-gis.com|
 |12|Dave Signer|CH|2/06|08:30|6/06|9:00|TBD|vegetarian|L|david@opengis.ch|
 |13|Jorge Gustavo|PT|1/06|18:00|6/06|TBD|AirBnB|anything|M|jgr@geomaster.pt|
-|14|Vedran Stojnović|HR|1/06|18:00|6/06|15:00|Hotell Drott|anything|XL|phidrho@gmail.com|
+|14|Vedran Stojnović|HR|1/06|18:00|6/06|15:00|Hotel Drott|anything|XL|phidrho@gmail.com|
 |15|Jeroen Hovens|NL|TBD|TBD|TBD|TBD|TBD|no shellfish|XL|jeroen@groenebij.nl|
+|16|Giovanni Manghi|PT|2/06|18:00|6/06|08:00|Pronova Hotell & Vandrarhem|anything|XL|giovanni.manghi@naturalgis.pt|
 
 ## Individual Preparation 
 
