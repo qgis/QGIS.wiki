@@ -62,6 +62,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |14|Vedran Stojnović|HR|1/06|18:00|6/06|15:00|Hotel Drott|anything|XL|phidrho@gmail.com|
 |15|Jeroen Hovens|NL|TBD|TBD|TBD|TBD|TBD|no shellfish|XL|jeroen@groenebij.nl|
 |16|Giovanni Manghi|PT|2/06|18:00|6/06|08:00|Pronova Hotell & Vandrarhem|anything|XL|giovanni.manghi@naturalgis.pt|
+|17|Stefanos Natsis|GR|1/06|TBD|6/06|TBD|TBD||L|stefanos.natsis@lutraconsulting.co.uk|
 
 ## Individual Preparation 
 
