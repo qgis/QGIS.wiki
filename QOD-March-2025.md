@@ -51,18 +51,16 @@ You can help us by spreading the word! We have prepared the following materials 
 
 Dear QGIS Users
 
-On Friday, 28 February 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 28 March 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
 
-* Session 1: Downloading Climate R - Terraclimate datasets within QGIS, [YouTube Link](https://youtube.com/live/W42B8q1W_kQ?feature=share), [Jitsi link](https://meet.jit.si/AlonePublicitiesFrameFirstly)
-* Session 2: An end to end workflow with QGIS, Mergin Maps and GeoNode, [YouTube Link](https://youtube.com/live/wgfmGVdn2ZQ?feature=share), [Jitsi link](https://meet.jit.si/WoodenAspirationsPleadWest)
-* Session 3: Exploring the possibilities of QField plugin framework, [YouTube Link](https://youtube.com/live/_X3cht6AYBk?feature=share), [Jitsi link](https://meet.jit.si/LowIntensitiesInsistSeverely)
-* Session 4: QGIS 3.42 Release Party, [YouTube Link](https://youtube.com/live/WQw0i7qSKn8?feature=share), [Jitsi link](https://meet.jit.si/AgedManagementsPersistOverall)
+* Session 1: title, [YouTube Link](), [Jitsi link]()
+
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-February-2025 Wiki](https://github.com/qgis/QGIS/wiki/QOD-February-2025) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-March-2025 Wiki](https://github.com/qgis/QGIS/wiki/QOD-March-2025) for all the details of times and links for participation.
 
 # Recordings
 
@@ -79,4 +77,4 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 
 Please contact the Lead QOD Event Organiser, <ins>Amy</ins> by email <amy@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Amz</ins> if you have any queries or need help setting up events.
 
-[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-February-2025)
+[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-March-2025)
