@@ -65,7 +65,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |17|Stefanos Natsis|GR|1/06|TBD|6/06|TBD|TBD||L|stefanos.natsis@lutraconsulting.co.uk|
 |18|Juho Ervasti|FI|1/06|TBD|6/06|TBD|TBD|anything|L|juho.ervasti@gispo.fi|
 |19|Denis Rouzaud|CH|TBD|TBD|TBD|TBD|TBD|anything|M|denis@opengis.ch|
-|20|Damiano Lombardi|CH|TBD|TBD|TBD|TBD|TBD|?|?|damiano@opengis.ch|
+|20|Damiano Lombardi|CH|TBD|TBD|TBD|TBD|TBD|anything|L|damiano@opengis.ch|
 |21|David Signer|CH|TBD|TBD|TBD|TBD|TBD|?|?|david@opengis.ch|
 
 ## Individual Preparation 
