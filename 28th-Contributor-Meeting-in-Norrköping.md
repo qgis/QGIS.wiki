@@ -66,6 +66,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |18|Juho Ervasti|FI|1/06|TBD|6/06|TBD|TBD|anything|L|juho.ervasti@gispo.fi|
 |19|Denis Rouzaud|CH|TBD|TBD|TBD|TBD|TBD|anything|M|denis@opengis.ch|
 |20|Damiano Lombardi|CH|TBD|TBD|TBD|TBD|TBD|anything|L|damiano@opengis.ch|
+|21|Jonathan Lurie|CH|1/06|morning|5/06|noon|Centric Hotel|anything|L|jonathan.lurie@camptocamp.com|
 
 ## Individual Preparation 
 
