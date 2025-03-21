@@ -61,7 +61,7 @@ lint:qt6:
     # - pyqt5_to_pyqt6.py --help
     # first, a dry run to get the log file
     - pyqt5_to_pyqt6.py --dry_run --logfile pyqt6_checker.log $PROJECT_FOLDER/
-    # then running with edit enabled to 
+    # then running with edit enabled to
     - pyqt5_to_pyqt6.py --logfile pyqt6_checker.log $PROJECT_FOLDER/
   artifacts:
     paths:
