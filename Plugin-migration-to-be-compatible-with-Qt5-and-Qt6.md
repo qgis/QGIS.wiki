@@ -66,9 +66,9 @@ lint:qt6:
   artifacts:
     paths:
       - pyqt6_checker.log
-    when: on_success
+    when: always
     access: all
-    expire_in: "30 days"
+    expire_in: 3 days
 ```
 
 ## Official C++ documentation
