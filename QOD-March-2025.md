@@ -30,7 +30,7 @@ No | Name | Role | Contact
 
 ## Topic: QGIS Documentation and QGIS Website - latest updates
 
-**Time:** 28 March 2025 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 March 2025 [00H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
