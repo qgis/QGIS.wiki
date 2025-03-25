@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | End to end workflows with G3W | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton & Moloko Mokubedi | Portugal & South Africa | English
-2 | Title | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Name | Country| Language
+2 | QGIS Documentation and QGIS Website - latest updates | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Selma V. Husic & Lova Andriarimalala | Bosnia and Herzegovina & Madagascar| English
 3 | Title | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Name | Country| Language
 
 No | Name | Role | Contact 
@@ -28,17 +28,18 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Topic: 
+## Topic: QGIS Documentation and QGIS Website - latest updates
 
-**Time:** 28 March 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 March 2025 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
-**Presenters:** Hemed Lungo
+**Presenters:** Selma V. Husic & Lova Andriarimalala
 
-**Description:**
+**Description:** *QGIS Documentation*: We will be presenting the latest updates to the QGIS Documentation User Manual. Learn about the improvements we’ve been working on, which chapters received the most significant enhancements, and gain insights into the documentation process that supports QGIS development. You'll also have the opportunity to ask questions and engage with the team behind the documentation efforts.
+*QGIS Website*: In the QGIS' websites development segment, we will showcase the features of the QGIS Resources Hub portal. This will include a deep dive into the publication workflow—from defining resource types to publishing and downloading resources on the website. Additionally, we will provide an early preview of the upcoming standalone websites for the changelog, sustaining members, and certification. While these are still a work in progress, they are expected to go live soon!
 
 
 # Adding more events
