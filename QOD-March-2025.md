@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/9EQD2CzrY0Q?feature=share), [Jitsi link]()
 
 **Presenters:** Tim Sutton & Moloko Mokubedi
 
@@ -47,7 +47,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link]()
 
 **Presenters:** Selma V. Husic & Lova Andriarimalala
 
