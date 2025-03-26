@@ -73,9 +73,8 @@ On Friday, 28 March 2025 we will be holding our monthly QGIS Open Day! What is a
 
 **Programme**
 
-* Session 1: End to end workflows with G3W, [YouTube Link](), [Jitsi link]()
-* Session 2: QGIS Documentation and QGIS Website - latest updates, [YouTube Link](), [Jitsi link]()
-
+* Session 1: End to end workflows with G3W, [YouTube Link](https://youtube.com/live/9EQD2CzrY0Q?feature=share), [Jitsi link]()
+* Session 2: QGIS Documentation and QGIS Website - latest updates, [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link]()
 
 **Where to watch**
 
