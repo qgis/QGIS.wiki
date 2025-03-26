@@ -28,6 +28,19 @@ No | Name | Role | Contact
 
 # Presentations
 
+## Topic: End to end workflows with G3W
+
+**Time:** 28 March 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** Tim Sutton & Moloko Mokubedi
+
+**Description:** 
+
+
 ## Topic: QGIS Documentation and QGIS Website - latest updates
 
 **Time:** 28 March 2025 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
@@ -60,7 +73,8 @@ On Friday, 28 March 2025 we will be holding our monthly QGIS Open Day! What is a
 
 **Programme**
 
-* Session 1: title, [YouTube Link](), [Jitsi link]()
+* Session 1: End to end workflows with G3W, [YouTube Link](), [Jitsi link]()
+* Session 2: QGIS Documentation and QGIS Website - latest updates, [YouTube Link](), [Jitsi link]()
 
 
 **Where to watch**
