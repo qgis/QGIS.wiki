@@ -19,7 +19,7 @@ No | Title | Time | Speaker | Country | Language
 1 | Bob Ross in QGIS by Kartoza Interns | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Hefni Rae R A, Lindie Strijdom & Thato Thoka | Indonesia & South Africa | English
 2 | End to end workflows with G3W | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton & Moloko Mokubedi | Portugal & South Africa | English
 3 | QGIS Documentation and QGIS Website - latest updates | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Selma V. Husic & Lova Andriarimalala | Bosnia and Herzegovina & Madagascar| English
-4 | Title | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Name | Country| Language
+
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -28,6 +28,19 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## Topic: Bob Ross in QGIS by Kartoza Interns
+
+**Time:** 28 March 2025 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** Hefni Rae R A, Lindie Strijdom & Thato Thoka
+
+**Description:** 
+
 
 ## Topic: End to end workflows with G3W
 
