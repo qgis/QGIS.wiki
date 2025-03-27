@@ -48,7 +48,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/9EQD2CzrY0Q?feature=share), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/9EQD2CzrY0Q?feature=share), [Jitsi link](https://meet.jit.si/RelativeNeglectsCompelSharply)
 
 **Presenters:** Tim Sutton & Moloko Mokubedi
 
