@@ -48,7 +48,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/9EQD2CzrY0Q?feature=share), [Jitsi link](https://meet.jit.si/RelativeNeglectsCompelSharply)
+**Venue:** [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
 
 **Presenters:** Tim Sutton & Moloko Mokubedi
 
@@ -86,9 +86,9 @@ Dear QGIS Users
 On Friday, 28 March 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Bob Ross in QGIS by Kartoza Interns, [YouTube Link](), [Jitsi link]()
-* Session 2: End to end workflows with G3W, [YouTube Link](https://youtube.com/live/9EQD2CzrY0Q?feature=share), [Jitsi link]()
-* Session 3: QGIS Documentation and QGIS Website - latest updates, [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link]()
+* Session 1: Bob Ross in QGIS by Kartoza Interns, [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
+* Session 2: End to end workflows with G3W, [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
+* Session 3: QGIS Documentation and QGIS Website - latest updates, [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link](https://meet.jit.si/BareServantsInfluenceAlone)
 
 **Where to watch**
 
