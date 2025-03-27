@@ -61,7 +61,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link](https://meet.jit.si/BareServantsInfluenceAlone)
 
 **Presenters:** Selma V. Husic & Lova Andriarimalala
 
