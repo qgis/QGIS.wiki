@@ -39,7 +39,7 @@ No | Name | Role | Contact
 
 **Presenters:** Tim Sutton & Moloko Mokubedi
 
-**Description:** 
+**Description:** Following on from my presentation last month where we looked at how QGIS, Mergin Maps, GeoServer and GeoNode can all be used together to provide an 'end to end' experience, this month we will explore how you can do similar things with G3W, a slick web mapping application that uses QGIS as the rendering engine.
 
 
 ## Topic: QGIS Documentation and QGIS Website - latest updates
