@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
+**Venue:** [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
 
 **Presenters:** Hefni Rae R A, Lindie Strijdom & Thato Thoka
 
