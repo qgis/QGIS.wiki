@@ -39,7 +39,7 @@ No | Name | Role | Contact
 
 **Presenters:** Hefni Rae R A, Lindie Strijdom & Thato Thoka
 
-**Description:** 
+**Description:** Inspired by the world-famous Bob Ross tutorials, the Kartoza interns have created pieces of digital art in QGIS. The goal was to replicate the artistic essence of a Bob Ross painting using QGIS tools like vector layer creation, styling, and digitization techniques.
 
 
 ## Topic: End to end workflows with G3W
