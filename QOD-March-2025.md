@@ -17,8 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Bob Ross in QGIS by Kartoza Interns | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Hefni Rae R A, Lindie Strijdom & Thato Thoka | Indonesia & South Africa | English
-2 | End to end workflows with G3W | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Tim Sutton & Moloko Mokubedi | Portugal & South Africa | English
-3 | QGIS Documentation and QGIS Website - latest updates | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Selma V. Husic & Lova Andriarimalala | Bosnia and Herzegovina & Madagascar| English
+2 | QGIS Documentation and QGIS Website - latest updates | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Selma V. Husic & Lova Andriarimalala | Bosnia and Herzegovina & Madagascar| English
 
 
 No | Name | Role | Contact 
@@ -40,20 +39,6 @@ No | Name | Role | Contact
 **Presenters:** Hefni Rae R A, Lindie Strijdom & Thato Thoka
 
 **Description:** Inspired by the world-famous Bob Ross tutorials, the Kartoza interns have created pieces of digital art in QGIS. The goal was to replicate the artistic essence of a Bob Ross painting using QGIS tools like vector layer creation, styling, and digitization techniques.
-
-
-## Topic: End to end workflows with G3W
-
-**Time:** 28 March 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
-
-**Duration:** +/- 60 min
-
-**Venue:** [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
-
-**Presenters:** Tim Sutton & Moloko Mokubedi
-
-**Description:** Following on from my presentation last month where we looked at how QGIS, Mergin Maps, GeoServer and GeoNode can all be used together to provide an 'end to end' experience, this month we will explore how you can do similar things with G3W, a slick web mapping application that uses QGIS as the rendering engine.
-
 
 ## Topic: QGIS Documentation and QGIS Website - latest updates
 
@@ -87,7 +72,6 @@ On Friday, 28 March 2025 we will be holding our monthly QGIS Open Day! What is a
 
 **Programme**
 * Session 1: Bob Ross in QGIS by Kartoza Interns, [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
-* Session 2: End to end workflows with G3W, [YouTube Link](https://youtube.com/live/SqcpSznqODI?feature=share), [Jitsi link](https://meet.jit.si/MusicalSportsMarryGrimly)
 * Session 3: QGIS Documentation and QGIS Website - latest updates, [YouTube Link](https://youtube.com/live/g-NiQ8CRvCI?feature=share), [Jitsi link](https://meet.jit.si/BareServantsInfluenceAlone)
 
 **Where to watch**
