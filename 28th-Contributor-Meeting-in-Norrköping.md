@@ -69,6 +69,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |21|Jonathan Lurie|CH|1/06|morning|5/06|noon|Centric Hotel|anything|L|jonathan.lurie@camptocamp.com|
 |22|Isabelle Korsch|DE|1/06|TBD|6/06|TBD|TBD|vegetarian|M|isabelle.korsch@wheregroup.com|
 |23|Kyle Raihlaa|DE|1/06|TBD|6/06|TBD|TBD|no beef|M|kyle.raihala@pm.me|
+|24|Klaus Agerskov|DK|1/06|TBD|TBD|TBD|TBD|anything but surströmming|XL|klaua@nst.dk|
 
 ## Individual Preparation 
 
