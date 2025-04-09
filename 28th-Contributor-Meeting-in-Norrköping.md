@@ -70,6 +70,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |22|Isabelle Korsch|DE|1/06|TBD|6/06|TBD|TBD|vegetarian|M|isabelle.korsch@wheregroup.com|
 |23|Kyle Raihlaa|DE|1/06|TBD|6/06|TBD|TBD|no beef|M|kyle.raihala@pm.me|
 |24|Klaus Agerskov|DK|1/06|TBD|TBD|TBD|TBD|anything but surströmming|XL|klaua@nst.dk|
+|25|Etienne Trimaille|FR|1/06|TBD|4/06 evening ?|TBD|Camping ?|anything|XL|etrimaille@3liz.com|
 
 ## Individual Preparation 
 
