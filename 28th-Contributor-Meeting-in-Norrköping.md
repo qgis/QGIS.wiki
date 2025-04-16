@@ -73,8 +73,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |25|Etienne Trimaille|FR|1/06|TBD|4/06 evening ?|TBD|Camping ?|anything|XL|etrimaille@3liz.com|
 |26|Joona Laine|FI|2/06|10:00|6/06|8:00|Scandic|anything|XL|joona.laine@cofactor.fi|
 |27|Antero Komi|FI|2/06|09:00|6/06|14:00|Scandic|anything|L|antero.komi@nls.fi|
-|27|Andreas Neumann|CH|1/06|20:00|5/06|19:00|Centric Hotel|anything|M|andreas@qgis.org|
-|28|Dimas Tri Ciputra|PT|TBD|TBD|TBD|TBD|TBD|anything|M|dimas@kartoza.com|
+|28|Andreas Neumann|CH|1/06|20:00|5/06|19:00|Centric Hotel|anything|M|andreas@qgis.org|
+|29|Dimas Tri Ciputra|PT|TBD|TBD|TBD|TBD|TBD|anything|M|dimas@kartoza.com|
 
 ## Individual Preparation 
 
