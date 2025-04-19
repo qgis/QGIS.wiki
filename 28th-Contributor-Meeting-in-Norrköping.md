@@ -76,6 +76,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |28|Andreas Neumann|CH|1/06|20:00|5/06|19:00|Centric Hotel|anything|M|andreas@qgis.org|
 |29|Dimas Tri Ciputra|PT|TBD|TBD|TBD|TBD|TBD|anything|M|dimas@kartoza.com|
 |30|Arnaud Morvan|FR|4/06|09:00|6/06|12:00|Centric Hotel|anything|L|arnaud.morvan@camptocamp.com|
+|31|Jürgen Fischer|DE|4/06|8:27|6/06|12:48|Hotel Central|anything|XL|jef@norbit.de|
 
 ## Individual Preparation 
 
