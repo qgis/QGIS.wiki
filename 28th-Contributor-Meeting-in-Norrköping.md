@@ -78,6 +78,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |30|Arnaud Morvan|FR|4/06|09:00|6/06|12:00|Centric Hotel|anything|L|arnaud.morvan@camptocamp.com|
 |31|Jürgen Fischer|DE|4/06|8:27|6/06|12:48|Hotel Central|anything|XL|jef@norbit.de|
 |32|Martin Dobias|SK|1/06|18:00|5/06|11:00|TBD|anything|M|martin.dobias@lutraconsulting.co.uk|
+|33|Lova Andriarimalala|MG|1/06|TBD|6/06|TBD|TBD|anything|M|lova@kartoza.com|
 
 ## Individual Preparation 
 
