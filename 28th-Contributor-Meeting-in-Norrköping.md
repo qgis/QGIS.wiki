@@ -80,6 +80,9 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |32|Martin Dobias|SK|1/06|18:00|5/06|11:00|TBD|anything|M|martin.dobias@lutraconsulting.co.uk|
 |33|Lova Andriarimalala|MG|1/06|TBD|6/06|TBD|TBD|anything|M|lova@kartoza.com|
 |34|Patrik Sylve|SE|4/06|TBD|6/06|TBD|TBD|anything|M|patrik.sylve@t-kartor.com|
+|35|Cecilia Panizzo|AR|TBD|TBD|TBD|TBD|TBD|vegetarian|M|info@cluster2agro.com|
+|36|Carina Roldán|AR|TBD|TBD|TBD|TBD|TBD|anything|M|maria.carina.roldan@gmail.com|
+
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). 
