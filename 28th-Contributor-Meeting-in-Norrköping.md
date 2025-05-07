@@ -82,6 +82,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |34|Patrik Sylve|SE|4/06|TBD|6/06|TBD|TBD|anything|M|patrik.sylve@t-kartor.com|
 |35|Cecilia Panizzo|AR|TBD|TBD|TBD|TBD|TBD|vegetarian|M|info@cluster2agro.com|
 |36|Carina Roldán|AR|TBD|TBD|TBD|TBD|TBD|anything|M|maria.carina.roldan@gmail.com|
+|37|Mattias Spångmyr|SE|2/06|07:42|5/06|15:16|Hotell Drott|anything|L|mattias.spangmyr@haninge.se|
 
 ## Individual Preparation 
 
