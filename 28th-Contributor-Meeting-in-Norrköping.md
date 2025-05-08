@@ -46,7 +46,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|1|Karl-Magnus Jönsson|SE|1/06|15:00|5/06|18:00|TBD|anything|M|karl-magnus.jonsson@kristianstad.se|
+|1|Karl-Magnus Jönsson|SE|1/06|13:15|5/06|18:00|TBD|anything|M|karl-magnus.jonsson@kristianstad.se|
 |2|Kurt Menke|DK|2/06|TBD|5/06|TBD|TBD|anything|XL|kurt@septima.dk|
 |3|Rasmus Ewehag|SE|1/06|TBD|6/06|TBD|TBD|anything|M|rasmus.ewehag@smhi.se|
 |4|Jan Dalheimer|SE|1/06|TBD|6/06|TBD|TBD|anything|L|jan.dalheimer@sweco.se|
@@ -83,7 +83,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |35|Cecilia Panizzo|AR|TBD|TBD|TBD|TBD|TBD|vegetarian|M|info@cluster2agro.com|
 |36|Carina Roldán|AR|TBD|TBD|TBD|TBD|TBD|anything|M|maria.carina.roldan@gmail.com|
 |37|Mattias Spångmyr|SE|2/06|07:42|5/06|15:16|Hotell Drott|anything|L|mattias.spangmyr@haninge.se|
-|38|Dennis Ekblad|SE|1/06|13:00|6/06|18:00|TBD|anything|S|dennis.ekblad@tranas.se|
+|38|Dennis Ekblad|SE|1/06|13:00|5/06|18:00|TBD|anything|S|dennis.ekblad@tranas.se|
 
 ## Individual Preparation 
 
