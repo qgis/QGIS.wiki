@@ -85,6 +85,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |37|Mattias Spångmyr|SE|2/06|07:42|5/06|15:16|Hotell Drott|anything|L|mattias.spangmyr@haninge.se|
 |38|Dennis Ekblad|SE|1/06|13:00|5/06|18:00|TBD|anything|S|dennis.ekblad@tranas.se|
 |39|Dietrich Göttlicher|DE|1/06|20:30|6/06|19:00|Hotell Drott|anything|L|dietrich.goettlicher@geo.uni-marburg.de|
+|40|Ignacio Talavera|UY|1/06|20:30|6/06|12:00|Elite Grand Hotel, Norrköping|anything|XL|ignacio.talavera@gmail.com|
 
 ## Individual Preparation 
 
