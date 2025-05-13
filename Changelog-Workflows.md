@@ -35,7 +35,7 @@ Click the image above to play a YouTube video containing a walk-through by Charl
 
 4) **Changelog** tagged entries which have been merged will be harvested to the Changelog site regularly. This is done using the ingestion tool as shown in the screenshot below:
 
-   <img src="https://github.com/user-attachments/assets/57def839-b379-4dc4-8567-353235e3df69" alt="image" width="500"/>
+   <img src="https://github.com/user-attachments/assets/57def839-b379-4dc4-8567-353235e3df69" alt="PR Import" width="500"/>
 
    The ingestion tool harvest all closed PRs tagged with the changelog label. In some instances, PRs that may affect the changelog may not be merged, having been closed or considered stale. In such instances, the 'ChangelogExclude' label will be added so that these contributions will not be included in the harvesting process, but may be monitored and retagged with the 'Changelog' label in the future if the status of the pull request is changed.
 
@@ -57,7 +57,7 @@ Click the image above to play a YouTube video containing a walk-through by Charl
 
 9) When the release comes near, the paid bug fixing entries added under 'Notable fixes' will need to be added. This is managed by Andreas Neumann.
 
-   ![image](https://user-images.githubusercontent.com/178003/87296304-76ace100-c4fe-11ea-8eae-d73a59471e05.png)
+   <img src="https://github.com/user-attachments/assets/e495d6fe-ee35-48c5-9ada-da0eeedee6a1" alt="Notable fixes" width="600"/>
 
 10) After the changelog is finalised, changelog maintainers will notify Richard, who will then pull the changelog to the QGIS web site.
 
