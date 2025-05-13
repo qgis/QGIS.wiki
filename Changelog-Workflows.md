@@ -108,6 +108,7 @@ First make sure you've signed up with an account at https://changelog.qgis.org
 
 Then, in order to get "edit" access to changelog entries, you will need to get in touch with the changelog maintenance team. Simply send an email to charles[at]kartoza.com or tim[at]kartoza.com and express your interest.
 
-Once you've been assigned the correct permissions, you will find the link to the latest release changelog at the bottom of the home page.
+Once you've been assigned the correct permissions, you will find the edit button on each release changelog.
 
-![release list](https://user-images.githubusercontent.com/64078329/95386946-58cdfd00-08f0-11eb-9ee4-82044faa5a4f.png)
+<img src="https://github.com/user-attachments/assets/595da1b5-acfc-4c83-a9dd-ca095aad9b47" alt="Changelog edit view" width="800"/>
+
