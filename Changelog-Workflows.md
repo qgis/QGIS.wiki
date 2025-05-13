@@ -49,7 +49,7 @@ Click the image above to play a YouTube video containing a walk-through by Charl
 
 6) The entry will then be edited on the changelog site in order to get it ready publication, with the goal of having the content ready prior to the publication date for the new release. Additional volunteers from the changelog maintainers team will help improve the clarity and consistency of the entries on the changelog site. The entry should follow the conventions that are described in the "Conventions for changelog entries" section below. The goal here is to massage the description etc. to fit into our changelog entry form:
 
-   ![image](https://user-images.githubusercontent.com/178003/87296792-3437d400-c4ff-11ea-8754-1017e2397612.png)
+<img src="https://github.com/user-attachments/assets/9a2899ad-ff65-45ab-8e02-aaf938015309" alt="New entry" width="600"/>
 
 7) Prior to release, the Excluded Changelog entries that have not been harvested may be checked using the [available GitHub filters](https://github.com/qgis/QGIS/pulls?q=is%3Apr+is%3Aclosed+label%3AChangelogExclude) to ensure that any previously excluded functionality that has been added is included in the changelog prior to release.
 
