@@ -86,6 +86,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |38|Dennis Ekblad|SE|1/06|13:00|5/06|18:00|TBD|anything|S|dennis.ekblad@tranas.se|
 |39|Dietrich Göttlicher|DE|1/06|20:30|6/06|19:00|Hotell Drott|anything|L|dietrich.goettlicher@geo.uni-marburg.de|
 |40|Ignacio Talavera|UY|1/06|20:30|6/06|12:00|Elite Grand Hotel, Norrköping|anything|XL|ignacio.talavera@gmail.com|
+|41|Pekka Sarkola|FI|1/06|17:00|7/06|09:00|TBD|anything|XL|pekka.sarkola@gispo.fi
 
 ## Individual Preparation 
 
