@@ -55,7 +55,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |7|Michael Schmuki|CH|2/06|08:30|6/06|12:00|TBD|anything|L|michael@opengis.ch|
 |8|Marco Bernasocchi|CH|TBD|TBD|6/06|TBD|TBD|anything|L|marco@opengis.ch|
 |9|Björn Hinkeldey|DE|1/06|TBD|6/06|TBD|TBD|pescetarian|L|pathmapper@posteo.de|
-|10|Raymond Nijssen|NL|TBD|TBD|TBD|TBD|TBD|anything|M|r.nijssen@terglobo.nl|
+|10|Raymond Nijssen|NL|1/06|TBD|6/06|TBD|Camping|anything|M|r.nijssen@terglobo.nl|
 |11|Hans van der Kwast|NL|1/06|08:05|6/06|14:45|Pronova Hotell & Vandrarhem|anything|M|hans@qwast-gis.com|
 |12|Dave Signer|CH|2/06|08:30|6/06|9:00|TBD|vegetarian|L|david@opengis.ch|
 |13|Jorge Gustavo|PT|1/06|18:00|6/06|TBD|AirBnB|anything|M|jgr@geomaster.pt|
