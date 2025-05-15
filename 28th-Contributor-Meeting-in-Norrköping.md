@@ -88,6 +88,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |40|Ignacio Talavera|UY|1/06|20:30|6/06|12:00|Elite Grand Hotel, Norrköping|anything|XL|ignacio.talavera@gmail.com|
 |41|Pekka Sarkola|FI|1/06|17:00|7/06|09:00|TBD|anything|XL|pekka.sarkola@gispo.fi
 |42|Pieter van Spronsen|NL|1/06|TBD|6/06|TBD|Camping|anything|L|pieter.vanspronsen@anteagroup.nl|
+|43|Riikka Nousiainen|FI|2/06|09:00|6/06|8:00|Scandic|anything|M|riikka.nousiainen@vektorila.com|
 
 ## Individual Preparation 
 
