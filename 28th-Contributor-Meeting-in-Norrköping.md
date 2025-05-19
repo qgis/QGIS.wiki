@@ -90,6 +90,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |42|Pieter van Spronsen|NL|1/06|TBD|6/06|TBD|Camping|anything|L|pieter.vanspronsen@anteagroup.nl|
 |43|Riikka Nousiainen|FI|2/06|09:00|6/06|8:00|Scandic|anything|M|riikka.nousiainen@vektorila.com|
 |44|Lyubomir Radkov|BG|31/05|TBD|7/06|TBD|Scandic|pescetarian|L|lyubomirradkov@gmail.com|
+|45|Maryla Jeż|PL|1/06|15:00|6/06|TBD|Pronova Hotell & Vandrarhem|anything|S|maryla4gis@gmail.com|
 
 ## Individual Preparation 
 
