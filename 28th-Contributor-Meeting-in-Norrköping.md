@@ -91,6 +91,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |43|Riikka Nousiainen|FI|2/06|09:00|6/06|8:00|Scandic|anything|M|riikka.nousiainen@vektorila.com|
 |44|Lyubomir Radkov|BG|31/05|TBD|7/06|TBD|Scandic|pescetarian|L|lyubomirradkov@gmail.com|
 |45|Maryla Jeż|PL|1/06|15:00|6/06|TBD|Pronova Hotell & Vandrarhem|anything|S|maryla4gis@gmail.com|
+|46|Selma Vidimlic Husic|BA|1/06|TBD|5/06|13:00|Södra Hotellet|vegetarian|S|selma@kartoza.com|
 
 ## Individual Preparation 
 
