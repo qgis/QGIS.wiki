@@ -103,11 +103,23 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 Always bring your favorite sports gear to contributor meetings and find out who will join you
 for some exercise.
 
+
 ## Onboarding Day
 
-* Introduction for new contributors
+If you are coming to a QGIS Contributor Meeting for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" on Wednesday the 4th of June, where we will help you getting started in the QGIS Community. We will show what kind of tasks you could work on and connect you to a more experienced contributor.
 
- (feel free to make additions)
+There are plenty tasks to work on for everybody, at different skills and levels. No need to be a programmer. So please feel invited to join this meeting and help improving your favorite GIS software!
+
+Some topics you could work on:
+* Getting around in the QGIS community
+* Translating QGIS
+* Writing QGIS documentation
+* Creating issues and feature requests
+* Working on the QGIS website
+* Compiling QGIS on your local machine
+* Making your first Pull Request
+
+We will finish the day with some well-deserved drinks, which are tasting better!
 
 ## Contributor Meeting
 
