@@ -55,7 +55,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |7|Michael Schmuki|CH|2/06|08:30|6/06|12:00|TBD|anything|L|michael@opengis.ch|
 |8|Marco Bernasocchi|CH|TBD|TBD|6/06|TBD|TBD|anything|L|marco@opengis.ch|
 |9|Björn Hinkeldey|DE|1/06|TBD|6/06|TBD|TBD|pescetarian|L|pathmapper@posteo.de|
-|10|Raymond Nijssen|NL|1/06|TBD|6/06|TBD|Camping|anything|M|r.nijssen@terglobo.nl|
+|10|Raymond Nijssen|NL|1/06|TBD|7/06|TBD|Aparthotel Inre Hamnen|anything|M|r.nijssen@terglobo.nl|
 |11|Hans van der Kwast|NL|1/06|08:05|6/06|14:45|Pronova Hotell & Vandrarhem|anything|M|hans@qwast-gis.com|
 |12|Dave Signer|CH|2/06|08:30|6/06|9:00|TBD|vegetarian|L|david@opengis.ch|
 |13|Jorge Gustavo|PT|1/06|18:00|6/06|TBD|AirBnB|anything|M|jgr@geomaster.pt|
@@ -87,7 +87,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |39|Dietrich Göttlicher|DE|1/06|20:30|6/06|19:00|Hotell Drott|anything|L|dietrich.goettlicher@geo.uni-marburg.de|
 |40|Ignacio Talavera|UY|1/06|20:30|6/06|12:00|Elite Grand Hotel, Norrköping|anything|XL|ignacio.talavera@gmail.com|
 |41|Pekka Sarkola|FI|1/06|17:00|7/06|09:00|TBD|anything|XL|pekka.sarkola@gispo.fi
-|42|Pieter van Spronsen|NL|1/06|TBD|6/06|TBD|Camping|anything|L|pieter.vanspronsen@anteagroup.nl|
+|42|Pieter van Spronsen|NL|1/06|TBD|7/06|TBD|Aparthotel Inre Hamnen|anything|L|pieter.vanspronsen@anteagroup.nl|
 |43|Riikka Nousiainen|FI|2/06|09:00|6/06|8:00|Scandic|anything|M|riikka.nousiainen@vektorila.com|
 |44|Lyubomir Radkov|BG|31/05|TBD|7/06|TBD|Scandic|pescetarian|L|lyubomirradkov@gmail.com|
 |45|Maryla Jeż|PL|1/06|15:00|6/06|TBD|Pronova Hotell & Vandrarhem|anything|S|maryla4gis@gmail.com|
