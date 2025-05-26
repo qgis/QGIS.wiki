@@ -12,7 +12,7 @@ It's possible to make a plugin for both Qt5 and Qt6.
     pip install astpretty tokenize-rt
     ```
 
-1. Install additionnal system dependencies. Typically on Debian based-images:
+1. Install additional system dependencies. Typically on Debian based-images:
 
     ```sh
     sudo apt install python3-pyqt6 python3-pyqt6.qtsvg python3-pyqt6.qsci
@@ -38,6 +38,8 @@ docker run --rm -v "$(pwd):/home/pyqgisdev/" registry.gitlab.com/oslandia/qgis/p
 The Docker image can also be used in a CI context to ensure compatibility along the development life-cycle.
 
 #### GitLab CI
+
+Edit `"{plugin_folder_path_within_git_repository}"` below to point to your plugin folder relative to your Git repository root.
 
 ```yaml
 stages:
@@ -70,6 +72,8 @@ lint:qt6:
     access: all
     expire_in: 3 days
 ```
+
+`pyqt6_checker.log` files are available as job artifacts after the pipeline has run.
 
 ## Official C++ documentation
 
