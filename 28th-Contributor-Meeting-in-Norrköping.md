@@ -92,6 +92,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |44|Lyubomir Radkov|BG|31/05|TBD|7/06|TBD|Scandic|pescetarian|L|lyubomirradkov@gmail.com|
 |45|Maryla Jeż|PL|1/06|15:00|6/06|TBD|Pronova Hotell & Vandrarhem|anything|S|maryla4gis@gmail.com|
 |46|Selma Vidimlic Husic|BA|1/06|TBD|5/06|13:00|Södra Hotellet|vegetarian|S|selma@kartoza.com|
+|47|Thomas Ramm|DE|31/05|20:00|7/06|07:00|Best Western Princess|anything|XL|tomyramm@gmail.com|
 
 ## Individual Preparation 
 
