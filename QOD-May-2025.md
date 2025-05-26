@@ -29,7 +29,7 @@ No | Name | Role | Contact
 
 ## Topic: 
 
-**Time:** 30 May 2025 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone").
+**Time:** 30 May 2025 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=05&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
