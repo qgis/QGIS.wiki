@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Tiile | [06H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=05&day=30&hour=06&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Lyes Mokraoui | Malaysia | English
+1 | QGIS-FME Connectors | [06H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=05&day=30&hour=06&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Lyes Mokraoui | Malaysia | English
 
 
 No | Name | Role | Contact 
