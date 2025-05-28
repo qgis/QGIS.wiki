@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Tiile | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=03&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Name | Country | English
+1 | Tiile | [06H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=05&day=30&hour=06&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in yhour local time zone") | Lyes Mokraoui | Malaysia | English
 
 
 No | Name | Role | Contact 
@@ -29,16 +29,17 @@ No | Name | Role | Contact
 
 ## Topic: 
 
-**Time:** 30 May 2025 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=05&day=30&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 30 May 2025 [H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=05&day=30&hour=08&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
+Lyes Mokraoui
 
 **Description:** 
-
+This session will showcase the QGIS-FME and QGIS-FME Algorithm Connectors, a set of tools designed to bridge the power of QGIS with the flexibility and automation capabilities of FME Form from Safe Software. These connectors streamline the integration between the two products. FME is a powerful integration platform that integrates more than 450 formats and converts them in almost infinite ways. In this presentation will introduce the plugins and explain how QGIS users who already have FME on their machines can leverage both QGIS and FME’s powerful technologies as a tool within QGIS or an Algorithm. We will also demonstrate the capability of running FME workspaces within the QGIS, allowing users to launch FME workspaces directly from within QGIS Model Designer, pass parameters dynamically, and visualize the results seamlessly as a layer.
 
 # Adding more events
 
