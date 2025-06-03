@@ -96,6 +96,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://q
 |48|Lene Fischer|DK|31/05|20:00|6/06|07:00|Värmlandsgatan 47, 602 16 Norrköping|anything|XL|lfi@ign.ku.dk|
 |49|Bo Victor Thomsen|DK|31/05|20:00|6/06|07:00|Värmlandsgatan 47, 602 16 Norrköping|anything|XL|bvt@aestas.dk|
 |50|Till Frankenbach|DE|31/05|8:00|6/06|18:00|AirBnb|anything|L|till.frankenbach@gmail.com|
+|51|Thomas Wessel|DK|3/06|23:00|5/06|15:00|AirBnb|anything|L|mrvelle@gmail.com|
 
 ## Individual Preparation 
 
