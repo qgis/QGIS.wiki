@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](), [Jitsi link](https://meet.jit.si/VagueHoldsPreventLate)
 
 **Presenters:** [Vedran Stojnović](https://www.linkedin.com/in/phidrho/) and [prof. Miljenko Lapaine](https://www.croris.hr/osobe/profil/18748?lang=en)
 
@@ -48,7 +48,7 @@ Map projections are almost always defined as projections onto a plane, not onto 
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](), [Jitsi link](https://meet.jit.si/VagueHoldsPreventLate)
 
 **Presenters:** [Vedran Stojnović](https://www.linkedin.com/in/phidrho/)
 
