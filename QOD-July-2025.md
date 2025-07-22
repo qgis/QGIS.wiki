@@ -75,7 +75,9 @@ Dear QGIS Users
 On Friday, 25 July 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: 
+* Session 1: Teaching Projections in Classroom with QGIS - introduction (theory), [YouTube Link](https://youtube.com/live/vFxk9rw6RXQ?feature=share), [Jitsi link](https://meet.jit.si/VagueHoldsPreventLate)
+* Session 2: Teaching Projections in Classroom with QGIS - workshop, [YouTube Link](https://youtube.com/live/5M-Q0AinuiY?feature=share), [Jitsi link](https://meet.jit.si/VagueHoldsPreventLate)
+
 
 **Where to watch**
 
