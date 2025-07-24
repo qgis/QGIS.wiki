@@ -1,4 +1,4 @@
-# QGIS Open Day (25-07-25)
+# QGIS Open Day (2025-07-25)
 
 Welcome to the July 2025 QOD sessions.
 
