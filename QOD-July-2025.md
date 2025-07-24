@@ -44,7 +44,7 @@ Map projections are almost always defined as projections onto a plane, not onto 
 
 ## Topic: Teaching Projections in Classroom with QGIS - workshop
 
-**Time:** 25 July 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=07&day=25&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 25 July 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=07&day=25&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
