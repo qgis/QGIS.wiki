@@ -41,7 +41,8 @@ No | Name | Role | Contact
 
 Map projections are almost always defined as projections onto a plane, not onto a cone or cylinder as most materials describe them. QGIS supports many vector and raster file formats as input, offers excellent map design capabilities, and provides access to a wealth of freely available data that covers the entire Earth. With the help of QGIS, we can easily create print layouts for many projections, enabling us to teach map projection theory more accurately and even create our own "globes" for classrooms worldwide.
 
-Presentation: [Teaching Projections in Classroom with the Help of QGIS_QOD.pdf](https://github.com/user-attachments/files/21415938/Teaching.Projections.in.Classroom.with.the.Help.of.QGIS_QOD.pdf)
+Presentation: [Teaching Projections in Classroom with the Help of QGIS_QOD.pdf](https://github.com/user-attachments/files/21427136/Teaching.Projections.in.Classroom.with.the.Help.of.QGIS_QOD.pdf)
+
 
 ## Topic: Teaching Projections in Classroom with QGIS - workshop
 
