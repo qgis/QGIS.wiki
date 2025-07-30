@@ -67,7 +67,7 @@ _Please read: Robinson A. H. (1990): Rectangular world maps − no!, Professiona
 
 _Conical projections do not need to be applied to hemisphere - they can be applied to either smaller or bigger part of hemisphere or to entire sphere - for example, one can use equidistant conic projection along all meridians (ESRI:54027)._
 
-Data: [QGIS_QOD_July_2025_VS_WORKSHOP.zip](https://github.com/user-attachments/files/21415968/QGIS_QOD_July_2025_VS_WORKSHOP.zip)
+Data: [QGIS_QOD_July_2025_VS_WORKSHOP.zip](https://github.com/user-attachments/files/21516807/QGIS_QOD_July_2025_VS_WORKSHOP.zip)
 
 
 
