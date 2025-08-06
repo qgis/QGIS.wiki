@@ -7,9 +7,9 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2025**
 
-* [April 2025](https://docs.google.com/document/d/1vWXcnEAGbzmwBm7IuFP6WgyMsRbWrLOIWM3LJ5LvZsc/edit?usp=sharing)
-* [March 2025](https://docs.google.com/document/d/1FFbsAbVAPTSkNDMC28Dsbp3onKL00y5sXFqcM39WzHU/edit?usp=sharing)
-* [February 2025](https://docs.google.com/document/d/1yYiNUYVZuruYMc3PIpk6o0Qdg4YcBc21qycNNiiPikM/edit?usp=sharing)
+* [April 2025](https://docs.google.com/document/d/1vWXcnEAGbzmwBm7IuFP6WgyMsRbWrLOIWM3LJ5LvZsc/edit?usp=sharing) PDF: [April 2025.pdf](https://github.com/user-attachments/files/21613917/April.2025.pdf)
+* [March 2025](https://docs.google.com/document/d/1FFbsAbVAPTSkNDMC28Dsbp3onKL00y5sXFqcM39WzHU/edit?usp=sharing) PDF: [March 2025.pdf](https://github.com/user-attachments/files/21613910/March.2025.pdf)
+* [February 2025](https://docs.google.com/document/d/1yYiNUYVZuruYMc3PIpk6o0Qdg4YcBc21qycNNiiPikM/edit?usp=sharing) PDF: [February 2025.pdf](https://github.com/user-attachments/files/21613906/February.2025.pdf)
 * [January 2025](https://docs.google.com/document/d/132aUHSUU0iVC8amzmmPNa-cIPqbtbi7T8jUDTe_3TEs/edit?usp=sharing) PDF:[January 2025.pdf](https://github.com/user-attachments/files/18945350/January.2025.pdf)
 
 
