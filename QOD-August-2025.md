@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Presentation topic | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=08&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | [Vedran Stojnović](https://www.linkedin.com/in/phidrho/) | Country | ENG
+1 | Presentation topic | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=08&day=29&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Speaker's Name | Country | ENG
 
 
 No | Name | Role | Contact 
