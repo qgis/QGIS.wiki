@@ -40,8 +40,6 @@ No | Name | Role | Contact
 **Description:** 
 
 
-**Presentation:**
-
 
 
 # Adding more events
