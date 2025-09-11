@@ -25,7 +25,7 @@ It's possible to make a plugin for both Qt5 and Qt6.
 
 This will get you in the right direction but might not do all necessary changes. Make sure to test your plugin thoroughly. Consider using an IDE with inspection that can notify you about broken imports, bad usage or non-existent references.
 
-### Use OSGeo4W shell
+### Use OSGeo4W shell (for Windows users)
 
 1. Install a QGIS Qt6(!) build first, see for example "Latest Version for Windows (3.44) with Qt6 (experimental)" on https://qgis.org/download
 2. Download the script from: https://github.com/qgis/QGIS/blob/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py
