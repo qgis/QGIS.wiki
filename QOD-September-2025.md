@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](), [Jitsi link](https://meet.jit.si/SecularElephantsEvacuateWorst)
 
 **Presenters:** 
 Sarien Lategan
