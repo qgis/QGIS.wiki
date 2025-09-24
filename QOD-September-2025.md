@@ -76,7 +76,7 @@ On Friday, 26 September 2025 we will be holding our monthly QGIS Open Day! What 
 
 **Programme**
 * Session 1: Offline navigable rural "addresses" for a community for emergency services, [YouTube Link](https://youtube.com/live/jsiobSYMOP0?feature=share), [Jitsi link](https://meet.jit.si/SecularElephantsEvacuateWorst)
-* Session 2: QGIS User Groups, [YouTube Link](), [Jitsi link]()
+* Session 2: QGIS User Groups, [YouTube Link](https://youtube.com/live/hBen1K8BtJU?feature=share), [Jitsi link](https://meet.jit.si/LaterBoatsHopeDouble)
 
 **Where to watch**
 
