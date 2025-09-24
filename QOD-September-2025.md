@@ -58,6 +58,22 @@ PSC
 
 PSC and User Groups answer your questions on starting a User Group in your country.
 
+## Topic: Styling OSM Data in QGIS using OSMAnd Resources
+
+**Time:** 26 September 2025 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Lova Andriarimalala
+
+**Description:** 
+
+This presentation demonstrates how to translate OSMAnd’s style resources into QGIS XML styles, import them into QGIS, and apply them to vector layers. We will focus on reusing OSMAnd’s icons and road styles to recreate its familiar look in QGIS. Finally, the workflow for sharing these styles on the QGIS Resource Hub will be presented, making them accessible to the wider community.
+
+
 # Adding more events
 
 You can do this too! We really encourage others to follow our initiative, using the wiki page link below to organise your plans (just add a section below the last one). You can host virtual meetups in the Jitsi room, plan your next steps to take QGIS further down the road to world domination and much much more. We encourage language and region-specific huddles, documentation improvement sessions, bug fixing, making beautiful maps, and working together to do amazing things with QGIS.
