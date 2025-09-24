@@ -18,6 +18,7 @@ No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Offline navigable rural "addresses" for a community for emergency services. | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Sarien Lategan | South Africa | ENG
 2 | QGIS User Groups Q&A| [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | PSC | Global | ENG
+3 | Styling OSM Data in QGIS using OSMAnd Resources| [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Lova Andriarimalala | Global | ENG
 
 No | Name | Role | Contact 
 ---|------|------|-------
