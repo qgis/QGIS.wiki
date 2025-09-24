@@ -49,7 +49,7 @@ Compile member address number based on members location. Create an offline navig
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/hBen1K8BtJU?feature=share), [Jitsi link](https://meet.jit.si/LaterBoatsHopeDouble)
 
 **Presenters:** 
 PSC
