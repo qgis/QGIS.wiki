@@ -16,8 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Offline navigable rural "addresses" for a community for emergency services. | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Sarien Lategan | South Africa | ENG
-
+1 | Offline navigable rural "addresses" for a community for emergency services. | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Sarien Lategan | South Africa | ENG
+2 | QGIS User Groups| [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | PSC | Global | ENG
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -29,7 +29,7 @@ No | Name | Role | Contact
 
 ## Topic: Offline navigable rural "addresses" for a community for emergency services
 
-**Time:** 26 September 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 26 September 2025 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
@@ -42,6 +42,21 @@ Sarien Lategan
 
 Compile member address number based on members location. Create an offline navigable "layer" to be used by local emergency services on mobile devices. 
 
+
+## Topic: QGIS User Groups
+
+**Time:** 26 September 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+PSC
+
+**Description:** 
+
+PSC and User Groups answer your questions on starting a User Group in your country.
 
 # Adding more events
 
@@ -60,8 +75,8 @@ Dear QGIS Users
 On Friday, 26 September 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Presentation topic, [YouTube Link](), [Jitsi link]()
-
+* Session 1: Offline navigable rural "addresses" for a community for emergency services, [YouTube Link](https://youtube.com/live/jsiobSYMOP0?feature=share), [Jitsi link](https://meet.jit.si/SecularElephantsEvacuateWorst)
+* Session 2: QGIS User Groups, [YouTube Link](), [Jitsi link]()
 
 **Where to watch**
 
