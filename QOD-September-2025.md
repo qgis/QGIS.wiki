@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Offline navigable rural "addresses" for a community for emergency services. | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Sarien Lategan | South Africa | ENG
-2 | QGIS User Groups Q&A| [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | PSC | Global | ENG
+2 | Ask the PSC Everything You Need to Know About QGIS User Groups | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Marco Bernasocchi, Tim Sutton, Hans van der Kwast (moderator) | Global | ENG
 3 | Styling OSM Data in QGIS using OSMAnd Resources| [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=12&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Lova Andriarimalala | Global | ENG
 
 No | Name | Role | Contact 
@@ -44,7 +44,7 @@ Sarien Lategan
 Compile member address number based on members location. Create an offline navigable "layer" to be used by local emergency services on mobile devices. 
 
 
-## Topic: QGIS User Groups
+## Topic: Ask the PSC Everything You Need to Know About QGIS User Groups
 
 **Time:** 26 September 2025 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=09&day=26&hour=11&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
 
@@ -53,11 +53,13 @@ Compile member address number based on members location. Create an offline navig
 **Venue:** [YouTube Link](https://youtube.com/live/hBen1K8BtJU?feature=share), [Jitsi link](https://meet.jit.si/LaterBoatsHopeDouble)
 
 **Presenters:** 
-PSC
+Marco Bernasocchi, Tim Sutton. Moderator: Hans van der Kwast
 
 **Description:** 
 
-PSC and User Groups answer your questions on starting a User Group in your country.
+Curious about how to start a QGIS User Group in your country or strengthen an existing one? Join this interactive session where QGIS Project Steering Committee (PSC) chair Marco Bernasocchi and honorary member Tim Sutton will answer your questions and share practical guidance. Learn about the minimum requirements, how to get started, what activities to consider, and how the PSC can support your efforts.
+
+We also invite (board) members from established user groups to share their experiences, challenges, and success stories. Whether you're just exploring the idea or already building a community, this session is your chance to connect, learn, and grow the QGIS community together.
 
 ## Topic: Styling OSM Data in QGIS using OSMAnd Resources
 
