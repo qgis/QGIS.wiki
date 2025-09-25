@@ -65,7 +65,7 @@ PSC and User Groups answer your questions on starting a User Group in your count
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/jc_i_M6iARQ?feature=share), [Jitsi link](https://meet.jit.si/StatisticalSoftwaresFreezeWrong)
 
 **Presenters:** 
 Lova Andriarimalala
@@ -94,6 +94,7 @@ On Friday, 26 September 2025 we will be holding our monthly QGIS Open Day! What 
 **Programme**
 * Session 1: Offline navigable rural "addresses" for a community for emergency services, [YouTube Link](https://youtube.com/live/jsiobSYMOP0?feature=share), [Jitsi link](https://meet.jit.si/SecularElephantsEvacuateWorst)
 * Session 2: QGIS User Groups, [YouTube Link](https://youtube.com/live/hBen1K8BtJU?feature=share), [Jitsi link](https://meet.jit.si/LaterBoatsHopeDouble)
+* Session 3: Styling OSM Data in QGIS using OSMAnd Resources, [YouTube Link](https://youtube.com/live/jc_i_M6iARQ?feature=share), [Jitsi link](https://meet.jit.si/StatisticalSoftwaresFreezeWrong)
 
 **Where to watch**
 
