@@ -28,22 +28,15 @@ This will get you in the right direction but might not do all necessary changes.
 ### Use OSGeo4W shell (for Windows users)
 
 1. Install a QGIS Qt6(!) build first, see for example "Latest Version for Windows (3.44) with Qt6 (experimental)" on https://qgis.org/download
-2. Download the script from: https://github.com/qgis/QGIS/blob/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py
+2. Download the script from: https://raw.githubusercontent.com/qgis/QGIS/refs/heads/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py
 3. Then given you installed your QGISQT6 in `C:\Program Files\QGISQT6 x.xx.x`
-4. First make sure you are in the 'osgeo4w' environment by running the `C:\Program Files\QGISQT6 x.xx.x\OSGeo4W.bat`.  From THAT command window, run the following:
+4. First make sure you are in the 'OSGeo4W Shell' (starting the start menu entry or by running `OSGeo4W.bat` from the install directory).  From THAT command window, run the following:
 
-```sh
-# all from within the OSGeo4W command terminal!
-
-cd "C:\Program Files\QGISQT6 x.xx.x"
-".\bin\qt6_env.bat"
-".\bin\qgis-qt6-bin.env"
-set PYTHONPATH=C:\Program Files\QGISQT6 x.xx.x\apps\qgis-qt6\python;%PYTHONPATH%
+```cmd
+REM all from within the OSGeo4W Shell window!
 pip install astpretty tokenize-rt
-python "path/to/pyqt5_to_pyqt6.py" "path/to/plugin"
+python-qgis-qt6 "path/to/pyqt5_to_pyqt6.py" "path/to/plugin"
 ```
-
-If you see: `WARNING:root:QGIS classes not available for introspection, only a partial upgrade will be performed` you misspelled the step with the PYTHONPATH... 
 
 If all went well the script silently ends and you will have `QgsMapLayer.VectorLayer -> QgsMapLayer.LayerType.VectorLayer` and `QMessageBox.Ok -> QMessageBox.StandardButton.Ok` which will work both in Qt5/QGIS3 and Qt6/QGIS4
 
