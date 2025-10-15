@@ -7,12 +7,12 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2025**
 
-* [October 2025](https://docs.google.com/document/d/1KlB6JXOgxx_5eILen26lV0FzSsKciEGd-B09Ug74cxY/edit?usp=sharing)
-* [September 2025](https://docs.google.com/document/d/1lgATOo1RRG2XcwBLctm0VTn721f8AYEFeIzU5J4flRA/edit?usp=sharing)
-* [August 2025](https://docs.google.com/document/d/1x4JlSB_GCbZZXyDJkmihroZy0ztI3yo3bCN3toUkCdE/edit?usp=sharing)
-* [July 2025](https://docs.google.com/document/d/1cu-OqFiFRL4AOug8vYzSvxvHpup-WACdh_i2UlUejAw/edit?usp=sharing)
+* [October 2025](https://docs.google.com/document/d/1KlB6JXOgxx_5eILen26lV0FzSsKciEGd-B09Ug74cxY/edit?usp=sharing) PDF: [October 2025.pdf](https://github.com/user-attachments/files/22917087/October.2025.pdf)
+* [September 2025](https://docs.google.com/document/d/1lgATOo1RRG2XcwBLctm0VTn721f8AYEFeIzU5J4flRA/edit?usp=sharing) PDF: [September 2025.pdf](https://github.com/user-attachments/files/22917083/September.2025.pdf)
+* [August 2025](https://docs.google.com/document/d/1x4JlSB_GCbZZXyDJkmihroZy0ztI3yo3bCN3toUkCdE/edit?usp=sharing) PDF:[August 2025.pdf](https://github.com/user-attachments/files/22917077/August.2025.pdf)
+* [July 2025](https://docs.google.com/document/d/1cu-OqFiFRL4AOug8vYzSvxvHpup-WACdh_i2UlUejAw/edit?usp=sharing) PDF: [July 2025.pdf](https://github.com/user-attachments/files/22917073/July.2025.pdf)
 * [June 2025 part 1](https://docs.google.com/document/d/1NHTv-WBO6081PkL6eAwg16_jP9Gfszk3RUdzFbWwf3c/edit?usp=sharing) and [part2](https://docs.google.com/document/d/1xi3TVH-B1Ice-dDjIydDyVRquiaqLNvMLdGKKUrX9mQ/edit?usp=sharing)
-* [May 2025](https://docs.google.com/document/d/1VGFG3CTRAbtXeDIF12wxanq3xnRXmAB5RJv9o6IxyWU/edit?usp=sharing)
+* [May 2025](https://docs.google.com/document/d/1VGFG3CTRAbtXeDIF12wxanq3xnRXmAB5RJv9o6IxyWU/edit?usp=sharing) PDF: [May 2025.pdf](https://github.com/user-attachments/files/22917058/May.2025.pdf)
 * [April 2025](https://docs.google.com/document/d/1vWXcnEAGbzmwBm7IuFP6WgyMsRbWrLOIWM3LJ5LvZsc/edit?usp=sharing) PDF: [April 2025.pdf](https://github.com/user-attachments/files/21613917/April.2025.pdf)
 * [March 2025](https://docs.google.com/document/d/1FFbsAbVAPTSkNDMC28Dsbp3onKL00y5sXFqcM39WzHU/edit?usp=sharing) PDF: [March 2025.pdf](https://github.com/user-attachments/files/21613910/March.2025.pdf)
 * [February 2025](https://docs.google.com/document/d/1yYiNUYVZuruYMc3PIpk6o0Qdg4YcBc21qycNNiiPikM/edit?usp=sharing) PDF: [February 2025.pdf](https://github.com/user-attachments/files/21613906/February.2025.pdf)
