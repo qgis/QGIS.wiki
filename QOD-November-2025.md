@@ -4,7 +4,7 @@ Welcome to the November 2025 QOD sessions.
 
 Simply watch the YouTube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
-To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") or our [Revolt channel](https://app.revolt.chat/server/01G4DQT5CDR876JG4A1M0PSXB3/channel/01G4DS31YJ53DC2ACDTGEQ75H0). 
+To keep up to date with QGIS Open Day events, please join the [Telegram channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel"). 
 
 # Programme overview:
 
@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Title | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | ENG
+1 | QGIS Processing Nodes Project Update | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15) | Ethan Snyder | USA | ENG
+2 | Title | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | ENG
 
 
 No | Name | Role | Contact 
@@ -26,6 +27,21 @@ No | Name | Role | Contact
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
 # Presentations
+
+## Topic: QGIS Processing Nodes - Project Update
+
+**Time:** 28 November 2025 [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Ethan Snyder
+
+**Description:** 
+
+An update to the QGIS Processing Nodes project. This project aims to overhaul the existing QGIS Graphical Modeler with a more advanced and flexible UI/UX and new features. We will look at the plan and goals of the project, what is done so far, and what still needs to be done. A rough timeline of the project will also be discussed. This presentation is an extended version of the presentation made during FOSS4G NA.
 
 ## Topic: 
 
@@ -60,7 +76,7 @@ Dear QGIS Users
 On Friday, 28 November 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: 
+* Session 1: QGIS Processing Nodes - Project Update
 
 **Where to watch**
 
