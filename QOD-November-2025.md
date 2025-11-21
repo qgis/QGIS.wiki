@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Processing Nodes Project Update | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15) | Ethan Snyder | USA | ENG
-2 | Title | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone") | Name | Country | ENG
+2 | Dynamically Customize QGIS GUI with the QGIST Workbenches plugin | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=144&min=00&sec=00&msg=QGISOpenDay-workbenches-plugin "click this link to find out the time in your local time zone") | Alexandre Neto | Portugal | ENG
 
 
 No | Name | Role | Contact 
@@ -43,21 +43,20 @@ Ethan Snyder
 
 An update to the QGIS Processing Nodes project. This project aims to overhaul the existing QGIS Graphical Modeler with a more advanced and flexible UI/UX and new features. We will look at the plan and goals of the project, what is done so far, and what still needs to be done. A rough timeline of the project will also be discussed. This presentation is an extended version of the presentation made during FOSS4G NA.
 
-## Topic: 
+## Topic: Dynamically Customize QGIS GUI with the QGIST Workbenches plugin
 
-**Time:** 28 November 2025 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=10&min=00&sec=00&msg=QGISOpenDay-session1 "click this link to find out the time in your local time zone").
+**Time:** 28 November 2025 [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-QGIS-workbenches "click this link to find out the time in your local time zone").
 
-**Duration:** +/- 60 min
+**Duration:** +/- 30 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-Name
+Alexandre Neto
 
 **Description:** 
 
-text 
-
+QGIS is now a days a fairly complex program, capable of making completely different tasks. It's also very customizable, so users can adapt the GUI to their taste and needs. Still, very often, the same user have different tasks at hand and one GUI can't fit them all. Although the profiles feature can help with that, it requires to restart the QGIS session and manage things like plugins, styles library and data sources separately. Enters the QGIST Workbenches plugin. A plugin that allow you to change the QGIS interface to focus on specific tasks, and allow you to quickly swap between GUIs without restarting QGIS or even close the current project. The plugin was presented by its developers some years ago, but, unfortunately, it didn't seem to attract enough attention. In this session, I hope to change that by presenting some of my own "GUI layouts" for tasks like data loading, analysis, cartography, digitizing and development.
 
 # Adding more events
 
