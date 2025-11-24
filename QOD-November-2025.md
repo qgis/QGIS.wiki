@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | QGIS Processing Nodes Project Update | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15) | Ethan Snyder | USA | ENG
-2 | Dynamically Customize QGIS GUI with the QGIST Workbenches plugin | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=144&min=00&sec=00&msg=QGISOpenDay-workbenches-plugin "click this link to find out the time in your local time zone") | Alexandre Neto | Portugal | ENG
+2 | Dynamically Customize QGIS GUI with the QGIST Workbenches plugin | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2025&month=11&day=28&hour=14&min=00&sec=00&msg=QGISOpenDay-workbenches-plugin "click this link to find out the time in your local time zone") | Alexandre Neto | Portugal | ENG
 
 
 No | Name | Role | Contact 
