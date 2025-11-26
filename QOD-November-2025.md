@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/BNgUnVVG_MI?feature=share), [Jitsi link]()
 
 **Presenters:** 
 Ethan Snyder
@@ -49,7 +49,7 @@ An update to the QGIS Processing Nodes project. This project aims to overhaul th
 
 **Duration:** +/- 30 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/aaS0Eha-z5I?feature=share), [Jitsi link]()
 
 **Presenters:** 
 Alexandre Neto
