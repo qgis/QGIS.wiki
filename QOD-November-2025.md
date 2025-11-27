@@ -75,7 +75,9 @@ Dear QGIS Users
 On Friday, 28 November 2025 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: QGIS Processing Nodes - Project Update
+* Session 2: Dynamically Customize QGIS GUI with the QGIST Workbenches plugin[YouTube Link](https://youtube.com/live/aaS0Eha-z5I?feature=share), [Jitsi link](https://meet.jit.si/FrequentFearsSurviveThoroughly)
+* Session 1: QGIS Processing Nodes - Project Update [YouTube Link](https://youtube.com/live/BNgUnVVG_MI?feature=share), [Jitsi link](https://meet.jit.si/IntenseSubmissionsWeighAcross)
+
 
 **Where to watch**
 
