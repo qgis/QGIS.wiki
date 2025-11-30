@@ -38,6 +38,7 @@ REM all from within the OSGeo4W Shell window!
 pip install astpretty tokenize-rt
 python-qgis-qt6 "path/to/pyqt5_to_pyqt6.py" "path/to/plugin"
 ```
+**Note:** replace the command `python-qgis-qt6` with `python-qgis-ltr-qt6` or `python-qgis-dev-qt6` depending on which version you have downloaded. This will invoke the correct python interpreter.
 
 If all went well the script silently ends and you will have `QgsMapLayer.VectorLayer -> QgsMapLayer.LayerType.VectorLayer` and `QMessageBox.Ok -> QMessageBox.StandardButton.Ok` which will work both in Qt5/QGIS3 and Qt6/QGIS4
 
