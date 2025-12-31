@@ -1,3 +1,4 @@
+# WIP!
 # 7-9(10?) October 2026
 
 The 2026 Contributor meeting will take place in Switzerland
@@ -18,7 +19,7 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 ## Organizers:
 
-* OPENGIS.ch & Swiss QGIS user group (contact uc2026@opengis.ch)
+* OPENGIS.ch & Swiss QGIS user group (contact )
 
 ## Support
 
@@ -39,7 +40,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 
 Add your name by editing this page.
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
-Going to the User Conference too? Please subscribe at the [UC website](https://qgis.org/uc-2025/).
+Going to the User Conference too? Please subscribe at the [UC website](https://conference.qgis.org).
 
 
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
