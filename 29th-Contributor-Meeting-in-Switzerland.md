@@ -1,0 +1,81 @@
+# 7-9(10?) October 2026
+
+The 2026 Contributor meeting will take place in Switzerland
+
+The main days of the contributor meeting will be 7-9 October - three full days.
+
+Prior to the meeting, there is going to be QGIS User Conference, on 5-6 October and a workshops day on 7th. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://conference.qgis.org. During the conference, there will be room available for contributor meeting participants.
+
+## What is a Contributor Meeting?
+
+A QGIS Contributor Meeting is a volunteer-driven event where contributors to the QGIS project from around the world get together in a common space. The event is normally three days in duration and we hold one or two such events each year. During these events, contributors to the QGIS project take the opportunity to plan their work, hold face-to-face discussions and present new improvements to the QGIS project that they have been working on. Everybody attending the event donates their time to the project for the days of the event.
+
+As a project that is built primarily through online collaboration, these meetings provide a crucial ingredient to the future development of the QGIS project. The event is planned largely as an ‘unconference’ with minimal structured programme planning. We do this to allow attendees the freedom to meet dynamically with those they encounter at the event. Those sessions that are planned are advertised on the event web page and we try to enable remote participation through video conferencing software. Although our hosts are not funded and donate the working space to us, we show our appreciation by making one of our software release’s splash screens in honour of that host, which is a great way to gain exposure of your institution and country to the hundreds of thousands of users that make use of QGIS.
+
+## Code of conduct
+
+When attending our meetings we ask you to please abide by the QGIS [diversity statement](https://qgis.org/en/site/getinvolved/governance/codeofconduct/diversitystatement.html) and [Code of Conduct](https://qgis.org/en/site/getinvolved/governance/codeofconduct/codeofconduct.html). We also ask attendees to respect local laws, customs and culture and be good ambassadors for the QGIS project.
+
+## Organizers:
+
+* OPENGIS.ch & Swiss QGIS user group (contact uc2026@opengis.ch)
+
+## Support
+
+* [QGIS.ORG](http://www.qgis.org)
+
+## Accommodation
+
+More information here: https://conference.qgis.org/attending/#accommodation
+
+## Transportation - How to arrive
+
+You find all the transportation information on the conference page: https://conference.qgis.org/attending/#getting-there
+
+## Participation
+You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
+
+## Register
+
+Add your name by editing this page.
+If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
+Going to the User Conference too? Please subscribe at the [UC website](https://qgis.org/uc-2025/).
+
+
+| # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|1|Marco Bernasocchi|CH|TBD|TBD|3/10|10/10|TBD|anything|L||
+
+## Individual Preparation 
+
+* Bring your own laptop (and power supply and adapter!). 
+
+
+## Run/Walk/Bike/Swim/Paddle/Climb
+
+Always bring your favorite sports gear to contributor meetings and find out who will join you
+for some exercise.
+
+
+## Onboarding Day
+
+If you are coming to a QGIS Contributor Meeting for the first time, you may be a little lost and confused about what you should do when you get there. For this event, we have an "onboarding day" on Wednesday the 7th of October, where we will help you getting started in the QGIS Community. We will show what kind of tasks you could work on and connect you to a more experienced contributor.
+
+There are plenty tasks to work on for everybody, at different skills and levels. No need to be a programmer. So please feel invited to join this meeting and help improving your favorite GIS software!
+
+Some topics you could work on:
+* Getting around in the QGIS community
+* Translating QGIS
+* Writing QGIS documentation
+* Creating issues and feature requests
+* Working on the QGIS website
+* Compiling QGIS on your local machine
+* Making your first Pull Request
+
+We will finish the day with some well-deserved drinks, which are tasting better!
+
+## Contributor Meeting
+
+* Tips, handover and good-to-knows from current organizers to next years'.
+
+ (feel free to make additions)
