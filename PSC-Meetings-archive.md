@@ -7,6 +7,8 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2025**
 
+* [December 2025](https://docs.google.com/document/d/1pQCOJibXMWKAv8XQyUkkTtAc--sAeWKwbJcH8J5pSgM/edit?usp=sharing) PDF:
+* [November 2025](https://docs.google.com/document/d/1q9eqV_cerkenQxBAcu_hnDaVn64JiZsiTK_Tzp4C1c4/edit?usp=sharing) PDF:
 * [October 2025](https://docs.google.com/document/d/1KlB6JXOgxx_5eILen26lV0FzSsKciEGd-B09Ug74cxY/edit?usp=sharing) PDF: [October 2025.pdf](https://github.com/user-attachments/files/22917087/October.2025.pdf)
 * [September 2025](https://docs.google.com/document/d/1lgATOo1RRG2XcwBLctm0VTn721f8AYEFeIzU5J4flRA/edit?usp=sharing) PDF: [September 2025.pdf](https://github.com/user-attachments/files/22917083/September.2025.pdf)
 * [August 2025](https://docs.google.com/document/d/1x4JlSB_GCbZZXyDJkmihroZy0ztI3yo3bCN3toUkCdE/edit?usp=sharing) PDF:[August 2025.pdf](https://github.com/user-attachments/files/22917077/August.2025.pdf)
