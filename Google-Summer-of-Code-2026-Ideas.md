@@ -5,12 +5,13 @@ This page references ideas which have sparked interest from potential mentors in
 # Introduce non destructive workflow : Add "processing layer" in QGIS
 
 ### Mentoring
-
+```
 Expected outcome:  a new "processing layer"
-Skills required: Qt/C++
+Skills required: C++/Qt
 Mentors: Valentin Buira (@ValentinBuira on github), Denis Rouzaud (@3nids)
 Difficulty:  Hard
-Time : ~ 350 hours 
+Time : ~ 350 hours
+```
 
 
 ## Introduction 
