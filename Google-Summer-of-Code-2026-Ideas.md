@@ -84,9 +84,9 @@ Few exercises are possible to get your feet wet.  *Not all them are required* bu
  • Give you a first hand experience on the area of the QGIS source code you most likely going to modify
  • Give you a rough idea of the amount of work needed to time estimate your proposal. 
 
-## Exercices
+### Exercices
 
-WIP
+_WORK IN PROGRESS_
 
 0) _Build QGIS (mandatory)_
 
