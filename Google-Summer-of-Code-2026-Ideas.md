@@ -1,6 +1,6 @@
 The QGIS project would like to participate in the Google Summer of Code 2026 under the umbrella of OSGeo.
 
-This page references ideas which have sparked interest from potential mentors in the community. But they are not only the GSoC ideas possible, feel free to come up with an idea on your own from your areas of interest. 
+This page references ideas which have sparked interest from potential mentors in the community. But they are not the only GSoC ideas possible, feel free to come up with an idea on your own from your areas of interest. 
 
 # Introduce non destructive workflow : Add "processing layer" in QGIS
 
@@ -24,7 +24,7 @@ If you used the processing framework to do spatial analysis you know how your pr
 
 Why it's different from the current approach in processing framework:
 * Compared to memory output, the underlying process to generate the processing layer can still be edited even after the generation of the layer.
-*  Compared to memory output, here If you modify the underlying data the processing layer is updated like would a virtual layer
+*  Compared to memory output, here If you modify the underlying data the processing layer is updated like a virtual layer
 * Compared to edit in place, once an edit in place algorithm is applied the data before the transform are lost. Here the underlying layer data is kept as is.
 
 
@@ -47,7 +47,7 @@ This GSoC idea is not an easy task. It requires understanding multiple independe
 
 Your technical proposal needs to prove your understanding of the stakes, and provide a detailed plan on how you want to lead your proposal to completion. 
 
-Ideally at the end of your GSoC you should have a merge ready PR. It is better to have a minimal viable product rather than a half backed product, so try to construct your proposal in a way it's easy to have further improvements to build on top of your own work.  It's okay to split this suggestion idea to have a smaller scope in your final proposal. 
+Ideally at the end of your GSoC you should have a merge ready PR. It is better to have a minimal viable product rather than a half baked product, so try to construct your proposal in a way it's easy to have further improvements to build on top of your initial work.  It's okay to split this suggestion idea to have a smaller scope in your final proposal. 
 
 Give your own touch to the mockup in these suggestions, as they are only here to give a glimpse of the possible UI.
 
@@ -57,7 +57,7 @@ Be proactive in your proposal, even if they are designated mentors. QGIS is an o
 
 * Only processing algorithm that don't have side effects would be allowed. e.g: They don't modify a file on your system or your qgis project. A good starting point would be algorithms that support "In place editing" but a new flag or function to know if it has side effects could be introduced.
 * Since processing algorithm can produce multiple kind of layer like Vector layer or a Raster Layer, some code would be required to differentiate the type of layer instantiated, maybe it would turn out to be a non issue if the type is known in advance but the technical part of the proposal could clear this up.
-* The processing layer needs to be updated appropriately when the other map layers they depend on are changed.
+* The processing layer needs to be updated appropriately when the other map layers it depends on are changed.
 * Since the processing layer relies on other layers. Two processing layers CANNOT have a dependency loop with  each other. Otherwise you would have an infinite update loop
 * For model processing model and script processing take care if they are changed 
 
@@ -80,9 +80,9 @@ A good understanding of processing would be required.
 
 Language would be c++ and Qt library would be nice
 
-Few exercises are possible to get your feet wet.  *Not all them are required* but the exercises follow multiple objectives: 
+Few exercises are possible to get your feet wet.  *Not all of them are required* but the exercises follow multiple objectives: 
  * Prove than you can build QGIS, navigate the code, and submit a pull request
- * Give you a first hand experience on the area of the QGIS source code you most likely going to modify
+ * Give you a first hand experience on the area of the QGIS source code you most likely are going to modify
  * Give you a rough idea of the amount of work needed to time estimate your proposal. 
 
 ### Exercices
