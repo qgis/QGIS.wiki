@@ -83,7 +83,6 @@ Language would be c++ and Qt library would be nice
 
 Few exercises are possible to get your feet wet.  *Not all of them are required* but the exercises follow multiple objectives: 
  * Prove than you can build QGIS, navigate the code, and submit a pull request
- * Give you a first hand experience on the area of the QGIS source code you most likely are going to modify
  * Give you a rough idea of the amount of work needed to time estimate your proposal. 
 
 ### Exercices
