@@ -92,14 +92,19 @@ _WORK IN PROGRESS_
 
 0) _Build QGIS (mandatory)_
 
-Follow the instruction on [install.md](http://install.md/) to build QGIS
+Follow the instruction on [install.md](https://github.com/qgis/QGIS/blob/master/INSTALL.md) to build QGIS
+
+
+2) _Create a new algorithm_
+
+Add a new process algorithm, for example, there is a missing "Layer properties" that would have outputs similar to the [layer_properties](https://docs.qgis.org/3.40/fr/docs/user_manual/expressions/functions_list.html#id451) expression 
+
+Could also be in python and uploaded to [hub.qgis.org](http://hub.qgis.org/) as a processing script
 
 1) Try one of the good first issue
 
-TODO
-
-2) _Create a new process_
- 
-Could be in python and uploaded to [hub.qgis.org](http://hub.qgis.org/) as a processing script
+This is a moving list, so if available at the time of your proposal you could try one of the [good first issue](https://github.com/qgis/QGIS/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Good%20First%20Issue%22)
 
 3) _Try to add a data placeholder data provider_
+
+This one doesn't have to be a fully finished PR, but this would help when you start the actual work
