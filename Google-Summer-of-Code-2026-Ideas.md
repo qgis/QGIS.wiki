@@ -88,7 +88,6 @@ Few exercises are possible to get your feet wet.  *Not all of them are required*
 
 ### Exercices
 
-_WORK IN PROGRESS_
 
 0) _Build QGIS (mandatory)_
 
