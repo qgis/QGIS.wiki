@@ -60,6 +60,7 @@ Be proactive in your proposal, even if they are designated mentors. QGIS is an o
 * The processing layer needs to be updated appropriately when the other map layers it depends on are changed.
 * Since the processing layer relies on other layers. Two processing layers CANNOT have a dependency loop with  each other. Otherwise you would have an infinite update loop
 * For model processing model and script processing take care if they are changed 
+* Error handling, if the algorithm fails, how do you communicated errors to the users ? 
 
 ### Reference from previous years: 
 
