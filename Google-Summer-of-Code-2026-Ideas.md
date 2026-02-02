@@ -61,6 +61,7 @@ Be proactive in your proposal, even if they are designated mentors. QGIS is an o
 * Since the processing layer relies on other layers. Two processing layers CANNOT have a dependency loop with  each other. Otherwise you would have an infinite update loop
 * For model processing model and script processing take care if they are changed 
 * Error handling, if the algorithm fails, how do you communicated errors to the users ? 
+* You will need to store the result of an algorithm, and cache it to avoid needless recalculations
 
 ### Reference from previous years: 
 
