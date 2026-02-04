@@ -114,3 +114,11 @@ Qt.UserRole | Qt.ItemDataRole.UserRole
 Qt.WaitCursor | Qt.CursorShape.WaitCursor
 Qt.blue     | Qt.GlobalColor.blue
 _etc._ | _etc._
+
+Same for QGIS enums : 
+
+Working only in PyQt5 | Working for both PyQt5 and PyQt6
+:---: | :---:
+Qgis.Critical | Qgis.MessageLevel.Critical
+QgsWkbTypes.PolygonGeometry | QgsWkbTypes.GeometryType.PolygonGeometry
+QgsMapLayer.VectorLayer | QgsMapLayer.LayerType.VectorLayer
