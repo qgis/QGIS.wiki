@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/Uww6FHQ8hhs?feature=share), [Jitsi link]()
 
 **Presenters:** 
 Amy Ternent
