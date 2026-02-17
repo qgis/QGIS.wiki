@@ -12,11 +12,12 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 26 September 2025**
+**QGISOpenDay 27 February 2026**
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Amy hands over QOD | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15) | Amy Ternent| SA | ENG
+1 | Amy hands over QOD | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Amy+hands+over+QOD&iso=20260227T14&p1=1440&ah=1) | Amy Ternent| SA | ENG
+2 | Hello from QGIS India User Group | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Hello+from+QGIS+India+User+Group&iso=20260227T15&p1=1440&ah=1) | QGIS India User Group| IN | ENG
 
 
 No | Name | Role | Contact 
@@ -41,6 +42,23 @@ Amy Ternent
 **Description:** 
 
 Amy hand over QOD
+
+
+
+## Topic: Hello from QGIS India User Group
+
+**Time:** 27 February 2026 [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Hello+from+QGIS+India+User+Group&iso=20260227T15&p1=1440&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+QGIS India User Group Team
+
+**Description:** 
+
+Hello from the newest QGIS user group!
 
 
 # Adding more events
