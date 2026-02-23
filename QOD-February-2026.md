@@ -18,7 +18,7 @@ No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | Amy Passing the Torch – A New Chapter for QGIS Open Day| [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Amy+hands+over+QOD&iso=20260227T14&p1=1440&ah=1) | Amy Ternent| SA | ENG
 2 | Hello from QGIS India User Group | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Hello+from+QGIS+India+User+Group&iso=20260227T15&p1=1440&ah=1) | QGIS India User Group| IN | ENG
-
+3 | AI Segmentation in QGIS – Making GeoAI Accessible to Everyone | [16H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=AI+Segmentation+in+QGIS+-+Making+GeoAI+Accessible+to+Everyone&iso=20260227T16&p1=1440&ah=1) | Yvann Barbot - TerraLab | FR | ENG
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -67,6 +67,30 @@ QGIS India User Group Team
 **Description:** 
 
 Hello from the newest QGIS user group!
+
+## Topic: AI Segmentation in QGIS – Making GeoAI Accessible to Everyone
+
+**Time:** 27 February 2026 [16H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=AI+Segmentation+in+QGIS+-+Making+GeoAI+Accessible+to+Everyone&iso=20260227T16&p1=1440&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 45 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/), [Jitsi link](https://meet.jit.si/)
+
+**Presenters:**  
+Yvann Barbot
+
+**Description:** 
+
+In this session, I will present the AI Segmentation plugin developed by TerraLab for QGIS.
+
+The plugin enables AI-powered raster segmentation directly inside QGIS while automatically handling model downloads and dependency installation. The goal is to make advanced AI tools accessible to non-developers within standard GIS workflows.
+
+The session will include:
+
+- Overview of the plugin architecture
+- Live demonstration inside QGIS
+- Real-world geospatial use cases
+- Discussion about integrating AI into professional GIS environments
 
 
 # Adding more events
