@@ -59,7 +59,7 @@ Join us as we mark the end of one chapter and the beginning of another 💙
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/-A-omz7EYwE?feature=share), [Jitsi link](https://meet.jit.si/HeavyTransformationsComplainBarely)
 
 **Presenters:** 
 QGIS India User Group Team
