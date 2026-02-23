@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | Amy hands over QOD | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Amy+hands+over+QOD&iso=20260227T14&p1=1440&ah=1) | Amy Ternent| SA | ENG
+1 | Amy Passing the Torch – A New Chapter for QGIS Open Day| [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Amy+hands+over+QOD&iso=20260227T14&p1=1440&ah=1) | Amy Ternent| SA | ENG
 2 | Hello from QGIS India User Group | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Hello+from+QGIS+India+User+Group&iso=20260227T15&p1=1440&ah=1) | QGIS India User Group| IN | ENG
 
 
@@ -28,7 +28,7 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Topic: Amy Hands Over QOD
+## Topic: Amy Passing the Torch – A New Chapter for QGIS Open Day
 
 **Time:** 27 February 2026 [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15 "click this link to find out the time in your local time zone").
 
@@ -41,7 +41,15 @@ Amy Ternent
 
 **Description:** 
 
-Amy hand over QOD
+After four incredible years of hosting the QGIS Open Day YouTube channel — growing it to 17.9K subscribers and delivering over 130 live sessions — Amy is officially handing over the reins to the QGIS team.
+
+In this special session, Amy reflects on the journey, shares key highlights and lessons learned, and celebrates the amazing global community that made QGIS Open Day what it is today.
+
+We’ll also introduce the new hosting team and look ahead to the future of the channel — ensuring that QGIS Open Day continues to be a space for learning, collaboration, and inspiration.
+
+Don’t worry — Amy isn’t going anywhere! She’ll still be joining sessions as a viewer and supporter from the sidelines.
+
+Join us as we mark the end of one chapter and the beginning of another 💙
 
 
 
