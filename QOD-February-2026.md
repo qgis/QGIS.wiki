@@ -86,7 +86,7 @@ Dear QGIS Users
 On Friday, 27 February 2026 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: [YouTube Link](), [Jitsi link]()
+* Session 1: Amy Passing the Torch – A New Chapter for QGIS Open Day, [YouTube Link](https://youtube.com/live/Uww6FHQ8hhs?feature=share), [Jitsi link](https://meet.jit.si/BasedLandingsSleepHopefully)
 
 
 **Where to watch**
