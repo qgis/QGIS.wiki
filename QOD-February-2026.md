@@ -74,7 +74,7 @@ Hello from the newest QGIS user group!
 
 **Duration:** +/- 45 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/), [Jitsi link](https://meet.jit.si/)
+**Venue:** [YouTube Link](https://youtube.com/live/WCN2ya67kp8?feature=share), [Jitsi link](https://meet.jit.si/ObjectiveGrinsLocatePrimarily)
 
 **Presenters:**  
 Yvann Barbot
