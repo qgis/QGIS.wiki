@@ -66,7 +66,17 @@ QGIS India User Group Team
 
 **Description:** 
 
-Hello from the newest QGIS user group!
+Hello from the newest QGIS user group! The [QGIS India User Group](https://in.qgis.org/) was formed in January 2026 and has quickly grown into a vibrant community, bringing together one of the largest QGIS user bases in the world.
+
+In this session, we’ll share our journey of building the user group, becoming the first to host our website on the official QGIS.org infrastructure, and showcase inspiring case studies demonstrating innovative uses of QGIS and QField.
+
+- Introduction to the QGIS India User Group - *Ujaval Gandhi* (5 mins)
+- Designing and Launching a User Group Website - *Aman Bagrecha* (10 mins)
+- Case Study: Digital Documentation of an Ancient Drainage System in Betalbatim, Goa using QGIS and QField by *Malcolm Afonso* (10 mins)
+- Case Study: Species Distribution Modelling and Population Assessment of Snow Leopards and Other Mammals in Himachal Pradesh by *Rajat Rao*(10 mins)
+- Case Study: Mapping the Unmapped: Participatory Resource and Ward Mapping of Vattavada Panchayat in Western Ghats using QGIS and QField by *Sreevisal G* (10 mins)
+- Upcoming Events - *Kiran Bhamlani* (5 mins)
+
 
 ## Topic: AI Segmentation in QGIS – Making GeoAI Accessible to Everyone
 
