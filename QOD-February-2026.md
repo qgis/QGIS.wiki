@@ -22,7 +22,7 @@ No | Title | Time | Speaker | Country | Language
 
 No | Name | Role | Contact 
 ---|------|------|-------
-1 | Selma | Session planning and speaker coordination | Contact Selma via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@selmaVH1</ins>
+1 | Selma | Session planning and speaker coordination | Contact Selma via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@selmavh</ins>
 2 | Seabilwe | Social Media | Contact Seabilwe via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Seabilwe</ins>
 3 | Victoria | Support | Contact Victoria via [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@Victoria Neema</ins>
 
