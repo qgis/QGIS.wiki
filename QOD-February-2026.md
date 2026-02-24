@@ -121,6 +121,8 @@ On Friday, 27 February 2026 we will be holding our monthly QGIS Open Day! What i
 
 **Programme**
 * Session 1: Amy Passing the Torch – A New Chapter for QGIS Open Day, [YouTube Link](https://youtube.com/live/Uww6FHQ8hhs?feature=share), [Jitsi link](https://meet.jit.si/BasedLandingsSleepHopefully)
+* Session 2: Hello from QGIS India User Group, [YouTube Link](https://youtube.com/live/-A-omz7EYwE?feature=share), [Jitsi link](https://meet.jit.si/HeavyTransformationsComplainBarely)
+* Session 3: AI Segmentation in QGIS – Making GeoAI Accessible to Everyone, [YouTube Link](https://youtube.com/live/WCN2ya67kp8?feature=share), [Jitsi link](https://meet.jit.si/ObjectiveGrinsLocatePrimarily)
 
 
 **Where to watch**
