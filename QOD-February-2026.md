@@ -73,7 +73,7 @@ In this session, we’ll share our journey of building the user group, becoming 
 - Introduction to the QGIS India User Group - *Ujaval Gandhi* (5 mins)
 - Designing and Launching a User Group Website - *Aman Bagrecha* (10 mins)
 - Case Study: Digital Documentation of an Ancient Drainage System in Betalbatim, Goa using QGIS and QField by *Malcolm Afonso* (10 mins)
-- Case Study: Case Study: Population Assessment of Snow Leopards and Species Distribution Modelling of Other Mammals in Himachal Pradesh using R and QGIS by *Rajat Rao*(10 mins)
+- Case Study: Population Assessment of Snow Leopards and Species Distribution Modelling of Other Mammals in Himachal Pradesh using R and QGIS by *Rajat Rao*(10 mins)
 - Case Study: Mapping the Unmapped: Participatory Resource and Ward Mapping of Vattavada Panchayat in Western Ghats using QGIS and QField by *Sreevisal G* (10 mins)
 - Upcoming Events - *Kiran Bhamlani* (5 mins)
 
