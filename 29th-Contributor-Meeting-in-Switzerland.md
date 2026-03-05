@@ -1,7 +1,7 @@
 # WIP!
-# 7-9(10?) October 2026
+# 7-9 October 2026
 
-The 2026 Contributor meeting will take place in Switzerland
+The 2026 Contributor meeting will take place in Laax, Switzerland.
 
 The main days of the contributor meeting will be 7-9 October - three full days.
 
@@ -46,6 +46,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1|Marco Bernasocchi|CH|TBD|TBD|3/10|10/10|TBD|anything|L||
+|2|Jorge Gustavo|PT|2/20|23:00|9/10|13:00|AirBnB||L|jgr@geomaster.pt|
 
 ## Individual Preparation 
 
