@@ -21,7 +21,7 @@ The QGIS conference gathers professionals, enthusiasts, and users of QGIS. This 
 
 Hackfest # | Venue | Date | Page
 ---------- | ----- | ---- | -----
-29 | Switzerland | 5-7 October 2026 | Laax 2026
+29 | Switzerland | 7-9 October 2026 | [Laax 2026](https://github.com/qgis/QGIS/wiki/29th-Contributor-Meeting-in-Switzerland)
 28 | Sweden | 4-6 June 2025 | [Norrköping 2025](https://github.com/qgis/QGIS/wiki/28th-Contributor-Meeting-in-Norrk%C3%B6ping)
 27 | Slovakia  | 11-13 September 2024 | [Bratislava 2024](https://github.com/qgis/QGIS/wiki/27th‐Contributor‐Meeting‐in‐Bratislava)
 26 | Vienna | 6-11 November 2023 | [Joint sprint with OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2023#Participants)
