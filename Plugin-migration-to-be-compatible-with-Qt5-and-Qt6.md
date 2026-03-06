@@ -21,7 +21,6 @@ It's possible to make a plugin for both Qt5 and Qt6.
 1. Download the [pyqt5_to_pyqt6 script](https://github.com/qgis/QGIS/blob/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py)
 1. You should check that `PyQt5` is not available in the Python environment, the script will work better
 1. `pyqt5_to_pyqt6.py /path/to/plugin`
-1. Edit the `metadata.txt` by adding `supportsQt6=True`
 1. If your plugin is intended to support more than one major QGIS version (e.g. both QGIS 3 and 4), you must explicitly set qgisMaximumVersion in metadata.txt, for example: qgisMaximumVersion=4.99. Otherwise your plugin will not be loaded by QGIS 4. However, if your plugin only targets QGIS 4 and no longer supports QGIS 3.x, simply set qgisMinimumVersion=4.0 and do not define qgisMaximumVersion (it's optional).
    > Due to a recent change just before the release of QGIS 4.0.0, the use of supportsQt6=True (which was indicated in blogposts, documentation, or this wiki before) is not needed and can be safely removed as it's not used anymore. Tags qgisMinimumVersion (required) and qgisMaximumVersion (optional) should be used instead.
 
