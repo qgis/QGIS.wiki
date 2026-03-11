@@ -4,7 +4,7 @@ It's possible to make a plugin for both Qt5 and Qt6.
 
 ## Script
 
-> To run this script, you need QGIS with Qt6.
+> To run this script, you need QGIS 4 (with Qt6).
 
 1. Install Python dependencies:
 
@@ -28,17 +28,14 @@ This will get you in the right direction but might not do all necessary changes.
 
 ### Use OSGeo4W shell (for Windows users)
 
-1. Install a QGIS Qt6(!) build first, see for example "Latest Version for Windows (3.44) with Qt6 (experimental)" on https://qgis.org/download
-2. Download the script from: https://raw.githubusercontent.com/qgis/QGIS/refs/heads/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py
-3. Then given you installed your QGISQT6 in `C:\Program Files\QGISQT6 x.xx.x`
-4. First make sure you are in the 'OSGeo4W Shell' (starting the start menu entry or by running `OSGeo4W.bat` from the install directory).  From THAT command window, run the following:
+Install a QGIS 4 first, see for example "Latest Version for Windows (4.0)" on https://qgis.org/download and start the "OSGeo4W Shell" (starting the start menu entry or by running `OSGeo4W.bat` from the install directory).  From THAT command window, run the following:
 
 ```cmd
 REM all from within the OSGeo4W Shell window!
+curl -LO https://raw.githubusercontent.com/qgis/QGIS/refs/heads/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py
 pip install astpretty tokenize-rt
-python-qgis-qt6 "path/to/pyqt5_to_pyqt6.py" "path/to/plugin"
+python-qgis pyqt5_to_pyqt6.py "path/to/plugin"
 ```
-**Note:** replace the command `python-qgis-qt6` with `python-qgis-ltr-qt6` or `python-qgis-dev-qt6` depending on which version you have downloaded. This will invoke the correct python interpreter.
 
 If all went well the script silently ends and you will have `QgsMapLayer.VectorLayer -> QgsMapLayer.LayerType.VectorLayer` and `QMessageBox.Ok -> QMessageBox.StandardButton.Ok` which will work both in Qt5/QGIS3 and Qt6/QGIS4
 
