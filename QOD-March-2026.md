@@ -84,17 +84,17 @@ You can help us by spreading the word! We have prepared the following materials 
 
 Dear QGIS Users
 
-On Friday, 27 February 2026 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 27 March 2026 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
-* Session 1: Amy Passing the Torch – A New Chapter for QGIS Open Day, [YouTube Link](https://youtube.com/live/Uww6FHQ8hhs?feature=share), [Jitsi link](https://meet.jit.si/BasedLandingsSleepHopefully)
-* Session 2: Hello from QGIS India User Group, [YouTube Link](https://youtube.com/live/-A-omz7EYwE?feature=share), [Jitsi link](https://meet.jit.si/HeavyTransformationsComplainBarely)
-* Session 3: AI Segmentation in QGIS – Making GeoAI Accessible to Everyone, [YouTube Link](https://youtube.com/live/WCN2ya67kp8?feature=share), [Jitsi link](https://meet.jit.si/ObjectiveGrinsLocatePrimarily)
+* Session 1: 
+* Session 2: 
+* Session 3: 
 
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-February-2026 Wiki](https://github.com/qgis/QGIS/wiki/QOD-February-2026) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-March-2026 Wiki](https://github.com/qgis/QGIS/wiki/QOD-March-2026) for all the details of times and links for participation.
 
 # Recordings
 
