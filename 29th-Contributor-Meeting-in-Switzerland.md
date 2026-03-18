@@ -47,6 +47,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1|Marco Bernasocchi|CH|TBD|TBD|3/10|10/10|TBD|anything|L||
 |2|Jorge Gustavo|PT|2/20|23:00|9/10|13:00|AirBnB/Laax||M|jgr@geomaster.pt|
+|3|Vedran Stojnović|HR|4/10|12:00|9/10|18:00|AirBnB/Laax|anything|XL|phidrho@gmail.com|
 
 ## Individual Preparation 
 
