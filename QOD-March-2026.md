@@ -27,7 +27,8 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Topic: 
+## Topic: What happened in QGIS this month?
+
 
 **Time:** 
 
@@ -40,6 +41,23 @@ No | Name | Role | Contact
 
 **Description:** 
 
+* releases
+  * changelog
+  * notable fixes
+* grant proposals
+* conference updates
+* news feed items
+* downloads and stats
+ * anlytivs.qgis.org
+ * hetzner bandwidth stats
+* documentation
+ * 3.44 is now ltr
+* web site updates
+* qeps 
+* mailing list discussions
+* psc minutes
+* translation updates
+* general discussion
 
 
 
