@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-
+1 | What happened in QGIS this month? | [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Amy+hands+over+QOD&iso=20260227T14&p1=1440&ah=1) | Selma Vidimlic Husic, Hefni Azzahra| BIH, INA | ENG
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -30,34 +30,23 @@ No | Name | Role | Contact
 ## Topic: What happened in QGIS this month?
 
 
-**Time:** 
+**Time:** 27 March 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-
+Selma Vidimlic Husic
+Hefni Azzahra
 
 **Description:** 
 
-* releases
-  * changelog
-  * notable fixes
-* grant proposals
-* conference updates
-* news feed items
-* downloads and stats
- * anlytivs.qgis.org
- * hetzner bandwidth stats
-* documentation
- * 3.44 is now ltr
-* web site updates
-* qeps 
-* mailing list discussions
-* psc minutes
-* translation updates
-* general discussion
+A monthly segment of the QGIS Open Day dedicated to keeping the community informed and up to date. Each session covers the latest happenings across the QGIS ecosystem, including recent releases with changelogs and notable fixes, active grant proposals, and upcoming or past conference updates.
+We'll also walk through the QGIS news feed, download statistics, usage analytics from analytics.qgis.org, and Hetzner bandwidth data to give a transparent view of project health and growth.
+On the documentation and web side, we'll highlight updates to the docs, website changes, and the current LTR status. QEPs (QGIS Enhancement Proposals) under discussion will be summarized, along with notable threads from the mailing lists and minutes from PSC meetings.
+Rounding out each session are translation updates and open floor time for general community discussion.
+Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
 
 
