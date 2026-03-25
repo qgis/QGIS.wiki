@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? | [13H00 UTC][https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260327T13&p1=%3A] | Selma Vidimlic Husic, Hefni Azzahra| BIH, INA | ENG
+1 | What happened in QGIS this month? | [13H00 UTC] (https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260327T13&p1=%3A) | Selma Vidimlic Husic, Hefni Azzahra| BIH, INA | ENG
 
 No | Name | Role | Contact 
 ---|------|------|-------
