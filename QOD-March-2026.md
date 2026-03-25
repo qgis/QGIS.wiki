@@ -30,7 +30,7 @@ No | Name | Role | Contact
 ## Topic: What happened in QGIS this month?
 
 
-**Time:** 27 March 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Processing+Nodes+Project+Update&iso=20251128T15 "click this link to find out the time in your local time zone").
+**Time:** 27 March 2026 [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260327T13&p1=%3A "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
