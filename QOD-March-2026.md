@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/x2Fp3SujUY8?feature=share), [Jitsi link](https://meet.jit.si/QGISOpenDay)
 
 **Presenters:** 
 Selma Vidimlic Husic,
