@@ -57,15 +57,11 @@ The Docker image can also be used in a CI context to ensure compatibility along 
 Edit `"{plugin_folder_path_within_git_repository}"` below to point to your plugin folder relative to your Git repository root.
 
 ```yaml
-stages:
-  - 🐍 lint
-
-variables:
-  PROJECT_FOLDER: "{plugin_folder_path_within_git_repository}"
-
 lint:qt6:
   stage: 🐍 lint
-  image: registry.gitlab.com/oslandia/qgis/pyqgis-4-checker/pyqgis-qt-checker:latest
+  image: ghcr.io/qgis/pyqgis4-checker:main-ubuntu
+  variables:
+    FF_DISABLE_UMASK_FOR_DOCKER_EXECUTOR: "true" # required since the image use a custom user with UID 1000, to avoid permission issues with generated log file and edited files in the repository, we need to disable umask reset in GitLab Runner for this job
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
       changes:
@@ -73,9 +69,12 @@ lint:qt6:
         - ".gitlab-ci.yml"
       when: on_success
     - when: never
+  before_script:
+    # just print some infos from inside the image to check it's working as expected
+    - qgis --version
+    - python3 -c "from qgis.PyQt.QtCore import QT_VERSION_STR;print(f'Qt {QT_VERSION_STR}')"
+    - pyqt5_to_pyqt6.py --help
   script:
-    # just print the script help
-    # - pyqt5_to_pyqt6.py --help
     # first, a dry run to get the log file
     - pyqt5_to_pyqt6.py --dry_run --logfile pyqt6_checker.log $PROJECT_FOLDER/
     # then running with edit enabled to
@@ -85,7 +84,7 @@ lint:qt6:
       - pyqt6_checker.log
     when: always
     access: all
-    expire_in: 3 days
+    expire_in: 1 week
 ```
 
 `pyqt6_checker.log` files are available as job artifacts after the pipeline has run.
@@ -99,23 +98,24 @@ lint:qt6:
 - [Qt Namespace](https://doc.qt.io/qt-6/qt.html), all enums in Qt
 
 ## Differences Between PyQt6 and PyQt5 (Riverbank Computing)
+
 https://www.riverbankcomputing.com/static/Docs/PyQt6/pyqt5_differences.html "gives an overview of the differences between PyQt6 and PyQt5. This is not an exhaustive list and does not go into the detail of the differences between the Qt v6 and Qt v5 APIs."
 
 ## Manual conversion
 
 To make a code working for both versions, it's mostly about how enums are called. For instance, according to [Qt Namespace](https://doc.qt.io/qt-6/qt.html) :
 
-Working only in PyQt5 | Working for both PyQt5 and PyQt6
-:---: | :---:
-Qt.UserRole | Qt.ItemDataRole.UserRole
-Qt.WaitCursor | Qt.CursorShape.WaitCursor
-Qt.blue     | Qt.GlobalColor.blue
-_etc._ | _etc._
+| Working only in PyQt5 | Working for both PyQt5 and PyQt6 | 
+| :---: | :---: |
+| Qt.UserRole | Qt.ItemDataRole.UserRole | 
+| Qt.WaitCursor | Qt.CursorShape.WaitCursor | 
+| Qt.blue     | Qt.GlobalColor.blue | 
+| _etc._ | _etc._ | 
 
-Same for QGIS enums : 
+Same for QGIS enums:
 
-Working only in PyQt5 | Working for both PyQt5 and PyQt6
-:---: | :---:
-Qgis.Critical | Qgis.MessageLevel.Critical
-QgsWkbTypes.PolygonGeometry | QgsWkbTypes.GeometryType.PolygonGeometry
-QgsMapLayer.VectorLayer | QgsMapLayer.LayerType.VectorLayer
+| Working only in PyQt5 | Working for both PyQt5 and PyQt6 | 
+| :---: | :---: | 
+| Qgis.Critical | Qgis.MessageLevel.Critical | 
+| QgsWkbTypes.PolygonGeometry | QgsWkbTypes.GeometryType.PolygonGeometry | 
+| QgsMapLayer.VectorLayer | QgsMapLayer.LayerType.VectorLayer | 
