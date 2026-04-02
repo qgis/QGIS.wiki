@@ -49,52 +49,7 @@ If all went well the script silently ends and you will have `QgsMapLayer.VectorL
 
 ### Use Docker image
 
-A bundled image with QGIS based on Qt6, including Oracle client and PDAL and the migration script is available: <https://github.com/qgis/pyqgis4-checker>. It can be used like this:
-
-```sh
-docker run --rm -v "$(pwd):/home/pyqgisdev/" registry.gitlab.com/oslandia/qgis/pyqgis-4-checker/pyqgis-qt-checker:latest pyqt5_to_pyqt6.py --logfile /home/pyqgisdev/pyqt6_checker.log .
-```
-
-### CI
-
-The Docker image can also be used in a CI context to ensure compatibility along the development life-cycle.
-
-#### GitLab CI
-
-Edit `"{plugin_folder_path_within_git_repository}"` below to point to your plugin folder relative to your Git repository root.
-
-```yaml
-lint:qt6:
-  stage: 🐍 lint
-  image: ghcr.io/qgis/pyqgis4-checker:main-ubuntu
-  variables:
-    FF_DISABLE_UMASK_FOR_DOCKER_EXECUTOR: "true" # required since the image use a custom user with UID 1000, to avoid permission issues with generated log file and edited files in the repository, we need to disable umask reset in GitLab Runner for this job
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
-      changes:
-        - "$PROJECT_FOLDER/**/*.py"
-        - ".gitlab-ci.yml"
-      when: on_success
-    - when: never
-  before_script:
-    # just print some infos from inside the image to check it's working as expected
-    - qgis --version
-    - python3 -c "from qgis.PyQt.QtCore import QT_VERSION_STR;print(f'Qt {QT_VERSION_STR}')"
-    - pyqt5_to_pyqt6.py --help
-  script:
-    # first, a dry run to get the log file
-    - pyqt5_to_pyqt6.py --dry_run --logfile pyqt6_checker.log $PROJECT_FOLDER/
-    # then running with edit enabled to
-    - pyqt5_to_pyqt6.py $PROJECT_FOLDER/
-  artifacts:
-    paths:
-      - pyqt6_checker.log
-    when: always
-    access: all
-    expire_in: 1 week
-```
-
-`pyqt6_checker.log` files are available as job artifacts after the pipeline has run.
+A bundled image with QGIS based on Qt6 and the migration script is available: <https://github.com/qgis/pyqgis4-checker>. Check the documentation!
 
 ## Official C++ documentation
 
