@@ -1,10 +1,10 @@
-# Qt6 migration
+# Qt 5 to 6 migration for PyQGIS
 
 It's possible to make a plugin for both Qt5 and Qt6.
 
 ## Script
 
-> To run this script, you need QGIS 4 (with Qt6).
+> To run this script, you need QGIS with Qt6 but without Qt5.
 
 1. Install Python dependencies:
 
@@ -20,9 +20,17 @@ It's possible to make a plugin for both Qt5 and Qt6.
 
 1. Download the [pyqt5_to_pyqt6 script](https://github.com/qgis/QGIS/blob/master/scripts/pyqt5_to_pyqt6/pyqt5_to_pyqt6.py)
 1. You should check that `PyQt5` is not available in the Python environment, the script will work better
-1. `pyqt5_to_pyqt6.py /path/to/plugin`
+1. Run it with:
+
+  ```sh
+  pyqt5_to_pyqt6.py /path/to/plugin
+  ```
+
 1. If your plugin is intended to support more than one major QGIS version (e.g. both QGIS 3 and 4), you must explicitly set `qgisMaximumVersion` in `metadata.txt`, for example: `qgisMaximumVersion=4.99`. Otherwise your plugin will not be loaded by QGIS 4. However, if your plugin only targets QGIS 4 and no longer supports QGIS 3.x, simply set `qgisMinimumVersion=4.0` and do not define `qgisMaximumVersion` (as it's optional).
-   > Due to a recent change just before the release of QGIS 4.0.0, the use of `supportsQt6=True` (which was indicated in blogposts, documentation, or this wiki before) is not needed and can be safely removed as it's not used anymore. Tags `qgisMinimumVersion` (required) and `qgisMaximumVersion` (optional) should be used instead with adapted values.
+
+> [!NOTE]
+> Due to a recent change just before the release of QGIS 4.0.0, the use of `supportsQt6=True` (which was indicated in blogposts, documentation, or this wiki before) is not needed anymore and can be safely removed. Tags `qgisMinimumVersion` (required) and `qgisMaximumVersion` (optional) should be used instead with adapted values.
+> See [the migration guide on the official plugins repository](https://plugins.qgis.org/docs/migrate-qgis4).
 
 This will get you in the right direction but might not do all necessary changes. Make sure to test your plugin thoroughly. Consider using an IDE with inspection that can notify you about broken imports, bad usage or non-existent references.
 
@@ -37,12 +45,11 @@ pip install astpretty tokenize-rt
 python-qgis pyqt5_to_pyqt6.py "path/to/plugin"
 ```
 
-If all went well the script silently ends and you will have `QgsMapLayer.VectorLayer -> QgsMapLayer.LayerType.VectorLayer` and `QMessageBox.Ok -> QMessageBox.StandardButton.Ok` which will work both in Qt5/QGIS3 and Qt6/QGIS4
-
+If all went well the script silently ends and you will have `QgsMapLayer.VectorLayer` -> `QgsMapLayer.LayerType.VectorLayer` and `QMessageBox.Ok` -> `QMessageBox.StandardButton.Ok` which will work both in Qt5/QGIS3 and Qt6/QGIS4.
 
 ### Use Docker image
 
-A bundled image with QGIS based on Qt6, including Oracle client and PDAL and the migration script is available: <https://gitlab.com/Oslandia/qgis/pyqgis-4-checker>. It can be used like this:
+A bundled image with QGIS based on Qt6, including Oracle client and PDAL and the migration script is available: <https://github.com/qgis/pyqgis4-checker>. It can be used like this:
 
 ```sh
 docker run --rm -v "$(pwd):/home/pyqgisdev/" registry.gitlab.com/oslandia/qgis/pyqgis-4-checker/pyqgis-qt-checker:latest pyqt5_to_pyqt6.py --logfile /home/pyqgisdev/pyqt6_checker.log .
