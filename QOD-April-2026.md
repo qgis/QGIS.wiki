@@ -1,4 +1,4 @@
-# QGIS Open Day (2026-03-27)
+# QGIS Open Day (2026-04-24)
 
 Welcome to the March 2026 QOD sessions.
 
