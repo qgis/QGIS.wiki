@@ -1,6 +1,6 @@
 # QGIS Open Day (2026-04-24)
 
-Welcome to the March 2026 QOD sessions.
+Welcome to the April 2026 QOD sessions.
 
 Simply watch the YouTube Livestream and comment on the day, or catch the recording if you can't make the live session. 
 
