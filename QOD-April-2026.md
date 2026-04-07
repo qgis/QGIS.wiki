@@ -12,7 +12,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 <!-- Timezones may be defined using https://www.timeanddate.com/worldclock/fixedform.html -->
 
-**QGISOpenDay 27 March 2026**
+**QGISOpenDay 24 April 2026**
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
@@ -82,7 +82,7 @@ You can help us by spreading the word! We have prepared the following materials 
 
 Dear QGIS Users
 
-On Friday, 27 March 2026 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
+On Friday, 24 April 2026 we will be holding our monthly QGIS Open Day! What is a QGIS Open Day you may be wondering to yourself? It is an initiative to replace the wonderful community meetups we used to hold every six months when times were different. Like our in-person meetings, the event is organised on the principle of self-organisation and community participation.
 
 **Programme**
 * Session 1: 
@@ -92,7 +92,7 @@ On Friday, 27 March 2026 we will be holding our monthly QGIS Open Day! What is a
 
 **Where to watch**
 
-Please see the event wiki page at [QOD-March-2026 Wiki](https://github.com/qgis/QGIS/wiki/QOD-March-2026) for all the details of times and links for participation.
+Please see the event wiki page at [QOD-April-2026 Wiki](https://github.com/qgis/QGIS/wiki/QOD-April-2026) for all the details of times and links for participation.
 
 # Recordings
 
@@ -109,4 +109,4 @@ Participants are kindly reminded to please read and observe our QGIS Code of Con
 
 Please contact the Lead QOD Event Organiser, <ins>Selma</ins> by email <selma@kartoza.com>, or via the [Telegram Channel](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ "QGIS Open Day User Channel") username <ins>@selmavh</ins> if you have any queries or need help setting up events.
 
-[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-February-2026)
+[We look forward to seeing you there!](https://github.com/qgis/QGIS/wiki/QOD-April-2026)
