@@ -7,6 +7,8 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2026**
 
+* [April 2026] (https://docs.google.com/document/d/1NVwHB_timAopsLltiqW8XkqiDxiGQnGLUkDYA6SVqF8/edit?tab=t.0#heading=h.zahh3qixm5zn) PDF: [April 2026.pdf](https://github.com/user-attachments/files/26779083/April.2026.pdf)
+
 * [March 2026](https://docs.google.com/document/d/1dE1QCqTSG8X8GYH1BZaPMYusYp8thTTqBNfppRN7u1U/edit?usp=sharing) PDF:[March 2026.pdf](https://github.com/user-attachments/files/26675598/March.2026.pdf)
 
 * [February 2026](https://docs.google.com/document/d/16sRuwqUIT1qOGjulPJCmv6MM88MydCE3T0VbIUxDx3o/edit?usp=sharing) PDF: [February 2026.pdf](https://github.com/user-attachments/files/26675580/February.2026.pdf)
