@@ -5,7 +5,7 @@ The 2026 Contributor meeting will take place in Laax, Switzerland.
 
 The main days of the contributor meeting will be 7-9 October - three full days.
 
-Prior to the meeting, there is going to be QGIS User Conference, on 5-6 October and a workshops day on 7th. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://conference.qgis.org. During the conference, there will be room available for contributor meeting participants.
+Prior to the meeting, there is going to be QGIS User Conference, on 5-6 October and a workshops day on 7th. For the User Conference you will need to buy a ticket, details about the User Conference are available at https://conference.qgis.org.
 
 ## What is a Contributor Meeting?
 
