@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | |  | |  | 
+1 | What happened in QGIS this month? |[12H00 UTC] (https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+2 | QuickMapServices, OSMInfo, and QTiles: Major Updates to Iconic NextGIS Plugins |[13H00 UTC] (https://www.timeanddate.com/worldclock/fixedtime.html?msg=Major+Updates+to+Iconic+NextGIS+Plugins&iso=20260424T13&p1=1440) | Eduard Kazakov | SRB | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -27,31 +28,40 @@ No | Name | Role | Contact
 
 # Presentations
 
-## Topic: 
+## Topic: What happened in QGIS this month?
 
-**Time:** 
-
-**Duration:** +/- 60 min
-
-**Venue:** [YouTube Link](), [Jitsi link]()
-
-**Presenters:** 
-
-**Description:** 
-
-
-## Topic: 
-
-**Time:** 
+**Time:** 24 April 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/rlIkrUOH-1U?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
 
 **Presenters:** 
+Selma Vidimlic Husic,
+Hefni Azzahra
 
 **Description:** 
+A monthly segment of the QGIS Open Day dedicated to keeping the community informed and up to date. Each session covers the latest happenings across the QGIS ecosystem, including recent releases with changelogs and notable fixes, active grant proposals, and upcoming or past conference updates.
+We'll also walk through the QGIS news feed, download statistics, usage analytics from analytics.qgis.org, and Hetzner bandwidth data to give a transparent view of project health and growth.
+On the documentation and web side, we'll highlight updates to the docs, website changes, and the current LTR status. QEPs (QGIS Enhancement Proposals) under discussion will be summarized, along with notable threads from the mailing lists and minutes from PSC meetings.
+Rounding out each session are translation updates and open floor time for general community discussion.
+Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
+## Topic: QuickMapServices, OSMInfo, and QTiles: Major Updates to Iconic NextGIS Plugins
+
+**Time:** 24 April 2026 [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Major+Updates+to+Iconic+NextGIS+Plugins&iso=20260424T13&p1=1440 "click this link to find out the time in your local time zone")
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/jLUoEaJaADc?feature=share), [Jitsi link](https://meet.jit.si/MajorUpdatestoIconicNextGISPlugins)
+
+**Presenters:** 
+Eduard Kazakov
+
+**Description:** 
+NextGIS is one of the largest public QGIS plugin developers globally, with more than 30 plugins in its portfolio. Three of them hold a special place for QGIS users - QuickMapServices (11M downloads), OSMInfo (250K), and QTiles (150K) - and have recently received major updates that introduce new functionality and further streamline QGIS workflows.
+
+In this talk, we will demonstrate how the latest versions of these plugins work in practice and how they can improve everyday GIS tasks.
 
 
 ## Topic: 
