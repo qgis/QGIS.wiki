@@ -16,8 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[12H00 UTC] (https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
-2 | QuickMapServices, OSMInfo, and QTiles: Major Updates to Iconic NextGIS Plugins |[13H00 UTC] (https://www.timeanddate.com/worldclock/fixedtime.html?msg=Major+Updates+to+Iconic+NextGIS+Plugins&iso=20260424T13&p1=1440) | Eduard Kazakov | SRB | EN
+1 | What happened in QGIS this month? |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+2 | QuickMapServices, OSMInfo, and QTiles: Major Updates to Iconic NextGIS Plugins |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Major+Updates+to+Iconic+NextGIS+Plugins&iso=20260424T13&p1=1440) | Eduard Kazakov | SRB | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
