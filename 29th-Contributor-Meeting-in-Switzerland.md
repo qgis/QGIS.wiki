@@ -54,6 +54,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |3|Vedran Stojnović|HR|4/10|12:00|9/10|18:00|AirBnB/Laax|anything|XL|phidrho@gmail.com|
 |4|Raymond Nijssen|NL|3/10|20:00|10/10|7:00|rockresort|anything|M|r.nijssen@terglobo.nl|
 |5|Juan Gomez Luna|DO|3/10|TBD|9/10|TBD|TBD|anything|M|juan.gomezl@geospatialis.com|
+|6|Hans van der Kwast|NL|3/10|20:00|10/10|7:00|rockresort|anything|M|hans@qwast-gis.com|
 
 ## Individual Preparation 
 
