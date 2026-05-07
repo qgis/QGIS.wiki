@@ -56,6 +56,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |5|Juan Gomez Luna|DO|3/10|TBD|9/10|TBD|TBD|anything|M|juan.gomezl@geospatialis.com|
 |6|Hans van der Kwast|NL|3/10|20:00|10/10|7:00|rockresort|anything|M|hans@qwast-gis.com|
 |7|Marij Dekker|NL|3/10|20:00|10/10|7:00|Wellness3000|anything|S|mail@geolanda.nl|
+|8|Björn Hinkeldey|DE|4/10|TBD|10/10|TBD|rocksresort|pescetarian|M|pathmapper@posteo.de|
 
 ## Individual Preparation 
 
