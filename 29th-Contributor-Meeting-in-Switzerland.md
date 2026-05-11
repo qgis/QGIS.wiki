@@ -59,6 +59,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |6|Hans van der Kwast|NL|3/10|20:00|10/10|7:00|rockresort|anything|M|hans@qwast-gis.com|
 |7|Marij Dekker|NL|3/10|20:00|10/10|7:00|Wellness3000|anything|S|mail@geolanda.nl|
 |8|Björn Hinkeldey|DE|4/10|TBD|10/10|TBD|rocksresort|pescetarian|M|pathmapper@posteo.de|
+|9|Andreas Neumann|CH|3/10|15:00|10/10|TBD|Casa Caltgera|anything|M|andreas@qgis.org|
 
 ## Individual Preparation 
 
