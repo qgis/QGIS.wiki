@@ -33,6 +33,8 @@ When attending our meetings we ask you to please abide by the QGIS [diversity st
 
 More information here: https://conference.qgis.org/attending/#accommodation
 
+Also we have a group accommodation at [Casa Caltgera](https://www.caltgera-laax.ch/). You can find more information and sign up at [this spreadsheet](https://docs.google.com/spreadsheets/d/1HMNEXrUyJimRMq31JtcCduSk56alEGu1XqR3RO0-7dM/edit?usp=sharing). Just ask for permission to edit the page and add yourself. In case you can't come, please do not forget to unsubscribe yourself at the spreadsheet.
+
 ## Transportation - How to arrive
 
 You find all the transportation information on the conference page: https://conference.qgis.org/attending/#getting-there
