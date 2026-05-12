@@ -52,7 +52,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1|Marco Bernasocchi|CH|TBD|TBD|3/10|10/10|TBD|anything|L||
-|2|Jorge Gustavo|PT|2/20|23:00|9/10|13:00|AirBnB/Laax||M|jgr@geomaster.pt|
+|2|Jorge Gustavo|PT|2/10|23:00|9/10|13:00|AirBnB/Laax||M|jgr@geomaster.pt|
 |3|Vedran Stojnović|HR|4/10|12:00|9/10|18:00|AirBnB/Laax|anything|XL|phidrho@gmail.com|
 |4|Raymond Nijssen|NL|3/10|20:00|10/10|7:00|rockresort|anything|M|r.nijssen@terglobo.nl|
 |5|Juan Gomez Luna|DO|3/10|TBD|9/10|TBD|TBD|anything|M|juan.gomezl@geospatialis.com|
@@ -61,6 +61,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |8|Björn Hinkeldey|DE|4/10|TBD|10/10|TBD|rocksresort|pescetarian|M|pathmapper@posteo.de|
 |9|Andreas Neumann|CH|3/10|15:00|10/10|TBD|Casa Caltgera|anything|M|andreas@qgis.org|
 |10|Dietrich Göttlicher|DE|4/10|16:00|10/10|TBD|Val Signina|anything|L|dietrich.goettlicher@geo.uni-marburg.de|
+|11|Jürgen Fischer|DE|7/10|TBD|9/10|TBD|Casa Caltgera|anything|XXL|jef@norbit.de|
 
 ## Individual Preparation 
 
