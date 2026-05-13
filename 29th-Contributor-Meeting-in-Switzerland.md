@@ -96,4 +96,14 @@ We will finish the day with some well-deserved drinks, which are tasting better!
 
 * Tips, handover and good-to-knows from current organizers to next years'.
 
+### Mentor streams
+
+If you are coming to a QGIS Developer event for the first time, you may be a little lost and confused about what you should do when you get there. For this event (and hopefully future events if it works well), we will have mentors to help you get started in the QGIS Community. If you would like to be a mentor for a topic not listed, add a new table below. If you need mentorship, add your name to the appropriate table below:
+
+#### Making your first Pull Request to QGIS
+
+This is a mentored walk through of the entire process of getting your development environment set up on Linux, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
+
+Stream leader: Alessandro Pasotti
+
  (feel free to make additions)
