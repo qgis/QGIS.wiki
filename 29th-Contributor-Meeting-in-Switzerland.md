@@ -63,6 +63,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |10|Dietrich Göttlicher|DE|4/10|16:00|10/10|TBD|Val Signina|anything|L|dietrich.goettlicher@geo.uni-marburg.de|
 |11|Jürgen Fischer|DE|7/10|TBD|9/10|TBD|Casa Caltgera|anything|XXL|jef@norbit.de|
 |12|Alessandro Pasotti|IT|7/10|TBD|9/10|TBD|Casa Caltgera|anything|M|elpaso@itopen.it|
+|13|Tobias Ostendorf|DE|3/10|TBD|10/10|TBD|signinahotel|vegetarian|L|tobias.ostendorf@geo.tbiq.de|
 
 ## Individual Preparation 
 
@@ -105,5 +106,6 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 This is a mentored walk through of the entire process of getting your development environment set up on Linux, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 Stream leader: Alessandro Pasotti
+Participants: Tobias Ostendorf
 
  (feel free to make additions)
