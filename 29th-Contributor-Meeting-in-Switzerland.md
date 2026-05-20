@@ -106,6 +106,7 @@ If you are coming to a QGIS Developer event for the first time, you may be a lit
 This is a mentored walk through of the entire process of getting your development environment set up on Linux, building QGIS and fixing your first small issue, submitting a Pull Request and having it approved by someone in the community.
 
 Stream leader: Alessandro Pasotti
+
 Participants: Tobias Ostendorf
 
  (feel free to make additions)
