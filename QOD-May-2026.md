@@ -16,7 +16,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+2 | Building a collaborative QGIS environment: from server deployment to real teamwork |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T12&p1=1440) | Eduard Kazakov | SRB | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -29,7 +30,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 29 May 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 29 May 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
@@ -46,19 +47,31 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-## Topic: 
+## Topic: Building a collaborative QGIS environment: from server deployment to real teamwork
 
-**Time:** 
+**Time:** 29 May 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T12&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:**  
-
+Eduard Kazakov
 
 **Description:** 
+While QGIS provides a powerful desktop GIS environment, organizing efficient teamwork around shared projects, synchronized data, and collaborative editing remains a challenge for many organizations.
 
+This talk demonstrates how to build a fully open source collaborative GIS environment using NextGIS Web Community Edition. Starting from Docker-based deployment, we will move through QGIS project publishing and synchronization workflows to real multi-user collaboration scenarios.
+
+The presentation will include:
+- deployment of NextGIS Web Community Edition
+- publishing QGIS projects and datasets
+- synchronization between desktop and web environments
+- collaborative editing workflows
+- version history and rollback mechanisms
+- conflict detection examples.
+
+The session is aimed at GIS professionals, researchers, and organizations interested in building modern collaborative geospatial infrastructure around QGIS and open source technologies.
 
 
 ## Topic: 
