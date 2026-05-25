@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/Z2PLnAi5ytw?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
 
 **Presenters:** 
 Selma Vidimlic Husic,
@@ -53,7 +53,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/rELUdu8HwJg?feature=share), [Jitsi link](https://meet.jit.si/BuildingacollaborativeQGISenvironment)
 
 **Presenters:**  
 Eduard Kazakov
@@ -106,7 +106,7 @@ On Friday, 29 May 2026 we will be holding our monthly QGIS Open Day! What is a Q
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: 
+* Session 2: Building a collaborative QGIS environment: from server deployment to real teamwork
 * Session 3: 
 
 
