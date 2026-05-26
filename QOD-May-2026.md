@@ -17,7 +17,8 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
-2 | Building a collaborative QGIS environment: from server deployment to real teamwork |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T12&p1=1440) | Eduard Kazakov | SRB | EN
+2 | What happened in QGIS this month? |[11H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | QGIS User Group The Netherlands | NL | EN
+3 | Building a collaborative QGIS environment: from server deployment to real teamwork |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T12&p1=1440) | Eduard Kazakov | SRB | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -47,11 +48,27 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-## Topic: Building a collaborative QGIS environment: from server deployment to real teamwork
+## Topic: What happened in QGIS this month?
 
-**Time:** 29 May 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T12&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 29 May 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/Z2PLnAi5ytw?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
+
+**Presenters:** 
+TBD
+
+**Description:** 
+Today we are having our QGIS-NL Day in Utrecht The Netherlands. All members of the user group are welcome join, to work on tasks for the user group or contribute to QGIS in general. There will also be time for meeting other members, exchanging knowledge and enjoying food and drinks. We will also have our annual general meeting.
+
+Since this all happens on a QGIS Open Day, we would like to share some of the vibes with the rest of the world. In the morning we will pick a "volunteer" to do some live interviews.
+
+## Topic: Live report of the QGIS-NL Day
+
+**Time:** 29 May 2026 [11H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T1130&p1=1440 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 30 min
 
 **Venue:** [YouTube Link](https://youtube.com/live/rELUdu8HwJg?feature=share), [Jitsi link](https://meet.jit.si/BuildingacollaborativeQGISenvironment)
 
