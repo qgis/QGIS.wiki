@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
-2 | What happened in QGIS this month? |[11H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | QGIS User Group The Netherlands | NL | EN
+2 | Live report from the QGIS-NL Day |[11H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T1130&p1=1440) | QGIS User Group The Netherlands | NL | EN
 3 | Building a collaborative QGIS environment: from server deployment to real teamwork |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Building+a+collaborative+QGIS+environment%3A+from+server+deployment+to+real+teamwork&iso=20260529T12&p1=1440) | Eduard Kazakov | SRB | EN
 
 No | Name | Role | Contact 
