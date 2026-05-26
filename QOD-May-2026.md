@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 29 May 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T12&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 29 May 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T12&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
@@ -50,19 +50,19 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 ## Topic: Live report from the QGIS-NL Day
 
-**Time:** 29 May 2026 [11H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260424T1130&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 29 May 2026 [11H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T1130&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 30 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/Z2PLnAi5ytw?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
+**Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:**
 TBD
 
 **Description:** 
-Today we are having our QGIS-NL Day in Utrecht The Netherlands. All members of the user group are welcome join, to work on tasks for the user group or contribute to QGIS in general. There will also be time for meeting other members, exchanging knowledge and enjoying food and drinks. We will also have our annual general meeting.
+Today we are having our in-person QGIS-NL Day in Utrecht, The Netherlands. All members of the user group are welcome to join, to work on tasks for the user group or to contribute to QGIS in general. There will also be time for meeting other members, exchanging knowledge and enjoying food and drinks. We will have our annual general meeting as well.
 
-Since this all happens on a QGIS Open Day, we would like to share some of the vibes with the rest of the world. In the morning we will pick a "volunteer" to do some live interviews.
+Since this all happens on a QGIS Open Day, we would like to share some of the vibes with the rest of the world. In the morning we will assign a "volunteer" to do some live interviews.
 
 ## Topic: Building a collaborative QGIS environment: from server deployment to real teamwork
 
