@@ -54,7 +54,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 30 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/sXWL8a-Cx5w?feature=share), [Jitsi link](https://meet.jit.si/LivereportfromtheQGIS-NLDay)
 
 **Presenters:**
 TBD
