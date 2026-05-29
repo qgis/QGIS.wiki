@@ -57,7 +57,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 **Venue:** [YouTube Link](https://youtube.com/live/sXWL8a-Cx5w?feature=share), [Jitsi link](https://meet.jit.si/LivereportfromtheQGIS-NLDay)
 
 **Presenters:**
-TBD
+Marij Dekker
 
 **Description:** 
 Today we are having our in-person QGIS-NL Day in Utrecht, The Netherlands. All members of the user group are welcome to join, to work on tasks for the user group or to contribute to QGIS in general. There will also be time for meeting other members, exchanging knowledge and enjoying food and drinks. We will have our annual general meeting as well.
