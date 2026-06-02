@@ -6,7 +6,7 @@ The next QGIS Open Day Event will be:
 
 Event Page |  Date
 ---------- |  ----
-[May-2026](QOD-May-2026)|29.05.2026
+[June-2026](QOD-June-2026)|26.06.2026
 
 These sessions are typically live-streamed and Recorded for Posterity.
 
@@ -14,6 +14,7 @@ You can review the agenda for any Historic QOD Events to catch up on any session
 
 Event Page |  Date
 ---------- |  ----
+[May-2026](QOD-May-2026)|29.05.2026
 [April-2026](QOD-April-2026)|24.04.2026
 [March-2026](QOD-March-2026)|27.03.2026
 [February-2026](QOD-February-2026)|27.02.2026
