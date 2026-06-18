@@ -65,6 +65,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |12|Alessandro Pasotti|IT|6/10|TBD|10/10|TBD|Casa Caltgera|anything|M|elpaso@itopen.it|
 |13|Tobias Ostendorf|DE|3/10|TBD|10/10|TBD|signinahotel|vegetarian|L|tobias.ostendorf@geo.tbiq.de|
 |14|Jeroen Hovens|NL|3/10|late|10/10|TBD|Flims|no shellfish|XL|jeroen@groenebij.nl|
+|15|Lova Andriarimalala|MG|4/10|TBD|10/10|TBD|Casa Caltgera|anything|M|lova@kartoza.com|
 
 ## Individual Preparation 
 
