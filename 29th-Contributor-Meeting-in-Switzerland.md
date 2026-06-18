@@ -67,6 +67,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |14|Jeroen Hovens|NL|3/10|late|10/10|TBD|Flims|no shellfish|XL|jeroen@groenebij.nl|
 |15|Lova Andriarimalala|MG|4/10|TBD|10/10|TBD|Casa Caltgera|anything|M|lova@kartoza.com|
 |16|Hefni Azzahra|INA|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|hefni@kartoza.com|
+|17|Ivan Mincik|SK|3/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|ivan.mincik@gmail.com|
 
 
 ## Individual Preparation 
