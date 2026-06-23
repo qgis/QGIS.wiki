@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260626T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
 2 | QGIS Algeria User Group Interview |[08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Algeria+User+Group+Interview&iso=20260626T08&p1=1440&ah=1) | Hans van der Kwast, Algeria QGIS User Group Members | NL, DZ | EN
 
 No | Name | Role | Contact 
