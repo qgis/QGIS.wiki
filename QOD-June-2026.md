@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260626T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
-2 | QGIS Algeria User Group Interview |[08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Algeria+User+Group+Interview&iso=20260626T08&p1=1440&ah=1) | Hans van der Kwast, Algeria QGIS User Group Members | NL, DZ | EN
+2 | Meet the New QGIS Algeria User Group |[08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Algeria+User+Group+Interview&iso=20260626T08&p1=1440&ah=1) | Zoubida Nemer, Hans van der Kwast, Algeria QGIS User Group Members | NL, DZ | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -47,7 +47,7 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-## Topic: QGIS Algeria User Group Interview
+## Topic: Meet the New QGIS Algeria User Group
 
 **Time:** 26 June 2026 [08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Algeria+User+Group+Interview&iso=20260626T08&p1=1440&ah=1)
 
@@ -56,10 +56,10 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 **Venue:** [YouTube Link](https://youtube.com/live/6PxDgMRW3l8?feature=share), [Jitsi link](https://meet.jit.si/AlgeriaQGISUserGroupInterview)
 
 **Presenters:**  
-Hans van der Kwast
+Zoubida Nemer, Hans van der Kwast
 
 **Description:** 
-
+Discover the energy of Algeria’s growing QGIS community in this QGIS Open Day session with the newly launched QGIS Algeria User Group. The session starts with a presentation by Zoubida Nemer, chair of the QGIS Algeria User Group. After her introduction, Hans van der Kwast will dive into a lively conversation with the group members about Algeria’s vast and often overlooked geospatial landscape. As the largest country in Africa, Algeria stretches from Mediterranean coastlines to soaring mountain ranges and deep Saharan regions, home to remarkably diverse communities and geospatial challenges. Together, they will explore how this little‑known giant is seeing a rising appetite for open‑source GIS, especially in a country that values sovereignty and technological independence, and how the new QGIS Algeria User Group aims to harness that potential. So, join the conversation and connect with a vibrant new community!
 
 ## 
 
