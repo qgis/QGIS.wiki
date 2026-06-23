@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+2 | QGIS Algeria User Group Interview |[08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Algeria+User+Group+Interview&iso=20260626T08&p1=1440&ah=1) | Hans van der Kwast, Algeria QGIS User Group Members | NL, DZ | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -46,16 +47,16 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-## 
+## Topic: QGIS Algeria User Group Interview
 
-**Time:** 
+**Time:** 26 June 2026 [08H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Algeria+User+Group+Interview&iso=20260626T08&p1=1440&ah=1)
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:**  
-
+Hans van der Kwast
 
 **Description:** 
 
