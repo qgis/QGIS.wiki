@@ -53,7 +53,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/6PxDgMRW3l8?feature=share), [Jitsi link](https://meet.jit.si/AlgeriaQGISUserGroupInterview)
 
 **Presenters:**  
 Hans van der Kwast
