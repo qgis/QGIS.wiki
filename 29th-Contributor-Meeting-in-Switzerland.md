@@ -69,7 +69,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |16|Hefni Azzahra|INA|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|hefni@kartoza.com|
 |17|Ivan Mincik|SK|3/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|ivan.mincik@gmail.com|
 |18|Selma Vidimlic Husic|BA|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|M|selma@kartoza.com|
-|19|Shubham Tayade India|BA|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|shubham@dfy-graviti.com|
+|19|Shubham Tayade |India|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|shubham@dfy-graviti.com|
 
 ## Individual Preparation 
 
