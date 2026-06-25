@@ -7,9 +7,9 @@ This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2026**
 
-* [June 2026](https://docs.google.com/document/d/1xtQnuF22O2YtguTWA7kWPJ5oUJdwTy-0riVSQwZHjeQ/edit?usp=sharing) PDF: [June 2026.pdf](https://github.com/user-attachments/files/26779083/June.2026.pdf)
+* [June 2026](https://docs.google.com/document/d/1xtQnuF22O2YtguTWA7kWPJ5oUJdwTy-0riVSQwZHjeQ/edit?usp=sharing) PDF: [June 2026.pdf](https://github.com/user-attachments/files/29357676/20260602-QGIS-PSC-Meeting.pdf)
 
-* [May 2026](https://docs.google.com/document/d/1zn6XmCih0QFpsaX7BVHlEHXZrSaSG1FAXpImvZ7ZMlM/edit?usp=sharing) PDF: [May 2026.pdf](https://github.com/user-attachments/files/26779083/May.2026.pdf)
+* [May 2026](https://docs.google.com/document/d/1zn6XmCih0QFpsaX7BVHlEHXZrSaSG1FAXpImvZ7ZMlM/edit?usp=sharing) PDF: [May 2026.pdf](https://github.com/user-attachments/files/29357663/20260512-QGIS-PSC-Meeting.pdf)
 
 * [April 2026](https://docs.google.com/document/d/1NVwHB_timAopsLltiqW8XkqiDxiGQnGLUkDYA6SVqF8/edit?tab=t.0#heading=h.zahh3qixm5zn) PDF: [April 2026.pdf](https://github.com/user-attachments/files/26779083/April.2026.pdf)
 
