@@ -71,6 +71,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |18|Selma Vidimlic Husic|BA|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|M|selma@kartoza.com|
 |19|Shubham Tayade |India|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|shubham@dfy-graviti.com|
 |20|Tim Sutton |Portugal|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|tim@kartoza.com|
+|21|Joona Laine|Finland|3/10|20:00|8/10|TBD|Flims|anything|XL|joona.laine@cofactor.fi|
 
 ## Individual Preparation 
 
