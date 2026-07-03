@@ -73,6 +73,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |20|Tim Sutton |Portugal|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|tim@kartoza.com|
 |21|Joona Laine|Finland|3/10|20:00|8/10|TBD|Flims|anything|XL|joona.laine@cofactor.fi|
 |22|Carmen Díez |España|4/10|TBD|10/10|TBD|TBD|anything|M|info@qgis.es|
+|23|Jochen Weißmüller|DE|4/10|TBD|10/10|TBD|Casa Caltgera|anything|L|jochen.weissmueller@gmx.de|
 
 ## Individual Preparation 
 
@@ -117,5 +118,6 @@ This is a mentored walk through of the entire process of getting your developmen
 Stream leader: Alessandro Pasotti
 
 Participants: Tobias Ostendorf
+Jochen Weißmüller
 
  (feel free to make additions)
