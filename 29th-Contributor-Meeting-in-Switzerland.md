@@ -117,7 +117,6 @@ This is a mentored walk through of the entire process of getting your developmen
 
 Stream leader: Alessandro Pasotti
 
-Participants: Tobias Ostendorf
-Jochen Weißmüller
+Participants: Tobias Ostendorf, Jochen Weißmüller
 
  (feel free to make additions)
