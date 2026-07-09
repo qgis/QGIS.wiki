@@ -75,6 +75,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |22|Carmen Díez |España|4/10|TBD|10/10|TBD|TBD|anything|M|info@qgis.es|
 |23|Jochen Weißmüller|DE|4/10|TBD|10/10|TBD|Casa Caltgera|anything|L|jochen.weissmueller@gmx.de|
 |24|Arnaud Morvan|FR|7/10|TBD|10/10|TBD|Casa Caltgera|anything|L|arnaud.morvan@camptocamp.com|
+|25|Ismail Sunni|ID|4/10|TBD|10/10|TBD|Casa Caltgera|halal food|M|ismail.sunni@camptocamp.com|
 
 ## Individual Preparation 
 
