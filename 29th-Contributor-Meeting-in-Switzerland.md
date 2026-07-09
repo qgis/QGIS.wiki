@@ -74,6 +74,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |21|Joona Laine|Finland|3/10|20:00|8/10|TBD|Flims|anything|XL|joona.laine@cofactor.fi|
 |22|Carmen Díez |España|4/10|TBD|10/10|TBD|TBD|anything|M|info@qgis.es|
 |23|Jochen Weißmüller|DE|4/10|TBD|10/10|TBD|Casa Caltgera|anything|L|jochen.weissmueller@gmx.de|
+|24|Arnaud Morvan|FR|7/10|TBD|10/10|TBD|Casa Caltgera|anything|L|arnaud.morvan@camptocamp.com|
 
 ## Individual Preparation 
 
