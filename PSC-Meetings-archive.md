@@ -6,6 +6,7 @@ PSC calendar ([view](https://calendar.google.com/calendar/embed?src=qgis.org_1vg
 This is a list of QGIS PSC meeting minutes, available for public reference:
 
 **2026**
+* [July 2026](https://docs.google.com/document/d/1ajxXO4IvUXPV1vtmdrk8UtppH8kkZxAEFtiJPb70m0s/edit?usp=sharing) PDF: (coming soon)  
 
 * [June 2026](https://docs.google.com/document/d/1xtQnuF22O2YtguTWA7kWPJ5oUJdwTy-0riVSQwZHjeQ/edit?usp=sharing) PDF: [June 2026.pdf](https://github.com/user-attachments/files/29357676/20260602-QGIS-PSC-Meeting.pdf)
 
