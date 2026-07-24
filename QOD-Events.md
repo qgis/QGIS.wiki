@@ -8,7 +8,7 @@ Event Page |  Date
 ---------- |  ----
 [July-2026](QOD-July-2026)|31.07.2026
 
-These sessions are typically live-streamed and Recorded for Posterity. You can subscribe to the QGIS YouTube channel to get notified when we go live: [https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng](https://www.youtube.com/channel/UCGS162t4hkOA0b35ucf1yng)
+These sessions are typically live-streamed and Recorded for Posterity. You can subscribe to the QGIS YouTube channel to get notified when we go live: [https://www.youtube.com/@qgishome](https://www.youtube.com/@qgishome)
 
 You can review the agenda for any Historic QOD Events to catch up on any sessions you have missed or review any topics that have been covered in previous events.
 
