@@ -35,7 +35,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/CGPrbxRw-do?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
 
 **Presenters:** 
 Selma Vidimlic Husic,
@@ -55,7 +55,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/fkX0mZjdyb4?feature=share), [Jitsi link](https://meet.jit.si/HansandKurt)
 
 **Presenters:**  
 Hans van der Kwast, Kurt Menke
@@ -69,7 +69,7 @@ In this session, Hans and Kurt will tell us about FOSS4G Europe, which was held 
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/05YH3Bez2IM?feature=share), [Jitsi link](https://meet.jit.si/KolbaPlugin)
 
 **Presenters:**  
 Pavel Pereverzev
@@ -97,7 +97,7 @@ On Friday, 31 July 2026 we will be holding our monthly QGIS Open Day! What is a 
 **Programme**
 * Session 1: What happened in QGIS this month?
 * Session 2: FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt
-* Session 3: 
+* Session 3: Kolba plugin by Pavel Pereverzev
 
 
 **Where to watch**
