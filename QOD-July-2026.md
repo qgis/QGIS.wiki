@@ -16,7 +16,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260626T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+2 | FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=FOSS4G+Europe+Recap+%2B+QGIS+Trainer+Certification+Guide+with+Hans+%26+Kurt&iso=20260731T11&p1=1440&ah=1) | Hans van der Kwast, Kurt Menke | NL, DK | EN
+3 | Kolba plugin by Pavel Pereverzev|[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Kolba+plugin+by+Pavel+Pereverzev&iso=20260731T12&p1=1440&ah=1) | Pavel Pereverzev | RU | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -47,19 +49,34 @@ Rounding out each session are translation updates and open floor time for genera
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
 
-## Topic:
+## Topic: FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt
 
-**Time:** 
+**Time:** 31 July 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=FOSS4G+Europe+Recap+%2B+QGIS+Trainer+Certification+Guide+with+Hans+%26+Kurt&iso=20260731T11&p1=1440&ah=1 "click this link to find out the time in your local time zone")
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:**  
-
+Hans van der Kwast, Kurt Menke
 
 **Description:** 
+In this session, Hans and Kurt will tell us about FOSS4G Europe, which was held June 29 – July 3 in Timișoara, Romania, sharing their experience, the talks and workshops they attended, and what stood out from the conference. They will also walk us through the QGIS Certification Programme, explaining what it takes to become a certified training organisation, what counts as a valid contribution to the QGIS community, and how the application and review process works.
 
+## Topic: Kolba plugin by Pavel Pereverzev
+
+**Time:** 31 July 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Kolba+plugin+by+Pavel+Pereverzev&iso=20260731T12&p1=1440&ah=1 "click this link to find out the time in your local time zone")
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:**  
+Pavel Pereverzev
+
+**Description:** 
+This session introduces Kolba, a plugin that offers an alternative approach to distributing QGIS plugins within teams and organisations. Instead of packaging and manually updating plugins, Kolba keeps them as raw Python scripts in a shared folder always launching the most up-to-date version automatically. This means developers save time maintaining and pushing updates, while users never have to worry about running outdated tools.
+Originally built as an internal corporate solution, Kolba was later released as a public plugin and has since helped QGIS users and developers who work in team or company settings manage their tools more efficiently.
 
 # Adding more events
 
@@ -79,7 +96,7 @@ On Friday, 31 July 2026 we will be holding our monthly QGIS Open Day! What is a 
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: 
+* Session 2: FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt
 * Session 3: 
 
 
