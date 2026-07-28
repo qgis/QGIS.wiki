@@ -112,9 +112,9 @@ On Friday, 31 July 2026 we will be holding our monthly QGIS Open Day! What is a 
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt
-* Session 3: Kolba plugin by Pavel Pereverzev
-* Session 4: Laser Scans to Digital Twins: What Can QGIS Learn?
+* Session 2: Laser Scans to Digital Twins: What Can QGIS Learn?
+* Session 3: FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt
+* Session 4: Kolba plugin by Pavel Pereverzev
 
 
 **Where to watch**
