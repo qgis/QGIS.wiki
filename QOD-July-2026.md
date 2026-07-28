@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T10&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
 2 | FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=FOSS4G+Europe+Recap+%2B+QGIS+Trainer+Certification+Guide+with+Hans+%26+Kurt&iso=20260731T11&p1=1440&ah=1) | Hans van der Kwast, Kurt Menke | NL, DK | EN
 3 | Kolba plugin by Pavel Pereverzev|[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Kolba+plugin+by+Pavel+Pereverzev&iso=20260731T12&p1=1440&ah=1) | Pavel Pereverzev | RU | EN
 
@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 31 July 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260529T12&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 31 July 2026 [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
