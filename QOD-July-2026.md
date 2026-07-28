@@ -49,6 +49,21 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
+## Topic: Laser Scans to Digital Twins: What Can QGIS Learn?
+
+**Time:** 31 July 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Laser+Scans+to+Digital+Twins%3A+What+Can+QGIS+Learn%3F&iso=20260731T10&p1=1440&ah=1 "click this link to find out the time in your local time zone")
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/r1x2uTD20SI?feature=share), [Jitsi link](https://meet.jit.si/LaserScanstoDigitalTwinsWhatCanQGISLearn)
+
+**Presenters:**  
+Fanus van der Westhuizen
+
+**Description:** 
+This month's QGIS Open Day welcomes guest presenter Dr Fanus van der Westhuizen of Industrial Digital Twin. Unlike our usual GIS-focused speakers, Dr van der Westhuizen comes from outside the GIS world — his company specializes in indoor digital twins, capturing facilities on-site with specialized laser scanning, then converting that scan data directly into lightweight 3D models, without the need for expensive CAD modelling.
+
+We're inviting him to share what this technology is, how it works, and what it can do, and to explore together, as a community, whether and how this kind of data could be relevant to QGIS.
 
 ## Topic: FOSS4G Europe Recap + QGIS Trainer Certification Guide with Hans & Kurt
 
@@ -78,22 +93,6 @@ Pavel Pereverzev
 **Description:** 
 This session introduces Kolba, a plugin that offers an alternative approach to distributing QGIS plugins within teams and organisations. Instead of packaging and manually updating plugins, Kolba keeps them as raw Python scripts in a shared folder always launching the most up-to-date version automatically. This means developers save time maintaining and pushing updates, while users never have to worry about running outdated tools.
 Originally built as an internal corporate solution, Kolba was later released as a public plugin and has since helped QGIS users and developers who work in team or company settings manage their tools more efficiently.
-
-## Topic: Laser Scans to Digital Twins: What Can QGIS Learn?
-
-**Time:** 31 July 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Laser+Scans+to+Digital+Twins%3A+What+Can+QGIS+Learn%3F&iso=20260731T10&p1=1440&ah=1 "click this link to find out the time in your local time zone")
-
-**Duration:** +/- 60 min
-
-**Venue:** [YouTube Link](https://youtube.com/live/r1x2uTD20SI?feature=share), [Jitsi link](https://meet.jit.si/LaserScanstoDigitalTwinsWhatCanQGISLearn)
-
-**Presenters:**  
-Fanus van der Westhuizen
-
-**Description:** 
-This month's QGIS Open Day welcomes guest presenter Dr Fanus van der Westhuizen of Industrial Digital Twin. Unlike our usual GIS-focused speakers, Dr van der Westhuizen comes from outside the GIS world — his company specializes in indoor digital twins, capturing facilities on-site with specialized laser scanning, then converting that scan data directly into lightweight 3D models, without the need for expensive CAD modelling.
-
-We're inviting him to share what this technology is, how it works, and what it can do, and to explore together, as a community, whether and how this kind of data could be relevant to QGIS.
 
 # Adding more events
 
