@@ -78,6 +78,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |25|Ismail Sunni|ID|4/10|TBD|10/10|TBD|Casa Caltgera|halal food|M|ismail.sunni@camptocamp.com|
 |26|Maryla Jeż|PL|4/10|15:00|10/10|TBD|Casa Caltgera|anything|S|maryla4gis@gmail.com|
 |27|Marco Serusi|IT|TBD|TBD|TBD|TBD|Casa Caltgera|anything|S|administration@qgis.com|
+|28|Kurt Menke|DK|3/10|14:00|10/10|7:00|Signina Hotel|anything|XL|kurt@septima.dk|
 
 ## Individual Preparation 
 
