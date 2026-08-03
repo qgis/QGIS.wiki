@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/CGPrbxRw-do?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
+**Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
 Selma Vidimlic Husic,
