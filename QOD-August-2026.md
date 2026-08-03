@@ -48,7 +48,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 ## Topic:
 
-**Time:** 31 July 2026 [10H00 UTC]()
+**Time:** 28 August 2026 [10H00 UTC]()
 
 **Duration:** +/- 60 min
 
@@ -61,7 +61,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 ## Topic:
 
-**Time:** 31 July 2026 [10H00 UTC]()
+**Time:** 28 August 2026 [10H00 UTC]()
 
 **Duration:** +/- 60 min
 
