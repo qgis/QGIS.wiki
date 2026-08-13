@@ -80,6 +80,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |27|Marco Serusi|IT|TBD|TBD|TBD|TBD|Casa Caltgera|anything|S|administration@qgis.com|
 |28|Kurt Menke|DK|3/10|14:00|10/10|7:00|Signina Hotel|anything|XL|kurt@septima.dk|
 |29|Emma Duymelinck|BE|3/10|TBD|9/10|19:00|Casa Caltegera|vegetarian|M|emma.duymelinck@mow.vlaanderen.be|
+|30|Valentin Buira|FR|3/10|TBD|9/10|TBD|TBD|anything|M|valentin.buira@gmail.com|
 
 ## Individual Preparation 
 
