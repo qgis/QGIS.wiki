@@ -17,6 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | Routing in QGIS - Can we rival ESRI Network Analyst? |[10H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45) | Nils Nolde | DE | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -46,18 +47,19 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-## Topic:
+## Topic: Routing in QGIS - Exploring community temperature
 
-**Time:** 28 August 2026 [10H00 UTC]()
+**Time:** 28 August 2026 [12H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45)
 
-**Duration:** +/- 60 min
+**Duration:** +/- 15 min + discussion
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
-**Presenters:**  
+**Presenters:**
+Nils Nolde
 
-**Description:** 
-
+**Description:**
+The main goal of this session is to sketch out, and discuss with the community, a viable and almost completed way to properly rival ESRI's Network Analyst. The discussion basis will be the [Valhalla QGIS plugin](https://plugins.qgis.org/plugins/valhalla) and [our](https://github.com/valhalla/valhalla) near-future integration of [VROOM](https://github.com/VROOM-Project/vroom), a complex VRP solver.
 
 ## Topic:
 
