@@ -47,7 +47,7 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 Rounding out each session are translation updates and open floor time for general community discussion.
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-## Topic: Routing in QGIS - Exploring community temperature
+## Topic: Routing in QGIS - Can we rival ESRI Network Analyst?
 
 **Time:** 28 August 2026 [12H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45)
 
