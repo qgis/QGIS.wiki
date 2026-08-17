@@ -49,7 +49,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 ## Topic: Routing in QGIS - Can we rival ESRI Network Analyst?
 
-**Time:** 28 August 2026 [12H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45)
+**Time:** 28 August 2026 [10H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45)
 
 **Duration:** +/- 15 min + discussion
 
