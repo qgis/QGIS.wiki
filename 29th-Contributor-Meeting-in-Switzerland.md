@@ -83,6 +83,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |30|Valentin Buira|FR|3/10|TBD|9/10|TBD|TBD|anything|M|valentin.buira@gmail.com|
 |31|Isabelle Korsch|DE|3/10|TBD|10/10|TBD|TBD|vegetarian|S|isabelle.korsch@wheregroup.com|
 |32|Ben van Basten|NL|3/10|TBD|10/10|TBD|TBD|anything|XL|ben.vanbasten@nelen-schuurmans.nl|
+|33|Karl-Magnus Jönsson|SE|3/10|13:00|9/10|17:00|Signinablick|anything|M|karl-magnus.jonsson@kristianstad.se|
 
 ## Individual Preparation 
 
