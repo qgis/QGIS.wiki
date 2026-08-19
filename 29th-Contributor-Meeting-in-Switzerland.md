@@ -84,6 +84,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |31|Isabelle Korsch|DE|3/10|TBD|10/10|TBD|TBD|vegetarian|S|isabelle.korsch@wheregroup.com|
 |32|Ben van Basten|NL|3/10|TBD|10/10|TBD|TBD|anything|XL|ben.vanbasten@nelen-schuurmans.nl|
 |33|Karl-Magnus Jönsson|SE|3/10|13:00|9/10|17:00|Signinablick|anything|M|karl-magnus.jonsson@kristianstad.se|
+|34|Peter Gipper|DE|4/10|TBD|10/10|TBD|TBD|anything|L|peter.gipper@wheregroup.com|
 
 ## Individual Preparation 
 
