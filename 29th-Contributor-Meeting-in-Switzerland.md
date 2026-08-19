@@ -85,6 +85,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |32|Ben van Basten|NL|3/10|TBD|10/10|TBD|TBD|anything|XL|ben.vanbasten@nelen-schuurmans.nl|
 |33|Karl-Magnus Jönsson|SE|3/10|13:00|9/10|17:00|Signinablick|anything|M|karl-magnus.jonsson@kristianstad.se|
 |34|Peter Gipper|DE|4/10|TBD|10/10|TBD|TBD|anything|L|peter.gipper@wheregroup.com|
+|35|Jesper Cairo Westergaard|DK|3/10|TBD|11/10|TBD|Flims|anything|XL|jcw@plen.ku.dk|
+
 
 ## Individual Preparation 
 
