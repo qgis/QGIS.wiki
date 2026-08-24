@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
-1 | Routing in QGIS - Can we rival ESRI Network Analyst? |[10H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45) | Nils Nolde | DE | EN
+2 | Routing in QGIS - Can we rival ESRI Network Analyst? |[10H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45) | Nils Nolde | DE | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
