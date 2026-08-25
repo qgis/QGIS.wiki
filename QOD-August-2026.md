@@ -34,7 +34,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/0CXlKe5cHQw?feature=share), [Jitsi link](https://meet.jit.si/WhathappenedinQGISthismonth)
 
 **Presenters:** 
 Selma Vidimlic Husic,
@@ -53,7 +53,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 15 min + discussion
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/9SHNokqkl-8?feature=share), [Jitsi link](https://meet.jit.si/RoutinginQGISCanwerivalESRINetworkAnalyst)
 
 **Presenters:**
 Nils Nolde
