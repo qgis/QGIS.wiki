@@ -42,6 +42,10 @@ You find all the transportation information on the conference page: https://conf
 ## Participation
 You can apply for refund of travel cost to finance@qgis.org - Deadline for application 2 weeks before the event. Use this [form](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) to apply for funding support.
 
+## T-Shirt
+<img width="733" height="208" alt="Screenshot From 2026-08-26 22-44-48" src="https://github.com/user-attachments/assets/1de0ee8a-e8c2-4b24-98a9-fd616afec682" />
+
+
 ## Register
 
 Add your name by editing this page.
