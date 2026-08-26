@@ -90,6 +90,16 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |33|Karl-Magnus Jönsson|SE|3/10|13:00|9/10|17:00|Signinablick|anything|M|karl-magnus.jonsson@kristianstad.se|
 |34|Peter Gipper|DE|4/10|TBD|10/10|TBD|TBD|anything|L|peter.gipper@wheregroup.com|
 |35|Jesper Cairo Westergaard|DK|3/10|TBD|11/10|TBD|Flims|anything|XL|jcw@plen.ku.dk|
+|36|Aloha Churchill|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[aloha@opengis.ch](mailto:aloha@opengis.ch)|
+|37|Damiano Lombardi|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[damiano@opengis.ch](mailto:damiano@opengis.ch)|
+|38|David Signer|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[david@opengis.ch](mailto:david@opengis.ch)|
+|39|Denis Rouzaud|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[denis@opengis.ch](mailto:denis@opengis.ch)|
+|40|Germán Carrillo|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[german@opengis.ch](mailto:german@opengis.ch)|
+|41|Marco Bernasocchi|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[marco@opengis.ch](mailto:marco@opengis.ch)|
+|42|Mathieu Pellerin|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[mathieu@opengis.ch](mailto:mathieu@opengis.ch)|
+|43|Michael Schmuki|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[michael@opengis.ch](mailto:michael@opengis.ch)|
+|44|Till Frankenbach|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[till@opengis.ch](mailto:till@opengis.ch)|
+|45|Valentin Buira|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[valentin@opengis.ch](mailto:valentin@opengis.ch)|
 
 
 ## Individual Preparation 
