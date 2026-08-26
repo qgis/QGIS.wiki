@@ -18,6 +18,7 @@ No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
 2 | Routing in QGIS - Can we rival ESRI Network Analyst? |[10H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45) | Nils Nolde | DE | EN
+3 | Footsteps of the Samburu: A Journey Through the Eras |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QOD%3A+Footsteps+of+the+Samburu%3A+A+Journey+Through+the+Eras&iso=20260828T12&p1=1440) | Lewis Njoka (Jani Maps) | KE | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -61,18 +62,19 @@ Nils Nolde
 **Description:**
 The main goal of this session is to sketch out, and discuss with the community, a viable and almost completed way to properly rival ESRI's Network Analyst. The discussion basis will be the [Valhalla QGIS plugin](https://plugins.qgis.org/plugins/valhalla) and [our](https://github.com/valhalla/valhalla) near-future integration of [VROOM](https://github.com/VROOM-Project/vroom), a complex VRP solver.
 
-## Topic:
+## Topic:Footsteps of the Samburu: A Journey Through the Eras
 
-**Time:** 28 August 2026 [10H00 UTC]()
+**Time:** 28 August 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QOD%3A+Footsteps+of+the+Samburu%3A+A+Journey+Through+the+Eras&iso=20260828T12&p1=1440)
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/NJx_Vae8EqA?feature=share), [Jitsi link](https://meet.jit.si/FootstepsoftheSamburuAJourneyThroughtheEras)
 
-**Presenters:**  
+**Presenters:**
+  Lewis Njoka (Jani Maps)
 
 **Description:** 
-
+A walkthrough of creating a large-format historical and topographical map tracing the migration of the Samburu people. This session will explore spatial data management, cartographic visual hierarchy, and key plugins in the QGIS ecosystem. Lewis will also discuss practical workarounds for rendering challenges such as navigating the group clip/mask bug when working with map themes.
 
 
 # Adding more events
