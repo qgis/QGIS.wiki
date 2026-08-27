@@ -94,7 +94,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |37|Damiano Lombardi|CH|7/10|10:00|9/10|16:00|Rocks Resort|anything|M|[damiano@opengis.ch](mailto:damiano@opengis.ch)|
 |38|David Signer|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[david@opengis.ch](mailto:david@opengis.ch)|
 |39|Denis Rouzaud|CH|4/10|TBD|11/10|TBD|Rocksesort|TBD|M|[denis@opengis.ch](mailto:denis@opengis.ch)|
-|40|Germán Carrillo|CO|TBD|TBD|TBD|TBD|Rocks Resort|TBD|S|[german@opengis.ch](mailto:german@opengis.ch)|
+|40|Germán Carrillo|CO|TBD|TBD|TBD|TBD|Rocks Resort|anything|S|[german@opengis.ch](mailto:german@opengis.ch)|
 |41|Marco Bernasocchi|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[marco@opengis.ch](mailto:marco@opengis.ch)|
 |42|Mathieu Pellerin|KH|4/10|PM|10/10|AM|Rocks Resort|anything|XXL|[mathieu@opengis.ch](mailto:mathieu@opengis.ch)|
 |43|Michael Schmuki|CH|3/10|~12:00|10/10|~12:00|Flims|anything|L|[michael@opengis.ch](mailto:michael@opengis.ch)|
