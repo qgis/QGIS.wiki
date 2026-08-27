@@ -105,7 +105,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |48|Ariel Anthieni |AR|3/10|7:40|10/10|21:50|Airbnb (Laax)|anything|XXL|aanthieni@kan.com.ar|
 |49|Carlos López Quintanilla |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|carlos.lopez@psig.es|
 |50|Gerald Kogler |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|TBD|
-
+|51|Willem Hoffmans|NL|3/10|20:00|13/10|morning|Airbnb (Laax)|anything|M|info@ruimtemaatwerk.nl|
 
 ## Individual Preparation 
 
