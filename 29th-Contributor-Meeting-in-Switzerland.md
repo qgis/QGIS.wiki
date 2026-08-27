@@ -100,6 +100,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |43|Michael Schmuki|CH|3/10|~12:00|10/10|~12:00|Flims|anything|L|[michael@opengis.ch](mailto:michael@opengis.ch)|
 |44|Till Frankenbach|DE|TBD|TBD|TBD|TBD|Rocks Resort|anything|L|[till@opengis.ch](mailto:till@opengis.ch)|
 |45|Régis Haubourg|FR|TBD|TBD|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
+|46|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
 
 ## Individual Preparation 
 
