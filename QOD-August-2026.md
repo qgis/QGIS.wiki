@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260828T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
 2 | Routing in QGIS - Can we rival ESRI Network Analyst? |[10H30 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45) | Nils Nolde | DE | EN
 3 | Footsteps of the Samburu: A Journey Through the Eras |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QOD%3A+Footsteps+of+the+Samburu%3A+A+Journey+Through+the+Eras&iso=20260828T12&p1=1440) | Lewis Njoka (Jani Maps) | KE | EN
 
@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 28 August 2026 [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260731T09&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 28 August 2026 [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260828T09&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
