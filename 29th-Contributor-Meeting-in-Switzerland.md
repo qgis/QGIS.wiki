@@ -84,7 +84,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |27|Marco Serusi|IT|TBD|TBD|TBD|TBD|Casa Caltgera|anything|S|administration@qgis.com|
 |28|Kurt Menke|DK|3/10|14:00|10/10|7:00|Signina Hotel|anything|XL|kurt@septima.dk|
 |29|Emma Duymelinck|BE|3/10|TBD|9/10|19:00|Casa Caltegera|vegetarian|M|emma.duymelinck@mow.vlaanderen.be|
-|30|Valentin Buira|FR|3/10|TBD|9/10|TBD|TBD|anything|M|valentin.buira@gmail.com|
+|30|Valentin Buira|FR|3/10|TBD|9/10|TBD|Rocks Resort|anything|M|valentin.buira@gmail.com|
 |31|Isabelle Korsch|DE|3/10|TBD|10/10|TBD|TBD|vegetarian|S|isabelle.korsch@wheregroup.com|
 |32|Ben van Basten|NL|3/10|TBD|10/10|TBD|TBD|anything|XL|ben.vanbasten@nelen-schuurmans.nl|
 |33|Karl-Magnus Jönsson|SE|3/10|13:00|9/10|17:00|Signinablick|anything|M|karl-magnus.jonsson@kristianstad.se|
@@ -99,7 +99,6 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |42|Mathieu Pellerin|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[mathieu@opengis.ch](mailto:mathieu@opengis.ch)|
 |43|Michael Schmuki|CH|3/10|~12:00|10/10|~12:00|Flims|anything|L|[michael@opengis.ch](mailto:michael@opengis.ch)|
 |44|Till Frankenbach|DE|TBD|TBD|TBD|TBD|Rocks Resort|anything|L|[till@opengis.ch](mailto:till@opengis.ch)|
-|45|Valentin Buira|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[valentin@opengis.ch](mailto:valentin@opengis.ch)|
 
 
 ## Individual Preparation 
