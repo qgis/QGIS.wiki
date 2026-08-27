@@ -95,19 +95,18 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |38|David Signer|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[david@opengis.ch](mailto:david@opengis.ch)|
 |39|Denis Rouzaud|CH|4/10|TBD|11/10|TBD|Rocksesort|TBD|M|[denis@opengis.ch](mailto:denis@opengis.ch)|
 |40|Germán Carrillo|CO|TBD|TBD|TBD|TBD|Rocks Resort|anything|S|[german@opengis.ch](mailto:german@opengis.ch)|
-|41|Marco Bernasocchi|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[marco@opengis.ch](mailto:marco@opengis.ch)|
-|42|Mathieu Pellerin|KH|4/10|PM|10/10|AM|Rocks Resort|anything|XXL|[mathieu@opengis.ch](mailto:mathieu@opengis.ch)|
-|43|Michael Schmuki|CH|3/10|~12:00|10/10|~12:00|Flims|anything|L|[michael@opengis.ch](mailto:michael@opengis.ch)|
-|44|Till Frankenbach|DE|TBD|TBD|TBD|TBD|Rocks Resort|anything|L|[till@opengis.ch](mailto:till@opengis.ch)|
-|45|Régis Haubourg|FR|TBD|TBD|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
-|46|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
-|47|Aron Gergely|NL|3/10|afternoon|13/10|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
-|48|Ariel Anthieni |AR|3/10|7:40|10/10|21:50|Airbnb (Laax)|anything|XXL|aanthieni@kan.com.ar|
-|49|Carlos López Quintanilla |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|carlos.lopez@psig.es|
-|50|Gerald Kogler |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|TBD|
-|51|Willem Hoffmans|NL|3/10|20:00|13/10|morning|Airbnb (Laax)|anything|M|info@ruimtemaatwerk.nl|
-|52|Alessandro Cerioni|CH|4/10|evening|10/10|morning|Casa Caltgera|anything|M|alessandro.cerioni@etat.ge.ch|
-|53|Olivier Dalang|CH|4/10|evening|10/10|morning|Casa Caltgera)|halal|L|olivier.dalang@etat.ge.ch|
+|41|Mathieu Pellerin|KH|4/10|PM|10/10|AM|Rocks Resort|anything|XXL|[mathieu@opengis.ch](mailto:mathieu@opengis.ch)|
+|42|Michael Schmuki|CH|3/10|~12:00|10/10|~12:00|Flims|anything|L|[michael@opengis.ch](mailto:michael@opengis.ch)|
+|43|Till Frankenbach|DE|TBD|TBD|TBD|TBD|Rocks Resort|anything|L|[till@opengis.ch](mailto:till@opengis.ch)|
+|44|Régis Haubourg|FR|TBD|TBD|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
+|45|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
+|46|Aron Gergely|NL|3/10|afternoon|13/10|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
+|47|Ariel Anthieni |AR|3/10|7:40|10/10|21:50|Airbnb (Laax)|anything|XXL|aanthieni@kan.com.ar|
+|48|Carlos López Quintanilla |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|carlos.lopez@psig.es|
+|49|Gerald Kogler |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|TBD|
+|50|Willem Hoffmans|NL|3/10|20:00|13/10|morning|Airbnb (Laax)|anything|M|info@ruimtemaatwerk.nl|
+|51|Alessandro Cerioni|CH|4/10|evening|10/10|morning|Casa Caltgera|anything|M|alessandro.cerioni@etat.ge.ch|
+|52|Olivier Dalang|CH|4/10|evening|10/10|morning|Casa Caltgera)|halal|L|olivier.dalang@etat.ge.ch|
 
 ## Individual Preparation 
 
