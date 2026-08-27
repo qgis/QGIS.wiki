@@ -101,7 +101,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |44|Till Frankenbach|DE|TBD|TBD|TBD|TBD|Rocks Resort|anything|L|[till@opengis.ch](mailto:till@opengis.ch)|
 |45|Régis Haubourg|FR|TBD|TBD|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
 |46|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
-|47|Aron Gergely|NL|3/10|afternoon|9/13|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
+|47|Aron Gergely|NL|3/10|afternoon|13/10|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
 
 ## Individual Preparation 
 
