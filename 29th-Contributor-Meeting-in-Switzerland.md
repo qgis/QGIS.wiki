@@ -76,7 +76,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |19|Shubham Tayade |India|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|shubham@dfy-graviti.com|
 |20|Tim Sutton |Portugal|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|tim@kartoza.com|
 |21|Joona Laine|Finland|3/10|20:00|8/10|TBD|Flims|anything|XL|joona.laine@cofactor.fi|
-|22|Carmen Díez |España|4/10|TBD|10/10|TBD|TBD|anything|M|info@qgis.es|
+|22|Carmen Díez |España|3/10|TBD|10/10|TBD|TBD|anything|M|info@qgis.es|
 |23|Jochen Weißmüller|DE|4/10|TBD|10/10|TBD|Casa Caltgera|anything|L|jochen.weissmueller@gmx.de|
 |24|Arnaud Morvan|FR|7/10|TBD|10/10|TBD|Casa Caltgera|anything|L|arnaud.morvan@camptocamp.com|
 |25|Ismail Sunni|ID|4/10|TBD|10/10|TBD|Casa Caltgera|halal food|M|ismail.sunni@camptocamp.com|
@@ -102,6 +102,10 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |45|Régis Haubourg|FR|TBD|TBD|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
 |46|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
 |47|Aron Gergely|NL|3/10|afternoon|13/10|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
+|48|Ariel Anthieni |Argentina|3/10|7:40|10/10|21:50|Airbnb (Laax)|anything|XXL|aanthieni@kan.com.ar|
+|49|Carlos López Quintanilla |España|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|carlos.lopez@psig.es|
+|50|Gerald Kogler |España|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|TBD|
+
 
 ## Individual Preparation 
 
