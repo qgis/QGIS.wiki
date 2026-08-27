@@ -106,7 +106,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |49|Carlos López Quintanilla |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|carlos.lopez@psig.es|
 |50|Gerald Kogler |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|TBD|
 |51|Willem Hoffmans|NL|3/10|20:00|13/10|morning|Airbnb (Laax)|anything|M|info@ruimtemaatwerk.nl|
-|52|Alessandro Cerioni|CH|4/10|evening|13/10|morning|Casa Caltgera|anything|M|alessandro.cerioni@etat.ge.ch|
+|52|Alessandro Cerioni|CH|4/10|evening|10/10|morning|Casa Caltgera|anything|M|alessandro.cerioni@etat.ge.ch|
 |53|Olivier Dalang|CH|4/10|evening|10/10|morning|Casa Caltgera)|halal|L|olivier.dalang@etat.ge.ch|
 
 ## Individual Preparation 
