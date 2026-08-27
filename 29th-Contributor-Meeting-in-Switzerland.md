@@ -111,6 +111,12 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 ## Individual Preparation 
 
 * Bring your own laptop (and power supply and adapter!). 
+The voltage in Switzerland, as in most of Europe, is 230V/50 Hz.
+Switzerland uses type C (2-pin) and Type J (3-pin) plugs. (Type C 2-pin plugs also fit J sockets.)
+
+* Schuko (plug Type F) does **not** fit
+<img width="1045" height="405" alt="image" src="https://github.com/user-attachments/assets/da671adf-fa36-4b84-87d2-19f4f8f33db2" />
+
 
 
 ## Run/Walk/Bike/Swim/Paddle/Climb
