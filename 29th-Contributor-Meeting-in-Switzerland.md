@@ -66,7 +66,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |9|Andreas Neumann|CH|3/10|15:00|10/10|TBD|Casa Caltgera|anything|M|andreas@qgis.org|
 |10|Dietrich Göttlicher|DE|4/10|16:00|10/10|TBD|Val Signina|anything|L|dietrich.goettlicher@geo.uni-marburg.de|
 |11|Jürgen Fischer|DE|7/10|TBD|9/10|TBD|Casa Caltgera|anything|XXL|jef@norbit.de|
-|12|Alessandro Pasotti|IT|6/10|TBD|10/10|TBD|Casa Caltgera|anything|M|elpaso@itopen.it|
+|12|Alessandro Pasotti|IT|5/10|TBD|10/10|TBD|Casa Caltgera|anything|M|elpaso@itopen.it|
 |13|Tobias Ostendorf|DE|3/10|TBD|10/10|TBD|signinahotel|vegetarian|L|tobias.ostendorf@geo.tbiq.de|
 |14|Jeroen Hovens|NL|3/10|late|10/10|TBD|Flims|no shellfish|XL|jeroen@groenebij.nl|
 |15|Lova Andriarimalala|MG|4/10|TBD|10/10|TBD|Casa Caltgera|anything|M|lova@kartoza.com|
