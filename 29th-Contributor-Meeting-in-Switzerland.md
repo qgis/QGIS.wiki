@@ -108,7 +108,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |51|Alessandro Cerioni|CH|4/10|evening|10/10|morning|Casa Caltgera|anything|M|alessandro.cerioni@etat.ge.ch|
 |52|Olivier Dalang|CH|4/10|evening|10/10|morning|Casa Caltgera)|halal|L|olivier.dalang@etat.ge.ch|
 |53|Martin Dobias|SK|4/10|TBD|9/10|TBD|Casa Caltgera|anything|M|martin.dobias@lutraconsulting.co.uk|
-|54|Stefanos Natsis|GR|4/10|TBD|9/10|TBD|Casa Caltgera|?|?|stefanos.natsis@lutraconsulting.co.uk|
+|54|Stefanos Natsis|GR|4/10|TBD|9/10|TBD|Casa Caltgera|anything|L|stefanos.natsis@lutraconsulting.co.uk|
 |55|Jan Caha|CZ|4/10|TBD|9/10|TBD|Casa Caltgera|?|?|jan.caha@lutraconsulting.co.uk|
 |56|Dominik Cindric|CR|7/10|TBD|9/10|TBD|Casa Caltgera|?|?|dominik.cindric@lutraconsulting.co.uk|
 |57|Dimas Ciputra|ID|4/10|TBD|10/10|TBD|Casa Caltgera|anything|M|dimas@kartoza.com|
