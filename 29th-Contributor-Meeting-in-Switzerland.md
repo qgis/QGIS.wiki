@@ -48,7 +48,7 @@ You can apply for refund of travel cost to finance@qgis.org - Deadline for appli
 <img width="733" height="208" alt="Screenshot From 2026-08-26 22-44-48" src="https://github.com/user-attachments/assets/1de0ee8a-e8c2-4b24-98a9-fd616afec682" />
 
 
-## Register
+## Register !!WE ARE FULL!!
 
 Add your name by editing this page.
 If you'd like to attend workshops at the Onboarding Day, please subscribe for those as well at the bottom of this page.
