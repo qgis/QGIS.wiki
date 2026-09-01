@@ -104,8 +104,8 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |45|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
 |46|Aron Gergely|NL|3/10|afternoon|13/10|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
 |47|Ariel Anthieni |AR|3/10|7:40|10/10|21:50|Airbnb (Laax)|anything|XXL|aanthieni@kan.com.ar|
-|48|Carlos López Quintanilla |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|carlos.lopez@psig.es|
-|49|Gerald Kogler |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|TBD|TBD|
+|48|Carlos López Quintanilla |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|XL|carlos.lopez@psig.es|
+|49|Gerald Kogler |ES|3/10|7:40|10/10|21:50|Airbnb (Laax)|TBD|XL|TBD|
 |50|Willem Hoffmans|NL|3/10|20:00|13/10|morning|Airbnb (Laax)|anything|M|info@ruimtemaatwerk.nl|
 |51|Alessandro Cerioni|CH|4/10|evening|10/10|morning|Casa Caltgera|anything|M|alessandro.cerioni@etat.ge.ch|
 |52|Olivier Dalang|CH|4/10|evening|10/10|morning|Casa Caltgera)|halal|L|olivier.dalang@etat.ge.ch|
