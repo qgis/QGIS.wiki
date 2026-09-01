@@ -1,4 +1,6 @@
-# WIP!
+# WE ARE FULL!
+if you want to come, contact uc2026-chair@qgis.org and ask to se if it is possible to join.
+
 # 7-9 October 2026
 
 The 2026 Contributor meeting will take place in Laax, Switzerland.
