@@ -90,7 +90,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |33|Karl-Magnus Jönsson|SE|3/10|13:00|9/10|17:00|Signinablick|anything|M|karl-magnus.jonsson@kristianstad.se|
 |34|Peter Gipper|DE|4/10|TBD|10/10|TBD|TBD|anything|L|peter.gipper@wheregroup.com|
 |35|Jesper Cairo Westergaard|DK|3/10|TBD|11/10|TBD|Flims|anything|XL|jcw@plen.ku.dk|
-|36|Aloha Churchill|TBD|TBD|TBD|TBD|TBD|Rocks Resort|TBD|TBD|[aloha@opengis.ch](mailto:aloha@opengis.ch)|
+|36|Aloha Churchill|US|7/10|TBD|10/10|TBD|Rocks Resort|anything|M|[aloha@opengis.ch](mailto:aloha@opengis.ch)|
 |37|Damiano Lombardi|CH|7/10|10:00|9/10|16:00|Rocks Resort|anything|M|[damiano@opengis.ch](mailto:damiano@opengis.ch)|
 |38|David Signer|CH|4/10|22:00|9/10|14:00|Rocks Resort|veggetarian|L|[david@opengis.ch](mailto:david@opengis.ch)|
 |39|Denis Rouzaud|CH|4/10|TBD|11/10|TBD|Rocksesort|TBD|M|[denis@opengis.ch](mailto:denis@opengis.ch)|
