@@ -176,8 +176,7 @@ Participants: Tobias Ostendorf, Jochen Weißmüller
 # Thursday Sessions 
 (Feel free to add yours!)
 
-||Subject|Mentor|Description|
-|---:|---|---|---
-
+|Time|Subject|Mentor|Description|
+|---|---|---|---
 |14:00 - 16:00|Security in QGIS|Régis Haubourg / Marco Bernasocchi / Oslandia team | Security hardening, compliance and processes is made mandatory in 2026. Cyber Resilience Act, IT departement requirements, real increasing threats in a AI world. This working session will help us to coordinate between us. |
 
