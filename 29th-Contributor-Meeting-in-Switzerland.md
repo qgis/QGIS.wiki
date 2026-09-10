@@ -122,6 +122,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |63|Benoît de Mezzo|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|M|benoit.de.mezzo@oslandia.com|
 |64|Jean Felder|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|jean.felder@oslandia.com|
 |65|Vincent Picavet|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|vincent.picavet@oslandia.com|
+|66|Lauri Kajan|FIN|7/10|TBD|8/10|TBD||vegan - Full, but confirmed OK to join|M|lauri.kajan@gispo.fi|
 |FULL|WE ARE FULL||contact|uc2026-chair@qgis.org|if  you want to ask for a place||||||
 
 
@@ -173,7 +174,7 @@ This is a mentored walk through of the entire process of getting your developmen
 
 Stream leader: Alessandro Pasotti
 
-Participants: Tobias Ostendorf, Jochen Weißmüller
+Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 
  (feel free to make additions)
 
