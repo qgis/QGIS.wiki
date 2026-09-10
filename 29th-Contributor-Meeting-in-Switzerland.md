@@ -119,7 +119,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |60|Marc Ducobu|BE|3/10|TBD|9/10|TBD|TBD|anything|L|marc.ducobu@posteo.be|
 |61|Lucho Ferrer|PE|4/10|TBD|13/10|TBD|TBD|anything|XL|lucho.ferrer@qgis.pe|
 |62|Loïc Bartoletti|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|loic.bartoletti@oslandia.com|
-|63|Benoît de Mezzo|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|benoit.de.mezzo@oslandia.com|
+|63|Benoît de Mezzo|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|M|benoit.de.mezzo@oslandia.com|
 |64|Jean Felder|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|jean.felder@oslandia.com|
 |65|Vincent Picavet|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|vincent.picavet@oslandia.com|
 |FULL|WE ARE FULL||contact|uc2026-chair@qgis.org|if  you want to ask for a place||||||
