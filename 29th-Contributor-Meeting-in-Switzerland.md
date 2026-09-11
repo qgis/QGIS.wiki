@@ -123,6 +123,9 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |64|Jean Felder|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|jean.felder@oslandia.com|
 |65|Vincent Picavet|FR|5/10|TBD|9/10|TBD|Casa Caltgera|anything|L|vincent.picavet@oslandia.com|
 |66|Lauri Kajan|FIN|7/10|TBD|8/10|TBD||vegan - Full, but confirmed OK to join|M|lauri.kajan@gispo.fi|
+|67|Matteo Ghetta|IT|7/10|TBD|9/10|TBD|Casa Caltgera|anything|M|matteo.ghetta@faunalia.it|
+|68|Ulisse Cavallini|IT|7/10|TBD|9/10|TBD|Casa Caltgera|vegan|S|ulisse.cavallini@faunalia.it|
+|69|Riccardo Beltrami|IT|7/10|TBD|9/10|TBD|Casa Caltgera|anything|M|riccardo.beltrami@faunalia.it|
 |FULL|WE ARE FULL||contact|uc2026-chair@qgis.org|if  you want to ask for a place||||||
 
 
