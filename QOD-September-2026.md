@@ -18,7 +18,7 @@ No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T09&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
 2 |  |[](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QOD%3A+Footsteps+of+the+Samburu%3A+A+Journey+Through+the+Eras&iso=20260828T12&p1=1440) |  |  | EN
-3 |  |[](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QOD%3A+Footsteps+of+the+Samburu%3A+A+Journey+Through+the+Eras&iso=20260828T12&p1=1440) |  |  | EN
+3 | QGIS Canada user group introduction |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13) | Camilo Perez, Maxime Theriault, Jeff McKenna  | CA | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
