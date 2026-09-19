@@ -126,6 +126,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |67|Matteo Ghetta|IT|7/10|TBD|9/10|TBD|Casa Caltgera|anything|M|matteo.ghetta@faunalia.it|
 |68|Ulisse Cavallini|IT|7/10|TBD|9/10|TBD|Casa Caltgera|vegan|S|ulisse.cavallini@faunalia.it|
 |69|Riccardo Beltrami|IT|7/10|TBD|9/10|TBD|Casa Caltgera|anything|M|riccardo.beltrami@faunalia.it|
+|70|Kyle Räihälä|DE|4/10|evening|9/10|Afternoon|Arena Lodge|No beef|M|kyle.raihala@multimodall.com|
 |FULL|WE ARE FULL||contact|uc2026-chair@qgis.org|if  you want to ask for a place||||||
 
 
