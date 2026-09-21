@@ -39,7 +39,7 @@ No | Name | Role | Contact
 
 **Presenters:** 
 Selma Vidimlic Husic,
-Tim Sutton
+Tim Sutton,
 Marco Serusi
 
 **Description:** 
