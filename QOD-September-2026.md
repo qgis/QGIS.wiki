@@ -50,7 +50,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 ## Topic: QGIS Canada user group introduction
 
-**Time:** 25 September 2026 [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13)
+**Time:** 25 September 2026 [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13 "click this link to find out the time in your local time zone")
 
 **Duration:** +/- 60 min + discussion
 
@@ -64,7 +64,7 @@ Join the fun and excitement of Canada's new official QGIS user group.  We'll wal
 
 ## Topic: 
 
-**Time:** 25 September 2026 [](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260828T1030&p1=1440&am=45)
+**Time:** 25 September 2026 [](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260925T14)
 
 **Duration:** +/- 60 min + discussion
 
