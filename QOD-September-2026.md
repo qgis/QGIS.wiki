@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T12&p1=1440) | Selma Vidimlic Husic, Hefni Azzahra | BIH, INA | EN
+1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T11&p1=1440) | Selma Vidimlic Husic, Marco Serusi, Tim Sutton | BIH, ES, PT | EN
 2 | QGIS Canada user group introduction |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13) | Camilo Perez, Maxime Theriault, Jeff McKenna  | CA | EN
 3 | QGIS Cameroon user group introduction |[14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cameroon+User+Group+Introduction&iso=20260925T14&p1=1440) |  | CM | EN
 
@@ -31,22 +31,21 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 25 September 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T12&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 25 September 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T12&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/Yza9nvNYt58?feature=share), [Jitsi link](https://meet.jit.si/WhatHappendInQGIS)
 
 **Presenters:** 
 Selma Vidimlic Husic,
-Hefni Azzahra
+Tim Sutton
+Marco Serusi
 
 **Description:** 
-A monthly segment of the QGIS Open Day dedicated to keeping the community informed and up to date. Each session covers the latest happenings across the QGIS ecosystem, including recent releases with changelogs and notable fixes, active grant proposals, and upcoming or past conference updates.
-We'll also walk through the QGIS news feed, download statistics, usage analytics from analytics.qgis.org, and Hetzner bandwidth data to give a transparent view of project health and growth.
-On the documentation and web side, we'll highlight updates to the docs, website changes, and the current LTR status. QEPs (QGIS Enhancement Proposals) under discussion will be summarized, along with notable threads from the mailing lists and minutes from PSC meetings.
-Rounding out each session are translation updates and open floor time for general community discussion.
-Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
+This month's session brings our regular QGIS community pulse check, plus a closer look at two topics shaping how the project runs.
+We'll dig into how QGIS's democratic decision-making and voting process works. We'll also cover how QGIS user groups function, what it takes to run one, and how they connect back to the wider community.
+Alongside these, we'll cover our usual monthly roundup: recent releases and changelogs, active grant proposals, conference updates, and a look at the QGIS news feed, download stats, and analytics from analytics.qgis.org. On the docs and web side, we'll touch on recent updates, website changes, and LTR status, plus any active QEPs, notable mailing list threads, and PSC meeting minutes.
 
 ## Topic: QGIS Canada user group introduction
 
@@ -54,7 +53,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 60 min + discussion
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/4wnecrrY7s8?feature=share), [Jitsi link](https://meet.jit.si/QGISCanadausergroupintroduction)
 
 **Presenters:**
 Camilo Perez, Maxime Theriault, Jeff McKenna
@@ -62,19 +61,19 @@ Camilo Perez, Maxime Theriault, Jeff McKenna
 **Description:**
 Join the fun and excitement of Canada's new official QGIS user group.  We'll walk through where communications will happen, and talk about plans for an in-person event soon. 
 
-## Topic: 
+## Topic: QGIS Cameroon user group introduction
 
-**Time:** 25 September 2026 [](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260925T14)
+**Time:** 25 September 2026 [1400H UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Routing+in+QGIS&iso=20260925T14)
 
 **Duration:** +/- 60 min + discussion
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/QmufTmocd0Q?feature=share), [Jitsi link](https://meet.jit.si/QGISCameroonusergroupintroduction)
 
 **Presenters:**
-
+Asonglefac Synthia 
 
 **Description:**
-
+This session we're introducing the QGIS Cameroon User Group, one of the newer user groups in the community. They'll talk a bit about how the group got started, who's involved, and what they're currently working on with QGIS.
 
 # Adding more events
 
