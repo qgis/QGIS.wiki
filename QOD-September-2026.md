@@ -94,10 +94,8 @@ On Friday, 25 September 2026 we will be holding our monthly QGIS Open Day! What 
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: 
-* Session 3: 
-* Session 4: 
-
+* Session 2: QGIS Canada user group introduction
+* Session 3: QGIS Cameroon user group introduction
 
 **Where to watch**
 
