@@ -59,7 +59,7 @@ Alongside these, we'll cover our usual monthly roundup: recent releases and chan
 Camilo Perez, Maxime Theriault, Jeff McKenna
 
 **Description:**
-Join the fun and excitement of Canada's new official QGIS user group.  We'll walk through where communications will happen, and talk about plans for an in-person event soon. 
+Join the fun and excitement of Canada's new official QGIS user group.  We'll walk through where communications will happen, and talk about plans for an in-person event soon. (need more info on our LinkedIn group, Discourse chat, GitHub repo, etc. see [qgis.ca](https://qgis.ca) )
 
 ## Topic: QGIS Cameroon user group introduction
 
