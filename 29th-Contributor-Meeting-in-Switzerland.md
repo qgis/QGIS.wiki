@@ -179,6 +179,17 @@ This is a mentored walk through of the entire process of getting your developmen
 
 Stream leader: Alessandro Pasotti
 
+Because the process of setting up the enviroment and building QGIS for the first time
+could take a huge amount of time a pre-built ~50GB QCOW2 disk image (ready to be imported into 
+virt-manager or VirtualoBox) will be provided to all participants.
+
+The image contains an Ubuntu installation with all you need to build and debug QGIS on Linux. 
+
+Preparation: please check that you are able to run virt-manager on your machine (or to import and run a VM
+from a QCOW2 disk image in any other way). 
+
+Also check that you have ~50GB free on you disk to host the VM.
+
 Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 
  (feel free to make additions)
