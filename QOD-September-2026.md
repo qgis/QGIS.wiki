@@ -17,8 +17,9 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T11&p1=1440) | Selma Vidimlic Husic, Marco Serusi, Tim Sutton | BA, ES, PT | EN
-2 | QGIS Canada user group introduction |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13) | Camilo Perez, Maxime Theriault, Jeff McKenna  | CA | EN
-3 | QGIS Cameroon user group introduction |[14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cameroon+User+Group+Introduction&iso=20260925T14&p1=1440) | Asonglefac Synthia | CM | EN
+2 | Three plugis by Hemed Lungo|[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Three+plugins+by+Hemed&iso=20260926T12&p1=1440&ah=1) | Hemed Lungo | TZ | EN
+3 | QGIS Canada user group introduction |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13) | Camilo Perez, Maxime Theriault, Jeff McKenna  | CA | EN
+4 | QGIS Cameroon user group introduction |[14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cameroon+User+Group+Introduction&iso=20260925T14&p1=1440) | Asonglefac Synthia | CM | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -46,6 +47,26 @@ Marco Serusi
 This month's session brings our regular QGIS community pulse check, plus a closer look at two topics shaping how the project runs.
 We'll dig into how QGIS's democratic decision-making and voting process works. We'll also cover how QGIS user groups function, what it takes to run one, and how they connect back to the wider community.
 Alongside these, we'll cover our usual monthly roundup: recent releases and changelogs, active grant proposals, conference updates, and a look at the QGIS news feed, download stats, and analytics from analytics.qgis.org. On the docs and web side, we'll touch on recent updates, website changes, and LTR status, plus any active QEPs, notable mailing list threads, and PSC meeting minutes.
+
+## Topic: Three plugins by Hemed Lungo
+
+**Time:** 25 September 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Three+plugins+by+Hemed&iso=20260926T12&p1=1440&ah=1 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](https://youtube.com/live/j-R3V0xSezw?feature=share), [Jitsi link](https://meet.jit.si/ThreePluginsByHemed)
+
+**Presenters:** 
+Hemed Lungo
+
+**Description:** 
+My talk would be divided in three plugins:
+
+**Opentopography point elevation** where you add elevation data on point needed just like zonal statistics but with Opentopography Point elevation API
+
+**Terraclimate Downloader** where you are able to download any Raster climatic variables (examples precipitation or Temperature)
+
+**Bivariate Plugin** where we combine two variables to make a beautiful Bivariate maps using Bivariate colors either in Raster and Vector
 
 ## Topic: QGIS Canada user group introduction
 
@@ -93,8 +114,9 @@ On Friday, 25 September 2026 we will be holding our monthly QGIS Open Day! What 
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: QGIS Canada user group introduction
-* Session 3: QGIS Cameroon user group introduction
+* Session 2: Three plugins by Hemed Lungo
+* Session 3: QGIS Canada user group introduction
+* Session 4: QGIS Cameroon user group introduction
 
 **Where to watch**
 
