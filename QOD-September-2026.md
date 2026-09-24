@@ -32,7 +32,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 25 September 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T12&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 25 September 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T11&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
