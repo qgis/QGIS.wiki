@@ -17,7 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T11&p1=1440) | Selma Vidimlic Husic, Marco Serusi, Tim Sutton | BA, ES, PT | EN
-2 | Three plugis by Hemed Lungo|[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Three+plugins+by+Hemed&iso=20260926T12&p1=1440&ah=1) | Hemed Lungo | TZ | EN
+2 | Three plugins by Hemed Lungo|[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Three+plugins+by+Hemed&iso=20260926T12&p1=1440&ah=1) | Hemed Lungo | TZ | EN
 3 | QGIS Canada user group introduction |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+User+Group+Introduction&iso=20260925T13) | Camilo Perez, Maxime Theriault, Jeff McKenna  | CA | EN
 4 | QGIS Cameroon user group introduction |[14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cameroon+User+Group+Introduction&iso=20260925T14&p1=1440) | Asonglefac Synthia | CM | EN
 
