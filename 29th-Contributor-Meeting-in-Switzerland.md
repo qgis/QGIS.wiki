@@ -71,19 +71,19 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |12|Alessandro Pasotti|IT|5/10|afternoon|10/10|TBD|Casa Caltgera|anything|M|elpaso@itopen.it|
 |13|Tobias Ostendorf|DE|3/10|TBD|10/10|TBD|signinahotel|vegetarian|L|tobias.ostendorf@geo.tbiq.de|
 |14|Jeroen Hovens|NL|3/10|late|10/10|TBD|Flims|no shellfish|XL|jeroen@groenebij.nl|
-|15|Lova Andriarimalala|MG|4/10|TBD|10/10|TBD|Casa Caltgera|anything|M|lova@kartoza.com|
-|16|Hefni Azzahra|ID|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|hefni@kartoza.com|
+|15|Lova Andriarimalala|MG|4/10|18:00|10/10|TBD|Casa Caltgera|anything|M|lova@kartoza.com|
+|16|Hefni Azzahra|ID|4/10|18:00|10/10|TBD|Casa Caltgera|vegetarian|L|hefni@kartoza.com|
 |17|Ivan Mincik|SK|3/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|ivan.mincik@gmail.com|
-|18|Selma Vidimlic Husic|BA|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|M|selma@kartoza.com|
+|18|Selma Vidimlic Husic|BA|4/10|18:00|10/10|TBD|Casa Caltgera|vegetarian|M|selma@kartoza.com|
 |19|Shubham Tayade |India|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|shubham@dfy-graviti.com|
-|20|Tim Sutton |Portugal|4/10|TBD|10/10|TBD|Casa Caltgera|vegetarian|L|tim@kartoza.com|
+|20|Tim Sutton |Portugal|4/10|18:00|10/10|TBD|Casa Caltgera|vegetarian|L|tim@kartoza.com|
 |21|Joona Laine|Finland|3/10|20:00|8/10|TBD|Flims|anything|XL|joona.laine@cofactor.fi|
 |22|Carmen Díez |ES|3/10|TBD|10/10|TBD|TBD|anything|M|info@qgis.es|
 |23|Jochen Weißmüller|DE|4/10|TBD|10/10|TBD|Casa Caltgera|anything|L|jochen.weissmueller@gmx.de|
 |24|Arnaud Morvan|FR|7/10|TBD|10/10|TBD|Casa Caltgera|anything|L|arnaud.morvan@camptocamp.com|
 |25|Ismail Sunni|ID|4/10|TBD|10/10|TBD|Casa Caltgera|halal food|M|ismail.sunni@camptocamp.com|
 |26|Maryla Jeż|PL|4/10|15:00|10/10|TBD|Casa Caltgera|anything|S|maryla4gis@gmail.com|
-|27|Marco Serusi|IT|4/10|TBD|10/10|TBD|Casa Caltgera|anything|S|administration@qgis.org|
+|27|Marco Serusi|IT|4/10|18:00|10/10|TBD|Casa Caltgera|anything|S|administration@qgis.org|
 |28|Kurt Menke|DK|3/10|14:00|10/10|7:00|Signina Hotel|anything|XL|kurt@septima.dk|
 |29|Emma Duymelinck|BE|3/10|TBD|9/10|19:00|Casa Caltegera|vegetarian|M|emma.duymelinck@mow.vlaanderen.be|
 |30|Celia Buira|FR|3/10|TBD|9/10|TBD|Rocks Resort|anything|M|valentin.buira@gmail.com|
