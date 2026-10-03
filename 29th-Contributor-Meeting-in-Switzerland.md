@@ -194,10 +194,19 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 
  (feel free to make additions)
 
-# Thursday Sessions 
+# Thursday 8 October Sessions 
 (Feel free to add yours!)
 
 |Time|Subject|Mentor|Description|
 |---|---|---|---
+|14:00 - 16:00|Topic| Attending folks | Details. |
+|10:00 - 12:00|QGIS Packaging| Tim, Lova, Matthias Kuhn, Juergen? | Plans for different packaging inititives for win/lin/mac |
 |14:00 - 16:00|Security in QGIS|Régis Haubourg / Marco Bernasocchi / Oslandia team | Security hardening, compliance and processes is made mandatory in 2026. Cyber Resilience Act, IT departement requirements, real increasing threats in a AI world. This working session will help us to coordinate between us. |
 
+
+# Friday 9 October Sessions 
+(Feel free to add yours!)
+
+|Time|Subject|Mentor|Description|
+|---|---|---|---
+|14:00 - 16:00|Topic| Attending folks | Details. |
