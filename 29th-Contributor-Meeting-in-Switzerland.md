@@ -209,4 +209,5 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 
 |Time|Subject|Mentor|Description|
 |---|---|---|---
-|14:00 - 16:00|Topic| Attending folks | Details. |
+|10:00 - 12:00|The QGIS Web of Trust| Tim, Lova | Introducing our ideas for SSO and web of trust in QGIS. Can we use it to fight slop, get rid of mantras, be more secure, make our lives easier, make user experience easier? |
+|14:00 - 16:00|Certification| Hans, Kurt, Lova, Dimas, Tim | How can we improve our certification programme?. |
