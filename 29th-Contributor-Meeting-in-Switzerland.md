@@ -100,7 +100,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 |41|Mathieu Pellerin|KH|4/10|PM|10/10|AM|Rocks Resort|anything|XXL|[mathieu@opengis.ch](mailto:mathieu@opengis.ch)|
 |42|Michael Schmuki|CH|3/10|~12:00|10/10|~12:00|Flims|anything|L|[michael@opengis.ch](mailto:michael@opengis.ch)|
 |43|Till Frankenbach|DE|TBD|TBD|TBD|TBD|Rocks Resort|anything|L|[till@opengis.ch](mailto:till@opengis.ch)|
-|44|Régis Haubourg|FR|TBD|TBD|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
+|44|Régis Haubourg|FR|4/10|17h|TBD|TBD|Casa Caltgera|anything|M|regis@qgis.org|
 |45|Jakob Schnell|DE|5/10|late|9/10|early|Flims|anything|L|jakob@ezelo.de|
 |46|Aron Gergely|NL|3/10|afternoon|13/10|morning|Airbnb (Laax)|anything|M|aron.gergely@rasterra.nl|
 |47|Ariel Anthieni |AR|3/10|7:40|10/10|21:50|Airbnb (Laax)|anything|XXL|aanthieni@kan.com.ar|
