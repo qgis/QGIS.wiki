@@ -199,7 +199,7 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 
 |Time|Subject|Mentor|Description|
 |---|---|---|---
-|09:00 - 12:00|QGIS Attribute Table Large Refactor| Tim,  | Plans for improving the attribute table with emphasis on large dataset support. |
+|09:00 - 12:00|QGIS Attribute Table Large Refactor| Tim, Andreas, Marco S., Marco B.? | Plans for improving the attribute table with emphasis on large dataset support. |
 
 # Thursday 8 October Sessions 
 (Feel free to add yours!)
