@@ -58,7 +58,7 @@ Going to the User Conference too? Please subscribe at the [UC website](https://c
 | # | Name | Country| Arrival | Time | Depart. | Time | Place to stay | Notes/Diet | Shirt size | Email |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1|Marco Bernasocchi|CH|3/10|TBD|-|10/10|Home|anything|L|marco@opengis.ch|
-|2|Jorge Gustavo|PT|2/10|23:00|9/10|13:00|AirBnB/Laax||M|jgr@geomaster.pt|
+|2|Jorge Gustavo|PT|2/10|16:30|9/10|5:30|Casa Caltgera||M|jgr@geomaster.pt|
 |3|Vedran Stojnović|HR|4/10|12:00|9/10|18:00|AirBnB/Laax|anything|XL|phidrho@gmail.com|
 |4|Raymond Nijssen|NL|3/10|20:00|10/10|7:00|rockresort|anything|M|r.nijssen@terglobo.nl|
 |5|Juan Gomez Luna|DO|3/10|TBD|9/10|TBD|TBD|anything|M|juan.gomezl@geospatialis.com|
