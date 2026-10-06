@@ -199,6 +199,7 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 
 |Time|Subject|Mentor|Description|
 |---|---|---|---
+|09:00 - 10:30|Deploying QGIS in large organizations - discussion | Vincent Picavet, Andreas Konring, ? |
 |09:00 - 12:00|QGIS Attribute Table Large Refactor| Tim, Andreas, Marco S., Marco B.? | Plans for improving the attribute table with emphasis on large dataset support. |
 |14:00 - 24:00 (depending on how fast is your laptop :smile: ) | Making your first Pull Request to QGIS | Alessandro P. | see the description above for the details |
  
