@@ -211,6 +211,7 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 |10:00 - 12:00|QGIS Packaging| Tim, Lova, Matthias Kuhn, Juergen? | Plans for different packaging inititives for win/lin/mac |
 |12:30 - 14:00|QGIS Attribute Table Large Refactor| Tim, Andreas, Marco S., Marco B.? | Plans for improving the attribute table with emphasis on large dataset support. |
 |10:30 - 12:00|ISO Standardization and Flexibility of the QGIS Metadata | Carlos López, Ariel Anthieni, Régis Haubourg, Alessandro Pasotti| The plan is to discuss the possibility of standardizing metadata production using ISO 19139 and 19115-3, while allowing for flexible data entry via profiles to ensure compliance with the standard regarding elements required by the user. It also aims to enable the integration of ISO 19110 and ensure compliance with the XML schemas provided by ISO. |
+|13:30 - 15:00|QGIS Training Manual| Selma, Hefni, Hans | TM review and ides. |
 |14:00 - 16:00|Security in QGIS|Régis Haubourg / Marco Bernasocchi / Oslandia team | Security hardening, compliance and processes is made mandatory in 2026. Cyber Resilience Act, IT departement requirements, real increasing threats in a AI world. This working session will help us to coordinate between us. |
 |17:00 - 19:00|PSC AMA| QGIS PSC | Share your ideas and ask your questions. Lets make QGIS better! |
 
