@@ -201,6 +201,7 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 |---|---|---|---
 |09:00 - 10:30|Deploying QGIS in large organizations - discussion | Vincent Picavet, Andreas Konring, ? |
 |14:00 - 24:00 (depending on how fast is your laptop :smile: ) | Making your first Pull Request to QGIS | Alessandro P. | see the description above for the details |
+|14:00 - 15:30| QGIS Documentation | Selma, Hefni | Start with QGIS docs contributions |
  
 # Thursday 8 October Sessions 
 (Feel free to add yours!)
