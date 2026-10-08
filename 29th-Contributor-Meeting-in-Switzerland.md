@@ -214,15 +214,14 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 |13:30 - 14:00|QGIS Training Manual| Selma, Hefni, Hans | TM review and ides. |
 |14:00 - 15:00|QGIS Plugins| Tim, Lova, Raymond | How should we handle the enormous load of new plugins on the infrastructure? |
 |14:00 - 16:00|Security in QGIS|Régis Haubourg / Marco Bernasocchi / Oslandia team | Security hardening, compliance and processes is made mandatory in 2026. Cyber Resilience Act, IT departement requirements, real increasing threats in a AI world. This working session will help us to coordinate between us. |
-|16:00 - 16:30|QGIS as a great place for women contributors| Carmen and Ladies | Men shut up and listen |
 |16:00 - 17:00|Show Us What You Made| Everyone | Lightning talks to show us what you made |
-|17:00 - 19:00|PSC AMA| QGIS PSC | Share your ideas and ask your questions. Lets make QGIS better! |
+|17:00 - 17:30|QGIS as a great place for women contributors| Carmen and Ladies | Men shut up and listen |
+|17:30 - 19:30|PSC AMA| QGIS PSC | Share your ideas and ask your questions. Lets make QGIS better! |
 
 # Friday 9 October Sessions 
 (Feel free to add yours!)
 
 |Time|Subject|Mentor|Description|
 |---|---|---|---
-
 |10:00 - 12:00|The QGIS Web of Trust| Tim, Lova | Introducing our ideas for SSO and web of trust in QGIS. Can we use it to fight slop, get rid of mantras, be more secure, make our lives easier, make user experience easier? |
 |14:00 - 16:00|Certification| Hans, Kurt, Lova, Dimas, Tim | How can we improve our certification programme?. |
