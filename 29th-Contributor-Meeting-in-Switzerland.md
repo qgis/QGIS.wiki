@@ -224,4 +224,5 @@ Participants: Tobias Ostendorf, Jochen Weißmüller, Lauri Kajan
 |Time|Subject|Mentor|Description|
 |---|---|---|---
 |10:00 - 12:00|The QGIS Web of Trust| Tim, Lova | Introducing our ideas for SSO and web of trust in QGIS. Can we use it to fight slop, get rid of mantras, be more secure, make our lives easier, make user experience easier? |
+|10:00 - 11:00|QGIS finances and Sustaining Member Relationships| Jeroen, Marco S., Andreas | After 12 years on the PSC and as treasurer, Andreas is looking for a successor. He is willing to support the follower for the transition phase (at least 1-2 years). We'd also like to discuss improving sustaining member relationship with QGIS.ORG. Can we add additional value for them as a sustaining member to make the membership more attractive? Can we inform and involve them better? |
 |14:00 - 16:00|Certification| Hans, Kurt, Lova, Dimas, Tim | How can we improve our certification programme?. |
