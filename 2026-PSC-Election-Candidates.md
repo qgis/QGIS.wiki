@@ -76,7 +76,7 @@ development. For that in 2019 we started our own QGIS sustainability initiative 
 
 I'm standing for re-election to the QGIS PSC which I've been serving on since 2013. 
 
-In my day job, I'm a researcher with the Data Science and AIS team at the AIT Austrian Institute of Technology in Vienna. I’m also teaching QGIS classes at UNIGIS Salzburg and have written a couple of textbooks on QGIS (e.g. “Learning QGIS” and “QGIS Map Design”). 
+In my day job, I'm an IT Manager with the Austrian Federal Office of Metrology and Surveying in Vienna. I’m also teaching QGIS classes at UNIGIS Salzburg and have written a couple of textbooks on QGIS (e.g. “Learning QGIS” and “QGIS Map Design”). 
 I'm also active as a QGIS plugin developer. I've developed Time Manager, pgRoutingLayer, and most recently Trajectools. 
 
 As part of my PSC activities, I manage the grant programme process and take care of release name selection and preparation of related graphics for installers and splash screens. 
