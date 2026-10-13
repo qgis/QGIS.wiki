@@ -149,7 +149,7 @@ From 2016 to 2021, I worked for Oslandia mainly on QGIS, and learned "the develo
 
 I have been promoting QGIS in the french User group, organizing 4 QGIS french user days, and being the local chapter chair for 2 years.
 
-Since 2022, I work for a scientific institute promoting greener construction and retrofitting methods to fight against climate change.
+Since 2022, I work for a french scientific institute (CSTB) promoting greener construction and retrofitting methods to fight against climate change, as a postgres DBA and GIS expert.
 
 Without FOSS4G and open data, this project would never had been possible so, and QGIS is everywhere in it.
 
@@ -167,11 +167,13 @@ But I also believe we must advocate outside of our community, to help organizati
 
 Having been away from close QGIS contribution for one year, it made me clear that we could make some short and middle term improvements, I would like us to help the PSC to work on :
 
-- Address the communication channels fragmentation issue explicitly
-- Streamlining to keep connected with those who couldn't make it,
-- Try new funding solutions, like NumFocus approach, helping user groups to get sustaining members, or provide paying improved installers for corporations on Windows
-- Revive QGIS server and client OGC certification
-- And obviously have QGIS conquer the universe 
+- Act as a link between contributors and users 
+- Endorse the security manager role on behalf of QGIS.org
+- Still try to make the migration to Discourse happen
+- Participate in raising more funds, so that we get more paid staff 
+- ~~Revive QGIS server and client OGC certification~~ ✅ 
+- And obviously have QGIS conquer the universe , plans go well
+
 **Introduction / main QGIS related activities:**
 
 
