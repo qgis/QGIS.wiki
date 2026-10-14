@@ -116,9 +116,9 @@ Regarding QGIS, I helped to introduce QGIS in public authorities, companies and 
 
 Over the years I've made minor contributions to several open source projects and I created a bunch of QGIS Python plugins, but it is from the QGIS Lisbon Hack-Fest in 2011 that I really got involved within the community and my first big contribution was a new website for the fast growing set of QGIS Python plugins (the one that it is already in production today at https://plugins.qgis.org ).
 
-8 years ago I re-started to write some C++ code and I'm now a QGIS core developer and a proud member of this amazing community.
+15 years ago I re-started to write some C++ code and I'm now a QGIS core developer with 1512 merged PRs and a proud member of this amazing community.
 
-**Motivation**: Help keep up the good things going! Personally I think that the actual PSC did an amazing job and I would have it re-elected it entirely. I accepted with enthusiasm when I was asked if I was available to eventually fill this hole.
+**Motivation**: The QGIS project has grown a lot and it is now facing new challenges (AI slop, conflicts of interest within the project, lack of new developers, lack of diversity etc.), as a PSC member I will try to address these issues and protect the community of people that makes the QGIS project so amazing, because I believe that that is the greatest value we have (as opposite to e.g. the code itself).
 
 ---
 
