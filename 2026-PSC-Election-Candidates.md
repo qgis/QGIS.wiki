@@ -174,6 +174,17 @@ Having been away from close QGIS contribution for one year, it made me clear tha
 - ~~Revive QGIS server and client OGC certification~~ ✅ 
 - And obviously have QGIS conquer the universe , plans go well
 
-**Introduction / main QGIS related activities:**
+---
+
+**Candidate name:** Víctor Olaya (@volaya / https://wiki.osgeo.org/wiki/User:volaya)
+| Available as  | Location  |  Pic |  
+|---|---|---|
+| PSC member | [Saint Arailles, France](https://www.openstreetmap.org/relation/133235#map=14/43.62488/0.34282) |  <img src="https://avatars.githubusercontent.com/u/2101651?v=4" width="150px"> | 
+
+**Introduction / main QGIS related activities:** I created the SEXTANTE plugin for geospatial analysis, which later evolved into the Processing framework and became a core component of QGIS. I worked on the development of the Processing framework for several years, as well as on many other plugins.
+
+I also wrote the free book on GIS fundamentals "Sistemas de Información Geográfica", since I am a firm believer in the importance of free documentation and texts, along with free software.
+
+**Motivation:**. I have been away from the QGIS community in recent years and I want to be involved again and help QGIS progress and reach more people. I am not only interested in the technical aspects of the software, but also in the social and political implications of free software, and especially of free GIS.
 
 
