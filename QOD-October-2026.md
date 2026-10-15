@@ -16,7 +16,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T11&p1=1440) | Selma Vidimlic Husic, Marco Serusi, Tim Sutton | BA, ES, PT | EN
+1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T11&p1=1440) | Selma Vidimlic Husic, Marco Serusi, Tim Sutton | BA, ES, PT | EN
 2 | |[12H00 UTC]() |  |  | EN
 
 
@@ -31,7 +31,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 30 October 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20260925T11&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 30 October 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T11&p1=1440 "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
