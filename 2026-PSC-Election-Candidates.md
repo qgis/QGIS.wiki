@@ -187,4 +187,30 @@ I also wrote the free book on GIS fundamentals "Sistemas de Información Geográ
 
 **Motivation:**. I have been away from the QGIS community in recent years and I want to be involved again and help QGIS progress and reach more people. I am not only interested in the technical aspects of the software, but also in the social and political implications of free software, and especially of free GIS.
 
+---
 
+**Candidate name:** Saber Razmjooei <a id="saberraz"></a> (@saberraz, https://www.lutraconsulting.co.uk, https://www.linkedin.com/in/saber-razmjooei/)
+
+| Available as  | Location  |  Pic |
+|---|---|---|
+| PSC member | [Rome, Italy](https://www.openstreetmap.org/#map=11/41.9028/12.4964) | <img src="https://avatars.githubusercontent.com/u/2649047?v=4" width="128"> |
+
+**Introduction / main QGIS related activities:**
+
+I co-founded Lutra Consulting, and I have been working with QGIS for more than 16 years. At Lutra we contribute to QGIS core and a large part of my own work is helping organisations move their GIS work over to QGIS and open source.
+
+In that time I have seen QGIS go from a niche desktop tool to something used by governments, companies and individuals all over the world.
+
+**Motivation:**
+
+If elected, I would like to focus on four things.
+
+1. Local user groups. A lot of the work of promoting QGIS happens in local user groups, often run by volunteers in their spare time. I would like to give them more freedom and some financial support: a fund for local events and hackathons, and travel grants so that someone from each region can attend the international user and contributor meetings.
+
+2. Hearing from user groups more often. I would like the PSC to meet user group representatives regularly, for example every quarter. They know best what is holding back wider adoption of QGIS in their country, and these meetings would give them a direct way to tell the PSC, so that we can work out together what to do about it.
+
+3. Diversity. The people who contribute to QGIS and help run it do not yet reflect where QGIS is used. I would like to support efforts to bring in more people from other regions, more women, and people from different professional backgrounds.
+
+4. Funding from large organisations. Some organisations have QGIS installed for thousands of users. A few already support the project, but many do not, often because it is not obvious to them how. I would like to reach out to them and make it easier for them to fund QGIS directly. This would give the project a more stable income.
+
+As a first step, I would set up a meeting with user group representatives and put together a proposal for the events fund and travel grants.
