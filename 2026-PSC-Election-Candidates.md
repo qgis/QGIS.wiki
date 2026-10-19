@@ -239,3 +239,27 @@ The rapid rise of AI makes this particularly important. AI can lower barriers to
 A perspective I would particularly like to bring to the PSC is the long-term sustainability of this **human and knowledge infrastructure** around QGIS: education, mentoring, public documentation, exchange between different sectors, and pathways that help users become active members of the community. As code becomes easier to generate, I believe trust, knowledge sharing, mentoring and long-term responsibility may become even more valuable. 
 
 Because if there is one thing QGIS has built exceptionally well over the years, **it is not only software. It is a community**. I would like to help make sure that this remains one of QGIS’ greatest strengths in the years ahead.
+
+---
+**Candidate name:** Raymond Nijssen ([linkedin](https://www.linkedin.com/in/raymond-nijssen-17227a6), [qgis.nl](https://qgis.nl), [terglobo.nl](https://terglobo.nl))
+
+| Available as  | Location  |  Pic |
+|---|---|---|
+| Board Vice-Chairperson<br>PSC Member | ['s-Hertogenbosch, The Netherlands](https://www.openstreetmap.org/relation/162798) | <img src="https://terglobo.nl/downloads/raymond_uc_2023_275px.jpg" height="180" alt="Raymond Nijssen"> |
+
+**Introduction / main QGIS related activities:**
+
+I am a long term QGIS enthusiast from the Netherlands. I have been working as a freelancer in Open Source GIS for the past 18 years, helping my customers with software like PostGIS, GeoServer, GDAL and of course QGIS. In 2011 I visited the QGIS "hackfest" in Lisbon and was amazed by the friendly and inviting community. Since then I've been trying to visit all contributor meetings and made it to at least 20.
+
+In 2019 we started the Dutch QGIS User Group where I've been the president (😉) till today. The group counts 150 members and over 40 member organizations and we are having many activities including several in person events each year. In 2023 we organized the International QGIS User Conference in my hometown 's-Hertogenbosch.
+
+**Motivation:**
+
+First of all I would like to help out the community and PSC with the growing workload now QGIS is getting so popular. 
+
+More specifically, I would like to help the QGIS community grow in size, knowledge and diversity by making the community fun and welcoming to everyone.
+In my opinion QGIS users are as important as the developers, and the users know best how tools should work. I'd like to give them a voice in the user interface design and improvements, possibly by user group involvement in the development process. 
+
+I would also like to support user groups with tools and guidelines (not rules) that are easy to copy and prevent reinventing the wheel in every country. The easier running a user group, the more countries we can cover. On the other hand, I believe that user groups can carry a part of the PSC workload locally, for example for the certificate program or plugin reviews.  
+
+Unfortunately I am old, white and male. There's not much I can do about that 😅. So please consider voting (as well) for other people on this list that are less old, less white and/or less male. Cause I think diversity is very important for our community.
