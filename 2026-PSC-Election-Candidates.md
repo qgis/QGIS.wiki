@@ -220,7 +220,7 @@ As a first step, I would set up a meeting with user group representatives and pu
 
 | Available as  | Location  |  Pic |
 |---|---|---|
-| PSC member | [Klenov, Slovakia](https://www.openstreetmap.org/#map=13/48.92836/21.01994) | <img src="http://e.pc.cd/cCAy6alK" width="128"> |
+| PSC member | [Klenov, Slovakia](https://www.openstreetmap.org/#map=13/48.92836/21.01994) | <img src="https://raw.githubusercontent.com/jmichalkova/profile-assets/main/IMG_9744%20Copy.JPG" width="180" alt="Jana Michalkova"> |
 
 **Introduction / main QGIS related activities:**
 
