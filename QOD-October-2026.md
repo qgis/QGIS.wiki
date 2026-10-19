@@ -38,7 +38,7 @@ No | Name | Role | Contact
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-Selma Vidimlic Husic,
+Selma Vidimlic Husic/Hefni Azzahra,
 Tim Sutton,
 Marco Serusi
 
