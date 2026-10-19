@@ -214,3 +214,25 @@ If elected, I would like to focus on four things.
 4. Funding from large organisations. Some organisations have QGIS installed for thousands of users. A few already support the project, but many do not, often because it is not obvious to them how. I would like to reach out to them and make it easier for them to fund QGIS directly. This would give the project a more stable income.
 
 As a first step, I would set up a meeting with user group representatives and put together a proposal for the events fund and travel grants.
+
+**Candidate name:** Jana Michalkova (https://www.linkedin.com/in/jmichalkova, [qgis.sk](http://qgis.sk/), [geosupport.sk](http://geosupport.sk/), [kajoservices.com](http://kajoservices.com/), [unipo.sk](http://unipo.sk/))
+
+| Available as  | Location  |  Pic |
+|---|---|---|
+| PSC member | [Klenov, Slovakia](https://www.openstreetmap.org/#map=13/48.92836/21.01994) | <img src="http://e.pc.cd/cCAy6alK" width="128"> |
+
+**Introduction / main QGIS related activities:**
+I am a geographer, researcher and lecturer, project manager, and long-time open-source GIS advocate from Slovakia. QGIS has been part of my professional journey for around 14 years – from my early involvement in the Slovak translation of QGIS, through teaching and research, to its everyday use in applied GIS projects.
+
+I currently chair the **Slovak QGIS User Group (QGIS Slovensko)** and was involved in organising the **QGIS User Conference 2024 in Bratislava**. At the University of Prešov, I teach QGIS and work with students on open geospatial technologies and community mapping. In my professional work, I use open-source GIS in projects with regions, public authorities and other organisations, particularly in the fields of regional development, climate resilience and spatial planning.
+
+My academic background is also closely connected to Open Source. My PhD research explored Open Source not only as a technological model, but as a philosophy of openness, participation, collaboration and knowledge sharing, and examined how these principles can connect academia, public administration, the private sector and civil society.
+
+**Motivation:**
+What interests me most about QGIS today is not only how the software evolves, but how the ecosystem around it evolves. QGIS sits at the intersection of technology, education, research, public administration, business and civil society. I would like to bring this cross-sector perspective to the PSC and help strengthen QGIS not only as excellent software, but also as an **open knowledge ecosystem and digital public good**.
+
+The rapid rise of AI makes this particularly important. AI can lower barriers to using and contributing to open-source software, but it may also change the traditional path through which users become part of a community – asking questions, learning publicly, contributing, mentoring others and eventually taking responsibility for a project. I believe we should therefore pay attention not only to how AI changes the code, but also to how it changes **collaboration, knowledge sharing, trust and the pathways for the next generation of contributors**.
+
+A perspective I would particularly like to bring to the PSC is the long-term sustainability of this **human and knowledge infrastructure** around QGIS: education, mentoring, public documentation, exchange between different sectors, and pathways that help users become active members of the community. As code becomes easier to generate, I believe trust, knowledge sharing, mentoring and long-term responsibility may become even more valuable. 
+
+Because if there is one thing QGIS has built exceptionally well over the years, **it is not only software. It is a community**. I would like to help make sure that this remains one of QGIS’ greatest strengths in the years ahead.
