@@ -241,7 +241,7 @@ A perspective I would particularly like to bring to the PSC is the long-term sus
 Because if there is one thing QGIS has built exceptionally well over the years, **it is not only software. It is a community**. I would like to help make sure that this remains one of QGIS’ greatest strengths in the years ahead.
 
 ---
-**Candidate name:** Raymond Nijssen ([linkedin](https://www.linkedin.com/in/raymond-nijssen-17227a6), [qgis.nl](https://qgis.nl), [terglobo.nl](https://terglobo.nl))
+**Candidate name:** Raymond Nijssen ([osgeo.org](https://wiki.osgeo.org/wiki/User:raymondnijssen), [linkedin](https://www.linkedin.com/in/raymond-nijssen-17227a6), [qgis.nl](https://qgis.nl), [terglobo.nl](https://terglobo.nl), [opengeogroep.nl](https://www.opengeogroep.nl/)) 
 
 | Available as  | Location  |  Pic |
 |---|---|---|
