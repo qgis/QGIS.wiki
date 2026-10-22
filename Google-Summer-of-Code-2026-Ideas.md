@@ -8,7 +8,7 @@ This page references ideas which have sparked interest from potential mentors in
 ```
 Expected outcome:  a new "processing layer"
 Skills required: C++/Qt
-Mentors: Valentin Buira (@ValentinBuira on github), Denis Rouzaud (@3nids)
+Mentors: Celia Buira (@CeliaBuira on github), Denis Rouzaud (@3nids)
 Difficulty:  Hard
 Time : ~ 350 hours
 ```
