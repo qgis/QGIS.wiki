@@ -19,7 +19,7 @@ No | Title | Time | Speaker | Country | Language
 1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T10&p1=1440) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
 2 | Using QGIS to compare blurred areas in Yandex and Google maps to identify Russian military facilities |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Using+QGIS+to+compare+blurred+areas+in+Yandex+and+Google+maps+to+identify+Russian+military+facilitie&iso=20261030T11&p1=1440&ah=1) | Håvard Gulldahl | NO | EN
 3 | Using QGIS to make maps of archaeological sites  |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Using+QGIS+to+make+maps+of+archaeological+sites&iso=20261030T12&p1=1440&ah=1) | Matthew Beamish | UK | EN
-4 | Sharing photos and documentes across QGIS teams  |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Sharing+photos+and+documentes+across+QGIS+teams&iso=20261030T13&p1=1440&ah=1) | Eduard Kazakov | RS | EN
+4 | Beyond attributes: sharing photos and documents across QGIS teams  |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Sharing+photos+and+documentes+across+QGIS+teams&iso=20261030T13&p1=1440&ah=1) | Eduard Kazakov | RS | EN
 5 | Publish QGIS data online using Mergin Maps  |[14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Publish+QGIS+data+online+using+Mergin+Maps&iso=20261030T14&p1=1440&ah=1) | Saber Razmjooei | UK | EN
 
 No | Name | Role | Contact 
@@ -33,7 +33,7 @@ No | Name | Role | Contact
 
 ## Topic: What happened in QGIS this month?
 
-**Time:** 30 October 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T11&p1=1440 "click this link to find out the time in your local time zone").
+**Time:** 30 October 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T10&p1=1440) "click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
@@ -49,30 +49,69 @@ This month's session brings our regular QGIS community pulse check, plus a close
 We'll dig into how QGIS's democratic decision-making and voting process works. We'll also cover how QGIS user groups function, what it takes to run one, and how they connect back to the wider community.
 Alongside these, we'll cover our usual monthly roundup: recent releases and changelogs, active grant proposals, conference updates, and a look at the QGIS news feed, download stats, and analytics from analytics.qgis.org. On the docs and web side, we'll touch on recent updates, website changes, and LTR status, plus any active QEPs, notable mailing list threads, and PSC meeting minutes.
 
-## Topic: Automating QGIS with Agentic AI
-**Time:** 30 October 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Automating+QGIS+with+Agentic+AI&iso=20261030T12&p1=1440 "click this link to find out the time in your local time zone").
+## Topic: Using QGIS to compare blurred areas in Yandex and Google maps to identify Russian military facilities
+
+**Time:** 30 October 2026 [11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Using+QGIS+to+compare+blurred+areas+in+Yandex+and+Google+maps+to+identify+Russian+military+facilitie&iso=20261030T11&p1=1440&ah=1)
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-
+Håvard Gulldahl
 
 **Description:** 
+Yandex Maps blurs out sensitive sites in its satellite imagery, and those blurs can tell a story. In this session, a journalist from NRK (Norway) shows how he used QGIS to find them at scale for a cross-border investigation with Swedish Television and Delfi Meedia (Estonia). The team analysed 120 blurs and tied them to the growing militarisation of Russian industry.
 
+You’ll see how a custom QGIS script, built on the Contour algorithm, detects smooth (blurred) surfaces above a threshold. It ran headless and in parallel inside a pipeline that pulled the map feed and flagged candidate blurs, making it possible to cover vast areas of Russia. Expect a practical look at the workflow, what worked, and how open source GIS can power investigative journalism.
 
-## Topic: 
-**Time:** []().
+## Topic: Using QGIS to make maps of archaeological sites
+**Time:** 30 October 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Using+QGIS+to+make+maps+of+archaeological+sites&iso=20261030T12&p1=1440&ah=1).
 
 **Duration:** +/- 60 min
 
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-
+Matthew Beamish
 
 **Description:** 
+Archaeological sites generate a lot of data: excavation databases, CAD drawings, survey points. QGIS can bring it all together. In this session, an archaeologist shows how they connect QGIS to a site database and CAD vector data to produce clear, practical maps of archaeological sites.
+
+## Topic: Beyond attributes: sharing photos and documents across QGIS teams
+**Time:** 30 October 2026 [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Sharing+photos+and+documentes+across+QGIS+teams&iso=20261030T13&p1=1440&ah=1).
+
+**Duration:** +/- 30 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Eduard Kazakov
+
+**Description:** 
+GIS features often include more than geometry and attributes. Teams may also need to work with site photos, inspection reports, scanned documents, and other related files.
+
+In this short talk, I will demonstrate how updated NextGIS Connect enables QGIS users to view, add, open, download, and manage files associated with features stored on a shared open source NextGIS Web server. Changes are synchronized between QGIS and the web platform, allowing multiple users to access the same spatial data and related materials from both desktop and web environments.
+
+The talk will present a practical collaborative workflow in which photos, documents, and other files remain connected to the relevant map features and available to the entire team.
+
+
+## Topic: Publish QGIS data online using Mergin Maps
+**Time:** 30 October 2026 [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Publish+QGIS+data+online+using+Mergin+Maps&iso=20261030T14&p1=1440&ah=1).
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Saber Razmjooei
+
+**Description:** 
+GIS features often include more than geometry and attributes. Teams may also need to work with site photos, inspection reports, scanned documents, and other related files.
+
+In this short talk, I will demonstrate how updated NextGIS Connect enables QGIS users to view, add, open, download, and manage files associated with features stored on a shared open source NextGIS Web server. Changes are synchronized between QGIS and the web platform, allowing multiple users to access the same spatial data and related materials from both desktop and web environments.
+
+The talk will present a practical collaborative workflow in which photos, documents, and other files remain connected to the relevant map features and available to the entire team.
 
 # Adding more events
 
@@ -92,8 +131,10 @@ On Friday, 30 October 2026 we will be holding our monthly QGIS Open Day! What is
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: Automating QGIS with Agentic AI
-* Session 3: 
+* Session 2: Using QGIS to compare blurred areas in Yandex and Google maps to identify Russian military facilities
+* Session 3: Using QGIS to make maps of archaeological sites
+* Session 4: Beyond attributes: sharing photos and documents across QGIS teams
+* Session 5: Publish QGIS data online using Mergin Maps
 
 **Where to watch**
 
