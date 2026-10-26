@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/Fpdi_0e9scs?feature=share), [Jitsi link](https://meet.jit.si/QODUpdatesfromQGISandLaax)
 
 **Presenters:** 
 Selma Vidimlic Husic/Hefni Azzahra,
@@ -55,7 +55,7 @@ Alongside these, we'll cover our usual monthly roundup: recent releases and chan
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/UuQ8or2VC84?feature=share), [Jitsi link](https://meet.jit.si/YandexandGooglemapstoidentifyRussianmilitaryfacilities)
 
 **Presenters:** 
 Håvard Gulldahl
@@ -70,7 +70,7 @@ You’ll see how a custom QGIS script, built on the Contour algorithm, detects s
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/iT-YpPOf028?feature=share), [Jitsi link](https://meet.jit.si/UsingQGIStomakemapsofarchaeologicalsites)
 
 **Presenters:** 
 Matthew Beamish
@@ -83,7 +83,7 @@ Archaeological sites generate a lot of data: excavation databases, CAD drawings,
 
 **Duration:** +/- 30 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/y7gtTThK0hw?feature=share), [Jitsi link](https://meet.jit.si/sharingphotosanddocumentsacrossQGISteams)
 
 **Presenters:** 
 Eduard Kazakov
@@ -101,17 +101,13 @@ The talk will present a practical collaborative workflow in which photos, docume
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/inW9WxGBxJ8?feature=share), [Jitsi link](https://meet.jit.si/PublishQGISdataonlineusingMerginMaps)
 
 **Presenters:** 
 Saber Razmjooei
 
 **Description:** 
-GIS features often include more than geometry and attributes. Teams may also need to work with site photos, inspection reports, scanned documents, and other related files.
 
-In this short talk, I will demonstrate how updated NextGIS Connect enables QGIS users to view, add, open, download, and manage files associated with features stored on a shared open source NextGIS Web server. Changes are synchronized between QGIS and the web platform, allowing multiple users to access the same spatial data and related materials from both desktop and web environments.
-
-The talk will present a practical collaborative workflow in which photos, documents, and other files remain connected to the relevant map features and available to the entire team.
 
 # Adding more events
 
