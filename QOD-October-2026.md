@@ -17,8 +17,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
 1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T11&p1=1440) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
-2 | |[12H00 UTC]() |  |  | EN
-
+2 | Automating QGIS with Agentic AI |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Automating+QGIS+with+Agentic+AI&iso=20261030T12&p1=1440) | Ujaval Gandhi | IN | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -46,6 +45,19 @@ Marco Serusi
 This month's session brings our regular QGIS community pulse check, plus a closer look at two topics shaping how the project runs.
 We'll dig into how QGIS's democratic decision-making and voting process works. We'll also cover how QGIS user groups function, what it takes to run one, and how they connect back to the wider community.
 Alongside these, we'll cover our usual monthly roundup: recent releases and changelogs, active grant proposals, conference updates, and a look at the QGIS news feed, download stats, and analytics from analytics.qgis.org. On the docs and web side, we'll touch on recent updates, website changes, and LTR status, plus any active QEPs, notable mailing list threads, and PSC meeting minutes.
+
+## Topic: Automating QGIS with Agentic AI
+**Time:** 30 October 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Automating+QGIS+with+Agentic+AI&iso=20261030T12&p1=1440 "click this link to find out the time in your local time zone").
+
+**Duration:** +/- 60 min
+
+**Venue:** [YouTube Link](), [Jitsi link]()
+
+**Presenters:** 
+Ujaval Gandhi
+
+**Description:** 
+This talk will cover how to use Agentic Coding and the QGIS MCP Server to automate spatial analysis workflows. The talk will be a live demo showing the capabilities of the QGIS MCP Server, along with best practices for working with AI that allow you to solve problems deeply and enhance your understanding.
 
 ## Topic: 
 **Time:** 30 October 2026 []().
@@ -77,7 +89,7 @@ On Friday, 30 October 2026 we will be holding our monthly QGIS Open Day! What is
 
 **Programme**
 * Session 1: What happened in QGIS this month?
-* Session 2: 
+* Session 2: Automating QGIS with Agentic AI
 * Session 3: 
 
 **Where to watch**
