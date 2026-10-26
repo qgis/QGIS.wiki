@@ -16,8 +16,11 @@ Virtual events will be taking place online (see links below) and in the links sh
 
 No | Title | Time | Speaker | Country | Language
 ---|------|------|-------------|---------|---------
-1 | What happened in QGIS this month? |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T11&p1=1440) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
-2 | Automating QGIS with Agentic AI |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Automating+QGIS+with+Agentic+AI&iso=20261030T12&p1=1440) | Ujaval Gandhi | IN | EN
+1 | What happened in QGIS this month? |[10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happened+in+QGIS+this+month%3F&iso=20261030T10&p1=1440) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
+2 | Using QGIS to compare blurred areas in Yandex and Google maps to identify Russian military facilities |[11H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Using+QGIS+to+compare+blurred+areas+in+Yandex+and+Google+maps+to+identify+Russian+military+facilitie&iso=20261030T11&p1=1440&ah=1) | Håvard Gulldahl | NO | EN
+3 | Using QGIS to make maps of archaeological sites  |[12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Using+QGIS+to+make+maps+of+archaeological+sites&iso=20261030T12&p1=1440&ah=1) | Matthew Beamish | UK | EN
+4 | Sharing photos and documentes across QGIS teams  |[13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Sharing+photos+and+documentes+across+QGIS+teams&iso=20261030T13&p1=1440&ah=1) | Eduard Kazakov | RS | EN
+5 | Publish QGIS data online using Mergin Maps  |[14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Publish+QGIS+data+online+using+Mergin+Maps&iso=20261030T14&p1=1440&ah=1) | Saber Razmjooei | UK | EN
 
 No | Name | Role | Contact 
 ---|------|------|-------
@@ -54,13 +57,13 @@ Alongside these, we'll cover our usual monthly roundup: recent releases and chan
 **Venue:** [YouTube Link](), [Jitsi link]()
 
 **Presenters:** 
-Ujaval Gandhi
+
 
 **Description:** 
-This talk will cover how to use Agentic Coding and the QGIS MCP Server to automate spatial analysis workflows. The talk will be a live demo showing the capabilities of the QGIS MCP Server, along with best practices for working with AI that allow you to solve problems deeply and enhance your understanding.
+
 
 ## Topic: 
-**Time:** 30 October 2026 []().
+**Time:** []().
 
 **Duration:** +/- 60 min
 
