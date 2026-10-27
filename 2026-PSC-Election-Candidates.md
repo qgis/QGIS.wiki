@@ -185,7 +185,9 @@ Having been away from close QGIS contribution for one year, it made me clear tha
 
 I also wrote the free book on GIS fundamentals "Sistemas de Información Geográfica", since I am a firm believer in the importance of free documentation and texts, along with free software.
 
-**Motivation:**. I have been away from the QGIS community in recent years and I want to be involved again and help QGIS progress and reach more people. I am not only interested in the technical aspects of the software, but also in the social and political implications of free software, and especially of free GIS.
+**Motivation:**. I have been away from the QGIS community in recent years and I want to be involved again and help QGIS progress and reach more people. I am not only interested in the technical aspects of the software, but also in the social and political implications of free software, and especially of free GIS. I think we are at a point where free software and free GIS can be more important than ever, and I hope I can contribute to the QGIS project and help it move in the right direction.
+
+I would like to focus more on fostering the QGIS community and supporting the people around it, as I believe they are our most valuable asset. Taking care of the people in our community, both users and developers, is the only way to ensure that the codebase and the software itself reach their full potential.
 
 ---
 
