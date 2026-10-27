@@ -45,9 +45,7 @@ Tim Sutton,
 Marco Serusi
 
 **Description:** 
-This month's session brings our regular QGIS community pulse check, plus a closer look at two topics shaping how the project runs.
-We'll dig into how QGIS's democratic decision-making and voting process works. We'll also cover how QGIS user groups function, what it takes to run one, and how they connect back to the wider community.
-Alongside these, we'll cover our usual monthly roundup: recent releases and changelogs, active grant proposals, conference updates, and a look at the QGIS news feed, download stats, and analytics from analytics.qgis.org. On the docs and web side, we'll touch on recent updates, website changes, and LTR status, plus any active QEPs, notable mailing list threads, and PSC meeting minutes.
+This month’s session brings our regular QGIS community pulse check, with a special focus on the QGIS User Conference 2026 in Laax, Switzerland. We will share highlights from the event, including talks, workshops, and key discussions that took place at one of the biggest gatherings in the QGIS calendar. We will also cover our usual monthly roundup: recent releases and changelogs, active grant proposals, download stats, and usage analytics. On the docs and web side, we will touch on recent updates, website changes, and LTR status, along with any active QEPs, notable mailing list threads, and PSC meeting minutes.
 
 ## Topic: Using QGIS to compare blurred areas in Yandex and Google maps to identify Russian military facilities
 
