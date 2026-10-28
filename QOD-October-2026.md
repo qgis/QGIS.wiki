@@ -105,6 +105,18 @@ The talk will present a practical collaborative workflow in which photos, docume
 Saber Razmjooei
 
 **Description:** 
+Publishing a QGIS project on the web usually means running a stack: QGIS Server, a web client such as QWC2, Lizmap, G3W-Suite or GeoGirafe, plus the hosting, security and configuration around them. These are mature, powerful tools, and the right choice when you want full control. But what if you just want to share your map?
+
+This session introduces the new web map publishing in Mergin Maps. From QGIS, you sync your project and GeoPackages with the Mergin Maps plugin and get a web map that keeps your QGIS styling, with no server, database or infrastructure to set up.
+
+We will cover:
+
+- **Publishing from QGIS:** your QGIS project and flat files (GeoPackages) are the source of truth
+- **Public and private maps:** share a map link or embed it in any website with an `<iframe>`
+- **OGC services:** WMS, WMTS, WFS and OGC API – Features for every project, usable in QGIS or any OGC client
+- **Customisation with `map-script.js`:** add your own JavaScript on top of the web map to build dashboards, animations and story maps
+
+The session starts with a short overview of today's QGIS web publishing options, building on our talk at the QGIS User Conference 2026. Then comes a live demo, "Ring of Fire": 25 years of earthquakes, from one GeoPackage and one QGIS project to an interactive web map with a dashboard, a time animation and a story map.
 
 
 # Adding more events
