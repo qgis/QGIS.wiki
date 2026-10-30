@@ -99,7 +99,7 @@ The talk will present a practical collaborative workflow in which photos, docume
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/inW9WxGBxJ8?feature=share), [Jitsi link](https://meet.jit.si/PublishQGISdataonlineusingMerginMaps)
+**Venue:** [YouTube Link](https://youtube.com/live/inW9WxGBxJ8?feature=share), [Jitsi link](https://meet.jit.si/VisualCirculationsLevelStrongly)
 
 **Presenters:** 
 Saber Razmjooei
