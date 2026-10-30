@@ -37,7 +37,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](https://youtube.com/live/Fpdi_0e9scs?feature=share), [Jitsi link](https://meet.jit.si/QODUpdatesfromQGISandLaax)
+**Venue:** [YouTube Link](https://www.youtube.com/watch?v=YxmTT_wCz2g), [Jitsi link](https://meet.jit.si/QODUpdatesfromQGISandLaax)
 
 **Presenters:** 
 Selma Vidimlic Husic/Hefni Azzahra,
