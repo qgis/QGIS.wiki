@@ -38,7 +38,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](<insert live stream link>), [Jitsi link](https://meet.jit.si/WantToHelpRunQGISOpenDays)
+**Venue:** [YouTube Link](https://youtube.com/live/y6Ve3lagyV8?feature=share), [Jitsi link](https://meet.jit.si/WantToHelpRunQGISOpenDays)
 
 **Presenters:**
 Selma Vidimlic Husic/Hefni Azzahra,
