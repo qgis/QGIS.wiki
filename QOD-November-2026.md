@@ -61,7 +61,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](<insert live stream link>), [Jitsi link](https://meet.jit.si/BrasilUserGroupFeature)
+**Venue:** [YouTube Link](https://youtube.com/live/0LmWRZn28Gk?feature=share), [Jitsi link](https://meet.jit.si/BrasilUserGroupFeature)
 
 **Presenters:**
 Narcélio de Sá
@@ -84,7 +84,7 @@ This session will cover the following about the Brasil QGIS User Group:
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](<insert live stream link>), [Jitsi link](https://meet.jit.si/AutomatingQGISwithAgenticAI)
+**Venue:** [YouTube Link](https://youtube.com/live/IRmM50j8buE?feature=share), [Jitsi link](https://meet.jit.si/AutomatingQGISwithAgenticAI)
 
 **Presenters:**
 Ujaval Gandhi
@@ -99,7 +99,7 @@ This talk will cover how to use Agentic Coding and the QGIS MCP Server to automa
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](<insert live stream link>), [Jitsi link](https://meet.jit.si/QGISCyprusUserGroupIntroduction)
+**Venue:** [YouTube Link](https://youtube.com/live/MCEiGIcakII?feature=share), [Jitsi link](https://meet.jit.si/QGISCyprusUserGroupIntroduction)
 
 **Presenters:**
 Marios Kyriakou,
@@ -118,7 +118,7 @@ Meet the QGIS Cyprus User Group! Discover our community, explore examples of how
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](<insert live stream link>), [Jitsi link](https://meet.jit.si/QGISCroatiaUserGroupIntroduction)
+**Venue:** [YouTube Link](https://youtube.com/live/p35t82fnYM4?feature=share), [Jitsi link](https://meet.jit.si/QGISCroatiaUserGroupIntroduction)
 
 **Presenters:**
 Vedran Stojnović,
