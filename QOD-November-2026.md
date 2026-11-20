@@ -20,7 +20,7 @@ No | Title | Time | Speaker | Country | Language
 1 | Want to help us run QGIS Open Days? | [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Want+to+help+us+run+QGIS+Open+Days%3F&iso=20261127T09&p1=1440&ah=1) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
 2 | Brasil User Group Feature | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Brasil+User+Group+Feature&iso=20261127T10&p1=%3A&ah=1) | Narcélio de Sá | Brazil | EN
 3 | Automating QGIS with Agentic AI | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Automating+QGIS+with+Agentic+AI&iso=20261127T12&p1=1440&ah=1) | Ujaval Gandhi | IN | EN
-4 | QGIS Cyprus User Group Introduction | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cyprus+User+Group+Introduction&iso=20261127T13&p1=%3A&ah=1) | Marios Kyriakou | CY | EN
+4 | QGIS Cyprus User Group Introduction | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cyprus+User+Group+Introduction&iso=20261127T13&p1=%3A&ah=1) | Marios Kyriakou, George Christou, Philip Fayad, George Ioannou, Andreas Georgiou | CY | EN
 5 | QGIS Croatia User Group Introduction | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Croatia+User+Group+Introduction&iso=20261127T15&p1=1440&ah=1) | Vedran Stojnović, Croatia Board | HR | EN
 
 No | Name | Role | Contact
