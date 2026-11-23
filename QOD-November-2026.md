@@ -21,7 +21,7 @@ No | Title | Time | Speaker | Country | Language
 2 | Brasil User Group Feature | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Brasil+User+Group+Feature&iso=20261127T10&p1=%3A&ah=1) | Narcélio de Sá | Brazil | EN
 3 | Automating QGIS with Agentic AI | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Automating+QGIS+with+Agentic+AI&iso=20261127T12&p1=1440&ah=1) | Ujaval Gandhi | IN | EN
 4 | QGIS Cyprus User Group Introduction | [13H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Cyprus+User+Group+Introduction&iso=20261127T13&p1=%3A&ah=1) | Marios Kyriakou, George Christou, Philip Fayad, George Ioannou, Andreas Georgiou | CY | EN
-5 | QGIS Croatia User Group Introduction | [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Croatia+User+Group+Introduction&iso=20261127T15&p1=1440&ah=1) | Vedran Stojnović, Croatia Board | HR | EN
+5 | QGIS Croatia User Group Introduction | [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Croatia+User+Group+Introduction&iso=20261127T15&p1=1440&ah=1) | Vedran Stojnović, Croatia Board | HR | EN
 
 No | Name | Role | Contact
 --- | ------ | ------ | -------
@@ -114,7 +114,7 @@ Meet the QGIS Cyprus User Group! Discover our community, explore examples of how
 
 ### Topic: QGIS Croatia User Group Introduction
 
-**Time:** 27 November 2026 [15H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Croatia+User+Group+Introduction&iso=20261127T15&p1=1440&ah=1 "Click this link to find out the time in your local time zone").
+**Time:** 27 November 2026 [14H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Croatia+User+Group+Introduction&iso=20261127T15&p1=1440&ah=1 "Click this link to find out the time in your local time zone").
 
 **Duration:** +/- 60 min
 
