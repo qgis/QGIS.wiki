@@ -152,7 +152,7 @@ On Friday, 30 November 2026 we will be holding our monthly QGIS Open Day! What i
 <!-- markdownlint-disable-next-line MD036 -->
 **Programme**
 
-- Session 1: Want to help us run QGIS Open Days?
+- Session 1: Community updates
 - Session 2: Brasil User Group Feature
 - Session 3: Automating QGIS with Agentic AI
 - Session 4: QGIS Cyprus User Group Introduction
