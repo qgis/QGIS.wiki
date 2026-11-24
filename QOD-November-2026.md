@@ -32,7 +32,7 @@ No | Name | Role | Contact
 
 ## Presentations
 
-### Topic: Want to Help Us Run QGIS Open Days?
+### Topic: Updates from the QGIS community
 
 **Time:** 27 November 2026 [09H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Want+to+help+us+run+QGIS+Open+Days%3F&iso=20261127T09&p1=1440&ah=1 "Click this link to find out the time in your local time zone").
 
