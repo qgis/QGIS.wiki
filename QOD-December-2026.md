@@ -55,7 +55,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 ### Topic: 
 
-**Time:** 18 December 2026 [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Brasil+User+Group+Feature&iso=20261127T10&p1=%3A&ah=1 "Click this link to find out the time in your local time zone").
+**Time:** 18 December 2026 []().
 
 **Duration:** +/- 60 min
 
