@@ -18,7 +18,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 --- | ------ | ------ | ------------- | --------- | ---------
 1 | Updates from the QGIS community | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Want+to+help+us+run+QGIS+Open+Days%3F&iso=20261218T10&p1=1440&ah=1) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
-2 |  | []() |  |  | EN
+2 | What happens behind the scene? Live coding session of QGIS (Part 1 & 2) | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happens+behind+the+scene%3F+Live+coding+session+of+QGIS&iso=20261218T12&p1=1440&ah=2) | Célia |  | EN
 
 
 No | Name | Role | Contact
@@ -36,7 +36,7 @@ No | Name | Role | Contact
 
 **Duration:** +/- 60 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link](https://youtube.com/live/hn3I6_8y348?feature=share), [Jitsi link](https://meet.jit.si/UpdatesfromtheQGIScommunity)
 
 **Presenters:**
 Selma Vidimlic Husic/Hefni Azzahra,
@@ -53,15 +53,15 @@ On the documentation and web side, we'll highlight updates to the docs, website 
 
 Not every topic will be covered every month, the agenda adapts to what's active and relevant, but this is our go-to monthly pulse check on everything QGIS.
 
-### Topic: 
+### Topic: What happens behind the scene? Live coding session of QGIS (Part 1 & 2)
 
-**Time:** 18 December 2026 []().
+**Time:** 18 December 2026 [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happens+behind+the+scene%3F+Live+coding+session+of+QGIS&iso=20261218T12&p1=1440&ah=2).
 
-**Duration:** +/- 60 min
+**Duration:** +/- 120 min
 
-**Venue:** [YouTube Link](), [Jitsi link]()
+**Venue:** [YouTube Link part 1](https://youtube.com/live/rd7igzBF0QY?feature=share), [Jitsi link part 1](https://meet.jit.si/LiveCodingwithCeliaPart1), [YouTube Link part 2](https://youtube.com/live/zqLuzvqrirI?feature=share), [Jitsi link part 2](https://meet.jit.si/LiveCodingwithCeliaPart2)
 
-**Presenters:**
+**Presenters:*Célia*
 
 
 **Description:**
