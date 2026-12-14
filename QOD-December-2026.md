@@ -62,6 +62,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 **Venue:** [YouTube Link part 1](https://youtube.com/live/rd7igzBF0QY?feature=share), [Jitsi link part 1](https://meet.jit.si/LiveCodingwithCeliaPart1), [YouTube Link part 2](https://youtube.com/live/zqLuzvqrirI?feature=share), [Jitsi link part 2](https://meet.jit.si/LiveCodingwithCeliaPart2)
 
 **Presenters:**
+
 Célia
 
 
