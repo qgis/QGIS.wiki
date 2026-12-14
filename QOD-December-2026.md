@@ -18,7 +18,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 --- | ------ | ------ | ------------- | --------- | ---------
 1 | Updates from the QGIS community | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Want+to+help+us+run+QGIS+Open+Days%3F&iso=20261218T10&p1=1440&ah=1) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
-2 |  | [10H00 UTC]() |  |  | EN
+2 |  | []() |  |  | EN
 
 
 No | Name | Role | Contact
