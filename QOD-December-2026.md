@@ -18,7 +18,7 @@ Virtual events will be taking place online (see links below) and in the links sh
 No | Title | Time | Speaker | Country | Language
 --- | ------ | ------ | ------------- | --------- | ---------
 1 | Updates from the QGIS community | [10H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Want+to+help+us+run+QGIS+Open+Days%3F&iso=20261218T10&p1=1440&ah=1) | Selma Vidimlic Husic/Hefni Azzahra, Marco Serusi, Tim Sutton | BA/ID, ES, PT | EN
-2 | What happens behind the scene? Live coding session of QGIS (Part 1 & 2) | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happens+behind+the+scene%3F+Live+coding+session+of+QGIS&iso=20261218T12&p1=1440&ah=2) | Célia Buira | FR | EN
+2 | What happens behind the scene? Live coding session of QGIS | [12H00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=What+happens+behind+the+scene%3F+Live+coding+session+of+QGIS&iso=20261218T12&p1=1440&ah=2) | Célia Buira | FR | EN
 
 
 No | Name | Role | Contact
@@ -59,7 +59,7 @@ Not every topic will be covered every month, the agenda adapts to what's active 
 
 **Duration:** +/- 120 min
 
-**Venue:** [YouTube Link part 1](https://youtube.com/live/rd7igzBF0QY?feature=share), [Jitsi link part 1](https://meet.jit.si/LiveCodingwithCeliaPart1), [YouTube Link part 2](https://youtube.com/live/zqLuzvqrirI?feature=share), [Jitsi link part 2](https://meet.jit.si/LiveCodingwithCeliaPart2)
+**Venue:** [YouTube Link](https://youtube.com/live/rd7igzBF0QY?feature=share), [Jitsi link part 1](https://meet.jit.si/LiveCodingwithCeliaPart1), [Jitsi link part 2](https://meet.jit.si/LiveCodingwithCeliaPart2)
 
 **Presenters:**
 Célia Buira
