@@ -95,7 +95,7 @@ On Friday, 18 December 2026 we will be holding our monthly QGIS Open Day! What i
 **Programme**
 
 - Session 1: Community updates
-- Session 2: 
+- Session 2:  What happens behind the scene? Live coding session of QGIS
 
 <!-- markdownlint-disable-next-line MD036 -->
 **Where to watch**
